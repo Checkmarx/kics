@@ -9,7 +9,7 @@ CxPolicy[result] {
 	resource.Type == "AWS::ApiGatewayV2::Stage"
 
 	properties := resource.Properties
-	not common_lib.valid_key(properties, "AccessLogSettings")
+	not has_access_logs(properties)
 	not common_lib.valid_key(properties, "DefaultRouteSettings")
 
 	result := {
@@ -31,7 +31,7 @@ CxPolicy[result] {
 	resource.Type == "AWS::ApiGatewayV2::Stage"
 
 	properties := resource.Properties
-	not common_lib.valid_key(properties, "AccessLogSettings")
+	not has_access_logs(properties)
 	defaultRouteSettings := properties.DefaultRouteSettings
 	not common_lib.valid_key(defaultRouteSettings, "LoggingLevel")
 
@@ -213,4 +213,9 @@ CxPolicy[result] {
 		"searchValue": "AccessLogSetting",
 		"searchLine": common_lib.build_search_line(["Resources", name, "Properties"], []),
 	}
+}
+
+has_access_logs(properties) {
+	common_lib.valid_key(properties.AccessLogSettings, "DestinationArn")
+	common_lib.valid_key(properties.AccessLogSettings, "Format")
 }
