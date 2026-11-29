@@ -3,7 +3,7 @@ package testcases
 import "strings"
 
 // E2E-CLI-122 verifies an array item is reported on its own source line.
-func init() {
+func init() { //nolint:gochecknoinits // Register the case with the CLI test harness.
 	const sample = "/path/assets/queries/googleDeploymentManager/gcp/not_proper_email_account_in_use/test/positive1.yaml"
 	const query = "/path/e2e/fixtures/samples/nested-array-search-line-query"
 
