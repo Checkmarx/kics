@@ -25,7 +25,8 @@ CxPolicy[result] {
 	document := input.document[i]
 	resource := document.resource.aws_cloudfront_distribution[name]
 
-	resource.viewer_certificate.cloudfront_default_certificate
+	certificate := tf_lib.cloudfront_viewer_certificates(resource.viewer_certificate)[_]
+	certificate.cloudfront_default_certificate
 
 	result := {
 		"documentId": document.id,
@@ -44,11 +45,12 @@ CxPolicy[result] {
 	document := input.document[i]
 	resource := document.resource.aws_cloudfront_distribution[name]
 
-	hasCustomConfig(resource.viewer_certificate)
+	certificate := tf_lib.cloudfront_viewer_certificates(resource.viewer_certificate)[_]
+	hasCustomConfig(certificate)
 
 	attr := {"ssl_support_method", "minimum_protocol_version"}
 	attributes := attr[a]
-	not common_lib.valid_key(resource.viewer_certificate, attributes)
+	not common_lib.valid_key(certificate, attributes)
 
 	result := {
 		"documentId": document.id,

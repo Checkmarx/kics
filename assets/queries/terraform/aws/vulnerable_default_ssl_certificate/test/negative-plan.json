@@ -1,0 +1,31 @@
+{
+  "format_version": "1.2",
+  "terraform_version": "1.5.7",
+  "planned_values": {
+    "root_module": {
+      "resources": [
+        {
+          "address": "aws_cloudfront_distribution.complete_custom_cert",
+          "mode": "managed",
+          "type": "aws_cloudfront_distribution",
+          "name": "complete_custom_cert",
+          "provider_name": "registry.terraform.io/hashicorp/aws",
+          "schema_version": 0,
+          "values": {
+            "enabled": true,
+            "viewer_certificate": [
+              {
+                "cloudfront_default_certificate": false,
+                "acm_certificate_arn": "test-certificate",
+                "minimum_protocol_version": "TLSv1.2_2021",
+                "ssl_support_method": "sni-only"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "resource_changes": [],
+  "configuration": {}
+}

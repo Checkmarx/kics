@@ -2,6 +2,19 @@
   {
     "queryName": "CloudFront Without WAF",
     "severity": "MEDIUM",
-    "line": 15
+    "line": 15,
+    "fileName": "positive.tf"
+  },
+  {
+    "queryName": "CloudFront Without WAF",
+    "severity": "MEDIUM",
+    "line": 1,
+    "fileName": "positive-plan.json"
+  },
+  {
+    "queryName": "CloudFront Without WAF",
+    "severity": "MEDIUM",
+    "line": 1,
+    "fileName": "positive-plan.json"
   }
 ]
