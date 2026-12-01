@@ -29,7 +29,8 @@ CxPolicy[result] {
 	resource := document.resource.aws_cloudfront_distribution[name]
 	resource.enabled == true
 
-	resource.viewer_certificate.cloudfront_default_certificate == true
+	certificate := tf_lib.cloudfront_viewer_certificates(resource.viewer_certificate)[_]
+	certificate.cloudfront_default_certificate == true
 
 	result := {
 		"documentId": document.id,
@@ -53,8 +54,9 @@ CxPolicy[result] {
 	resource := document.resource.aws_cloudfront_distribution[name]
 	resource.enabled == true
 
-	resource.viewer_certificate.cloudfront_default_certificate == false
-	protocol_version := resource.viewer_certificate.minimum_protocol_version
+	certificate := tf_lib.cloudfront_viewer_certificates(resource.viewer_certificate)[_]
+	certificate.cloudfront_default_certificate == false
+	protocol_version := certificate.minimum_protocol_version
 
 	not common_lib.is_recommended_tls(protocol_version)
 
@@ -80,8 +82,9 @@ CxPolicy[result] {
 	resource := document.resource.aws_cloudfront_distribution[name]
 	resource.enabled == true
 
-	resource.viewer_certificate.cloudfront_default_certificate == false
-	not common_lib.valid_key(resource.viewer_certificate, "minimum_protocol_version")
+	certificate := tf_lib.cloudfront_viewer_certificates(resource.viewer_certificate)[_]
+	certificate.cloudfront_default_certificate == false
+	not common_lib.valid_key(certificate, "minimum_protocol_version")
 
 	result := {
 		"documentId": document.id,
