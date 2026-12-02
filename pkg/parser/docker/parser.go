@@ -58,8 +58,7 @@ func (p *Parser) Parse(_ string, fileContent []byte) ([]model.Document, []int, e
 	arguments := make([]Command, 0)
 	ignoreStruct := newIgnore()
 
-	args := make(map[string]string, 0)
-	envs := make(map[string]string, 0)
+	scope := newVariableScope()
 
 	for _, child := range parsed.AST.Children {
 		child.Value = strings.ToLower(child.Value)
@@ -96,7 +95,7 @@ func (p *Parser) Parse(_ string, fileContent []byte) ([]model.Document, []int, e
 			cmd.Value = append(cmd.Value, n.Value)
 		}
 
-		cmd.Value = resolveCommand(child.Value, cmd.Value, args, envs)
+		cmd.Value = scope.resolveCommand(child.Value, cmd.Value)
 
 		if fromValue == "" {
 			arguments = append(arguments, cmd)
@@ -156,21 +155,76 @@ func (p *Parser) GetResolvedFiles() map[string]model.ResolvedFile {
 	return make(map[string]model.ResolvedFile)
 }
 
-// resolveCommand resolves the variables of a command and records the ones it declares in args or envs.
-// ENV takes precedence over ARG when both define the same name
-func resolveCommand(name string, values []string, args, envs map[string]string) []string {
+// variableScope tracks the ARG and ENV values visible per stage, following BuildKit scoping
+type variableScope struct {
+	globalArgs map[string]string
+	stageEnvs  map[string]map[string]string // keyed by lowercase stage name
+	args       map[string]string
+	envs       map[string]string
+	inStage    bool
+}
+
+func newVariableScope() *variableScope {
+	globalArgs := make(map[string]string)
+	return &variableScope{
+		globalArgs: globalArgs,
+		stageEnvs:  make(map[string]map[string]string),
+		args:       globalArgs,
+		envs:       make(map[string]string),
+	}
+}
+
+// resolveCommand resolves a command's variables and records the ones it declares. ENV overrides ARG
+func (s *variableScope) resolveCommand(name string, values []string) []string {
 	switch name {
+	case "from":
+		values = s.enterStage(values)
 	case "arg":
-		values = resolveArgsAndEnvs(values, envs)
-		saveArgs(args, values[0])
+		values = resolveArgsAndEnvs(values, s.envs)
+		if len(values) > 0 {
+			s.declareArg(values[0])
+		}
 	case "env":
-		values = resolveArgsAndEnvs(values, args)
-		saveEnvs(envs, values)
+		values = resolveArgsAndEnvs(values, s.args)
+		saveEnvs(s.envs, values)
 	default:
-		values = resolveArgsAndEnvs(values, mergeVariables(args, envs))
+		values = resolveArgsAndEnvs(values, mergeVariables(s.args, s.envs))
 	}
 
 	return values
+}
+
+// enterStage resolves FROM with the global ARGs and starts a stage that inherits the ENVs of a parent stage
+func (s *variableScope) enterStage(values []string) []string {
+	values = resolveArgsAndEnvs(values, s.globalArgs)
+
+	s.inStage = true
+	s.args = make(map[string]string)
+	s.envs = make(map[string]string)
+	if len(values) > 0 {
+		for k, v := range s.stageEnvs[strings.ToLower(values[0])] {
+			s.envs[k] = v
+		}
+	}
+
+	const namedStageSize = 3
+	if len(values) >= namedStageSize && strings.EqualFold(values[1], "as") {
+		// shared map, so later ENVs of this stage are recorded too
+		s.stageEnvs[strings.ToLower(values[2])] = s.envs
+	}
+
+	return values
+}
+
+// declareArg records an ARG. Inside a stage, an ARG without a value takes the global default
+func (s *variableScope) declareArg(argValue string) {
+	if strings.Contains(argValue, "=") {
+		saveArgs(s.args, argValue)
+		return
+	}
+	if value, ok := s.globalArgs[argValue]; ok && s.inStage {
+		s.args[argValue] = value
+	}
 }
 
 // mergeVariables returns a new map with the args overridden by the envs

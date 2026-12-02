@@ -474,3 +474,167 @@ func TestParser_Parse_ENVOverridesARG(t *testing.T) {
 		require.Equal(t, []interface{}{"app"}, userValue(t, sample), "iteration %d", i)
 	}
 }
+
+// stageCommandValue parses the sample and returns the Value of the first cmd command of the given stage
+func stageCommandValue(t *testing.T, sample, stage, cmd string) []interface{} {
+	t.Helper()
+	p := &Parser{}
+	doc, _, err := p.Parse("Dockerfile", []byte(sample))
+	require.NoError(t, err)
+	require.Len(t, doc, 1)
+	commands := doc[0]["command"].(map[string]interface{})
+	require.Contains(t, commands, stage)
+	for _, c := range commands[stage].([]interface{}) {
+		command := c.(map[string]interface{})
+		if command["Cmd"] == cmd {
+			return command["Value"].([]interface{})
+		}
+	}
+	t.Fatalf("no %s command found in stage %s", cmd, stage)
+	return nil
+}
+
+// TestParser_Parse_VariableStageScope tests that ARG and ENV values follow the BuildKit stage scoping
+func TestParser_Parse_VariableStageScope(t *testing.T) {
+	tests := []struct {
+		name   string
+		sample string
+		stage  string
+		cmd    string
+		want   []interface{}
+	}{
+		{
+			name:   "ENV is not carried into an unrelated stage",
+			sample: "FROM scratch AS builder\nENV ABC=/project\nFROM scratch\nWORKDIR /output$ABC\n",
+			stage:  "scratch",
+			cmd:    "workdir",
+			want:   []interface{}{"/output$ABC"},
+		},
+		{
+			name:   "ENV is not carried into an unrelated stage with the same base image",
+			sample: "FROM alpine:3.19 AS builder\nENV U=root\nFROM alpine:3.19\nUSER $U\n",
+			stage:  "alpine:3.19",
+			cmd:    "user",
+			want:   []interface{}{"$U"},
+		},
+		{
+			name:   "ENV is still resolved in the stage that declares it",
+			sample: "FROM scratch AS builder\nENV ABC=/project\nWORKDIR /output$ABC\nFROM scratch\n",
+			stage:  "scratch AS builder",
+			cmd:    "workdir",
+			want:   []interface{}{"/output/project"},
+		},
+		{
+			name:   "ENV is inherited by a stage built from the declaring stage",
+			sample: "FROM alpine:3.19 AS builder\nENV U=root\nFROM builder\nUSER $U\n",
+			stage:  "builder",
+			cmd:    "user",
+			want:   []interface{}{"root"},
+		},
+		{
+			name:   "stage names are case insensitive",
+			sample: "FROM alpine:3.19 AS Builder\nENV U=root\nFROM BUILDER\nUSER $U\n",
+			stage:  "BUILDER",
+			cmd:    "user",
+			want:   []interface{}{"root"},
+		},
+		{
+			name:   "ENV is inherited through a chain of stages",
+			sample: "FROM alpine:3.19 AS a\nENV U=root\nFROM a AS b\nRUN true\nFROM b\nUSER $U\n",
+			stage:  "b",
+			cmd:    "user",
+			want:   []interface{}{"root"},
+		},
+		{
+			name:   "ENV overridden in a derived stage does not change its parent",
+			sample: "FROM alpine:3.19 AS a\nENV U=app\nFROM a AS b\nENV U=root\nFROM a\nUSER $U\n",
+			stage:  "a",
+			cmd:    "user",
+			want:   []interface{}{"app"},
+		},
+		{
+			name:   "ARG is not carried into an unrelated stage",
+			sample: "FROM alpine:3.19 AS builder\nARG U=root\nFROM alpine:3.18\nUSER $U\n",
+			stage:  "alpine:3.18",
+			cmd:    "user",
+			want:   []interface{}{"$U"},
+		},
+		{
+			name:   "ARG is not inherited by a stage built from the declaring stage",
+			sample: "FROM alpine:3.19 AS builder\nARG U=root\nFROM builder\nUSER $U\n",
+			stage:  "builder",
+			cmd:    "user",
+			want:   []interface{}{"$U"},
+		},
+		{
+			name:   "global ARG is not visible in a stage without being redeclared",
+			sample: "ARG U=root\nFROM alpine:3.19\nUSER $U\n",
+			stage:  "alpine:3.19",
+			cmd:    "user",
+			want:   []interface{}{"$U"},
+		},
+		{
+			name:   "global ARG redeclared without a value takes the global default",
+			sample: "ARG U=root\nFROM alpine:3.19\nARG U\nUSER $U\n",
+			stage:  "alpine:3.19",
+			cmd:    "user",
+			want:   []interface{}{"root"},
+		},
+		{
+			name:   "global ARG redeclared with a value takes the new value",
+			sample: "ARG U=root\nFROM alpine:3.19\nARG U=app\nUSER $U\n",
+			stage:  "alpine:3.19",
+			cmd:    "user",
+			want:   []interface{}{"app"},
+		},
+		{
+			name:   "global ARG redeclared in one stage is not visible in the next one",
+			sample: "ARG U=root\nFROM alpine:3.19\nARG U\nFROM alpine:3.18\nUSER $U\n",
+			stage:  "alpine:3.18",
+			cmd:    "user",
+			want:   []interface{}{"$U"},
+		},
+		{
+			name:   "global ARG keeps its default when a stage redeclares it with a new value",
+			sample: "ARG U=root\nFROM alpine:3.19\nARG U=app\nFROM alpine:3.18\nARG U\nUSER $U\n",
+			stage:  "alpine:3.18",
+			cmd:    "user",
+			want:   []interface{}{"root"},
+		},
+		{
+			name:   "global ARG is resolved in FROM",
+			sample: "ARG TAG=3.19\nFROM alpine:${TAG}\nUSER root\n",
+			stage:  "alpine:${TAG}",
+			cmd:    "from",
+			want:   []interface{}{"alpine:3.19"},
+		},
+		{
+			name:   "stage ARG is not resolved in a later FROM",
+			sample: "FROM alpine:3.19 AS a\nARG TAG=3.18\nFROM alpine:${TAG}\n",
+			stage:  "alpine:${TAG}",
+			cmd:    "from",
+			want:   []interface{}{"alpine:${TAG}"},
+		},
+		{
+			name:   "stage ENV is not resolved in a later FROM",
+			sample: "FROM alpine:3.19 AS a\nENV TAG=3.18\nFROM alpine:${TAG}\n",
+			stage:  "alpine:${TAG}",
+			cmd:    "from",
+			want:   []interface{}{"alpine:${TAG}"},
+		},
+		{
+			name:   "FROM a stage whose name is set by a global ARG inherits its ENV",
+			sample: "ARG BASE=builder\nFROM alpine:3.19 AS builder\nENV U=root\nFROM ${BASE}\nUSER $U\n",
+			stage:  "${BASE}",
+			cmd:    "user",
+			want:   []interface{}{"root"},
+		},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			for i := 0; i < 20; i++ {
+				require.Equal(t, tt.want, stageCommandValue(t, tt.sample, tt.stage, tt.cmd), "iteration %d", i)
+			}
+		})
+	}
+}
