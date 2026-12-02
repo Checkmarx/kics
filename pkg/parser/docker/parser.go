@@ -12,6 +12,8 @@ import (
 	"github.com/pkg/errors"
 )
 
+const fromStatement = "from"
+
 // variableRegex matches $NAME and ${NAME}, always capturing the whole variable name
 var variableRegex = regexp.MustCompile(`\$(?:\{([A-Za-z_][A-Za-z0-9_]*)\}|([A-Za-z_][A-Za-z0-9_]*))`)
 
@@ -62,7 +64,7 @@ func (p *Parser) Parse(_ string, fileContent []byte) ([]model.Document, []int, e
 
 	for _, child := range parsed.AST.Children {
 		child.Value = strings.ToLower(child.Value)
-		if child.Value == "from" {
+		if child.Value == fromStatement {
 			fromValue = child.Original[5:]
 			fromValue = strings.TrimSpace(fromValue)
 			fromCount[fromValue]++
@@ -177,7 +179,7 @@ func newVariableScope() *variableScope {
 // resolveCommand resolves a command's variables and records the ones it declares. ENV overrides ARG
 func (s *variableScope) resolveCommand(name string, values []string) []string {
 	switch name {
-	case "from":
+	case fromStatement:
 		values = s.enterStage(values)
 	case "arg":
 		values = resolveArgsAndEnvs(values, s.envs)
