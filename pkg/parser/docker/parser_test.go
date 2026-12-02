@@ -546,6 +546,20 @@ func TestParser_Parse_VariableStageScope(t *testing.T) {
 			want:   []interface{}{"root"},
 		},
 		{
+			name:   "ENV from every level of a chain of stages is inherited",
+			sample: "FROM scratch AS a\nENV A=/a\nFROM a AS b\nENV B=/b\nFROM b\nWORKDIR $A$B\n",
+			stage:  "b",
+			cmd:    "workdir",
+			want:   []interface{}{"/a/b"},
+		},
+		{
+			name:   "sibling stages do not share ENV",
+			sample: "FROM scratch AS base\nFROM base AS a\nENV A=/a\nFROM base AS b\nENV B=/b\nFROM a\nWORKDIR /w$A$B\n",
+			stage:  "a",
+			cmd:    "workdir",
+			want:   []interface{}{"/w/a$B"},
+		},
+		{
 			name:   "ENV overridden in a derived stage does not change its parent",
 			sample: "FROM alpine:3.19 AS a\nENV U=app\nFROM a AS b\nENV U=root\nFROM a\nUSER $U\n",
 			stage:  "a",
@@ -705,6 +719,12 @@ func TestParser_Parse_BuildKitFixtures(t *testing.T) {
 			want:   []interface{}{"/output$ABC"},
 		},
 		// chained values
+		{
+			name:   "ENV in the legacy key value form",
+			sample: "FROM scratch\nENV U root\nUSER $U\n",
+			stage:  "scratch",
+			want:   []interface{}{"root"},
+		},
 		{
 			name:   "ARG references an ARG",
 			sample: "FROM scratch\nARG ABC=/project\nARG DEF=$ABC\nUSER $DEF/assets\n",
