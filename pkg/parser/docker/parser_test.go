@@ -467,7 +467,7 @@ func Test_saveEnvs(t *testing.T) {
 	}
 }
 
-// TestParser_Parse_ENVOverridesARG tests that ENV takes precedence over an ARG with the same name
+// TestParser_Parse_ENVOverridesARG tests that an ENV declared after an ARG with the same name overrides it
 func TestParser_Parse_ENVOverridesARG(t *testing.T) {
 	sample := "FROM alpine:3.19\nARG U=root\nENV U=app\nUSER $U\n"
 	for i := 0; i < 100; i++ {
@@ -560,11 +560,11 @@ func TestParser_Parse_VariableStageScope(t *testing.T) {
 			want:   []interface{}{"$U"},
 		},
 		{
-			name:   "ARG is not inherited by a stage built from the declaring stage",
+			name:   "ARG is inherited by a stage built from the declaring stage",
 			sample: "FROM alpine:3.19 AS builder\nARG U=root\nFROM builder\nUSER $U\n",
 			stage:  "builder",
 			cmd:    "user",
-			want:   []interface{}{"$U"},
+			want:   []interface{}{"root"},
 		},
 		{
 			name:   "global ARG is not visible in a stage without being redeclared",
@@ -634,6 +634,162 @@ func TestParser_Parse_VariableStageScope(t *testing.T) {
 		t.Run(tt.name, func(t *testing.T) {
 			for i := 0; i < 20; i++ {
 				require.Equal(t, tt.want, stageCommandValue(t, tt.sample, tt.stage, tt.cmd), "iteration %d", i)
+			}
+		})
+	}
+}
+
+// TestParser_Parse_BuildKitFixtures checks the resolved value of the last USER against BuildKit.
+// Each want was taken from a real `docker build` of the sample on scratch, reading Config.User.
+// BuildKit expands undefined variables to "", while KICS keeps them as written
+func TestParser_Parse_BuildKitFixtures(t *testing.T) {
+	tests := []struct {
+		name   string
+		sample string
+		stage  string
+		want   []interface{}
+	}{
+		// stage inheritance
+		{
+			name:   "child stage inherits the parent ARG",
+			sample: "FROM scratch AS base\nARG APP_USER=root\nFROM base AS runtime\nUSER $APP_USER\n",
+			stage:  "base AS runtime",
+			want:   []interface{}{"root"},
+		},
+		{
+			name:   "ARG is inherited through a chain of stages",
+			sample: "FROM scratch AS a\nARG U=root\nFROM a AS b\nFROM b\nUSER $U\n",
+			stage:  "b",
+			want:   []interface{}{"root"},
+		},
+		{
+			name:   "bare ARG in a child stage keeps the parent value",
+			sample: "FROM scratch AS base\nARG U=root\nFROM base\nARG U\nUSER $U\n",
+			stage:  "base",
+			want:   []interface{}{"root"},
+		},
+		{
+			name:   "bare ARG in a child stage takes the global default over the parent value",
+			sample: "ARG U=glob\nFROM scratch AS base\nARG U=root\nFROM base\nARG U\nUSER $U\n",
+			stage:  "base",
+			want:   []interface{}{"glob"},
+		},
+		{
+			name:   "child stage ARG does not flow back to the parent",
+			sample: "FROM scratch AS a\nFROM a AS b\nARG U=root\nFROM a\nUSER $U\n",
+			stage:  "a",
+			want:   []interface{}{"$U"},
+		},
+		{
+			name:   "parent ARG is not visible in an unrelated stage",
+			sample: "FROM scratch AS a\nARG U=root\nFROM scratch\nUSER $U\n",
+			stage:  "scratch",
+			want:   []interface{}{"$U"},
+		},
+		{
+			name:   "child stage ENV overrides an inherited ARG",
+			sample: "FROM scratch AS a\nARG U=root\nFROM a\nENV U=app\nUSER $U\n",
+			stage:  "a",
+			want:   []interface{}{"app"},
+		},
+		{
+			name:   "child stage ARG references a parent ENV",
+			sample: "FROM scratch AS a\nENV D=/p\nFROM a\nARG X=$D/q\nUSER $X\n",
+			stage:  "a",
+			want:   []interface{}{"/p/q"},
+		},
+		{
+			name:   "ENV is not carried into an unrelated stage",
+			sample: "FROM scratch AS builder\nENV ABC=/project\nFROM scratch\nUSER /output$ABC\n",
+			stage:  "scratch",
+			want:   []interface{}{"/output$ABC"},
+		},
+		// chained values
+		{
+			name:   "ARG references an ARG",
+			sample: "FROM scratch\nARG ABC=/project\nARG DEF=$ABC\nUSER $DEF/assets\n",
+			stage:  "scratch",
+			want:   []interface{}{"/project/assets"},
+		},
+		{
+			name:   "ENV references an ENV",
+			sample: "FROM scratch\nENV ABC=/project\nENV DEF=$ABC\nUSER $DEF/assets\n",
+			stage:  "scratch",
+			want:   []interface{}{"/project/assets"},
+		},
+		{
+			name:   "ENV references itself",
+			sample: "FROM scratch\nENV P=/a\nENV P=$P/b\nUSER $P\n",
+			stage:  "scratch",
+			want:   []interface{}{"/a/b"},
+		},
+		{
+			name:   "ARG references itself",
+			sample: "FROM scratch\nARG P=/a\nARG P=$P/b\nUSER $P\n",
+			stage:  "scratch",
+			want:   []interface{}{"/a/b"},
+		},
+		{
+			name:   "ARG references an ENV",
+			sample: "FROM scratch\nENV D=/p\nARG X=$D/q\nUSER $X\n",
+			stage:  "scratch",
+			want:   []interface{}{"/p/q"},
+		},
+		{
+			name:   "ENV references an ARG",
+			sample: "FROM scratch\nARG D=/p\nENV X=$D/q\nUSER $X\n",
+			stage:  "scratch",
+			want:   []interface{}{"/p/q"},
+		},
+		{
+			name:   "global ARG references a global ARG",
+			sample: "ARG A=/x\nARG B=$A/y\nFROM scratch\nARG B\nUSER $B\n",
+			stage:  "scratch",
+			want:   []interface{}{"/x/y"},
+		},
+		// several pairs in one instruction
+		{
+			name:   "ENV pairs of one instruction only see earlier instructions",
+			sample: "FROM scratch\nENV A=1\nENV A=2 B=$A\nUSER $B\n",
+			stage:  "scratch",
+			want:   []interface{}{"1"},
+		},
+		{
+			name:   "ARG pairs of one instruction are applied in order",
+			sample: "FROM scratch\nARG A=1 B=$A\nUSER $B\n",
+			stage:  "scratch",
+			want:   []interface{}{"1"},
+		},
+		{
+			name:   "every ARG of one instruction is saved",
+			sample: "FROM scratch\nARG A=1 B=root\nUSER $B\n",
+			stage:  "scratch",
+			want:   []interface{}{"root"},
+		},
+		// precedence
+		{
+			name:   "ARG declared after an ENV overrides it",
+			sample: "FROM scratch\nENV U=app\nARG U=root\nUSER $U\n",
+			stage:  "scratch",
+			want:   []interface{}{"root"},
+		},
+		{
+			name:   "ENV declared after an ARG overrides it",
+			sample: "FROM scratch\nARG U=root\nENV U=app\nUSER $U\n",
+			stage:  "scratch",
+			want:   []interface{}{"app"},
+		},
+		{
+			name:   "variable with a common prefix",
+			sample: "FROM scratch\nARG APP=app\nARG APP_USER=root\nUSER $APP_USER\n",
+			stage:  "scratch",
+			want:   []interface{}{"root"},
+		},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			for i := 0; i < 20; i++ {
+				require.Equal(t, tt.want, stageCommandValue(t, tt.sample, tt.stage, "user"), "iteration %d", i)
 			}
 		})
 	}
