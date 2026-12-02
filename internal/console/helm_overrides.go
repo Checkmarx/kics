@@ -45,6 +45,9 @@ func prepareHelmOverrides(cmd *cobra.Command, v *viper.Viper) error {
 	if err != nil {
 		return err
 	}
+	if !present && len(cli.Charts) == 0 && len(cli.Global.Set)+len(cli.Global.SetString)+len(cli.Global.ValuesFiles) == 0 {
+		return nil
+	}
 	workingDir, err := os.Getwd()
 	if err != nil {
 		return err

@@ -59,7 +59,8 @@ type Service struct {
 	SecretsInspector *secrets.Inspector
 	Tracker          Tracker
 	Resolver         *resolver.Resolver
-	Files            map[string]model.FileMetadatas
+	files            model.FileMetadatas
+	FilesByContext   map[string]model.FileMetadatas
 	MaxFileSize      int
 }
 
@@ -96,41 +97,50 @@ func (s *Service) StartScan(
 	log.Debug().Msg("service.StartScan()")
 	defer wg.Done()
 
-	for contextSelector, segmentFiles := range s.Files {
-		secretsVulnerabilities, err := s.SecretsInspector.Inspect(
-			ctx,
-			s.SourceProvider.GetBasePaths(),
-			segmentFiles,
-			currentQuery,
-		)
-		if err != nil {
-			errCh <- errors.Wrap(err, "failed to inspect secrets")
-		}
+	if s.FilesByContext == nil {
+		s.inspectFiles(ctx, scanID, DefaultSelector, s.files, errCh, currentQuery)
+		return
+	}
+	for selector, files := range s.FilesByContext {
+		s.inspectFiles(ctx, scanID, selector, files, errCh, currentQuery)
+	}
+}
 
-		vulnerabilities, err := s.Inspector.Inspect(
-			ctx,
-			scanID,
-			segmentFiles,
-			s.SourceProvider.GetBasePaths(),
-			s.Parser.Platform,
-			currentQuery,
-		)
-		if err != nil {
-			errCh <- errors.Wrap(err, "failed to inspect files")
-		}
-		vulnerabilities = append(vulnerabilities, secretsVulnerabilities...)
+func (s *Service) inspectFiles(ctx context.Context, scanID, contextSelector string, segmentFiles model.FileMetadatas,
+	errCh chan<- error, currentQuery chan<- int64) {
+	secretsVulnerabilities, err := s.SecretsInspector.Inspect(
+		ctx,
+		s.SourceProvider.GetBasePaths(),
+		segmentFiles,
+		currentQuery,
+	)
+	if err != nil {
+		errCh <- errors.Wrap(err, "failed to inspect secrets")
+	}
 
-		updateMaskedSecrets(&vulnerabilities, s.SecretsInspector.SecretTracker)
+	vulnerabilities, err := s.Inspector.Inspect(
+		ctx,
+		scanID,
+		segmentFiles,
+		s.SourceProvider.GetBasePaths(),
+		s.Parser.Platform,
+		currentQuery,
+	)
+	if err != nil {
+		errCh <- errors.Wrap(err, "failed to inspect files")
+	}
+	vulnerabilities = append(vulnerabilities, secretsVulnerabilities...)
 
-		if contextSelector != DefaultSelector {
-			for i := range vulnerabilities {
-				vulnerabilities[i].ContextSelector = contextSelector
-			}
+	updateMaskedSecrets(&vulnerabilities, s.SecretsInspector.SecretTracker)
+
+	if contextSelector != DefaultSelector {
+		for i := range vulnerabilities {
+			vulnerabilities[i].ContextSelector = contextSelector
 		}
-		err = s.Storage.SaveVulnerabilities(ctx, vulnerabilities)
-		if err != nil {
-			errCh <- errors.Wrap(err, "failed to save vulnerabilities")
-		}
+	}
+	err = s.Storage.SaveVulnerabilities(ctx, vulnerabilities)
+	if err != nil {
+		errCh <- errors.Wrap(err, "failed to save vulnerabilities")
 	}
 }
 
@@ -198,14 +208,15 @@ func (s *Service) GetScanSummary(ctx context.Context, scanIDs []string) ([]model
 func (s *Service) saveToFile(ctx context.Context, file *model.FileMetadata) {
 	err := s.Storage.SaveFile(ctx, file)
 	if err == nil {
-		if s.Files == nil {
-			s.Files = make(map[string]model.FileMetadatas)
+		if s.FilesByContext == nil {
+			s.files = append(s.files, *file)
+			return
 		}
 		selector := file.ContextSelector
 		if selector == "" {
 			selector = DefaultSelector
 		}
-		s.Files[selector] = append(s.Files[selector], *file)
+		s.FilesByContext[selector] = append(s.FilesByContext[selector], *file)
 	}
 }
 

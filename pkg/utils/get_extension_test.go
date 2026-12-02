@@ -14,7 +14,9 @@ func TestGetExtensionVirtualPaths(t *testing.T) {
 	for _, name := range []string{"templates/generated.yaml", "docker/generated.yml", "generated.json"} {
 		t.Run(name, func(t *testing.T) {
 			path := filepath.Join(dir, filepath.FromSlash(name))
-			ext, err := GetExtension(path)
+			_, err := GetExtension(path)
+			require.Error(t, err)
+			ext, err := GetVirtualExtension(path)
 			require.NoError(t, err)
 			require.Equal(t, filepath.Ext(path), ext)
 		})

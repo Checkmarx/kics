@@ -134,7 +134,7 @@ type FileMetadata struct {
 	ResolvedFiles     map[string]ResolvedFile
 	LinesOriginalData *[]string
 	IsMinified        bool
-	ContextSelector   string
+	ContextSelector   string `json:",omitempty"`
 	SubDocumentIndex  int
 }
 
@@ -188,7 +188,7 @@ type Vulnerability struct {
 	CloudProvider    string      `json:"cloud_provider"`
 	Remediation      string      `db:"remediation" json:"remediation"`
 	RemediationType  string      `db:"remediation_type" json:"remediation_type"`
-	ContextSelector  string      `db:"context_selector" json:"contextSelector"`
+	ContextSelector  string      `db:"context_selector" json:"contextSelector,omitempty"`
 	FileKind         FileKind    `json:"fileKind"`
 }
 

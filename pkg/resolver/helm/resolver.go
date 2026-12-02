@@ -50,6 +50,19 @@ func (r *Resolver) Resolve(filePath string) (model.ResolvedFiles, error) {
 			masterUtils.HandlePanic(r, errMessage)
 		}
 	}()
+	if !r.ExperimentalHelmScan && r.Overrides == nil {
+		manifest, excluded, err := runInstall([]string{filePath}, newClient(), &values.Options{}, false, nil)
+		if err != nil {
+			return model.ResolvedFiles{}, errors.New("failed to render helm chart")
+		}
+		splits, err := splitManifestYAML(manifest)
+		if err != nil {
+			return model.ResolvedFiles{}, errors.New("failed to render helm chart")
+		}
+		result := model.ResolvedFiles{Excluded: excluded}
+		appendResolved(&result, filePath, "", *splits)
+		return result, nil
+	}
 	splitRenderedManifests, excluded, err := renderHelm(filePath, r.ExperimentalHelmScan, r.Overrides)
 	if err != nil { // return error to be logged
 		return model.ResolvedFiles{}, errors.Wrap(err, "failed to render helm chart")
@@ -58,34 +71,35 @@ func (r *Resolver) Resolve(filePath string) (model.ResolvedFiles, error) {
 		Excluded: excluded,
 	}
 	for k, splitRenderedManifestsPerValue := range splitRenderedManifests {
-		for _, split := range *splitRenderedManifestsPerValue {
-			subFolder := filepath.Base(filePath)
-
-			splitPath := filepath.Join(
-				strings.Split(split.path, getPathSeparator(split.path))[1:]...,
-			)
-
-			originalPath := filepath.Join(filepath.Dir(filePath), subFolder, splitPath)
-
-			// append resolved helm file to the list
-			rFiles.File = append(rFiles.File, model.ResolvedHelm{
-				FileName:     originalPath,
-				Content:      split.content,
-				OriginalData: split.original,
-				SplitID:      split.splitID,
-				IDInfo:       split.splitIDMap,
-				ContextSelector: func() string {
-					// only add context selector when multiple values files are used and is not the default values.yaml
-					if len(splitRenderedManifests) == 1 && k == "values.yaml" {
-						return ""
-					} else {
-						return k
-					}
-				}(),
-			})
+		selector := k
+		if len(splitRenderedManifests) == 1 && k == "values.yaml" {
+			selector = ""
 		}
+		appendResolved(&rFiles, filePath, selector, *splitRenderedManifestsPerValue)
 	}
 	return rFiles, nil
+}
+
+func appendResolved(rFiles *model.ResolvedFiles, filePath, selector string, splits []splitManifest) {
+	for _, split := range splits {
+		subFolder := filepath.Base(filePath)
+
+		splitPath := filepath.Join(
+			strings.Split(split.path, getPathSeparator(split.path))[1:]...,
+		)
+
+		originalPath := filepath.Join(filepath.Dir(filePath), subFolder, splitPath)
+
+		// append resolved helm file to the list
+		rFiles.File = append(rFiles.File, model.ResolvedHelm{
+			FileName:        originalPath,
+			Content:         split.content,
+			OriginalData:    split.original,
+			SplitID:         split.splitID,
+			IDInfo:          split.splitIDMap,
+			ContextSelector: selector,
+		})
+	}
 }
 
 // SupportedTypes returns the supported fileKinds for this resolver

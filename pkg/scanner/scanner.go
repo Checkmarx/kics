@@ -99,9 +99,14 @@ func StartScan(ctx context.Context, scanID string,
 func (s serviceSlice) GetQueriesLength() int {
 	count := 0
 	for _, service := range s {
+		if service.FilesByContext == nil {
+			count += service.Inspector.LenQueriesByPlat(service.Parser.Platform)
+			count += service.SecretsInspector.GetQueriesLength()
+			continue
+		}
 		// LenQueriesByPlat also registers expected executions with the tracker.
 		// Register once per context, including none for an empty service.
-		for range service.Files {
+		for range service.FilesByContext {
 			count += service.Inspector.LenQueriesByPlat(service.Parser.Platform)
 			count += service.SecretsInspector.GetQueriesLength()
 		}

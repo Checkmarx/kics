@@ -17,11 +17,6 @@
 	{
 		"queryName": "Missing AppArmor Profile",
 		"severity": "LOW",
-		"line": 5
-	},
-	{
-		"queryName": "Missing AppArmor Profile",
-		"severity": "LOW",
-		"line": 39
+		"line": 36
 	}
 ]

@@ -177,7 +177,7 @@ func TestFixerFetchesMissingLocalDependency(t *testing.T) {
 	mustWrite(t, filepath.Join(dir, "values.yaml"), "image:\n  repository: example\n")
 
 	_, _, err = runInstall([]string{dir}, newClient(), &values.Options{}, false, nil)
-	require.ErrorContains(t, err, "missing in charts/ directory")
+	require.NoError(t, err, "the default Helm install renders the parent with available subcharts")
 	_, err = os.Stat(filepath.Join(dir, "charts"))
 	require.True(t, os.IsNotExist(err), "ordinary rendering must not fetch dependencies")
 

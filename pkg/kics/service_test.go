@@ -23,13 +23,20 @@ import (
 	"github.com/Checkmarx/kics/v2/pkg/resolver/helm"
 )
 
-func TestSaveToFileInitializesContexts(t *testing.T) {
+func TestDefaultFileStorage(t *testing.T) {
 	s := Service{Storage: storage.NewMemoryStorage()}
 	s.saveToFile(context.Background(), &model.FileMetadata{FilePath: "plain.yaml"})
+	require.Nil(t, s.FilesByContext)
+	require.Len(t, s.files, 1)
+}
+
+func TestSaveToFileInitializesContexts(t *testing.T) {
+	s := Service{Storage: storage.NewMemoryStorage(), FilesByContext: make(map[string]model.FileMetadatas)}
+	s.saveToFile(context.Background(), &model.FileMetadata{FilePath: "plain.yaml"})
 	s.saveToFile(context.Background(), &model.FileMetadata{FilePath: "rendered.yaml", ContextSelector: "prod.yaml"})
-	require.Len(t, s.Files[DefaultSelector], 1)
-	require.Len(t, s.Files["prod.yaml"], 1)
-	require.Empty(t, s.Files[DefaultSelector][0].ContextSelector)
+	require.Len(t, s.FilesByContext[DefaultSelector], 1)
+	require.Len(t, s.FilesByContext["prod.yaml"], 1)
+	require.Empty(t, s.FilesByContext[DefaultSelector][0].ContextSelector)
 }
 
 // TestService tests the functions [GetVulnerabilities(), GetScanSummary(),StartScan()] and all the methods called by them

@@ -105,15 +105,16 @@ func setBoundFlags(flagName string, val interface{}, cmd *cobra.Command) error {
 	case []interface{}:
 		var paramSlice []string
 		for _, param := range t {
-			text, ok := param.(string)
-			if !ok {
-				return fmt.Errorf("%s must contain strings", flagName)
-			}
-			paramSlice = append(paramSlice, text)
+			paramSlice = append(paramSlice, param.(string))
 		}
 		valStr := strings.Join(paramSlice, ",")
-		return cmd.Flags().Set(flagName, valStr)
+		if err := cmd.Flags().Set(flagName, valStr); err != nil {
+			log.Err(err).Msg("Failed to set Viper flags")
+		}
 	default:
-		return cmd.Flags().Set(flagName, fmt.Sprintf("%v", val))
+		if err := cmd.Flags().Set(flagName, fmt.Sprintf("%v", val)); err != nil {
+			log.Err(err).Msg("Failed to set Viper flags")
+		}
 	}
+	return nil
 }

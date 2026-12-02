@@ -31,6 +31,7 @@ var (
 
 func runInstall(args []string, client *action.Install,
 	valueOpts *values.Options, fixRender bool, explicit map[string]interface{}) (*release.Release, []string, error) {
+	defaultRender := !fixRender && explicit == nil
 	log.SetOutput(io.Discard)
 	defer log.SetOutput(os.Stderr)
 	if client.Version == "" && client.Devel {
@@ -49,6 +50,13 @@ func runInstall(args []string, client *action.Install,
 	}
 
 	p := getter.All(settings)
+	var vals map[string]interface{}
+	if defaultRender {
+		vals, err = valueOpts.MergeValues(p)
+		if err != nil {
+			return nil, []string{}, err
+		}
+	}
 
 	// Dependencies present in charts/ are loaded here; missing ones are only
 	// vendored on demand, if and when the render fails (see renderWithFixer).
@@ -66,7 +74,12 @@ func runInstall(args []string, client *action.Install,
 	}
 
 	client.Namespace = "kics-namespace"
-	helmRelease, err := renderWithFixer(client, chartRequested, cp, valueOpts, p, fixRender, explicit)
+	var helmRelease *release.Release
+	if defaultRender {
+		helmRelease, err = client.Run(chartRequested, vals)
+	} else {
+		helmRelease, err = renderWithFixer(client, chartRequested, cp, valueOpts, p, fixRender, explicit)
+	}
 	if err != nil {
 		return nil, []string{}, err
 	}

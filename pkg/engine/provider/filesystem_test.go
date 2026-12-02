@@ -80,6 +80,7 @@ func TestFileSystemSourceProvider_ResolvesSiblingCharts(t *testing.T) {
 	}
 	source, err := NewFileSystemSourceProvider([]string{root}, nil)
 	require.NoError(t, err)
+	source.ResolveSiblingCharts = true
 	var resolved []string
 	err = source.GetSources(context.Background(), model.Extensions{}, mockSink,
 		func(_ context.Context, path string) ([]string, error) {
