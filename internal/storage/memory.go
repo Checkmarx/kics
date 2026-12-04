@@ -54,6 +54,9 @@ func (m *MemoryStorage) getUniqueVulnerabilities() []model.Vulnerability {
 			m.vulnerabilities[i].SearchKey,
 			m.vulnerabilities[i].KeyActualValue,
 		)
+		if selector := m.vulnerabilities[i].ContextSelector; selector != "" {
+			key += ":" + selector
+		}
 		vulnDictionary[key] = m.vulnerabilities[i]
 	}
 

@@ -130,6 +130,13 @@ func (c *Client) initScan(ctx context.Context) (*executeScanParameters, error) {
 }
 
 func (c *Client) executeScan(ctx context.Context) (*Results, error) {
+	if c.ScanParams.HelmOverrides != nil {
+		defer func() {
+			for _, path := range c.ScanParams.HelmOverrides.UnmatchedCharts() {
+				log.Warn().Str("chart", path).Msg("Helm override selector did not match any chart rendered by this scan")
+			}
+		}()
+	}
 	executeScanParameters, err := c.initScan(ctx)
 
 	if err != nil {
@@ -251,7 +258,7 @@ func (c *Client) createService(
 
 	// combinedResolver to be used to resolve files and templates
 	combinedResolver, err := resolver.NewBuilder().
-		Add(&helm.Resolver{}).
+		Add(&helm.Resolver{ExperimentalHelmScan: c.ScanParams.ExperimentalHelmScan, Overrides: c.ScanParams.HelmOverrides}).
 		Build()
 	if err != nil {
 		return nil, err
@@ -260,6 +267,11 @@ func (c *Client) createService(
 	services := make([]*kics.Service, 0, len(combinedParser))
 
 	for _, parser := range combinedParser {
+		var contexts map[string]model.FileMetadatas
+		if filesSource.ResolveSiblingCharts {
+			contexts = make(map[string]model.FileMetadatas)
+			parser.AllowVirtualPaths = true
+		}
 		services = append(
 			services,
 			&kics.Service{
@@ -271,6 +283,7 @@ func (c *Client) createService(
 				Tracker:          t,
 				Resolver:         combinedResolver,
 				MaxFileSize:      c.ScanParams.MaxFileSizeFlag,
+				FilesByContext:   contexts,
 			},
 		)
 	}
@@ -291,5 +304,6 @@ func (c *Client) getFileSystemSourceProvider(paths []string) (*provider.FileSyst
 	if err != nil {
 		return nil, err
 	}
+	filesSource.ResolveSiblingCharts = c.ScanParams.ExperimentalHelmScan || c.ScanParams.HelmOverrides != nil
 	return filesSource, nil
 }

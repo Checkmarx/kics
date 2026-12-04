@@ -21,7 +21,8 @@ import (
 )
 
 const (
-	mbConst = 1048576
+	mbConst         = 1048576
+	DefaultSelector = "no_selector"
 )
 
 // Storage is the interface that wraps following basic methods: SaveFile, SaveVulnerability, GetVulnerability and GetScanSummary
@@ -59,6 +60,7 @@ type Service struct {
 	Tracker          Tracker
 	Resolver         *resolver.Resolver
 	files            model.FileMetadatas
+	FilesByContext   map[string]model.FileMetadatas
 	MaxFileSize      int
 }
 
@@ -95,10 +97,21 @@ func (s *Service) StartScan(
 	log.Debug().Msg("service.StartScan()")
 	defer wg.Done()
 
+	if s.FilesByContext == nil {
+		s.inspectFiles(ctx, scanID, DefaultSelector, s.files, errCh, currentQuery)
+		return
+	}
+	for selector, files := range s.FilesByContext {
+		s.inspectFiles(ctx, scanID, selector, files, errCh, currentQuery)
+	}
+}
+
+func (s *Service) inspectFiles(ctx context.Context, scanID, contextSelector string, segmentFiles model.FileMetadatas,
+	errCh chan<- error, currentQuery chan<- int64) {
 	secretsVulnerabilities, err := s.SecretsInspector.Inspect(
 		ctx,
 		s.SourceProvider.GetBasePaths(),
-		s.files,
+		segmentFiles,
 		currentQuery,
 	)
 	if err != nil {
@@ -108,7 +121,7 @@ func (s *Service) StartScan(
 	vulnerabilities, err := s.Inspector.Inspect(
 		ctx,
 		scanID,
-		s.files,
+		segmentFiles,
 		s.SourceProvider.GetBasePaths(),
 		s.Parser.Platform,
 		currentQuery,
@@ -120,6 +133,11 @@ func (s *Service) StartScan(
 
 	updateMaskedSecrets(&vulnerabilities, s.SecretsInspector.SecretTracker)
 
+	if contextSelector != DefaultSelector {
+		for i := range vulnerabilities {
+			vulnerabilities[i].ContextSelector = contextSelector
+		}
+	}
 	err = s.Storage.SaveVulnerabilities(ctx, vulnerabilities)
 	if err != nil {
 		errCh <- errors.Wrap(err, "failed to save vulnerabilities")
@@ -190,7 +208,15 @@ func (s *Service) GetScanSummary(ctx context.Context, scanIDs []string) ([]model
 func (s *Service) saveToFile(ctx context.Context, file *model.FileMetadata) {
 	err := s.Storage.SaveFile(ctx, file)
 	if err == nil {
-		s.files = append(s.files, *file)
+		if s.FilesByContext == nil {
+			s.files = append(s.files, *file)
+			return
+		}
+		selector := file.ContextSelector
+		if selector == "" {
+			selector = DefaultSelector
+		}
+		s.FilesByContext[selector] = append(s.FilesByContext[selector], *file)
 	}
 }
 
