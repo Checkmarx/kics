@@ -1,0 +1,13 @@
+{
+  "id": "cbc128a7-c2ab-4bdb-ae3d-81df098fa5bc",
+  "queryName": "AWS Provider Credentials Configured",
+  "severity": "MEDIUM",
+  "category": "Secret Management",
+  "descriptionText": "The AWS provider should obtain credentials without setting access_key or secret_key in Terraform configuration",
+  "descriptionUrl": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs#authentication-and-configuration",
+  "platform": "Terraform",
+  "descriptionID": "eed86c04",
+  "cloudProvider": "aws",
+  "cwe": "522",
+  "riskScore": "5.0"
+}
