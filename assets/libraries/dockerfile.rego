@@ -1,40 +1,40 @@
 package generic.dockerfile
 
+# shellSeparators end an install invocation. Later tokens are the next shell command, not packages.
+shellSeparators = ["&&", "||", ";", "|"]
+
+# earliestSeparatorIndex is the index of the first shell separator, or -1 when the command has none.
+earliestSeparatorIndex(command) = idx {
+	indexes := [i |
+		shellSeparators[j]
+		i := indexof(command, shellSeparators[j])
+		i >= 0
+	]
+
+	count(indexes) > 0
+	idx := min(indexes)
+} else = idx {
+	idx := -1
+}
+
+# commandBeforeSeparator keeps only the text before the first &&, ||, ;, or |.
+commandBeforeSeparator(command) = trimmed {
+	idx := earliestSeparatorIndex(command)
+	idx >= 0
+	trimmed := substring(command, 0, idx)
+} else = unchanged {
+	unchanged := command
+}
+
 getPackages(commands, command) = output {
 	index := indexof(commands, command[0])
 	len := count(command[0])
 
 	commandWithAll := substring(commands, len + index, count(commands))
+	commandBeforeSep := commandBeforeSeparator(commandWithAll)
+	commandWithAllNoTabs := replace(commandBeforeSep, "\t", "")
 
-	contains(commandWithAll, ";")
-	commandWithAllNoTabs:= replace(commandWithAll, "\t", "")
-	commandWithAllSplit := split(commandWithAllNoTabs, ";")
-
-	packages := split(trim_space(commandWithAllSplit[0]), " ")
-
-	output = packages
-}else = output {
-	index := indexof(commands, command[0])
-	len := count(command[0])
-
-	commandWithAll := substring(commands, len + index, count(commands))
-
-	contains(commandWithAll, "&&")
-	commandWithAllSplit := split(commandWithAll, "&&")
-
-	packages := split(commandWithAllSplit[0], " ")
-
-	output = packages
-}else = output {
-	index := indexof(commands, command[0])
-	len := count(command[0])
-
-	commandWithAll := substring(commands, len + index, count(commands))
-
-	not contains(commandWithAll, ";")
-    not contains(commandWithAll, "&&")
-
-	packages := split(commandWithAll, " ")
+	packages := split(trim_space(commandWithAllNoTabs), " ")
 
 	output = packages
 }
