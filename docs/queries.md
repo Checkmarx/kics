@@ -24,6 +24,8 @@ The category list is:
 KICS queries are written in OPA (Rego).
 
 ```rego
+package Cx
+
 CxPolicy [ result ] {
    resource := input.document[i].resource.aws_s3_bucket[name]
    role = "public-read"
@@ -50,19 +52,26 @@ The **result** defines the specific data used to present the *vulnerability* in 
 
 #### Metadata
 
-Each query has a metadata.json companion file with all the relevant information about the *vulnerability*, including
-the severity, category and its description. Additional fields can be found on queries metadata file, such as descriptionID, cloudProvider or cwe.
+Each query has a `metadata.json` file beside `query.rego`. It supplies the severity, category, description, and other fields used in reports.
+Generate a separate UUID for each new query's `descriptionID` and use its first eight characters. See the [query guidelines](creating-queries.md#guidelines) for the other fields.
 
-For example, the JSON code above is the metadata corresponding to the query in the beginning of this document.
+If `descriptionID` is missing, KICS logs an error for each finding and writes `Undefined` in the JSON report's `description_id` field.
+If the error persists after you add the field, check that `--queries-path` points to the copy of the query whose `metadata.json` you edited.
+
+The JSON below is the `metadata.json` for the example query above.
 ```json
 {
   "id": "5738faf3-3fe6-4614-a93d-f0003242d4f9",
   "queryName": "All Users Group Gets Read Access",
   "severity": "HIGH",
-  "category": "Identity and Access Management",
+  "category": "Access Control",
   "descriptionText": "It's not recommended to allow read access for all user groups.",
   "descriptionUrl": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/s3_bucket#acl",
-  "platform": "Terraform"
+  "platform": "Terraform",
+  "descriptionID": "92bf7f10",
+  "cloudProvider": "aws",
+  "cwe": "284",
+  "riskScore": "6.2"
 }
 ```
 
