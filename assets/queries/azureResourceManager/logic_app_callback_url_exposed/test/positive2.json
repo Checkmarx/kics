@@ -1,0 +1,86 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+  "contentVersion": "1.0.0.0",
+  "languageVersion": "2.0",
+  "resources": {
+    "outer": {
+      "type": "Microsoft.Resources/deployments",
+      "apiVersion": "2022-09-01",
+      "name": "example-outer",
+      "properties": {
+        "mode": "Incremental",
+        "parameters": {
+          "protected": {
+            "value": {
+              "endpoint": "[listCallbackUrl(resourceId('Microsoft.Logic/workflows/triggers', 'example', 'manual'), '2016-10-01').value]"
+            }
+          },
+          "input": {
+            "value": "[listCallbackUrl(resourceId('Microsoft.Logic/workflows/triggers', 'example', 'manual'), '2016-10-01').value]"
+          }
+        },
+        "template": {
+          "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+          "contentVersion": "1.0.0.0",
+          "languageVersion": "2.0",
+          "parameters": {
+            "protected": {
+              "type": "secureObject"
+            },
+            "input": {
+              "type": "string"
+            }
+          },
+          "resources": {
+            "inner": {
+              "type": "Microsoft.Resources/deployments",
+              "apiVersion": "2022-09-01",
+              "name": "example-inner",
+              "properties": {
+                "mode": "Incremental",
+                "parameters": {
+                  "input": {
+                    "value": "[listCallbackUrl(resourceId('Microsoft.Logic/workflows/triggers', 'example', 'manual'), '2016-10-01').value]"
+                  }
+                },
+                "template": {
+                  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+                  "contentVersion": "1.0.0.0",
+                  "languageVersion": "2.0",
+                  "parameters": {
+                    "input": {
+                      "type": "string"
+                    }
+                  },
+                  "resources": {},
+                  "outputs": {
+                    "signature": {
+                      "type": "string",
+                      "value": "[listCallbackUrl(resourceId('Microsoft.Logic/workflows/triggers', 'example', 'manual'), '2016-10-01').queries.sig]"
+                    },
+                    "method": {
+                      "type": "string",
+                      "value": "[concat(listCallbackUrl(resourceId('Microsoft.Logic/workflows/triggers', 'example', 'manual'), '2016-10-01').method, ' example')]"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "outputs": {
+            "callback": {
+              "type": "string",
+              "value": "[listCallbackUrl(resourceId('Microsoft.Logic/workflows/triggers', 'example', 'manual'), '2016-10-01')['value']]"
+            },
+            "protected": {
+              "type": "secureObject",
+              "value": {
+                "endpoint": "[listCallbackUrl(resourceId('Microsoft.Logic/workflows/triggers', 'example', 'manual'), '2016-10-01').value]"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

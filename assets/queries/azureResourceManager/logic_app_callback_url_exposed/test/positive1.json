@@ -1,0 +1,42 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+  "contentVersion": "1.0.0.0",
+  "resources": [
+    {
+      "type": "Microsoft.Resources/deployments",
+      "apiVersion": "2022-09-01",
+      "name": "example-nested",
+      "properties": {
+        "mode": "Incremental",
+        "parameters": {
+          "callback": {
+            "value": "[listCallbackUrl(resourceId('Microsoft.Logic/workflows/triggers', 'example', 'manual'), '2016-10-01').value]"
+          }
+        },
+        "template": {
+          "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+          "contentVersion": "1.0.0.0",
+          "resources": [],
+          "outputs": {},
+          "parameters": {
+            "callback": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "outputs": {
+    "callback": {
+      "type": "string",
+      "value": "[listCallbackUrl(resourceId('Microsoft.Logic/workflows/triggers', 'example', 'manual'), '2016-10-01').value]"
+    },
+    "nested": {
+      "type": "object",
+      "value": {
+        "endpoint": "[listCallbackUrl(resourceId('Microsoft.Logic/workflows/triggers', 'example', 'manual'), '2016-10-01').value]"
+      }
+    }
+  }
+}
