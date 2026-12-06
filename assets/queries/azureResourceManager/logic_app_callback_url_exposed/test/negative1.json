@@ -1,0 +1,96 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+  "contentVersion": "1.0.0.0",
+  "resources": [
+    {
+      "type": "Microsoft.Resources/deployments",
+      "apiVersion": "2022-09-01",
+      "name": "example-nested",
+      "properties": {
+        "mode": "Incremental",
+        "parameters": {
+          "callback": {
+            "value": "[listCallbackUrl(resourceId('Microsoft.Logic/workflows/triggers', 'example', 'manual'), '2016-10-01').value]"
+          }
+        },
+        "template": {
+          "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+          "contentVersion": "1.0.0.0",
+          "resources": [],
+          "outputs": {},
+          "parameters": {
+            "callback": {
+              "type": "secureString"
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "Microsoft.Storage/storageAccounts",
+      "apiVersion": "2023-01-01",
+      "name": "example-decoy",
+      "properties": {
+        "template": {
+          "resources": [
+            {
+              "type": "Microsoft.Resources/deployments",
+              "apiVersion": "2022-09-01",
+              "name": "example-nested",
+              "properties": {
+                "mode": "Incremental",
+                "parameters": {
+                  "callback": {
+                    "value": "[listCallbackUrl(resourceId('Microsoft.Logic/workflows/triggers', 'example', 'manual'), '2016-10-01').value]"
+                  }
+                },
+                "template": {
+                  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+                  "contentVersion": "1.0.0.0",
+                  "resources": [],
+                  "outputs": {
+                    "lookalike": {
+                      "type": "string",
+                      "value": "[listCallbackUrl(resourceId('Microsoft.Logic/workflows/triggers', 'example', 'manual'), '2016-10-01').value]"
+                    }
+                  },
+                  "parameters": {
+                    "callback": {
+                      "type": "secureString"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "outputs": {
+    "secureCallback": {
+      "type": "secureString",
+      "value": "[listCallbackUrl(resourceId('Microsoft.Logic/workflows/triggers', 'example', 'manual'), '2016-10-01').value]"
+    },
+    "printedName": {
+      "type": "string",
+      "value": "listCallbackUrl('example').value"
+    },
+    "paddedLiteral": {
+      "type": "string",
+      "value": " [listCallbackUrl(example).value]"
+    },
+    "escaped": {
+      "type": "string",
+      "value": "[[listCallbackUrl(resourceId('Microsoft.Logic/workflows/triggers', 'example', 'manual'), '2016-10-01').value]"
+    },
+    "literalInExpression": {
+      "type": "string",
+      "value": "[concat('listCallbackUrl(''example'').value', ' text')]"
+    },
+    "methodOnly": {
+      "type": "string",
+      "value": "[listCallbackUrl(resourceId('Microsoft.Logic/workflows/triggers', 'example', 'manual'), '2016-10-01').method]"
+    }
+  }
+}
