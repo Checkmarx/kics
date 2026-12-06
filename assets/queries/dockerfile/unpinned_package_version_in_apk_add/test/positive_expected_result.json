@@ -58,5 +58,35 @@
 		"severity": "MEDIUM",
 		"line": 18,
 		"fileName": "positive2.dockerfile"
+	},
+	{
+		"queryName": "Unpinned Package Version in Apk Add",
+		"severity": "MEDIUM",
+		"line": 2,
+		"fileName": "positive3.dockerfile"
+	},
+	{
+		"queryName": "Unpinned Package Version in Apk Add",
+		"severity": "MEDIUM",
+		"line": 3,
+		"fileName": "positive3.dockerfile"
+	},
+	{
+		"queryName": "Unpinned Package Version in Apk Add",
+		"severity": "MEDIUM",
+		"line": 4,
+		"fileName": "positive3.dockerfile"
+	},
+	{
+		"queryName": "Unpinned Package Version in Apk Add",
+		"severity": "MEDIUM",
+		"line": 5,
+		"fileName": "positive3.dockerfile"
+	},
+	{
+		"queryName": "Unpinned Package Version in Apk Add",
+		"severity": "MEDIUM",
+		"line": 6,
+		"fileName": "positive3.dockerfile"
 	}
 ]
