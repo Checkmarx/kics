@@ -86,37 +86,49 @@
   {
     "queryName": "Azure Instance Using Basic Authentication",
     "severity": "MEDIUM",
-    "line": 40,
+    "line": 24,
     "filename": "positive8.json"
   },
   {
     "queryName": "Azure Instance Using Basic Authentication",
     "severity": "MEDIUM",
-    "line": 75,
-    "filename": "positive8.json"
-  },
-  {
-    "queryName": "Azure Instance Using Basic Authentication",
-    "severity": "MEDIUM",
-    "line": 110,
-    "filename": "positive8.json"
-  },
-  {
-    "queryName": "Azure Instance Using Basic Authentication",
-    "severity": "MEDIUM",
-    "line": 12,
+    "line": 11,
     "filename": "positive8.bicep"
   },
   {
     "queryName": "Azure Instance Using Basic Authentication",
     "severity": "MEDIUM",
-    "line": 38,
-    "filename": "positive8.bicep"
+    "line": 28,
+    "filename": "positive9.json"
   },
   {
     "queryName": "Azure Instance Using Basic Authentication",
     "severity": "MEDIUM",
-    "line": 64,
-    "filename": "positive8.bicep"
+    "line": 61,
+    "filename": "positive9.json"
+  },
+  {
+    "queryName": "Azure Instance Using Basic Authentication",
+    "severity": "MEDIUM",
+    "line": 96,
+    "filename": "positive9.json"
+  },
+  {
+    "queryName": "Azure Instance Using Basic Authentication",
+    "severity": "MEDIUM",
+    "line": 13,
+    "filename": "positive9.bicep"
+  },
+  {
+    "queryName": "Azure Instance Using Basic Authentication",
+    "severity": "MEDIUM",
+    "line": 37,
+    "filename": "positive9.bicep"
+  },
+  {
+    "queryName": "Azure Instance Using Basic Authentication",
+    "severity": "MEDIUM",
+    "line": 63,
+    "filename": "positive9.bicep"
   }
 ]

@@ -9,7 +9,7 @@ CxPolicy[result] {
 	[path, value] = walk(doc)
 
 	value.type == "Microsoft.Compute/virtualMachines"
-	not is_windows(value)
+	not is_windows(doc, value)
 	arm_lib.isDisabledOrUndefined(doc, value.properties, "osProfile.linuxConfiguration.disablePasswordAuthentication")	
 
 	issue := prepare_issue(doc, value)
@@ -27,18 +27,49 @@ CxPolicy[result] {
 	}
 }
 
-# The OS is only inferred from osProfile.linuxConfiguration/windowsConfiguration or storageProfile.osDisk.osType.
-# imageReference.publisher is not used, it only names the organization that created the image and doesn't identify the OS.
-is_linux(resource) {
+is_linux(doc, resource) {
 	resource.properties.osProfile.linuxConfiguration
 } else {
-	lower(resource.properties.storageProfile.osDisk.osType) == "linux"
+	os_type(doc, resource) == "linux"
 }
 
-is_windows(resource) {
+is_windows(doc, resource) {
 	resource.properties.osProfile.windowsConfiguration
 } else {
-	lower(resource.properties.storageProfile.osDisk.osType) == "windows"
+	os_type(doc, resource) == "windows"
+} else {
+	# the image is only a fallback hint, explicit Linux settings take precedence
+	not is_linux(doc, resource)
+	image_is_windows(doc, resource)
+}
+
+os_type(doc, resource) = lower(value) {
+	[value, _] := arm_lib.getDefaultValueFromParametersIfPresent(doc, resource.properties.storageProfile.osDisk.osType)
+	is_string(value)
+}
+
+# exact names and not a "microsoft" substring, since Microsoft also publishes Linux images
+windows_only_publishers := {
+	"microsoftwindowsserver",
+	"microsoftwindowsdesktop",
+	"microsoftvisualstudio",
+	"microsoftwindowsserverhpcpack",
+}
+
+# matches offers like "WindowsServer", "cis-windows-server" and "sql2022-ws2022"
+windows_offer_pattern := `windows|(^|[^a-z])ws20[0-9]{2}`
+
+image_is_windows(doc, resource) {
+	publisher := image_reference_field(doc, resource, "publisher")
+	windows_only_publishers[publisher]
+} else {
+	offer := image_reference_field(doc, resource, "offer")
+	regex.match(windows_offer_pattern, offer)
+}
+
+image_reference_field(doc, resource, field) = lower(value) {
+	[value, _] := arm_lib.getDefaultValueFromParametersIfPresent(doc, resource.properties.storageProfile.imageReference[field])
+	is_string(value)
 }
 
 prepare_issue(doc, resource) = issue {
@@ -57,7 +88,7 @@ prepare_issue(doc, resource) = issue {
 	}
 } else = issue {
 	not resource.properties.osProfile.linuxConfiguration.disablePasswordAuthentication
-	is_linux(resource)
+	is_linux(doc, resource)
 
 	issue := {
 		"resourceType": resource.type,
