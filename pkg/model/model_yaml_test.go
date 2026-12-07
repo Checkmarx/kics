@@ -12,6 +12,48 @@ type args struct {
 	value *yaml.Node
 }
 
+func TestDocumentYAMLFloatScalars(t *testing.T) {
+	content := []byte(`
+defaults: &version 1.20
+booleans: [TRUE, FALSE, True, False, 'TRUE', yes, !!bool TRUE]
+integers: [8, -3, 0x10]
+nulls: [null, ~, '', !!str null]
+jobs:
+  build:
+    steps:
+      - uses: actions/setup-go@v5
+        with:
+          go-version: *version
+          quoted-version: '1.20'
+          explicit-string: !!str 1.20
+          explicit-float: !<tag:yaml.org,2002:float> 7
+          samples: [1e2, -2.75, 1_000.50, .inf, -.inf, .NaN, 08, 18446744073709551616, 8, true, null]
+`)
+
+	var doc Document
+	require.NoError(t, yaml.Unmarshal(content, &doc))
+	jobs := doc["jobs"].(map[string]interface{})
+	build := jobs["build"].(map[string]interface{})
+	steps := build["steps"].([]interface{})
+	inputs := steps[0].(map[string]interface{})["with"].(map[string]interface{})
+	require.Equal(t, 1.2, doc["defaults"])
+	require.Equal(t, []interface{}{true, false, true, false, "TRUE", "yes", true}, doc["booleans"])
+	require.Equal(t, []interface{}{8.0, -3.0, 16.0}, doc["integers"])
+	require.Equal(t, []interface{}{nil, nil, "", "null"}, doc["nulls"])
+	require.Equal(t, 1.2, inputs["go-version"])
+	require.Equal(t, "1.20", inputs["quoted-version"])
+	require.Equal(t, "1.20", inputs["explicit-string"])
+	require.Equal(t, 7.0, inputs["explicit-float"])
+	require.Equal(t, []interface{}{
+		100.0, -2.75, 1000.5, ".inf", "-.inf", ".NaN", "08", "18446744073709551616", 8.0, true, nil,
+	}, inputs["samples"])
+
+	payload, err := json.Marshal(doc)
+	require.NoError(t, err)
+	require.Contains(t, string(payload), `"go-version":1.2`)
+	require.Contains(t, string(payload), `"quoted-version":"1.20"`)
+}
+
 /*
 =============== TEST CASES ===================
 ===================#1=========================
