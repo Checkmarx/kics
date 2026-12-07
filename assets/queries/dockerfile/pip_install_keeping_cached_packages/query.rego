@@ -1,9 +1,10 @@
 package Cx
 
+import data.generic.common as common_lib
 import data.generic.dockerfile as dockerLib
 
 CxPolicy[result] {
-	resource := input.document[i].command[name][_]
+	resource := input.document[i].command[name][cmd]
 	resource.Cmd == "run"
 
 	count(resource.Value) == 1
@@ -16,14 +17,16 @@ CxPolicy[result] {
 	result := {
 		"documentId": input.document[i].id,
 		"searchKey": dockerLib.add_line_hint(sprintf("%s={{%s}}.{{%s}}", [from_command.Value, name, values]), from_command.LineHint),
+		"searchValue": values,
 		"issueType": "IncorrectValue",
 		"keyExpectedValue": "The '--no-cache-dir' flag should be set when running 'pip/pip3 install'",
 		"keyActualValue": "The '--no-cache-dir' flag isn't set when running 'pip/pip3 install'",
+		"searchLine": common_lib.build_search_line(["command", name, cmd], []),
 	}
 }
 
 CxPolicy[result] {
-	resource := input.document[i].command[name][_]
+	resource := input.document[i].command[name][cmd]
 	resource.Cmd == "run"
 
 	count(resource.Value) > 1
@@ -37,9 +40,11 @@ CxPolicy[result] {
 	result := {
 		"documentId": input.document[i].id,
 		"searchKey": dockerLib.add_line_hint(sprintf("%s={{%s}}.{{%s}}", [from_command.Value, name, resource.Original]), from_command.LineHint),
+		"searchValue": concat(" ", resource.Value),
 		"issueType": "IncorrectValue",
 		"keyExpectedValue": "The '--no-cache-dir' flag should be set when running 'pip/pip3 install'",
 		"keyActualValue": "The '--no-cache-dir' flag isn't set when running 'pip/pip3 install'",
+		"searchLine": common_lib.build_search_line(["command", name, cmd], []),
 	}
 }
 

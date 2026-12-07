@@ -6,6 +6,7 @@ import (
 	"testing"
 
 	"github.com/Checkmarx/kics/v2/pkg/model"
+	dockerParser "github.com/Checkmarx/kics/v2/pkg/parser/docker"
 	"github.com/Checkmarx/kics/v2/pkg/utils"
 	"github.com/rs/zerolog"
 	"github.com/stretchr/testify/require"
@@ -227,4 +228,134 @@ func TestDetectDockerLineConcurrentAccess(t *testing.T) {
 		}()
 	}
 	wg.Wait()
+}
+
+// TestDetectDockerLineWithResolvedValues covers search keys built from values the parser resolved,
+// which do not appear verbatim in the file
+func TestDetectDockerLineWithResolvedValues(t *testing.T) {
+	const variables = `FROM alpine:3.19
+ENV APP_VERSION 1.6.0
+
+RUN git clone https://example.com/app.git \
+	&& git checkout rel/v$APP_VERSION
+
+FROM alpine:3.18
+ARG APP_DIR=app
+RUN cd ${APP_DIR} && make
+`
+
+	tests := []struct {
+		name      string
+		content   string
+		searchKey string
+		wantLine  int
+	}{
+		{
+			name:      "ENV value resolved in a multi-line RUN",
+			content:   variables,
+			searchKey: "FROM={{alpine:3.19}}.RUN={{git clone https://example.com/app.git \t&& git checkout rel/v1.6.0}}^0",
+			wantLine:  4,
+		},
+		{
+			name:      "ARG value resolved with braces",
+			content:   variables,
+			searchKey: "FROM={{alpine:3.18}}.RUN={{cd app && make}}^6",
+			wantLine:  9,
+		},
+		{
+			name:      "unresolved text still matches the original file first",
+			content:   variables,
+			searchKey: "FROM={{alpine:3.18}}.{{RUN cd ${APP_DIR} && make}}^6",
+			wantLine:  9,
+		},
+		{
+			name: "resolved value written literally in the instruction",
+			content: `FROM alpine:3.19
+ARG APP_DIR=app
+RUN cd app && make
+`,
+			searchKey: "FROM={{alpine:3.19}}.RUN={{cd app && make}}^0",
+			wantLine:  3,
+		},
+		{
+			name: "resolved value also written literally in an earlier instruction",
+			content: `FROM alpine:3.19
+ARG APP_DIR=app
+RUN echo "cd app && make" > notes.txt
+RUN cd ${APP_DIR} && make
+`,
+			searchKey: "FROM={{alpine:3.19}}.RUN={{cd app && make}}^0",
+			wantLine:  4,
+		},
+		{
+			name: "resolved ENV value also written literally in an earlier instruction",
+			content: `FROM alpine:3.19
+ENV APP_DIR=app
+RUN echo "cd app && make" > notes.txt
+RUN cd $APP_DIR && make
+`,
+			searchKey: "FROM={{alpine:3.19}}.RUN={{cd app && make}}^0",
+			wantLine:  4,
+		},
+		{
+			name: "instruction written as is wins over an exec form that resolves to the same text",
+			content: `FROM node:12
+RUN ["sudo", "apt-get", "-q" ,"install", "apt-utils"]
+RUN sudo apt-get -q install apt-utils
+`,
+			searchKey: "FROM={{node:12}}.RUN={{sudo apt-get -q install apt-utils}}^0",
+			wantLine:  3,
+		},
+	}
+
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			docs, _, err := (&dockerParser.Parser{}).Parse("Dockerfile", []byte(tt.content))
+			require.NoError(t, err)
+
+			file := &model.FileMetadata{
+				Kind:              model.KindDOCKER,
+				Document:          docs[0],
+				OriginalData:      tt.content,
+				LinesOriginalData: utils.SplitLines(tt.content),
+			}
+			got := DetectKindLine{}.DetectLine(file, tt.searchKey, 3, &zerolog.Logger{})
+			require.Equal(t, tt.wantLine, got.Line)
+		})
+	}
+}
+
+func TestGetLineBySearchLine(t *testing.T) {
+	content := `FROM alpine:3.19 AS build
+RUN cd src
+RUN cd src
+
+FROM alpine:3.18
+RUN apk add curl \
+	&& cd lib
+`
+	docs, _, err := (&dockerParser.Parser{}).Parse("Dockerfile", []byte(content))
+	require.NoError(t, err)
+
+	tests := []struct {
+		name       string
+		searchLine []string
+		wantLine   int
+		wantFound  bool
+	}{
+		{name: "repeated instruction", searchLine: []string{"command", "alpine:3.19 AS build", "2"}, wantLine: 3, wantFound: true},
+		{name: "multi-line instruction", searchLine: []string{"command", "alpine:3.18", "1"}, wantLine: 6, wantFound: true},
+		{name: "unknown stage", searchLine: []string{"command", "alpine:3.17", "1"}},
+		{name: "index out of range", searchLine: []string{"command", "alpine:3.18", "2"}},
+		{name: "index not a number", searchLine: []string{"command", "alpine:3.18", "run"}},
+		{name: "not an instruction path", searchLine: []string{"command", "alpine:3.18"}},
+	}
+
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			line, found := GetLineBySearchLine(docs[0], tt.searchLine)
+			require.Equal(t, tt.wantFound, found)
+			require.Equal(t, tt.wantLine, line)
+		})
+	}
 }

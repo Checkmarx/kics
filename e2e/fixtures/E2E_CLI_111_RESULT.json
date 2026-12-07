@@ -1,0 +1,89 @@
+{
+	"kics_version": "development",
+	"files_scanned": 1,
+	"lines_scanned": 22,
+	"files_parsed": 1,
+	"lines_parsed": 22,
+	"lines_ignored": 0,
+	"files_failed_to_scan": 0,
+	"queries_total": 1,
+	"queries_failed_to_execute": 0,
+	"queries_failed_to_compute_similarity_id": 0,
+	"scan_id": "console",
+	"severity_counters": {
+		"CRITICAL": 0,
+		"HIGH": 0,
+		"INFO": 0,
+		"LOW": 4,
+		"MEDIUM": 0,
+		"TRACE": 0
+	},
+	"total_counter": 4,
+	"total_bom_resources": 0,
+	"start": "2026-12-07T10:41:54.187869097Z",
+	"end": "2026-12-07T10:41:54.353852423Z",
+	"paths": [
+		"/path/e2e/fixtures/samples/dockerfile-variable-line-detection.dockerfile"
+	],
+	"queries": [
+		{
+			"query_name": "RUN Instruction Using 'cd' Instead of WORKDIR",
+			"query_id": "f4a6bcd3-e231-4acf-993c-aa027be50d2e",
+			"query_url": "https://docs.docker.com/develop/develop-images/dockerfile_best-practices/#workdir",
+			"severity": "LOW",
+			"platform": "Dockerfile",
+			"cwe": "710",
+			"risk_score": "1.0",
+			"category": "Build Process",
+			"experimental": false,
+			"description": "When using RUN command 'cd' should only be used for full path. For relative path make use of WORKDIR command instead.",
+			"description_id": "edd9f7d3",
+			"files": [
+				{
+					"file_name": "e2e/fixtures/samples/dockerfile-variable-line-detection.dockerfile",
+					"similarity_id": "9a7e17f37d88f5dbb76e9e9a155b1ff0a810ec87785511d9ad480907e908e957",
+					"line": 18,
+					"issue_type": "IncorrectValue",
+					"search_key": "FROM={{alpine:3.17}}.RUN={{cd build \u0026\u0026 make}}",
+					"search_line": 18,
+					"search_value": "build",
+					"expected_value": "Using WORKDIR to change directory",
+					"actual_value": "RUN cd build \u0026\u0026 make'"
+				},
+				{
+					"file_name": "e2e/fixtures/samples/dockerfile-variable-line-detection.dockerfile",
+					"similarity_id": "87488c2c4b619bbb9479e6d98234f6e9e8abbed8d03adcf0eaccacb9d343e1dd",
+					"line": 21,
+					"issue_type": "IncorrectValue",
+					"search_key": "FROM={{alpine:3.16}}.RUN={{cd src \u0026\u0026 make}}",
+					"search_line": 21,
+					"search_value": "src",
+					"expected_value": "Using WORKDIR to change directory",
+					"actual_value": "RUN cd src \u0026\u0026 make'"
+				},
+				{
+					"file_name": "e2e/fixtures/samples/dockerfile-variable-line-detection.dockerfile",
+					"similarity_id": "c17241236041967e990b0591f9c49d31e99466e6f930e743fa22e5d2708bc043",
+					"line": 7,
+					"issue_type": "IncorrectValue",
+					"search_key": "FROM={{alpine:3.19}}.RUN={{git clone https://example.com/app.git \t\u0026\u0026 cd app-src \t\u0026\u0026 git checkout rel/v1.6.0 \t\u0026\u0026 make}}",
+					"search_line": 7,
+					"search_value": "app-src",
+					"expected_value": "Using WORKDIR to change directory",
+					"actual_value": "RUN git clone https://example.com/app.git \t\u0026\u0026 cd app-src \t\u0026\u0026 git checkout rel/v1.6.0 \t\u0026\u0026 make'"
+				},
+				{
+					"file_name": "e2e/fixtures/samples/dockerfile-variable-line-detection.dockerfile",
+					"similarity_id": "cc73292fc7b024d9b3a2b614f0a9d1b2e3b91535e196c46e9dc63e8791d5c79a",
+					"line": 14,
+					"issue_type": "IncorrectValue",
+					"search_key": "FROM={{alpine:3.18}}.RUN={{cd app \u0026\u0026 make install}}",
+					"search_line": 14,
+					"search_value": "app",
+					"expected_value": "Using WORKDIR to change directory",
+					"actual_value": "RUN cd app \u0026\u0026 make install'"
+				}
+			]
+		}
+	]
+}

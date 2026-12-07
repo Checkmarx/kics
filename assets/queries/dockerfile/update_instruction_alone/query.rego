@@ -1,10 +1,11 @@
 package Cx
 
+import data.generic.common as common_lib
 import data.generic.dockerfile as dockerLib
 
 CxPolicy[result] {
 	# Check if there is a command that runs install before update
-	resource := input.document[i].command[name][_]
+	resource := input.document[i].command[name][cmd]
 	resource.Cmd == "run"
 	count(resource.Value) == 1
 	command := resource.Value[0]
@@ -28,9 +29,11 @@ CxPolicy[result] {
 	result := {
 		"documentId": input.document[i].id,
 		"searchKey": dockerLib.add_line_hint(sprintf("%s={{%s}}.%s={{%s}}", [from_command.Value, name, run_command, resource.Value[0]]), from_command.LineHint),
+		"searchValue": command,
 		"issueType": "IncorrectValue",
 		"keyExpectedValue": sprintf("Instruction 'RUN %s %s' should be followed by 'RUN %s %s' in the same 'RUN' statement", [packageManager, pkg_installer[packageManager], packageManager, pkg_updater[packageManager]]),
 		"keyActualValue": sprintf("Instruction 'RUN %s %s' isn't followed by 'RUN %s %s in the same 'RUN' statement", [packageManager, pkg_installer[packageManager], packageManager, pkg_updater[packageManager]]),
+		"searchLine": common_lib.build_search_line(["command", name, cmd], []),
 	}
 }
 
@@ -50,7 +53,8 @@ CxPolicy[result] {
 	
     #Check if any of the next commands is RUN install Command and there is not Update Command
     nextResources := array.slice(input.document[i].command[name], n+1, count(input.document[i].command[name]))
-    nextResource := nextResources[_]
+    nextResource := nextResources[next]
+    nextCmd := (n + 1) + next
 	nextCommandRefactor := getRunCommand(nextResource)
     nextPackages := [l | nextCommandRefactor[0] == pkg[l]]
     count(nextPackages) > 0
@@ -69,9 +73,11 @@ CxPolicy[result] {
 	result := {
 		"documentId": input.document[i].id,
 		"searchKey": dockerLib.add_line_hint(sprintf("%s={{%s}}.%s={{%s}}", [from_command.Value, name, run_command, nextResource.Value[0]]), from_command.LineHint),
+		"searchValue": nextResource.Value[0],
 		"issueType": "IncorrectValue",
 		"keyExpectedValue": sprintf("Instruction 'RUN %s %s' should be combined with 'RUN %s %s' in the same 'RUN' statement", [nextPackageManager, pkg_installer[nextPackageManager], nextPackageManager, pkg_updater[nextPackageManager]]),
 		"keyActualValue": sprintf("Instruction 'RUN %s %s' isn't combined with 'RUN %s %s in the same 'RUN' statement", [nextPackageManager, pkg_installer[nextPackageManager], nextPackageManager, pkg_updater[nextPackageManager]]),
+		"searchLine": common_lib.build_search_line(["command", name, nextCmd], []),
 	}
 }
 
