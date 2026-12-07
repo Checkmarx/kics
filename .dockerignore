@@ -20,6 +20,4 @@ Dockerfile
 docker
 assets/queries/**/test
 assets/template
-teste
 e2e/output
-e2e/tmp-kics-ar
