@@ -28,5 +28,23 @@
     "severity": "MEDIUM",
     "line": 11,
     "fileName": "positive4.tf"
+  },
+  {
+    "queryName": "Vault Auditing Disabled",
+    "severity": "MEDIUM",
+    "line": 3,
+    "fileName": "positive5.tf"
+  },
+  {
+    "queryName": "Vault Auditing Disabled",
+    "severity": "MEDIUM",
+    "line": 10,
+    "fileName": "positive6.tf"
+  },
+  {
+    "queryName": "Vault Auditing Disabled",
+    "severity": "MEDIUM",
+    "line": 19,
+    "fileName": "positive6.tf"
   }
 ]

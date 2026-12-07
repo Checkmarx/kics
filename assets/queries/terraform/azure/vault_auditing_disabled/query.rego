@@ -8,7 +8,7 @@ CxPolicy[result] {
 
 	count({x |
 		diagnosticResource := input.document[x].resource.azurerm_monitor_diagnostic_setting[_]
-		references_key_vault(diagnosticResource.target_resource_id, name)
+		references_key_vault(diagnosticResource, name)
 	}) == 0
 
 	result := {
@@ -24,7 +24,14 @@ CxPolicy[result] {
 }
 
 # matches azurerm_key_vault.<name>.id, with optional index or splat (e.g. [each.key], [*], .*)
-references_key_vault(target_resource_id, name) {
+references_key_vault(diagnostic, name) {
 	pattern := sprintf(`(^|[^.\w])azurerm_key_vault\.%s(\[([^\[\]]|\[[^\]]*\])*\]|\.\*)?\.id\b`, [name])
-	regex.match(pattern, target_resource_id)
+	regex.match(pattern, diagnostic.target_resource_id)
+}
+
+# matches each.value.id when for_each iterates over azurerm_key_vault.<name>
+references_key_vault(diagnostic, name) {
+	is_string(diagnostic.for_each)
+	regex.match(sprintf(`(^|[^.\w])azurerm_key_vault\.%s([^\w-]|$)`, [name]), diagnostic.for_each)
+	regex.match(`(^|[^.\w])each\.value\.id\b`, diagnostic.target_resource_id)
 }
