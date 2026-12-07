@@ -812,8 +812,11 @@ func getKeysFromExcludeTypesFlag(excludeTypesFlag []string) []string {
 
 // isExcludedFile verifies if the path is pointed in the --exclude-paths flag
 func isExcludedFile(path string, exc []string) bool {
-	for i := range exc {
-		exclude, err := provider.GetExcludePaths(exc[i])
+	for _, expression := range exc {
+		if !couldMatchRecursiveExclusion(path, expression) {
+			continue
+		}
+		exclude, err := provider.GetExcludePaths(expression)
 		if err != nil {
 			log.Err(err).Msg("failed to get exclude paths")
 		}
@@ -825,6 +828,45 @@ func isExcludedFile(path string, exc []string) bool {
 		}
 	}
 	return false
+}
+
+// couldMatchRecursiveExclusion rules out impossible matches for a literal root
+// followed by ** and a single name pattern. The glob resolver still decides
+// every possible match using the current filesystem.
+func couldMatchRecursiveExclusion(path, expression string) bool {
+	separator := string(filepath.Separator)
+	root, pattern, ok := strings.Cut(expression, separator+"**"+separator)
+	if !ok || !isLiteralGlobRoot(root) ||
+		pattern == "" || pattern == "." || pattern == ".." ||
+		strings.ContainsAny(pattern, `/\`) || strings.Contains(pattern, "**") {
+		return true
+	}
+	if _, err := filepath.Match(pattern, ""); err != nil {
+		return true
+	}
+
+	relative, inside := strings.CutPrefix(filepath.Clean(path), root+separator)
+	if !inside {
+		return false
+	}
+	// filepathx also includes descendants of directories matched by the glob.
+	for name := range strings.SplitSeq(relative, separator) {
+		if matched, _ := filepath.Match(pattern, name); matched {
+			return true
+		}
+	}
+	return false
+}
+
+func isLiteralGlobRoot(root string) bool {
+	if root == "." || root != filepath.Clean(root) || (!filepath.IsAbs(root) && !filepath.IsLocal(root)) {
+		return false
+	}
+	globChars := "*?["
+	if filepath.Separator == '/' {
+		globChars += `\`
+	}
+	return !strings.ContainsAny(root, globChars)
 }
 
 func isDeadSymlink(path string) bool {
