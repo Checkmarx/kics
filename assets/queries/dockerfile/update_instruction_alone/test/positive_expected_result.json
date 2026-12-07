@@ -46,5 +46,47 @@
 		"severity": "LOW",
 		"line": 3,
 		"fileName": "positive8.dockerfile"
+	},
+	{
+		"queryName": "Update Instruction Alone",
+		"severity": "LOW",
+		"line": 5,
+		"fileName": "positive9.dockerfile"
+	},
+	{
+		"queryName": "Update Instruction Alone",
+		"severity": "LOW",
+		"line": 6,
+		"fileName": "positive9.dockerfile"
+	},
+	{
+		"queryName": "Update Instruction Alone",
+		"severity": "LOW",
+		"line": 12,
+		"fileName": "positive9.dockerfile"
+	},
+	{
+		"queryName": "Update Instruction Alone",
+		"severity": "LOW",
+		"line": 13,
+		"fileName": "positive9.dockerfile"
+	},
+	{
+		"queryName": "Update Instruction Alone",
+		"severity": "LOW",
+		"line": 17,
+		"fileName": "positive9.dockerfile"
+	},
+	{
+		"queryName": "Update Instruction Alone",
+		"severity": "LOW",
+		"line": 18,
+		"fileName": "positive9.dockerfile"
+	},
+	{
+		"queryName": "Update Instruction Alone",
+		"severity": "LOW",
+		"line": 20,
+		"fileName": "positive9.dockerfile"
 	}
 ]

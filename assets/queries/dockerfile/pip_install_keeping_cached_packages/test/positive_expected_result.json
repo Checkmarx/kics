@@ -58,5 +58,47 @@
 		"severity": "LOW",
 		"line": 11,
 		"fileName": "positive2.dockerfile"
+	},
+	{
+		"queryName": "Pip install Keeping Cached Packages",
+		"severity": "LOW",
+		"line": 4,
+		"fileName": "positive3.dockerfile"
+	},
+	{
+		"queryName": "Pip install Keeping Cached Packages",
+		"severity": "LOW",
+		"line": 5,
+		"fileName": "positive3.dockerfile"
+	},
+	{
+		"queryName": "Pip install Keeping Cached Packages",
+		"severity": "LOW",
+		"line": 8,
+		"fileName": "positive3.dockerfile"
+	},
+	{
+		"queryName": "Pip install Keeping Cached Packages",
+		"severity": "LOW",
+		"line": 9,
+		"fileName": "positive3.dockerfile"
+	},
+	{
+		"queryName": "Pip install Keeping Cached Packages",
+		"severity": "LOW",
+		"line": 10,
+		"fileName": "positive3.dockerfile"
+	},
+	{
+		"queryName": "Pip install Keeping Cached Packages",
+		"severity": "LOW",
+		"line": 11,
+		"fileName": "positive3.dockerfile"
+	},
+	{
+		"queryName": "Pip install Keeping Cached Packages",
+		"severity": "LOW",
+		"line": 13,
+		"fileName": "positive3.dockerfile"
 	}
 ]

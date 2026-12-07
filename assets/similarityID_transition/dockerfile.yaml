@@ -1,21 +1,65 @@
 similarityIDChangeList:
     - queryId: 7ebd323c-31b7-4e5b-b26f-de5e9e477af8
       queryName: Missing Flag From Dnf Install
-      observations: ""
+      observations: Results whose search key or search value hold ARG or ENV references get a new similarity ID, since those references are now resolved.
       change: 5
     - queryId: efbf148a-67e9-42d2-ac47-02fa1c0d0b22
       queryName: Shell Running A Pipe Without Pipefail Flag
-      observations: The query matched multiple times when the shell name contained substrings of other shells (e.g., '/bin/bash' matched both 'bash' and 'ash').
+      observations: The query matched multiple times when the shell name contained substrings of other shells (e.g., '/bin/bash' matched both 'bash' and 'ash'). Results whose search key or search value hold ARG or ENV references get a new similarity ID, since those references are now resolved.
       change: 5
     - queryId: d3499f6d-1651-41bb-a9a7-de925fea487b
       queryName: Unpinned Package Version in Apk Add
-      observations: The query is not working correctly when the problem is on RUN commands with a single value and on the right side of  "&&" or ";"
+      observations: The query is not working correctly when the problem is on RUN commands with a single value and on the right side of  "&&" or ";" Results whose search key or search value hold ARG or ENV references get a new similarity ID, since those references are now resolved.
       change: 5
     - queryId: 6452c424-1d92-4deb-bb18-a03e95d579c4
       queryName: Yum install Without Version
-      observations: ""
+      observations: Results whose search key or search value hold ARG or ENV references get a new similarity ID, since those references are now resolved.
       change: 5
     - queryId: 562952e4-0348-4dea-9826-44f3a2c6117b
       queryName: Zypper Install Without Version
-      observations: ""
+      observations: Results whose search key or search value hold ARG or ENV references get a new similarity ID, since those references are now resolved.
+      change: 5
+    - queryId: df746b39-6564-4fed-bf85-e9c44382303c
+      queryName: Apt Get Install Lists Were Not Deleted
+      observations: Instructions of a stage that resolved to the same text were merged into a single result, so the search value and search line now identify each instruction. Results whose search key or search value hold ARG or ENV references get a new similarity ID, since those references are now resolved.
+      change: 5
+    - queryId: 965a08d7-ef86-4f14-8792-4a3b2098937e
+      queryName: Apt Get Install Pin Version Not Defined
+      observations: Instructions of a stage that resolved to the same text were merged into a single result, so the search line now identifies each instruction. Results whose search key or search value hold ARG or ENV references get a new similarity ID, since those references are now resolved.
+      change: 4
+    - queryId: 6db6e0c2-32a3-4a2e-93b5-72c35f4119db
+      queryName: Copy With More Than Two Arguments Not Ending With Slash
+      observations: Instructions of a stage that resolved to the same text were merged into a single result, so the search value and search line now identify each instruction. Results whose search key or search value hold ARG or ENV references get a new similarity ID, since those references are now resolved.
+      change: 5
+    - queryId: 99614418-f82b-4852-a9ae-5051402b741c
+      queryName: MAINTAINER Instruction Being Used
+      observations: Instructions of a stage that resolved to the same text were merged into a single result, so the search value and search line now identify each instruction. Results whose search key or search value hold ARG or ENV references get a new similarity ID, since those references are now resolved.
+      change: 5
+    - queryId: 295acb63-9246-4b21-b441-7c1f1fb62dc0
+      queryName: Missing Dnf Clean All
+      observations: Instructions of a stage that resolved to the same text were merged into a single result, so the search value and search line now identify each instruction. Results whose search key or search value hold ARG or ENV references get a new similarity ID, since those references are now resolved.
+      change: 5
+    - queryId: f2f903fb-b977-461e-98d7-b3e2185c6118
+      queryName: Pip install Keeping Cached Packages
+      observations: Instructions of a stage that resolved to the same text were merged into a single result, so the search value and search line now identify each instruction. Results whose search key or search value hold ARG or ENV references get a new similarity ID, since those references are now resolved.
+      change: 5
+    - queryId: f4a6bcd3-e231-4acf-993c-aa027be50d2e
+      queryName: RUN Instruction Using 'cd' Instead of WORKDIR
+      observations: Instructions of a stage that resolved to the same text were merged into a single result, so the search value and search line now identify each instruction. Results whose search key or search value hold ARG or ENV references get a new similarity ID, since those references are now resolved.
+      change: 5
+    - queryId: 8ada6e80-0ade-439e-b176-0b28f6bce35a
+      queryName: Run Using Sudo
+      observations: Instructions of a stage that resolved to the same text were merged into a single result, so the search value and search line now identify each instruction. Results whose search key or search value hold ARG or ENV references get a new similarity ID, since those references are now resolved.
+      change: 5
+    - queryId: f2daed12-c802-49cd-afed-fe41d0b82fed
+      queryName: Same Alias In Different Froms
+      observations: The search key holds parsed values. Results whose search key or search value hold ARG or ENV references get a new similarity ID, since those references are now resolved.
+      change: 1
+    - queryId: 9bae49be-0aa3-4de5-bab2-4c3a069e40cd
+      queryName: Update Instruction Alone
+      observations: Instructions of a stage that resolved to the same text were merged into a single result, so the search value and search line now identify each instruction. Results whose search key or search value hold ARG or ENV references get a new similarity ID, since those references are now resolved.
+      change: 5
+    - queryId: 6b376af8-cfe8-49ab-a08d-f32de23661a4
+      queryName: WORKDIR Path Not Absolute
+      observations: Instructions of a stage that resolved to the same text were merged into a single result, so the search value and search line now identify each instruction. Results whose search key or search value hold ARG or ENV references get a new similarity ID, since those references are now resolved.
       change: 5
