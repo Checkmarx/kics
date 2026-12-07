@@ -559,8 +559,6 @@ func (a *analyzerInfo) checkContent(
 	linesCount int,
 	ext string,
 ) {
-	typesFlag := a.typesFlag
-	excludeTypesFlag := a.excludeTypesFlag
 	// get file content with UTF-16/UTF-8 detection
 	content, err := utils.ReadFileToUTF8(a.filePath)
 	if err != nil {
@@ -569,22 +567,68 @@ func (a *analyzerInfo) checkContent(
 		return
 	}
 
-	returnType := ""
+	returnType := a.detectContentType(ext, content)
+	if returnType == "" || !a.isAvailableType(returnType) {
+		// No type was determined (ignore on parser)
+		unwanted <- a.filePath
+		return
+	}
 
-	// Sort map so that CloudFormation (type that as less required) goes last
+	results <- returnType
+	locCount <- linesCount
+	fileInfo <- fileTypeInfo{filePath: a.filePath, fileType: returnType, locCount: linesCount}
+}
+
+func (a *analyzerInfo) detectContentType(ext string, content []byte) string {
+	explicitAnsibleYAML := (ext == yaml || ext == yml) && len(a.typesFlag) == 1 && a.typesFlag[0] == ansible
+	hasYAMLDocument := false
+	if explicitAnsibleYAML {
+		// Task lists can contain snippets of another platform. Check their YAML
+		// structure before looking for text signatures inside those snippets.
+		if checkHelm(a.filePath) {
+			return kubernetes
+		}
+		platform, hasDocument := checkYamlPlatform(content, a.filePath, true)
+		if platform != "" {
+			return platform
+		}
+		hasYAMLDocument = hasDocument
+	}
+
+	keys := a.contentTypeKeys(explicitAnsibleYAML)
+	returnType := matchContentType(keys, ext, content)
+	if isBlacklistedTypeMatch(returnType, content) {
+		return ""
+	}
+	if returnType == "" && explicitAnsibleYAML {
+		if hasYAMLDocument {
+			return ansible
+		}
+		return ""
+	}
+	return checkReturnType(a.filePath, returnType, ext, content)
+}
+
+func (a *analyzerInfo) contentTypeKeys(detectAll bool) []string {
+	if !detectAll {
+		if a.typesFlag[0] != "" {
+			return getKeysFromTypesFlag(a.typesFlag)
+		}
+		if a.excludeTypesFlag[0] != "" {
+			return getKeysFromExcludeTypesFlag(a.excludeTypesFlag)
+		}
+	}
 	keys := make([]string, 0, len(types))
 	for k := range types {
 		keys = append(keys, k)
 	}
+	return keys
+}
 
-	if typesFlag[0] != "" {
-		keys = getKeysFromTypesFlag(typesFlag)
-	} else if excludeTypesFlag[0] != "" {
-		keys = getKeysFromExcludeTypesFlag(excludeTypesFlag)
-	}
-
+func matchContentType(keys []string, ext string, content []byte) string {
+	// Match more specific types before CloudFormation.
 	sort.Sort(sort.Reverse(sort.StringSlice(keys)))
-
+	returnType := ""
 	for _, key := range keys {
 		check := true
 		for _, typeRegex := range types[key].regex {
@@ -601,23 +645,7 @@ func (a *analyzerInfo) checkContent(
 		}
 	}
 
-	// Check for blacklisted types for the detected returnType
-	if isBlacklistedTypeMatch(returnType, content) {
-		// File type is blacklisted, so we ignore it
-		unwanted <- a.filePath
-		return
-	}
-
-	returnType = checkReturnType(a.filePath, returnType, ext, content)
-	if returnType == "" || !a.isAvailableType(returnType) {
-		// No type was determined (ignore on parser)
-		unwanted <- a.filePath
-		return
-	}
-
-	results <- returnType
-	locCount <- linesCount
-	fileInfo <- fileTypeInfo{filePath: a.filePath, fileType: returnType, locCount: linesCount}
+	return returnType
 }
 
 func checkReturnType(path, returnType, ext string, content []byte) string {
@@ -632,7 +660,7 @@ func checkReturnType(path, returnType, ext string, content []byte) string {
 		if checkHelm(path) {
 			return kubernetes
 		}
-		platform := checkYamlPlatform(content, path)
+		platform, _ := checkYamlPlatform(content, path, false)
 		if platform != "" {
 			return platform
 		}
@@ -651,33 +679,37 @@ func checkHelm(path string) bool {
 	return true
 }
 
-func checkYamlPlatform(content []byte, path string) string {
+func checkYamlPlatform(content []byte, path string, explicitAnsible bool) (string, bool) {
 	content = utils.DecryptAnsibleVault(content, os.Getenv("ANSIBLE_VAULT_PASSWORD_FILE"))
 
 	var yamlContent model.Document
 	if err := yamlParser.Unmarshal(content, &yamlContent); err != nil {
 		log.Warn().Msgf("failed to parse yaml file (%s): %s", path, err)
 	}
+	hasDocument := len(yamlContent) > 0
+	if _, isTaskList := yamlContent[playBooks].([]interface{}); explicitAnsible && isTaskList {
+		return ansible, hasDocument
+	}
 	// check if it is google deployment manager platform
 	for _, keyword := range listKeywordsGoogleDeployment {
 		if _, ok := yamlContent[keyword]; ok {
-			return gdm
+			return gdm, hasDocument
 		}
 	}
 
 	// check if the file contains some keywords related with Ansible
 	if checkForAnsible(yamlContent) {
-		return ansible
+		return ansible, hasDocument
 	}
 	// check if the file contains some keywords related with Ansible Host
 	if checkForAnsibleHost(yamlContent) {
-		return ansible
+		return ansible, hasDocument
 	}
 	// add for yaml files contained at paths (group_vars, host_vars) related with ansible
 	if checkForAnsibleByPaths(path) {
-		return ansible
+		return ansible, hasDocument
 	}
-	return ""
+	return "", hasDocument
 }
 
 func checkForAnsibleByPaths(path string) bool {

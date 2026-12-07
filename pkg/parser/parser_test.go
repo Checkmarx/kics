@@ -1,6 +1,8 @@
 package parser
 
 import (
+	"os"
+	"path/filepath"
 	"testing"
 
 	"github.com/Checkmarx/kics/v2/pkg/model"
@@ -130,6 +132,20 @@ func TestCommentsCommands(t *testing.T) {
 		"disable": "ffdf4b37-7703-4dfe-a682-9d2e99bc6c09",
 	}
 	require.Equal(t, expectedCommands, commands)
+}
+
+func TestYAMLCommentsAfterDocumentStart(t *testing.T) {
+	parsers, err := NewBuilder().Add(&yamlParser.Parser{}).Build([]string{"ansible"}, []string{""})
+	require.NoError(t, err)
+	content := []byte("---\n# kics-scan ignore\n- hosts: localhost\n  tasks: []\n")
+	dir := t.TempDir()
+	for _, ext := range []string{".yaml", ".yml"} {
+		t.Run(ext, func(t *testing.T) {
+			path := filepath.Join(dir, "playbook"+ext)
+			require.NoError(t, os.WriteFile(path, content, 0o600))
+			require.Equal(t, model.CommentsCommands{"ignore": ""}, parsers[0].CommentsCommands(path, content))
+		})
+	}
 }
 
 func TestParser_Contains(t *testing.T) {
