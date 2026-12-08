@@ -29,7 +29,7 @@ CxPolicy[result] {
 	resource := document.resource.aws_cloudfront_distribution[name]
 	resource.enabled == true
 
-	certificate := tf_lib.cloudfront_viewer_certificates(resource.viewer_certificate)[_]
+	certificate := tf_lib.cloudfront_viewer_certificates(resource.viewer_certificate)[certificate_index]
 	certificate.cloudfront_default_certificate == true
 
 	result := {
@@ -40,7 +40,7 @@ CxPolicy[result] {
 		"issueType": "IncorrectValue",
 		"keyExpectedValue": sprintf("resource.aws_cloudfront_distribution[%s].viewer_certificate.cloudfront_default_certificate' should be 'false'", [name]),
 		"keyActualValue": sprintf("resource.aws_cloudfront_distribution[%s].viewer_certificate.cloudfront_default_certificate' is 'true'", [name]),
-		"searchLine": common_lib.build_search_line(["resource", "aws_cloudfront_distribution", name, "viewer_certificate", "cloudfront_default_certificate"], []),
+		"searchLine": viewer_certificate_search_line(name, resource.viewer_certificate, certificate_index, "cloudfront_default_certificate"),
 		"remediation": json.marshal({
 			"before": "true",
 			"after": "false"
@@ -54,7 +54,7 @@ CxPolicy[result] {
 	resource := document.resource.aws_cloudfront_distribution[name]
 	resource.enabled == true
 
-	certificate := tf_lib.cloudfront_viewer_certificates(resource.viewer_certificate)[_]
+	certificate := tf_lib.cloudfront_viewer_certificates(resource.viewer_certificate)[certificate_index]
 	certificate.cloudfront_default_certificate == false
 	protocol_version := certificate.minimum_protocol_version
 
@@ -68,7 +68,7 @@ CxPolicy[result] {
 		"issueType": "IncorrectValue",
 		"keyExpectedValue": sprintf("resource.aws_cloudfront_distribution[%s].viewer_certificate.minimum_protocol_version' should be TLSv1.2_x", [name]),
 		"keyActualValue": sprintf("resource.aws_cloudfront_distribution[%s].viewer_certificate.minimum_protocol_version' is %s", [name, protocol_version]),
-		"searchLine": common_lib.build_search_line(["resource", "aws_cloudfront_distribution", name, "viewer_certificate", "minimum_protocol_version"], []),
+		"searchLine": viewer_certificate_search_line(name, resource.viewer_certificate, certificate_index, "minimum_protocol_version"),
 		"remediation": json.marshal({
 			"before": sprintf("%s", [protocol_version]),
 			"after": "TLSv1.2_2021"
@@ -98,4 +98,11 @@ CxPolicy[result] {
 		"remediation": "minimum_protocol_version = \"TLSv1.2_2021\"",
 		"remediationType": "addition",
 	}
+}
+
+viewer_certificate_search_line(name, viewer_certificate, certificate_index, attribute) = search_line {
+	is_array(viewer_certificate)
+	search_line := common_lib.build_search_line(["resource", "aws_cloudfront_distribution", name, "viewer_certificate", certificate_index], [attribute])
+} else = search_line {
+	search_line := common_lib.build_search_line(["resource", "aws_cloudfront_distribution", name, "viewer_certificate"], [attribute])
 }

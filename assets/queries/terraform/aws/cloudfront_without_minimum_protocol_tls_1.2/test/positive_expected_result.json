@@ -26,13 +26,13 @@
   {
     "queryName": "CloudFront Without Minimum Protocol TLS 1.2",
     "severity": "MEDIUM",
-    "line": 6,
+    "line": 18,
     "fileName": "positive5.json"
   },
   {
     "queryName": "CloudFront Without Minimum Protocol TLS 1.2",
     "severity": "MEDIUM",
-    "line": 6,
+    "line": 35,
     "fileName": "positive5.json"
   },
   {
