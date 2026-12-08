@@ -5,7 +5,7 @@ import data.generic.terraform as tf_lib
 CxPolicy[result] {
 	resource := input.document[i].resource.aws_cloudfront_distribution[name]
 	resource.enabled == true
-	not resource.web_acl_id
+	not has_web_acl(resource)
 
 	result := {
 		"documentId": input.document[i].id,
@@ -16,4 +16,9 @@ CxPolicy[result] {
 		"keyExpectedValue": "'web_acl_id'  should exist",
 		"keyActualValue": "'web_acl_id' is missing",
 	}
+}
+
+has_web_acl(resource) {
+	resource.web_acl_id
+	resource.web_acl_id != null
 }

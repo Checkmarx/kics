@@ -1,0 +1,45 @@
+{
+  "format_version": "1.2",
+  "terraform_version": "1.5.7",
+  "planned_values": {
+    "root_module": {
+      "resources": [
+        {
+          "address": "aws_cloudfront_distribution.default_cert",
+          "mode": "managed",
+          "type": "aws_cloudfront_distribution",
+          "name": "default_cert",
+          "provider_name": "registry.terraform.io/hashicorp/aws",
+          "schema_version": 0,
+          "values": {
+            "enabled": true,
+            "viewer_certificate": [
+              {
+                "cloudfront_default_certificate": true
+              }
+            ]
+          }
+        },
+        {
+          "address": "aws_cloudfront_distribution.incomplete_custom_cert",
+          "mode": "managed",
+          "type": "aws_cloudfront_distribution",
+          "name": "incomplete_custom_cert",
+          "provider_name": "registry.terraform.io/hashicorp/aws",
+          "schema_version": 0,
+          "values": {
+            "enabled": true,
+            "viewer_certificate": [
+              {
+                "cloudfront_default_certificate": false,
+                "acm_certificate_arn": "test-certificate"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "resource_changes": [],
+  "configuration": {}
+}

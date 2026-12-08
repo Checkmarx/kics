@@ -2,21 +2,55 @@
   {
     "queryName": "Vulnerable Default SSL Certificate",
     "severity": "MEDIUM",
-    "line": 5
+    "line": 5,
+    "fileName": "positive.tf"
   },
   {
     "queryName": "Vulnerable Default SSL Certificate",
     "severity": "MEDIUM",
-    "line": 88
+    "line": 88,
+    "fileName": "positive.tf"
   },
   {
     "queryName": "Vulnerable Default SSL Certificate",
     "severity": "MEDIUM",
-    "line": 134
+    "line": 134,
+    "fileName": "positive.tf"
   },
   {
     "queryName": "Vulnerable Default SSL Certificate",
     "severity": "MEDIUM",
-    "line": 134
+    "line": 134,
+    "fileName": "positive.tf"
+  },
+  {
+    "queryName": "Vulnerable Default SSL Certificate",
+    "severity": "MEDIUM",
+    "line": 16,
+    "fileName": "positive4.json"
+  },
+  {
+    "queryName": "Vulnerable Default SSL Certificate",
+    "severity": "MEDIUM",
+    "line": 32,
+    "fileName": "positive4.json"
+  },
+  {
+    "queryName": "Vulnerable Default SSL Certificate",
+    "severity": "MEDIUM",
+    "line": 32,
+    "fileName": "positive4.json"
+  },
+  {
+    "queryName": "Vulnerable Default SSL Certificate",
+    "severity": "MEDIUM",
+    "line": 2,
+    "fileName": "positive2.tf"
+  },
+  {
+    "queryName": "Vulnerable Default SSL Certificate",
+    "severity": "MEDIUM",
+    "line": 2,
+    "fileName": "positive3.tf"
   }
 ]

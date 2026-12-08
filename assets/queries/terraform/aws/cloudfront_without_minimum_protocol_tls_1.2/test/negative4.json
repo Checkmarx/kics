@@ -1,0 +1,45 @@
+{
+  "format_version": "1.2",
+  "terraform_version": "1.5.7",
+  "planned_values": {
+    "root_module": {
+      "resources": [
+        {
+          "address": "aws_cloudfront_distribution.modern_cert",
+          "mode": "managed",
+          "type": "aws_cloudfront_distribution",
+          "name": "modern_cert",
+          "provider_name": "registry.terraform.io/hashicorp/aws",
+          "schema_version": 0,
+          "values": {
+            "enabled": true,
+            "viewer_certificate": [
+              {
+                "cloudfront_default_certificate": false,
+                "minimum_protocol_version": "TLSv1.2_2021"
+              }
+            ]
+          }
+        },
+        {
+          "address": "aws_cloudfront_distribution.disabled_with_default",
+          "mode": "managed",
+          "type": "aws_cloudfront_distribution",
+          "name": "disabled_with_default",
+          "provider_name": "registry.terraform.io/hashicorp/aws",
+          "schema_version": 0,
+          "values": {
+            "enabled": false,
+            "viewer_certificate": [
+              {
+                "cloudfront_default_certificate": true
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "resource_changes": [],
+  "configuration": {}
+}

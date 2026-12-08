@@ -1,0 +1,36 @@
+{
+  "format_version": "1.2",
+  "terraform_version": "1.5.7",
+  "planned_values": {
+    "root_module": {
+      "resources": [
+        {
+          "address": "aws_cloudfront_distribution.attached_association",
+          "mode": "managed",
+          "type": "aws_cloudfront_distribution",
+          "name": "attached_association",
+          "provider_name": "registry.terraform.io/hashicorp/aws",
+          "schema_version": 0,
+          "values": {
+            "enabled": true,
+            "web_acl_id": "test-web-acl"
+          }
+        },
+        {
+          "address": "aws_cloudfront_distribution.disabled_without_association",
+          "mode": "managed",
+          "type": "aws_cloudfront_distribution",
+          "name": "disabled_without_association",
+          "provider_name": "registry.terraform.io/hashicorp/aws",
+          "schema_version": 0,
+          "values": {
+            "enabled": false,
+            "web_acl_id": null
+          }
+        }
+      ]
+    }
+  },
+  "resource_changes": [],
+  "configuration": {}
+}

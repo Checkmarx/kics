@@ -710,6 +710,12 @@ action_is_s3_star_or_star(action) {
 	action == "s3:*"
 }
 
+cloudfront_viewer_certificates(viewer_certificate) = viewer_certificate {
+	is_array(viewer_certificate)
+} else = [viewer_certificate] {
+	is_object(viewer_certificate)
+}
+
 resourceFieldName = {
 	"google_bigquery_dataset": "friendly_name",
 	"alicloud_actiontrail_trail": "trail_name",

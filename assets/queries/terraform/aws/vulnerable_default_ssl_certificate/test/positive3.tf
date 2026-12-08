@@ -1,0 +1,6 @@
+resource "aws_cloudfront_distribution" "missing_minimum_protocol_version" {
+  viewer_certificate {
+    acm_certificate_arn = "arn:aws:acm:us-east-1:123456789012:certificate/00000000-0000-0000-0000-000000000001"
+    ssl_support_method  = "sni-only"
+  }
+}
