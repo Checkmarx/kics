@@ -743,6 +743,13 @@ get_specific_resource_name(resource, resourceType, resourceDefinitionName) = nam
 	name := get_resource_name(resource, resourceDefinitionName)
 }
 
+# Local Terraform resource addresses and provider requirements are scoped to
+# the directory containing the module's configuration files.
+source_module_directory(file) = dir {
+	parts := split(replace(file, "\\", "/"), "/")
+	dir := concat("/", array.slice(parts, 0, count(parts) - 1))
+}
+
 check_key_empty(disk_encryption_key) = key {
 	common_lib.valid_key(disk_encryption_key, "raw_key")
 	common_lib.emptyOrNull(disk_encryption_key.raw_key)
