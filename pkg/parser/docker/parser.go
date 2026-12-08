@@ -4,18 +4,12 @@ import (
 	"bytes"
 	"encoding/json"
 	"fmt"
-	"regexp"
 	"strings"
 
 	"github.com/Checkmarx/kics/v2/pkg/model"
 	"github.com/moby/buildkit/frontend/dockerfile/parser"
 	"github.com/pkg/errors"
 )
-
-const fromStatement = "from"
-
-// variableRegex matches $NAME and ${NAME}, always capturing the whole variable name
-var variableRegex = regexp.MustCompile(`\$(?:\{([A-Za-z_][A-Za-z0-9_]*)\}|([A-Za-z_][A-Za-z0-9_]*))`)
 
 // Parser is a Dockerfile parser
 type Parser struct {
@@ -60,11 +54,12 @@ func (p *Parser) Parse(_ string, fileContent []byte) ([]model.Document, []int, e
 	arguments := make([]Command, 0)
 	ignoreStruct := newIgnore()
 
-	scope := newVariableScope()
+	args := make(map[string]string, 0)
+	envs := make(map[string]string, 0)
 
 	for _, child := range parsed.AST.Children {
 		child.Value = strings.ToLower(child.Value)
-		if child.Value == fromStatement {
+		if child.Value == "from" {
 			fromValue = child.Original[5:]
 			fromValue = strings.TrimSpace(fromValue)
 			fromCount[fromValue]++
@@ -97,7 +92,17 @@ func (p *Parser) Parse(_ string, fileContent []byte) ([]model.Document, []int, e
 			cmd.Value = append(cmd.Value, n.Value)
 		}
 
-		cmd.Value = scope.resolveCommand(child.Value, cmd.Value)
+		if child.Value != "arg" {
+			cmd.Value = resolveArgsAndEnvs(cmd.Value, args)
+		} else {
+			args = saveArgs(args, cmd.Value[0])
+		}
+
+		if child.Value != "env" {
+			cmd.Value = resolveArgsAndEnvs(cmd.Value, envs)
+		} else {
+			envs = saveEnvs(envs, cmd.Value)
+		}
 
 		if fromValue == "" {
 			arguments = append(arguments, cmd)
@@ -157,97 +162,14 @@ func (p *Parser) GetResolvedFiles() map[string]model.ResolvedFile {
 	return make(map[string]model.ResolvedFile)
 }
 
-// variableScope tracks the ARG and ENV values visible per stage, following BuildKit scoping.
-// ARG and ENV share one map per stage, so the last declaration of a name wins
-type variableScope struct {
-	globalArgs map[string]string
-	stageVars  map[string]map[string]string // keyed by lowercase stage name
-	vars       map[string]string
-	inStage    bool
-}
-
-func newVariableScope() *variableScope {
-	globalArgs := make(map[string]string)
-	return &variableScope{
-		globalArgs: globalArgs,
-		stageVars:  make(map[string]map[string]string),
-		vars:       globalArgs,
-	}
-}
-
-// resolveCommand resolves a command's variables and records the ones it declares
-func (s *variableScope) resolveCommand(name string, values []string) []string {
-	switch name {
-	case fromStatement:
-		return s.enterStage(values)
-	case "arg":
-		// each pair sees the ones declared before it in the same instruction
-		for i := range values {
-			resolveArgsAndEnvs(values[i:i+1], s.vars)
-			s.declareArg(values[i])
-		}
-		return values
-	case "env":
-		// every pair is resolved before any of them is saved
-		values = resolveArgsAndEnvs(values, s.vars)
-		saveEnvs(s.vars, values)
-		return values
-	default:
-		return resolveArgsAndEnvs(values, s.vars)
-	}
-}
-
-// enterStage resolves FROM with the global ARGs and starts a stage that inherits the variables of a parent stage
-func (s *variableScope) enterStage(values []string) []string {
-	values = resolveArgsAndEnvs(values, s.globalArgs)
-
-	s.inStage = true
-	s.vars = make(map[string]string)
-	if len(values) > 0 {
-		for k, v := range s.stageVars[strings.ToLower(values[0])] {
-			s.vars[k] = v
-		}
-	}
-
-	const namedStageSize = 3
-	if len(values) >= namedStageSize && strings.EqualFold(values[1], "as") {
-		// shared map, so later declarations of this stage are recorded too
-		s.stageVars[strings.ToLower(values[2])] = s.vars
-	}
-
-	return values
-}
-
-// declareArg records an ARG. Inside a stage, an ARG without a value takes the global default
-func (s *variableScope) declareArg(argValue string) {
-	if strings.Contains(argValue, "=") {
-		saveArgs(s.vars, argValue)
-		return
-	}
-	if value, ok := s.globalArgs[argValue]; ok && s.inStage {
-		s.vars[argValue] = value
-	}
-}
-
-// resolveArgsAndEnvs replaces every $NAME and ${NAME} found in values with the matching entry of vars.
-// Whole variable names are matched in a single pass, so the result does not depend on map iteration order
-// and substituted values are never expanded again. Unknown variables are kept untouched
-func resolveArgsAndEnvs(values []string, vars map[string]string) []string {
-	if len(vars) == 0 {
-		return values
-	}
+func resolveArgsAndEnvs(values []string, args map[string]string) []string {
 	for i := range values {
-		values[i] = variableRegex.ReplaceAllStringFunc(values[i], func(match string) string {
-			sub := variableRegex.FindStringSubmatch(match)
-			name := sub[1]
-			if name == "" {
-				name = sub[2]
-			}
-			if value, ok := vars[name]; ok {
-				return value
-			}
-			return match
-		})
+		for arg := range args {
+			ref1 := fmt.Sprintf("${%s}", arg)
+			values[i] = strings.Replace(values[i], ref1, args[arg], 1)
+			ref2 := fmt.Sprintf("$%s", arg)
+			values[i] = strings.Replace(values[i], ref2, args[arg], 1)
+		}
 	}
 
 	return values
@@ -266,11 +188,9 @@ func saveArgs(args map[string]string, argValue string) map[string]string {
 	return args
 }
 
-// saveEnvs stores the pairs of an ENV instruction, which BuildKit emits as [key, value, delimiter] triples
 func saveEnvs(envs map[string]string, envValues []string) map[string]string {
-	const tripleSize = 3
-	for i := 0; i+tripleSize <= len(envValues); i += tripleSize {
-		envs[envValues[i]] = envValues[i+1]
+	if len(envValues) == 2 {
+		envs[envValues[0]] = envValues[1]
 	}
 	return envs
 }
