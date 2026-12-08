@@ -1,0 +1,15 @@
+service: empty-resource-overrides
+provider:
+  name: aws
+functions:
+  uncapped:
+    handler: handler.uncapped
+  neverReserved:
+    handler: handler.neverReserved
+    reservedConcurrency:
+      Fn::If: [UseReservation, {Ref: 'AWS::NoValue'}, {Ref: 'AWS::NoValue'}]
+  conditionallyReserved:
+    handler: handler.conditionallyReserved
+    reservedConcurrency:
+      Fn::If: [UseReservation, 0, {Ref: 'AWS::NoValue'}]
+resources: null

@@ -1,0 +1,7 @@
+service: merged-imported-function
+provider:
+  name: aws
+functions:
+  - worker: ${file(./functions.yml):worker}
+  - worker:
+      handler: handler.worker
