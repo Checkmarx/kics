@@ -6,7 +6,7 @@ import (
 )
 
 // E2E-CLI-150 checks custom Key Vault exceptions and built-in secret detection.
-func init() { //nolint:gochecknoinits // Registers the cases with the CLI test runner.
+func init() { //nolint:gochecknoinits
 	const path = "/path/e2e/fixtures/samples/secrets/"
 	const genericFinding = "Passwords And Secrets - Generic Password, Severity: HIGH, Results:"
 	for _, tc := range []struct {
@@ -25,7 +25,7 @@ func init() { //nolint:gochecknoinits // Registers the cases with the CLI test r
 		scan := cmdArgs{
 			"scan", "--no-color", "--no-progress", "--preview-lines", "1",
 			"--path", path + "key_vault_reference.tf",
-			"--queries-path", "/path/assets/queries", "--libraries-path", "/path/assets/libraries",
+			"--queries-path", "/path/assets/queries",
 			"--output-path", "/path/e2e/output", "--output-name", outputName,
 			"--report-formats", "json", "--ignore-on-exit", "results",
 		}
