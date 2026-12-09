@@ -215,6 +215,16 @@ By adding the flag `--terraform-vars-path` to the scan command it is possible to
 
 **_NOTE:_** when using both options the flag option will take precedence and therefore define the variables.
 
+### Optional Terraform object attributes
+
+KICS applies defaults from `optional(type, default)` after resolving the
+variable's input value. Defaults apply to omitted and null optional attributes,
+including attributes inside nested objects and collections. When omitted, an
+optional attribute without a default takes a typed null value. A supplied null
+object uses the variable's declared default when `nullable = false`. References to a
+required variable with no supplied value stay unresolved.
+[Terraform optional object attributes](https://developer.hashicorp.com/terraform/language/expressions/type-constraints#optional-object-type-attributes)
+
 ### Limitations
 
 #### Terraform
