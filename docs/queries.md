@@ -53,7 +53,7 @@ The **result** defines the specific data used to present the *vulnerability* in 
 #### Metadata
 
 Each query has a `metadata.json` file beside `query.rego`. It supplies the severity, category, description, and other fields used in reports.
-Generate a separate UUID for each new query's `descriptionID` and use its first eight characters. See the [query guidelines](creating-queries.md#guidelines) for the other fields.
+Generate a separate UUID for each new query's `id` and use its first eight characters for the `descriptionID`. See the [query guidelines](creating-queries.md#guidelines) for the other fields.
 
 If `descriptionID` is missing, KICS logs an error for each finding and writes `Undefined` in the JSON report's `description_id` field.
 If the error persists after you add the field, check that `--queries-path` points to the copy of the query whose `metadata.json` you edited.
@@ -68,7 +68,7 @@ The JSON below is the `metadata.json` for the example query above.
   "descriptionText": "It's not recommended to allow read access for all user groups.",
   "descriptionUrl": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/s3_bucket#acl",
   "platform": "Terraform",
-  "descriptionID": "92bf7f10",
+  "descriptionID": "5738faf3",
   "cloudProvider": "aws",
   "cwe": "284",
   "riskScore": "6.2"
