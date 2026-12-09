@@ -86,13 +86,20 @@ docker run -t -v {path_to_kics_config}:/kics -v {path_to_host_folder_to_scan}:/p
 
 1. Create a file named `kics.config` and place it in the root of your project repository.
 2. Add the necessary configurations as shown in the templates section in any of the supported formats.
-3. Invoke KICS without arguments (KICS will search for the specific file in the root)
+3. Scan the project directory as a single local path. KICS looks for `kics.config` in that directory.
 
 ```
 docker run -t -v {path_to_host_folder_to_scan}:/path checkmarx/kics scan -p /path
 ```
 
-**Note**: If more than one path is given, KICS will warn that `--config` must be used to explicit decide.
+For a single local file, KICS looks for `kics.config` in the file's parent directory. For multiple scan paths or a Git URL, pass a local configuration file explicitly with `--config`:
+
+```sh
+kics scan --path "git::https://github.com/Checkmarx/kics" --config ./kics.config
+```
+
+To use the configuration from the Git repository itself, check out the
+repository and scan its local directory.
 
 #### Environment variables
 
