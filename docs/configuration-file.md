@@ -92,9 +92,7 @@ docker run -t -v {path_to_kics_config}:/kics -v {path_to_host_folder_to_scan}:/p
 docker run -t -v {path_to_host_folder_to_scan}:/path checkmarx/kics scan -p /path
 ```
 
-For a single local file, KICS looks for `kics.config` in the file's parent
-directory. For multiple scan paths or a Git URL, pass a local configuration
-file explicitly with `--config`:
+For a single local file, KICS looks for `kics.config` in the file's parent directory. For multiple scan paths or a Git URL, pass a local configuration file explicitly with `--config`:
 
 ```sh
 kics scan --path "git::https://github.com/Checkmarx/kics" --config ./kics.config
