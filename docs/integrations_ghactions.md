@@ -63,6 +63,28 @@ An entry should describe the error and in which line it occurred:
 
 <img src="https://raw.githubusercontent.com/Checkmarx/kics/master/docs/img/sarif-example-2.png" width="850">
 
+#### Running KICS directly in Docker
+
+Mount the whole checkout and set the container's working directory to that mount. Pass a path relative to the checkout, such as `terraform`. This gives SARIF paths like `terraform/main.tf` that GitHub can match to files in the repository. [GitHub code scanning path rules](https://docs.github.com/en/code-security/reference/code-scanning/sarif-files/sarif-support#root-location-for-source-files)
+
+Use this step after checkout when you run the KICS image directly:
+
+```yaml
+- name: Run KICS in Docker
+  run: |
+    mkdir -p "$GITHUB_WORKSPACE/results-dir"
+    docker run --rm \
+      --volume "$GITHUB_WORKSPACE:/workspace" \
+      --workdir /workspace \
+      checkmarx/kics:v2.2.1 scan \
+      --path terraform \
+      --report-formats sarif \
+      --output-path results-dir \
+      --ignore-on-exit results
+```
+
+Pass `results-dir/results.sarif` to the upload step above.
+
 ## Default report Usage example
 
 ```yaml
