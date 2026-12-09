@@ -1,6 +1,8 @@
 package provider
 
 import (
+	"os"
+	"path/filepath"
 	"testing"
 
 	"github.com/Checkmarx/kics/v2/test"
@@ -94,6 +96,47 @@ func TestProvider_GetSources(t *testing.T) {
 				require.NotNil(t, got.Path)
 				require.NotNil(t, got.ExtractionMap)
 			}
+		})
+	}
+}
+
+func TestProvider_GetSourcesLiteralHash(t *testing.T) {
+	dir := t.TempDir()
+	t.Chdir(dir)
+
+	for _, tc := range []struct {
+		name   string
+		source string
+		file   string
+	}{
+		{name: "relative file", source: "example#file.tf", file: "example#file.tf"},
+		{name: "absolute file", source: filepath.Join(dir, "a b%23#c.tf"), file: "a b%23#c.tf"},
+		{name: "directory", source: "dir#one", file: filepath.Join("dir#one", "example.tf")},
+	} {
+		t.Run(tc.name, func(t *testing.T) {
+			path := filepath.Join(dir, tc.file)
+			content := []byte("# sample Terraform file\n")
+			require.NoError(t, os.MkdirAll(filepath.Dir(path), 0700))
+			require.NoError(t, os.WriteFile(path, content, 0600))
+
+			got, err := GetSources([]string{tc.source})
+			require.NoError(t, err)
+			require.Len(t, got.ExtractionMap, 1)
+			for extracted, original := range got.ExtractionMap {
+				t.Cleanup(func() {
+					require.NoError(t, os.RemoveAll(filepath.Dir(extracted)))
+				})
+				require.Equal(t, tc.source, original.Path)
+				require.True(t, original.LocalPath)
+			}
+			require.Len(t, got.Path, 1)
+			scannedFile := got.Path[0]
+			if tc.name == "directory" {
+				scannedFile = filepath.Join(scannedFile, filepath.Base(path))
+			}
+			actual, err := os.ReadFile(scannedFile)
+			require.NoError(t, err)
+			require.Equal(t, content, actual)
 		})
 	}
 }
