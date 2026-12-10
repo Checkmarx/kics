@@ -1,0 +1,17 @@
+[
+  {
+    "queryName": "OpenShift Route Allows Cleartext Traffic",
+    "severity": "MEDIUM",
+    "line": 5
+  },
+  {
+    "queryName": "OpenShift Route Allows Cleartext Traffic",
+    "severity": "MEDIUM",
+    "line": 20
+  },
+  {
+    "queryName": "OpenShift Route Allows Cleartext Traffic",
+    "severity": "MEDIUM",
+    "line": 32
+  }
+]

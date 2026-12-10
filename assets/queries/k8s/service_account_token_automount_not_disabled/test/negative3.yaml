@@ -1,0 +1,20 @@
+apiVersion: apps.openshift.io/v1
+kind: DeploymentConfig
+metadata:
+  name: openshift-app
+spec:
+  template:
+    spec:
+      automountServiceAccountToken: false
+      containers:
+        - name: app
+          image: example.test/app:1.0
+---
+apiVersion: example.test/v1
+kind: DeploymentConfig
+metadata:
+  name: unrelated-custom-kind
+spec:
+  template:
+    spec:
+      automountServiceAccountToken: true

@@ -19,6 +19,20 @@ checkKind(currentKind, listKinds) {
 	currentKind == listKinds[i]
 }
 
+isOpenShiftDeploymentConfig(document) {
+	document.apiVersion == "apps.openshift.io/v1"
+	document.kind == "DeploymentConfig"
+	is_object(document.spec.template.spec)
+}
+
+effectiveNamespace(document) = namespace {
+	namespace := document.metadata.namespace
+	is_string(namespace)
+	namespace != ""
+} else = "default" {
+	true
+}
+
 checkKindWithKnative(doc, listKinds, knativeKinds) {
 	doc.kind == listKinds[i]
 } else {

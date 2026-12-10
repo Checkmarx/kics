@@ -1,0 +1,32 @@
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: plain
+spec:
+  to:
+    kind: Service
+    name: app
+---
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: permits-http
+spec:
+  to:
+    kind: Service
+    name: app
+  tls:
+    termination: edge
+    insecureEdgeTerminationPolicy: Allow
+---
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: reencrypt-permits-http
+spec:
+  to:
+    kind: Service
+    name: app
+  tls:
+    termination: reencrypt
+    insecureEdgeTerminationPolicy: Allow

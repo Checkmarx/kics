@@ -1,0 +1,13 @@
+{
+  "id": "8aeb5278-7902-4631-adea-b01cb670361a",
+  "queryName": "OpenShift Route Allows Cleartext Traffic",
+  "severity": "MEDIUM",
+  "category": "Encryption",
+  "descriptionText": "OpenShift routes should use TLS and disable or redirect insecure connections to protect client traffic.",
+  "descriptionUrl": "https://docs.redhat.com/en/documentation/openshift_container_platform/4.18/html/network_apis/route-route-openshift-io-v1",
+  "platform": "Kubernetes",
+  "descriptionID": "ec478d52",
+  "cloudProvider": "common",
+  "cwe": "319",
+  "riskScore": "3.0"
+}

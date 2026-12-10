@@ -129,6 +129,11 @@ Due to the possibility of the definition of the [PodSpec and PodTemplate](https:
 
 KICS supports scanning Kubernetes manifests with `.yaml` extension.
 
+KICS supports these checks for OpenShift configurations:
+
+- For existing `apps.openshift.io/v1` DeploymentConfigs, KICS checks pod template token automount and matches Service selectors and ports in the same namespace. [DeploymentConfig API](https://docs.redhat.com/en/documentation/openshift_container_platform/4.18/html/workloads_apis/deploymentconfig-apps-openshift-io-v1)
+- For `route.openshift.io/v1` Routes, KICS reports missing TLS and edge or reencrypt routes that explicitly allow cleartext requests. [Route API](https://docs.redhat.com/en/documentation/openshift_container_platform/4.18/html/network_apis/route-route-openshift-io-v1)
+
 ## OpenAPI
 
 KICS supports scanning Swagger 2.0 and OpenAPI 3.0 specs with `.json` and `.yaml` extension.
