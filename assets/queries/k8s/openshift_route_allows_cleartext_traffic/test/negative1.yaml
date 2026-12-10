@@ -1,0 +1,53 @@
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: redirect
+spec:
+  to:
+    kind: Service
+    name: app
+  tls:
+    termination: reencrypt
+    insecureEdgeTerminationPolicy: Redirect
+---
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: encrypted-only
+spec:
+  to:
+    kind: Service
+    name: app
+  tls:
+    termination: passthrough
+---
+apiVersion: example.test/v1
+kind: Route
+metadata:
+  name: custom-kind
+spec:
+  to:
+    name: app
+---
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: edge-default
+spec:
+  to:
+    kind: Service
+    name: app
+  tls:
+    termination: edge
+---
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: edge-none
+spec:
+  to:
+    kind: Service
+    name: app
+  tls:
+    termination: edge
+    insecureEdgeTerminationPolicy: None

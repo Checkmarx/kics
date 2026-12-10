@@ -6,9 +6,28 @@ import data.generic.k8s as k8sLib
 knativeKinds := ["Configuration", "Service", "Revision", "ContainerSource"]
 listKinds := ["Pod", "Deployment", "DaemonSet", "StatefulSet", "ReplicaSet", "ReplicationController", "Job", "CronJob" ]
 
+supportedWorkload(document) {
+	k8sLib.checkKindWithKnative(document, listKinds, knativeKinds)
+} else {
+	k8sLib.isOpenShiftDeploymentConfig(document)
+}
+
+matchesServiceAccount(account, workload, name) {
+	account.kind == "ServiceAccount"
+	account.metadata.name == name
+	accountInScope(account, workload)
+}
+
+accountInScope(account, workload) {
+	not k8sLib.isOpenShiftDeploymentConfig(workload)
+} else {
+	account.apiVersion == "v1"
+	k8sLib.effectiveNamespace(account) == k8sLib.effectiveNamespace(workload)
+}
+
 CxPolicy[result] {
 	document := input.document[i]
-	k8sLib.checkKindWithKnative(document, listKinds, knativeKinds)
+	supportedWorkload(document)
 	metadata := document.metadata
 
 	specInfo := k8sLib.getSpecInfo(document)
@@ -17,7 +36,7 @@ CxPolicy[result] {
 
 CxPolicy[result] {
 	document := input.document[i]
-	k8sLib.checkKindWithKnative(document, listKinds, knativeKinds)
+	supportedWorkload(document)
 	metadata := document.metadata
 
 	specInfo := k8sLib.getSpecInfo(document)
@@ -27,8 +46,7 @@ CxPolicy[result] {
 	serviceAccountName := object.get(specInfo.spec, "serviceAccountName", "default")
 	SAWithAutoMount := [x |
 		res := input.document[_]
-		res.kind == "ServiceAccount"
-		res.metadata.name == serviceAccountName
+		matchesServiceAccount(res, document, serviceAccountName)
 		common_lib.valid_key(res, "automountServiceAccountToken")
 		x := res
 	]
@@ -71,8 +89,7 @@ checkAutomount(specInfo, document, metadata) = result {
 
 	SAWithAutoMount := [x |
 		res := input.document[_]
-		res.kind == "ServiceAccount"
-		res.metadata.name == serviceAccountName
+		matchesServiceAccount(res, document, serviceAccountName)
 		res.automountServiceAccountToken == true
 		x := res
 	]

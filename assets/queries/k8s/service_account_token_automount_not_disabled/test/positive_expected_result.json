@@ -22,5 +22,17 @@
     "severity": "MEDIUM",
     "line": 5,
     "fileName": "positive2.yaml"
+  },
+  {
+    "queryName": "Service Account Token Automount Not Disabled",
+    "severity": "MEDIUM",
+    "line": 8,
+    "fileName": "positive3.yaml"
+  },
+  {
+    "queryName": "Service Account Token Automount Not Disabled",
+    "severity": "MEDIUM",
+    "line": 20,
+    "fileName": "positive4.yaml"
   }
 ]

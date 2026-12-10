@@ -10,7 +10,7 @@ CxPolicy[result] {
 
 	common_lib.valid_key(service.spec, "selector")
 
-	resources := [x | x := input.document[_]; matchResource(x, service.spec.selector)]
+	resources := [x | x := input.document[_]; matchResource(x, service)]
 	count(resources) > 0
 
 	servicePorts := service.spec.ports[_]
@@ -34,7 +34,7 @@ CxPolicy[result] {
 
 	common_lib.valid_key(service.spec, "selector")
 
-	resources := [x | x := input.document[_]; matchResource(x, service.spec.selector)]
+	resources := [x | x := input.document[_]; matchResource(x, service)]
 	count(resources) == 0
 
 	result := {
@@ -48,15 +48,16 @@ CxPolicy[result] {
 	}
 }
 
-matchResource(resource, serviceSelector) = result {
-	labels := getLabelsToMatch(resource)
+matchResource(resource, service) = result {
+	serviceSelector := service.spec.selector
+	labels := getLabelsToMatch(resource, service)
 	count([ x | x := serviceSelector[k]; x == labels[k]]) == count(serviceSelector)
 	result := resource
 } else = false {
 	true
 }
 
-getLabelsToMatch(document) = labels {
+getLabelsToMatch(document, service) = labels {
 	matchLabelsKinds := {"Deployment", "DaemonSet", "ReplicaSet", "StatefulSet", "Job"}
 	document.kind == matchLabelsKinds[_]
 	labels := document.spec.selector.matchLabels
@@ -68,6 +69,12 @@ getLabelsToMatch(document) = labels {
 	podTemplateKinds := {"Pod", "ReplicationController"}
 	document.kind == podTemplateKinds[_]
 	labels := document.metadata.labels
+} else = labels {
+	k8sLib.isOpenShiftDeploymentConfig(document)
+	service.apiVersion == "v1"
+	k8sLib.effectiveNamespace(document) == k8sLib.effectiveNamespace(service)
+	labels := document.spec.template.metadata.labels
+	is_object(labels)
 }
 
 confirmPorts(resources, servicePort) {
