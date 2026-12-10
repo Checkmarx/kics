@@ -169,9 +169,18 @@ terraform show -json plan-sample.tfplan > plan-sample.tfplan.json
 
 ### Terraform Modules
 
-KICS supports some official modules for AWS that can be found on [Terraform registry](https://registry.terraform.io/providers/hashicorp/aws/latest), you can see the supported modules list in the libraries folder [common.json file](https://github.com/Checkmarx/kics/blob/master/assets/libraries/common.json). This means KICS can find issues in verified modules listed on this json.
+When scanning Terraform configuration, KICS recognizes [selected public AWS modules](https://github.com/Checkmarx/kics/blob/master/assets/libraries/common.json).
 
-Currently, KICS does not support unofficial or custom modules.
+To scan planned resources from a custom or private registry module, use a Terraform plan. Configure registry access in Terraform if the registry requires authentication, then run these commands from the root module:
+
+```sh
+terraform init
+terraform plan -out=scan.tfplan
+terraform show -json scan.tfplan > scan.tfplan.json
+kics scan -p scan.tfplan.json
+```
+
+The scan uses values available when Terraform created the plan. Findings point to the plan JSON. Keep saved plans and their JSON output private because they can contain sensitive values. [Terraform plan reference](https://developer.hashicorp.com/terraform/cli/commands/plan)
 
 ### Cloud Development Kit for Terraform (CDKTF)
 
