@@ -101,6 +101,23 @@ Please make sure you have SSH private key configured with your github account
 
 More information can be seen [here](https://github.com/hashicorp/go-getter#git-git)
 
+#### Missing submodule URL
+
+KICS fetches submodules when it scans a Git URL. If Git reports a missing
+submodule URL, check that the submodule's path and URL are in `.gitmodules`
+at the revision you are scanning.
+
+To scan the parent repository while you fix the entry, clone it without
+submodules and scan the local checkout:
+
+```bash
+git clone --no-recurse-submodules https://example.com/repository.git checkout
+kics scan -p ./checkout
+```
+
+This scans the checked-out files. It omits the contents of uninitialized
+submodules.
+
 ### GCS
 
 ```
