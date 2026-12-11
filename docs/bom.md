@@ -2,7 +2,7 @@
 
 This feature uses Rego queries to extract a list of used Terraform resources along with its metadata in the scanned IaC.
 
-Find the existing queries under: [assets/queries/terraform/aws_bom](https://github.com/Checkmarx/kics/tree/master/assets/queries/terraform/aws_bom)
+Find the existing queries under [AWS Terraform BoM queries](https://github.com/Checkmarx/kics/tree/master/assets/queries/terraform/aws_bom) and [Google Cloud Terraform BoM queries](https://github.com/Checkmarx/kics/tree/master/assets/queries/terraform/gcp_bom).
 
 BoM queries extracts metadata about the resources and organizes it in the following structure:
 
@@ -111,6 +111,23 @@ To enable bill-of-materials in the results use the `--bom` flag.
 - `category: "Bill Of Materials"`
 - `issue_type: "BillOfMaterials"`
 
+
+## Google Cloud Bill of Materials
+
+Use `kics scan -p ./infrastructure --bom --report-formats json -o ./results` to find inventory entries in the `bill_of_materials` field of `results/results.json`. Each resource is listed under `files`, with its inventory metadata in the JSON string stored in `value`. For Google Cloud, that metadata has a `resource_vendor` of `GCP`.
+
+| Resource | Terraform type | Deployment Manager type |
+| --- | --- | --- |
+| Cloud Storage bucket | `google_storage_bucket` | `storage.v1.bucket` |
+| Dataflow job | `google_dataflow_job` | |
+| Filestore instance | `google_filestore_instance` | |
+| Memorystore for Redis instance | `google_redis_instance` | |
+| Persistent Disk | `google_compute_disk` | `compute.v1.disk`, `compute.beta.disk` |
+| Pub/Sub topic | `google_pubsub_topic` | `pubsub.v1.topic` |
+
+The inventory is based on the scanned configuration. Filestore entries report encryption at rest for both Google-managed and customer-managed keys. [Filestore encryption documentation](https://docs.cloud.google.com/filestore/docs/cmek)
+
+Deployment Manager queries are available for scanning existing configuration files. [Google Cloud Deployment Manager deprecation notice](https://docs.cloud.google.com/deployment-manager/docs/deprecations)
 
 ## [CloudFormation] Bill Of Materials
 

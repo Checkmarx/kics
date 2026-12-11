@@ -3,18 +3,21 @@
 		"queryName": "BOM - GCP FI",
 		"severity": "TRACE",
 		"line": 1,
-		"fileName": "positive.tf"
+		"fileName": "positive.tf",
+		"value": "{\"resource_accessibility\":\"unknown\",\"resource_category\":\"Storage\",\"resource_encryption\":\"encrypted\",\"resource_name\":\"test-instance\",\"resource_type\":\"google_filestore_instance\",\"resource_vendor\":\"GCP\"}"
 	},
 	{
 		"queryName": "BOM - GCP FI",
 		"severity": "TRACE",
 		"line": 32,
-		"fileName": "positive.tf"
+		"fileName": "positive.tf",
+		"value": "{\"resource_accessibility\":\"unknown\",\"resource_category\":\"Storage\",\"resource_encryption\":\"encrypted\",\"resource_name\":\"test-instance\",\"resource_type\":\"google_filestore_instance\",\"resource_vendor\":\"GCP\"}"
 	},
 	{
 		"queryName": "BOM - GCP FI",
 		"severity": "TRACE",
 		"line": 59,
-		"fileName": "positive.tf"
+		"fileName": "positive.tf",
+		"value": "{\"resource_accessibility\":\"public\",\"resource_category\":\"Storage\",\"resource_encryption\":\"encrypted\",\"resource_name\":\"test-instance\",\"resource_type\":\"google_filestore_instance\",\"resource_vendor\":\"GCP\"}"
 	}
 ]

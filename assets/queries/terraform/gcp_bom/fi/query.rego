@@ -10,7 +10,8 @@ CxPolicy[result] {
 		"resource_type": "google_filestore_instance",
 		"resource_name": tf_lib.get_resource_name(g_fsi, name),
 		"resource_accessibility": check_accessability(g_fsi),
-		"resource_encryption": check_encrytion(g_fsi),
+		# Both Google-managed and customer-managed keys encrypt Filestore data at rest.
+		"resource_encryption": "encrypted",
 		"resource_vendor": "GCP",
 		"resource_category": "Storage",
 	}
@@ -24,13 +25,6 @@ CxPolicy[result] {
 		"searchLine": common_lib.build_search_line(["resource", "google_filestore_instance", name], []),
 		"value": json.marshal(bom_output),
 	}
-}
-
-check_encrytion(resource) = enc_status {
-	not common_lib.valid_key(resource, "kms_key_name")
-	enc_status := "encrypted"
-} else = enc_status {
-	enc_status := "unencrypted"
 }
 
 check_accessability(resource) = acc_status {
