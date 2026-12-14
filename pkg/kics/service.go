@@ -194,6 +194,20 @@ func (s *Service) saveToFile(ctx context.Context, file *model.FileMetadata) {
 	}
 }
 
+// compactLineInfo serializes the line-info document once. The map is returned only when the document holds
+// resolved references (RefMetadata), the one case where the vulnerability builder walks the map; otherwise
+// it is dropped, because the map takes several times the memory of its JSON form.
+func compactLineInfo(document map[string]interface{}) (lineInfoDoc map[string]interface{}, lineInfoJSON []byte) {
+	lineInfoJSON, err := json.Marshal(document)
+	if err != nil {
+		return document, nil
+	}
+	if bytes.Contains(lineInfoJSON, []byte(`"RefMetadata"`)) {
+		return document, lineInfoJSON
+	}
+	return nil, lineInfoJSON
+}
+
 // PrepareScanDocument removes _kics_lines from payload and parses json filters
 func PrepareScanDocument(body map[string]interface{}, kind model.FileKind) map[string]interface{} {
 	var bodyMap map[string]interface{}

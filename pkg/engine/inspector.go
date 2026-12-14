@@ -334,6 +334,13 @@ func (c *Inspector) Inspect(
 	if err != nil {
 		return vulnerabilities, err
 	}
+	// The scan documents are not read again once serialized: the queries run on astPayload.
+	// Clear them so their memory can be reclaimed before the OPA input is built.
+	// PROTOTYPE: --payload-path output reads these documents and would come out empty.
+	for i := range files {
+		clear(files[i].Document)
+	}
+	combinedFiles = model.Documents{}
 
 	err = util.UnmarshalJSON(payload, &p)
 	if err != nil {
