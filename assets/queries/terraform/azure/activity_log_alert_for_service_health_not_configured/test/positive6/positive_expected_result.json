@@ -12,6 +12,6 @@
     "actualValue": "There is not a single 'azurerm_monitor_activity_log_alert' resource associated with the 'positive6' subscription",
     "issueType": "MissingAttribute",
     "similarityID": "2dc2e0dd57ee1409939954286fb090a54284a24c6b85341c118f5e0ef379eab3",
-    "search_line": 3
+    "searchLine": 3
   }
 ]

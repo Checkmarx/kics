@@ -12,6 +12,6 @@
     "actualValue": "'azurerm_redis_firewall_rule[positive2]' start_ip and end_ip are equal to '0.0.0.0'",
     "issueType": "IncorrectValue",
     "similarityID": "21a01fea40e0127f38463127b54c3902ebd2b54064b57c3cda1654503a37a3e0",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

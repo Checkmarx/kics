@@ -12,6 +12,6 @@
     "actualValue": "metadata.name={{php-apache-1}}.spec.replicas is defined",
     "issueType": "IncorrectValue",
     "similarityID": "8dade528a8b0d5e0b01d5c02fde3cee02c0357579f2316cba0376937b7cb5edd",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

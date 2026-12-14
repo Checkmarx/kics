@@ -12,7 +12,7 @@
     "actualValue": "Resources.MyDBSmall.Properties.EnableIAMDatabaseAuthentication is false",
     "issueType": "IncorrectValue",
     "similarityID": "80d838822b2adab2a5a2c1b509a79d67c0c94c87d0d729311f25206d370fed29",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "IAM Database Auth Not Enabled",
@@ -27,7 +27,7 @@
     "actualValue": "Resources.MyDBSmall.Properties.EnableIAMDatabaseAuthentication is false",
     "issueType": "IncorrectValue",
     "similarityID": "a14b915c51387c227288efb7ae06ad2ddbed9c03eff0ca523b6bc3225e3ed6bc",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "IAM Database Auth Not Enabled",
@@ -42,7 +42,7 @@
     "actualValue": "Resources.MyDBSmall.Properties.EnableIAMDatabaseAuthentication is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "d610df1e9875ddbb1527f5fdc419bd5cc68f1a30b95e9065764234dabf92a99b",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "IAM Database Auth Not Enabled",
@@ -57,7 +57,7 @@
     "actualValue": "Resources.MyDBSmall.Properties.EnableIAMDatabaseAuthentication is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "f5fdd52c6e07a3cb77f657f2d4c1fdbe6b00d90496f906ec6fcdd8962d38994b",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "IAM Database Auth Not Enabled",
@@ -72,6 +72,6 @@
     "actualValue": "Resources.MyDBSmall.Properties.EnableIAMDatabaseAuthentication is false",
     "issueType": "IncorrectValue",
     "similarityID": "6633e5f1ececec22052aad1a9b6c37ce608529fb487efa835f1ccf38d47f0a41",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

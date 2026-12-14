@@ -12,6 +12,6 @@
     "actualValue": "'nifcloud_security_group_rule[positive]' allows traffic from /0",
     "issueType": "IncorrectValue",
     "similarityID": "610742077d6b3109a3e8605a9c4dd383b9f27c8f9284f4d3ad02d3740e852c39",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

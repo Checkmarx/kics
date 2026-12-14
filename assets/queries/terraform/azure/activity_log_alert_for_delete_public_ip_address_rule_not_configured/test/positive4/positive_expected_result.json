@@ -12,6 +12,6 @@
     "actualValue": "The 'azurerm_monitor_activity_log_alert[positive4_1]' resource monitors 'delete public ip address rule' events but is missing an 'action.action_group_id' field",
     "issueType": "MissingAttribute",
     "similarityID": "41189d55566499ea6317a4fca1ede1732545ccb1ea10211c93dade6406952f89",
-    "search_line": 9
+    "searchLine": 9
   }
 ]

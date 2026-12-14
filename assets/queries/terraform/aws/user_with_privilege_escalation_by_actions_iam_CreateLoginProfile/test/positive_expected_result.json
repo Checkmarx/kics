@@ -12,6 +12,6 @@
     "actualValue": "user cosmic is associated with a policy that has Action set to 'iam:CreateLoginProfile' and Resource set to '*'",
     "issueType": "IncorrectValue",
     "similarityID": "c5657e661da9cf276e2fd35c2955f6da4fcdcf212d365db67172cc373494aade",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

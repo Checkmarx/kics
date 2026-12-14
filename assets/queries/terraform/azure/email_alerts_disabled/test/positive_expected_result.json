@@ -12,6 +12,6 @@
     "actualValue": "'azurerm_security_center_contact.positive1.alert_notifications' is false",
     "issueType": "IncorrectValue",
     "similarityID": "daa433ec9111c0cbc59bfd0615476179eab4dfb18594c590c62e5ee4b09f64b2",
-    "search_line": 4
+    "searchLine": 4
   }
 ]

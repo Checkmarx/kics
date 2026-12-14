@@ -12,6 +12,6 @@
     "actualValue": "Pod Security Policy example has allowed capabilities",
     "issueType": "IncorrectValue",
     "similarityID": "6eb4c11d6012d9d0fa3e83580df9422f0355ce9b220b0ddb51509056b509cbb8",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "'nifcloud_router[positive]' does not have a security_group",
     "issueType": "MissingAttribute",
     "similarityID": "cbcf4f2d9b7e4cc387e82fab6c2c1b16835a1e6850da32a2c3f56d684cb8429c",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

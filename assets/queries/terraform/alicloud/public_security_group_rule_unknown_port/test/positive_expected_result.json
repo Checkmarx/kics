@@ -12,7 +12,7 @@
     "actualValue": "port_range contains unknown ports and are exposed to the entire Internet",
     "issueType": "IncorrectValue",
     "similarityID": "4432ce69ff4e6a472778edc73632ce6822b4c5e91ed7cc7e1eafd6504693b984",
-    "search_line": 10
+    "searchLine": 10
   },
   {
     "queryName": "Public Security Group Rule Unknown Port",
@@ -27,6 +27,6 @@
     "actualValue": "port_range contains ports unknown and are exposed to the entire Internet",
     "issueType": "IncorrectValue",
     "similarityID": "d6fe041bc14de9e24cd1f7479fcbb405d33d0337805109eac1b3164efab09ecb",
-    "search_line": 10
+    "searchLine": 10
   }
 ]

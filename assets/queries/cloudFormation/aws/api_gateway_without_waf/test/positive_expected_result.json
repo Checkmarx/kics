@@ -12,7 +12,7 @@
     "actualValue": "API Gateway Stage is not associated with a Web Application Firewall",
     "issueType": "IncorrectValue",
     "similarityID": "4d5c1fd573d888ee1ea76053fb46ac0b1792847111364538a1a704dc0a1c5c59",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "API Gateway without WAF",
@@ -27,6 +27,6 @@
     "actualValue": "API Gateway Stage is not associated with a Web Application Firewall",
     "issueType": "IncorrectValue",
     "similarityID": "cdb49ab2d4c3816c712f6e1adea31c8c2afe6e9a93225eb8017c3dac7334c6e8",
-    "search_line": 33
+    "searchLine": 33
   }
 ]

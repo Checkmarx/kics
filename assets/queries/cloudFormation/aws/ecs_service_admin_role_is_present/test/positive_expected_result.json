@@ -12,7 +12,7 @@
     "actualValue": "Resources.service.Properties.Role is an admin role",
     "issueType": "IncorrectValue",
     "similarityID": "6bbe41297d1f85579cfee0663301090f59166fe0511c1d8e2555a69d85526116",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "ECS Service Admin Role Is Present",
@@ -27,6 +27,6 @@
     "actualValue": "Resources.service.Properties.Role is an admin role",
     "issueType": "IncorrectValue",
     "similarityID": "78bde878127a577f391d15037b7c7e181057a448ad2afe90b949225a4ca2bb9e",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

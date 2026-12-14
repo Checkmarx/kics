@@ -12,6 +12,6 @@
     "actualValue": "'log_publishing_options.enabled' is ES_APPLICATION_LOGS or AUDIT_LOGS",
     "issueType": "IncorrectValue",
     "similarityID": "317548539323f9b19f1fbd55eeb623a65c275bb57fd65160156f42a00ea87621",
-    "search_line": 4
+    "searchLine": 4
   }
 ]

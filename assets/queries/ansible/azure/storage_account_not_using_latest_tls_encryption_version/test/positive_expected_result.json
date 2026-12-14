@@ -12,7 +12,7 @@
     "actualValue": "azure_rm_storageaccount is using version TLS1_0 of TLS encryption",
     "issueType": "IncorrectValue",
     "similarityID": "45a2d0c8070300168a9b1a05e39fb0c325ce6cb08e0649ad3eb4daa4ecad5455",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Storage Account Not Using Latest TLS Encryption Version",
@@ -27,6 +27,6 @@
     "actualValue": "azure_rm_storageaccount.minimum_tls_version is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "be95cc7f842a394959dcf7e17989a948e58d4d58c2d30abda705620c7530b8fa",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

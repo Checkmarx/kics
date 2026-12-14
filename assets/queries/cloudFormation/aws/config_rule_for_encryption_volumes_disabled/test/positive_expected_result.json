@@ -12,7 +12,7 @@
     "actualValue": "There isn't a ConfigRule for encrypted volumes.",
     "issueType": "MissingAttribute",
     "similarityID": "a582c15be132ccb867ec17d4062c572345e37b6d39058b5830c9f76e4fe28f05",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Config Rule For Encrypted Volumes Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "There isn't a ConfigRule for encrypted volumes.",
     "issueType": "MissingAttribute",
     "similarityID": "12caece8a1ab0e7d3abf1957569a5e7cc69c895197c8547b8ff244258202ef2d",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "'positive1.policy.Statement.Action[0]' contains [secretsmanager:GetSecretValue]",
     "issueType": "IncorrectValue",
     "similarityID": "3d52412d0f9e68d6bc3d85ffcc8debd4a5780d8599cc34b12142f405f1ce2f3d",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "IAM policy allows for data exfiltration",
@@ -27,7 +27,7 @@
     "actualValue": "'positive1.policy.Statement.Action[1]' contains [ssm:GetParameters, ssm:GetParameter, s3:GetObject, ssm:GetParametersByPath, secretsmanager:GetSecretValue]",
     "issueType": "IncorrectValue",
     "similarityID": "cc8af380cf36c22fdd947692161ea879f51fb180684617b510530c32503a1f0c",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "IAM policy allows for data exfiltration",
@@ -42,7 +42,7 @@
     "actualValue": "'positive2.policy.Statement.Action[0]' contains [*]",
     "issueType": "IncorrectValue",
     "similarityID": "78cc8874c372d7876245afd1b72ec0dc7f647c0a9b7c24a61542eb60016fb5e7",
-    "search_line": 4
+    "searchLine": 4
   },
   {
     "queryName": "IAM policy allows for data exfiltration",
@@ -57,7 +57,7 @@
     "actualValue": "'positive3.policy.Statement.Action[0]' contains [*]",
     "issueType": "IncorrectValue",
     "similarityID": "e26a399cc27105a0fabc399063aa5134f7ece99c6cf6fc45159f9724d3af5b8b",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "IAM policy allows for data exfiltration",
@@ -72,7 +72,7 @@
     "actualValue": "'positive3.policy.Statement.Action[1]' contains [*]",
     "issueType": "IncorrectValue",
     "similarityID": "e26a399cc27105a0fabc399063aa5134f7ece99c6cf6fc45159f9724d3af5b8b",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "IAM policy allows for data exfiltration",
@@ -87,7 +87,7 @@
     "actualValue": "'positive4.policy.Statement.Action[0]' contains [s3:GetObject]",
     "issueType": "IncorrectValue",
     "similarityID": "10063bfa54e91647b030682c3306d9849336d490c6564cd8a82e2dae602ce4cd",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "IAM policy allows for data exfiltration",
@@ -102,7 +102,7 @@
     "actualValue": "'positive4.policy.Statement.Action[1]' contains [s3:GetObject]",
     "issueType": "IncorrectValue",
     "similarityID": "10063bfa54e91647b030682c3306d9849336d490c6564cd8a82e2dae602ce4cd",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "IAM policy allows for data exfiltration",
@@ -117,7 +117,7 @@
     "actualValue": "'positive5.policy.Statement.Action[0]' contains [ssm:GetParameters]",
     "issueType": "IncorrectValue",
     "similarityID": "3ebf9cdcfc4f05cbe189b467497c440fd261960da902152fa11325ee76bc16c6",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "IAM policy allows for data exfiltration",
@@ -132,7 +132,7 @@
     "actualValue": "'positive5.policy.Statement.Action[1]' contains [ssm:GetParameters]",
     "issueType": "IncorrectValue",
     "similarityID": "3ebf9cdcfc4f05cbe189b467497c440fd261960da902152fa11325ee76bc16c6",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "IAM policy allows for data exfiltration",
@@ -147,7 +147,7 @@
     "actualValue": "'aws_iam_policy_document[positive6].statement.actions' contains [s3:GetObject, ssm:GetParameter, ssm:GetParameters, ssm:GetParametersByPath, secretsmanager:GetSecretValue, *, s3:*]",
     "issueType": "IncorrectValue",
     "similarityID": "822fb50ccf067b70a3ca5737f8b6c416f9d4502fcb8cfb39155860342e7d6e59",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "IAM policy allows for data exfiltration",
@@ -162,7 +162,7 @@
     "actualValue": "'aws_iam_policy_document[positive6_array].statement[0].actions' contains [s3:GetObject]",
     "issueType": "IncorrectValue",
     "similarityID": "6c9250f1ccf82514ef22a809c09526456b241c70104d8d08bc161e86de05b3c1",
-    "search_line": 22
+    "searchLine": 22
   },
   {
     "queryName": "IAM policy allows for data exfiltration",
@@ -177,7 +177,7 @@
     "actualValue": "'aws_iam_policy_document[positive6_array].statement[1].actions' contains [*]",
     "issueType": "IncorrectValue",
     "similarityID": "b80e056d34f3b4e3d0b80d25b7152212eb6157b7d0c6a810099e75ead36ec434",
-    "search_line": 30
+    "searchLine": 30
   },
   {
     "queryName": "IAM policy allows for data exfiltration",
@@ -192,6 +192,6 @@
     "actualValue": "'iam_policy.policy.Statement.Action[0]' contains [secretsmanager:GetSecretValue]",
     "issueType": "IncorrectValue",
     "similarityID": "b43e384f9185d66d18f8f6cd950f2160627ad469610179e266f759b9b670735d",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

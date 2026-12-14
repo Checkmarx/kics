@@ -12,7 +12,7 @@
     "actualValue": "Write_ACP permission is granted to the aws_s3_bucket_acl",
     "issueType": "IncorrectValue",
     "similarityID": "75ad9caf2e2e3b4571fff5ddadc3285f6ca9657148ca2d6b770bfa6ac3af7e87",
-    "search_line": 16
+    "searchLine": 16
   },
   {
     "queryName": "S3 Bucket ACL Grants WRITE_ACP Permission",
@@ -27,6 +27,6 @@
     "actualValue": "Write_ACP permission is granted to the aws_s3_bucket_acl",
     "issueType": "IncorrectValue",
     "similarityID": "040d9b13dd937e099c92707a594df59772bcacf587aef30d2736360bd77497ff",
-    "search_line": 23
+    "searchLine": 23
   }
 ]

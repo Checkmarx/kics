@@ -12,7 +12,7 @@
     "actualValue": "gcp_compute_disk.disk_encryption_key is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "80c27a383b39455dce536f3f8c8fc9acbd5f7a11be728af74b9c53056450a9e4",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Disk Encryption Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "gcp_compute_disk.disk_encryption_key.raw_key and gcp_compute_disk.disk_encryption_key.kms_key_name are undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "53de80240c67f42c1b943c99a1ea6afce3a9d859bf02858e22b0c3e2129fd7d0",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Disk Encryption Disabled",
@@ -42,7 +42,7 @@
     "actualValue": "gcp_compute_disk.disk_encryption_key.raw_key is empty",
     "issueType": "IncorrectValue",
     "similarityID": "8510404bbe8165a0c418af93b7c9e12fbc8ca2d3c807bb1d538a36c891dbde9f",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Disk Encryption Disabled",
@@ -57,7 +57,7 @@
     "actualValue": "gcp_compute_disk.disk_encryption_key.raw_key and gcp_compute_disk.disk_encryption_key.kms_key_name are undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "2851ca46fbc8e8bd648510c4650d3451b9d80385be74b57e6e309f2c021273ef",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Disk Encryption Disabled",
@@ -72,6 +72,6 @@
     "actualValue": "gcp_compute_disk.disk_encryption_key.kms_key_name is empty",
     "issueType": "IncorrectValue",
     "similarityID": "a1285b2ef2e503f986a98c7cd18e962e18dfe90f26cd46f3dbd34d41a3f5d3f6",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

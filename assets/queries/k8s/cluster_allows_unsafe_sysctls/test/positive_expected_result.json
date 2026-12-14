@@ -12,7 +12,7 @@
     "actualValue": "metadata.name={{sysctl-example}}.spec.securityContext.sysctls.name={{net.core.somaxconn}} is an unsafe sysctl",
     "issueType": "IncorrectValue",
     "similarityID": "7b9e6d256e9d6620b3772d7d46dcd016c8743b3ac9641c6c76516398d5f07355",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Cluster Allows Unsafe Sysctls",
@@ -27,7 +27,7 @@
     "actualValue": "metadata.name={{sysctl-example}}.spec.securityContext.sysctls.name={{kernel.msgmax}} is an unsafe sysctl",
     "issueType": "IncorrectValue",
     "similarityID": "d480fb7c28f6d0bbae3fa30f6bd598727521573714f2d8e36ff9243844f8f3c9",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Cluster Allows Unsafe Sysctls",
@@ -42,7 +42,7 @@
     "actualValue": "metadata.name={{sysctl-psp}}.spec.allowedUnsafeSysctls is defined",
     "issueType": "IncorrectValue",
     "similarityID": "c9a0e32f62175e5b1eff7673848a77715398c38e7c3c4817834b037ba80801cc",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Cluster Allows Unsafe Sysctls",
@@ -57,6 +57,6 @@
     "actualValue": "metadata.name={{test-app}}.spec.template.spec.securityContext.sysctls.name={{kernel.sem}} is an unsafe sysctl",
     "issueType": "IncorrectValue",
     "similarityID": "d2458829b75b6d8b7f741ee7fd5c5074743ffc4fa35899491c25a74284824a93",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

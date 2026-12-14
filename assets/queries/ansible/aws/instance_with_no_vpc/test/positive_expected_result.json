@@ -12,7 +12,7 @@
     "actualValue": "community.aws.ec2_instance.vpc_subnet_id is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "09181269297ec750debf419ca4cd6d24e5711e61144f4706ae3bb7aab988f571",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Instance With No VPC",
@@ -27,6 +27,6 @@
     "actualValue": "amazon.aws.ec2.vpc_subnet_id is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "d50b42011bd07901e917f41e5dcc501049fba896bb0b79d06269b4c8702dc3ea",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

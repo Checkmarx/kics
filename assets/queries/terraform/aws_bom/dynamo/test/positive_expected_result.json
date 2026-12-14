@@ -12,7 +12,7 @@
     "actualValue": "",
     "issueType": "BillOfMaterials",
     "similarityID": "d945ecb2c2e557c0e17191454dd49f56ccee0b7d3e2e000246ce68ecc9a6deaa",
-    "search_line": 21
+    "searchLine": 21
   },
   {
     "queryName": "BOM - AWS DynamoDB",
@@ -27,7 +27,7 @@
     "actualValue": "",
     "issueType": "BillOfMaterials",
     "similarityID": "8853824a70e9ffdab994e5d2044272443d4d891bf3917a81e42d6b11c3459f79",
-    "search_line": 21
+    "searchLine": 21
   },
   {
     "queryName": "BOM - AWS DynamoDB",
@@ -42,7 +42,7 @@
     "actualValue": "",
     "issueType": "BillOfMaterials",
     "similarityID": "251a71ea24f2054eddf7c3f008dcb3df8faffcc0ca7d7b2a50ee0ffe2acd43bd",
-    "search_line": 21
+    "searchLine": 21
   },
   {
     "queryName": "BOM - AWS DynamoDB",
@@ -57,6 +57,6 @@
     "actualValue": "",
     "issueType": "BillOfMaterials",
     "similarityID": "4362f9951d6484291ce0de3eefa8b81338b440560d1b66ef5a67eeae47cce2a1",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

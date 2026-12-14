@@ -12,7 +12,7 @@
     "actualValue": "Attribute 'server_side_encryption' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "f521cbff597be147bc4bca0f49458cca5b6314ba1fb4b59cdd2f99c7530776a0",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Kinesis SSE Not Configured",
@@ -27,7 +27,7 @@
     "actualValue": "Attribute 'server_side_encryption' is not enabled",
     "issueType": "IncorrectValue",
     "similarityID": "f7dc8589c41d9032f525cfe85945918a8962ddc62bfec9d752bc8ba3bcb92ee8",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Kinesis SSE Not Configured",
@@ -42,7 +42,7 @@
     "actualValue": "Attribute 'key_type' is invalid",
     "issueType": "IncorrectValue",
     "similarityID": "b58b537173a617b690061c53eb22a069399053010ee2a7ccb7de66a2590a9c7e",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Kinesis SSE Not Configured",
@@ -57,6 +57,6 @@
     "actualValue": "Attribute 'key_type' is CUSTOMER_MANAGED_CMK and attribute 'key_arn' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "7b13cecf3b901433a59554d3d6edf2d98e1fbfa0f56cd815f4732e3610728738",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

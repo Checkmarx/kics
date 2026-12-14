@@ -12,7 +12,7 @@
     "actualValue": "Resources.MyRepository3.Properties.ImageScanningConfiguration is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "e1d1b2627dd32126097d3d43d45b82faadd4bffc94b76b41b68e9335295a216d",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Unscanned ECR Image",
@@ -27,7 +27,7 @@
     "actualValue": "Resources.MyRepository4.Properties.ImageScanningConfiguration.ScanOnPush is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "9080cf733d25d2640fc8399bdc2eea3dccdcdb589154de8c646580d14bc019a6",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Unscanned ECR Image",
@@ -42,7 +42,7 @@
     "actualValue": "Resources.MyRepository5.Properties.ImageScanningConfiguration is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "3363ae4796cb541f133cc5132fd214a8d202e022ff635940134635a98d20463c",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Unscanned ECR Image",
@@ -57,6 +57,6 @@
     "actualValue": "Resources.MyRepository6.Properties.ImageScanningConfiguration.ScanOnPush is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "df3701027a5c0cefe20d2ec975411a46a17354eed89070836fa20ce5733c28ea",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

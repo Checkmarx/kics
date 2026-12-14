@@ -12,7 +12,7 @@
     "actualValue": "resource.aws_sqs_queue[positive1].policy.Principal does get the queue publicly accessible",
     "issueType": "IncorrectValue",
     "similarityID": "919a58e17bba64467dd0314b5f004623b3b2d6834c9ad87910f43f252618f430",
-    "search_line": 4
+    "searchLine": 4
   },
   {
     "queryName": "SQS Queue Exposed",
@@ -27,6 +27,6 @@
     "actualValue": "'policy.Principal' does get the queue publicly accessible",
     "issueType": "IncorrectValue",
     "similarityID": "a0858c7fb4c0b4587af4a6ff8ecc207afdc4695870255b6125dcb14bf9ffd7cd",
-    "search_line": 12
+    "searchLine": 12
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "'google_compute_subnetwork[positive1].log_config' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "32d30be9a3acd05b16ab28cd74dbf01aca1c23ff2fc58f1cefd7e1178b61ae2a",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

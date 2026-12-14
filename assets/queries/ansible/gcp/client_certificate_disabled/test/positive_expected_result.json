@@ -12,7 +12,7 @@
     "actualValue": "gcp_container_cluster.master_auth is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "7c63e39721fa4cf8b41aed030771ef65924a9f45e1bcf5289deb44e826eb6855",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Client Certificate Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "gcp_container_cluster.master_auth.client_certificate_config is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "4a0c48c424879f346170e0b794fd25ca40a2a2cf1d24e8ea09121abc8e6540af",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Client Certificate Disabled",
@@ -42,6 +42,6 @@
     "actualValue": "gcp_container_cluster.master_auth.password is false",
     "issueType": "IncorrectValue",
     "similarityID": "c2292a84e6d5d27c07a9fc0faec50608ab751f70b298621f21c728fc7668905f",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

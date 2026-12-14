@@ -12,6 +12,6 @@
     "actualValue": "The 'azurerm_monitor_activity_log_alert[positive4_1]' resource monitors 'create or update public ip address rule' events but is missing an 'action.action_group_id' field",
     "issueType": "MissingAttribute",
     "similarityID": "b3cb8b155c3e87a624b3948c5938aa335b5d1e51969220a35cf0a4c694d9d149",
-    "search_line": 9
+    "searchLine": 9
   }
 ]

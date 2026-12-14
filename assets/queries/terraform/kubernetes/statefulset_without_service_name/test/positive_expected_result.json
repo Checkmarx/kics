@@ -12,6 +12,6 @@
     "actualValue": "kubernetes_stateful_set[prometheus].spec.service_name does not refer to a Headless Service",
     "issueType": "IncorrectValue",
     "similarityID": "8f995c8c0685290905a207ec01d71b023036bdc2e5e4479c131f0771e843b2d3",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "COPY '--from' does not reference a previously defined FROM alias",
     "issueType": "IncorrectValue",
     "similarityID": "46da06cba3ee9b3e2e902a574ef02dc009323d54acf1569719fb7a44cc6a0886",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Using Unnamed Build Stages",
@@ -27,6 +27,6 @@
     "actualValue": "COPY '--from' does not reference a previously defined FROM alias",
     "issueType": "IncorrectValue",
     "similarityID": "9bdc461fc01551df1d3594426758aa42efad8d2eaa495bd28264479f4bd51645",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

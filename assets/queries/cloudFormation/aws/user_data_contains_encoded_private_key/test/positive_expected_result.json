@@ -12,7 +12,7 @@
     "actualValue": "'Resources.myLaunchConfig3.Properties.UserData' contains RSA Private Key",
     "issueType": "IncorrectValue",
     "similarityID": "c9cac3779b52b7efaacfe43cb672f6d7e63590e1b4a3b267d59e84787cc9d8b1",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "User Data Contains Encoded Private Key",
@@ -27,6 +27,6 @@
     "actualValue": "'Resources.myLaunchConfig4.Properties.UserData' contains RSA Private Key",
     "issueType": "IncorrectValue",
     "similarityID": "2fa85244d7341334e96a8d44aac71061b87c7c8edab736bf868e8ff079f26f1a",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "alicloud_launch_template[templatepos1].encrypted is false",
     "issueType": "IncorrectValue",
     "similarityID": "dfa01e40312d702089552e5a78599abd9a890881905963ae1025b4f8d6229d5d",
-    "search_line": 36
+    "searchLine": 36
   },
   {
     "queryName": "Launch Template Is Not Encrypted",
@@ -27,6 +27,6 @@
     "actualValue": "alicloud_launch_template[templatepos2] 'encrypted' argument is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "86155c62ac8b91fd939d9b36ef8240bd536fe0e4f0f609af3eb7d7643a93aab3",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "'azurerm_mssql_server_security_alert_policy[positive1].email_account_admins' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "4bbcaefe88eb0d0499f021b2163478beac45f5c4386be2fae74109776bfc59fa",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "SQL Server Alert Email Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "'azurerm_mssql_server_security_alert_policy[positive2].email_account_admins' is false",
     "issueType": "IncorrectValue",
     "similarityID": "80ca0af4991cc6a919413c5690804cd1e380e332ca023b379ba13e209b909030",
-    "search_line": 12
+    "searchLine": 12
   }
 ]

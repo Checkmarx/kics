@@ -12,7 +12,7 @@
     "actualValue": "'acl' is public-read",
     "issueType": "IncorrectValue",
     "similarityID": "60c4da933328ec43376633feeb9bac7fab65d66d0e3a731e10d7e4e6a4cb8db2",
-    "search_line": 3
+    "searchLine": 3
   },
   {
     "queryName": "OSS Bucket Public Access Enabled",
@@ -27,6 +27,6 @@
     "actualValue": "'acl' is public-read-write",
     "issueType": "IncorrectValue",
     "similarityID": "c5e2d9ea6a2acd7cb4d5c5a7047d90171bdf038d5f172305e5558d5c542787fd",
-    "search_line": 3
+    "searchLine": 3
   }
 ]

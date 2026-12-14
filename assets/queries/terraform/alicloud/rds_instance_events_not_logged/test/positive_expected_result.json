@@ -12,7 +12,7 @@
     "actualValue": "'rds_enabled' parameter value is 'false'",
     "issueType": "IncorrectValue",
     "similarityID": "95e4539ec597b9ff8d9a5f7725783ca6ffedb584075ff0209f4ce9bf68f79453",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "RDS Instance Events Not Logged",
@@ -27,6 +27,6 @@
     "actualValue": "'rds_enabled' parameter is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "fa114c65680b864ab90e27ad7e5ae82e9e165642593d750a9cfe449b4baaabf9",
-    "search_line": 4
+    "searchLine": 4
   }
 ]

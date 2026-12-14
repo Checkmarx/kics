@@ -12,7 +12,7 @@
     "actualValue": "Some rule is giving access to 'secrets' resources",
     "issueType": "IncorrectValue",
     "similarityID": "76bd1ef4b30a8e2acf06fda77628a53c7fa6b30fd3a0b92b36632b3be235cf73",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "RBAC Roles with Read Secrets Permissions",
@@ -27,7 +27,7 @@
     "actualValue": "Some rule is giving access to 'secrets' resources",
     "issueType": "IncorrectValue",
     "similarityID": "b1eeeada0d0640e5cdbb1d8c9a1b1d56bfe8f704f90dcbe153da229faa671121",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "RBAC Roles with Read Secrets Permissions",
@@ -42,7 +42,7 @@
     "actualValue": "Some rule is giving access to 'secrets' resources",
     "issueType": "IncorrectValue",
     "similarityID": "6579a30240773605f8fa350a397d3957f6d093b6fdd7055bae2bc0fa19b361cc",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "RBAC Roles with Read Secrets Permissions",
@@ -57,6 +57,6 @@
     "actualValue": "Some rule is giving access to 'secrets' resources",
     "issueType": "IncorrectValue",
     "similarityID": "ef8cdace13272536712b9db8d7906a321a75e83c5b2d8f39c3ec951a4e697eea",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

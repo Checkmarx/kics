@@ -12,7 +12,7 @@
     "actualValue": "--peer-key-file flag is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "b35a2d8ac2f9f72644f60ff292c6de9f4991644ece32cef17fc4c73052eafae4",
-    "search_line": 21
+    "searchLine": 21
   },
   {
     "queryName": "Etcd Peer TLS Certificate Files Not Properly Set",
@@ -27,7 +27,7 @@
     "actualValue": "--peer-cert-file flag is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "c859269a6530d9654c88bb780a044b9adc093a2b55569d4a1f7e320d3edbee24",
-    "search_line": 46
+    "searchLine": 46
   },
   {
     "queryName": "Etcd Peer TLS Certificate Files Not Properly Set",
@@ -42,6 +42,6 @@
     "actualValue": "--peer-cert-file flag is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "51978f0785c2a12c9978079f7087b74d50f4255ad032a69ddc4f876e3a9ff63e",
-    "search_line": 21
+    "searchLine": 21
   }
 ]

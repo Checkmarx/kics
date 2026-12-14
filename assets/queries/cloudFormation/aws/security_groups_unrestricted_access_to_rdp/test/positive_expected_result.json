@@ -12,7 +12,7 @@
     "actualValue": "One of the Resources.InstanceSecurityGroup.Properties.SecurityGroupIngress has port 3389",
     "issueType": "IncorrectValue",
     "similarityID": "c04c1aecfb02424c178e8604e11875d5bc152bd3eefb68f1b7d8b799cce2dced",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Security Group Unrestricted Access To RDP",
@@ -27,6 +27,6 @@
     "actualValue": "One of the Resources.InstanceSecurityGroup.Properties.SecurityGroupIngress has port 3389",
     "issueType": "IncorrectValue",
     "similarityID": "2248f801ebdc22a79586add5aa77330989c867d5951f80a5df95a5c34c00ee16",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

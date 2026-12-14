@@ -12,7 +12,7 @@
     "actualValue": "Resources.EndpointConfig.Properties.KmsKeyId is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "51192be9742a6a3ad3f6d48b984f1cec80dfad30a77567f65ee9b6bd0ae97d9d",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "SageMaker EndPoint Config Should Specify KmsKeyId Attribute",
@@ -27,6 +27,6 @@
     "actualValue": "Resources.EndpointConfig.Properties.KmsKeyId is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "07cb51710d5687a0cd449e17c694d32d8809b00896f7868d9d1d104f490fd47d",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

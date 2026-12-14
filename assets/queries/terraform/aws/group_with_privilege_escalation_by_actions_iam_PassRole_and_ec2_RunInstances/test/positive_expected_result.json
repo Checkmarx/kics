@@ -12,6 +12,6 @@
     "actualValue": "group cosmic is associated with a policy that has Action set to 'ec2:RunInstances' and 'iam:PassRole' and Resource set to '*'",
     "issueType": "IncorrectValue",
     "similarityID": "609e1c4e15377b792a34f8469a76e39f431bd552d4c6a7f512cc00bfcc9567f9",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

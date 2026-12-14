@@ -12,7 +12,7 @@
     "actualValue": "'spec.serviceAccountName' is shared with other workloads",
     "issueType": "IncorrectValue",
     "similarityID": "85454d142604bae625465bcdb00e54b5364edbdab94da52830273e93cdf98e99",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Shared Service Account",
@@ -27,6 +27,6 @@
     "actualValue": "'spec.serviceAccountName' is shared with other workloads",
     "issueType": "IncorrectValue",
     "similarityID": "a97db366ec3f14636c00d786b5437cae9f231c8909d307de1370c42353275a73",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

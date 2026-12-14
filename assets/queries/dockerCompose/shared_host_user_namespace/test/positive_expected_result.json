@@ -12,6 +12,6 @@
     "actualValue": "Attribute 'userns_mode' is set to host",
     "issueType": "IncorrectValue",
     "similarityID": "d90bb04aa74c85163c0a6df3fa35685a63203af7aab4da27fdf5e12f3a81f610",
-    "search_line": 9
+    "searchLine": 9
   }
 ]

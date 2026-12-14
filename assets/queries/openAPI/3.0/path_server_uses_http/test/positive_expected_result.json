@@ -12,7 +12,7 @@
     "actualValue": "Path Server Object url uses 'HTTP' protocol",
     "issueType": "IncorrectValue",
     "similarityID": "f4136dd0135f03cd4821db877ea461bb19da8b283e7fd44a0ef1692d6daf1c8f",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Path Server Object Uses HTTP (v3)",
@@ -27,6 +27,6 @@
     "actualValue": "Path Server Object url uses 'HTTP' protocol",
     "issueType": "IncorrectValue",
     "similarityID": "7863ad9ea79ef4c262df97b7f0566a2a757d8ea3377c569a61bae15bac079938",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

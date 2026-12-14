@@ -12,6 +12,6 @@
     "actualValue": "'assume_role_policy.Statement.Principal.AWS' contains ':root'",
     "issueType": "IncorrectValue",
     "similarityID": "a252fecaaeb0d722dc24be334f5a00ac8c1faa2e25129656194fe84e717fb2ac",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "cloudtrail.enable_logging is false",
     "issueType": "IncorrectValue",
     "similarityID": "9ec673320b4aac5f721fbea1afb094187686f40251d15bc06d8bcc22709d153a",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

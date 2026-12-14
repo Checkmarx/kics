@@ -12,7 +12,7 @@
     "actualValue": "The Scheme list uses 'HTTP' protocol",
     "issueType": "IncorrectValue",
     "similarityID": "0dfe7b17581d408175153c2e92164ec94cfd86881986721fd240ba5b055c6b6d",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Schemes Uses HTTP",
@@ -27,6 +27,6 @@
     "actualValue": "The Scheme list uses 'HTTP' protocol",
     "issueType": "IncorrectValue",
     "similarityID": "b6b1f900157178642c63e0976ec7da0f78f3c2ca90ae4aa781f4edb0675216f5",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "azure_rm_rediscache.enable_non_ssl_port is true",
     "issueType": "IncorrectValue",
     "similarityID": "39d9ee4736ae529e0980e5ec414a6db35dfe6ec993d26fbd856d5a1d7ca8f0ad",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

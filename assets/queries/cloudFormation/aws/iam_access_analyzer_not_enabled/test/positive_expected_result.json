@@ -12,7 +12,7 @@
     "actualValue": "'AWS::AccessAnalyzer::Analyzer' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "d9336bd1a54f7d1cefd4bb0f15cb59b8bdcc36a58baede0bf9fdb7186b7bac34",
-    "search_line": 3
+    "searchLine": 3
   },
   {
     "queryName": "IAM Access Analyzer Not Enabled",
@@ -27,6 +27,6 @@
     "actualValue": "'AWS::AccessAnalyzer::Analyzer' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "823cd320ba2249efda42bdf413dd69c3e9a54b491f081c917dc9625b90e62880",
-    "search_line": 4
+    "searchLine": 4
   }
 ]

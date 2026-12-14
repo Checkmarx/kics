@@ -12,7 +12,7 @@
     "actualValue": "The resource alicloud_cs_kubernetes_node_pool[default2] does not have a 'management' block.",
     "issueType": "MissingAttribute",
     "similarityID": "35cb63b6034341f4a94c247d5faf0a876d0117fec49339abeeb20a86a3be490f",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "CS Kubernetes Node Pool Auto Repair Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "The resource alicloud_cs_kubernetes_node_pool[default3] has 'auto_repair' set to false.",
     "issueType": "IncorrectValue",
     "similarityID": "6a5e0639e09b99898924fef95d49eefad273d6673bc3b9b8bc0bd928c14c73f5",
-    "search_line": 17
+    "searchLine": 17
   },
   {
     "queryName": "CS Kubernetes Node Pool Auto Repair Disabled",
@@ -42,6 +42,6 @@
     "actualValue": "The resource alicloud_cs_kubernetes_node_pool[default4] has a 'management' block but it doesn't contain 'auto_repair' ",
     "issueType": "MissingAttribute",
     "similarityID": "e783bfa0473e90ce46be4a26e1ba89e10bffdd7c5cdae4652d80d3bc8a33cfdd",
-    "search_line": 16
+    "searchLine": 16
   }
 ]

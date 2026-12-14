@@ -12,7 +12,7 @@
     "actualValue": "'Resources.MyEC2Instance.Properties.Monitoring' is set to 'false'",
     "issueType": "IncorrectValue",
     "similarityID": "c9cd34a5393cc62e1a4517d74e8df6e0b585cac89ac400786b523354630b67ff",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "EC2 Instance Monitoring Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "'Resources.MyEC2Instance.Properties.Monitoring' is not set",
     "issueType": "MissingAttribute",
     "similarityID": "7317427e95d7f07f55f0b2a90b5781bc6f5e68ab1d6c73ed2cb99d89c3008d7a",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "EC2 Instance Monitoring Disabled",
@@ -42,6 +42,6 @@
     "actualValue": "'Resources.MyEC2Instance.Properties.Monitoring' is set to 'false'",
     "issueType": "IncorrectValue",
     "similarityID": "2c8740f0e26cb781b13b5cf3441696a0adbeedc6a998179fc41a077b29430555",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

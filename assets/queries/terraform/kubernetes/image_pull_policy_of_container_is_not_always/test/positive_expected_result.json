@@ -12,7 +12,7 @@
     "actualValue": "Attribute 'image_pull_policy' is incorrect",
     "issueType": "IncorrectValue",
     "similarityID": "eb678b75804a70a2dd65a4319c81385eea84762910bc0d55c5e54b07a51734cd",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Image Pull Policy Of The Container Is Not Set To Always",
@@ -27,6 +27,6 @@
     "actualValue": "Attribute 'image_pull_policy' is incorrect",
     "issueType": "IncorrectValue",
     "similarityID": "7ea2d7e092d6bb3323e7f557589b2f6c8337e5688aa62ebc23ad4badafd7883e",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

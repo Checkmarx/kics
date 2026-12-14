@@ -12,6 +12,6 @@
     "actualValue": "'nifcloud_nas_security_group[positive]' allows traffic from /0",
     "issueType": "IncorrectValue",
     "similarityID": "f735b71f3c28b8c12da55b16fc23ab85800fa8448fed1a11b8226495ea93199d",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

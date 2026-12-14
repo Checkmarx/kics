@@ -12,6 +12,6 @@
     "actualValue": "--enable-admission-plugins flag does not contain 'EventRateLimit' plugin",
     "issueType": "MissingAttribute",
     "similarityID": "4c901b999dc93db19dc1c28d9d205aa0a6f8ed0f4bf463747d94ea26117d919e",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

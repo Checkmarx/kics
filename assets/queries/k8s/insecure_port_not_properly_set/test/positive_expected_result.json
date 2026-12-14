@@ -12,7 +12,7 @@
     "actualValue": "--insecure-port flag is not properly set",
     "issueType": "IncorrectValue",
     "similarityID": "b16c420ec61600ee98f4e61f64cc5e58aabc6527d0b4ea5bd7f4afc947d18405",
-    "search_line": 11
+    "searchLine": 11
   },
   {
     "queryName": "Insecure Port Not Properly Set",
@@ -27,6 +27,6 @@
     "actualValue": "--insecure-port flag is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "da65ddeb6b9feb4861fa4861db8c290c233fb268f08fd6e47d28cd0a492b7938",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

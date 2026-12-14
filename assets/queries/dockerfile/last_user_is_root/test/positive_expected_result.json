@@ -12,7 +12,7 @@
     "actualValue": "Last User is root",
     "issueType": "IncorrectValue",
     "similarityID": "ec57522b3a0a593947faecf6a4d80e69762eddb66769b064f231167b7e6459df",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Last User Is 'root'",
@@ -27,7 +27,7 @@
     "actualValue": "Last User is root",
     "issueType": "IncorrectValue",
     "similarityID": "5cae8cb1ec5922020d0217265c117fd101470e03d300ba5df84ced66d30f57da",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Last User Is 'root'",
@@ -42,7 +42,7 @@
     "actualValue": "Last User is root",
     "issueType": "IncorrectValue",
     "similarityID": "cbb2d06400ddece9c7d4de0ff60c8fd284104b27bc2ab365b93b05812b5b84ca",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Last User Is 'root'",
@@ -57,7 +57,7 @@
     "actualValue": "Last User is root",
     "issueType": "IncorrectValue",
     "similarityID": "ee6d6a999877ecdf4a2d885d169bbb6f51bd8f604d7147b33fb901ace69f2dc7",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Last User Is 'root'",
@@ -72,7 +72,7 @@
     "actualValue": "Last User is root",
     "issueType": "IncorrectValue",
     "similarityID": "4a549d4c2be2a308c79637c201ee64f99bedfebbfad508c69580d7aafa2e62c6",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Last User Is 'root'",
@@ -87,7 +87,7 @@
     "actualValue": "Last User is root",
     "issueType": "IncorrectValue",
     "similarityID": "679f05c7935af75665ef1cd3038b4615e3923f0303dfa20b10de63868227f8d6",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Last User Is 'root'",
@@ -102,7 +102,7 @@
     "actualValue": "Last User is root",
     "issueType": "IncorrectValue",
     "similarityID": "d5c447799f0b883b40206106e0b5eff9e173264899610b0a273563f4d98939f9",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Last User Is 'root'",
@@ -117,7 +117,7 @@
     "actualValue": "Last User is root",
     "issueType": "IncorrectValue",
     "similarityID": "40908b53174611657d39167bf3169a32c2ca6e60b098a2de99ddaa1a939e4e9b",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Last User Is 'root'",
@@ -132,7 +132,7 @@
     "actualValue": "Last User is root",
     "issueType": "IncorrectValue",
     "similarityID": "7113269ebcc9f387b726aa26f237e1106b385e1f99893a9d83a16124c5bbd650",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Last User Is 'root'",
@@ -147,7 +147,7 @@
     "actualValue": "Last User is root",
     "issueType": "IncorrectValue",
     "similarityID": "4bd8a078abc5b438e9bfb094c1bbe46833878f6a0de1934d4628f98d7be287c3",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Last User Is 'root'",
@@ -162,7 +162,7 @@
     "actualValue": "Last User is root",
     "issueType": "IncorrectValue",
     "similarityID": "4828b772973381e4bbb87486f3f5345d92b8821da5f82dc700a46401ee690856",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Last User Is 'root'",
@@ -177,7 +177,7 @@
     "actualValue": "Last User is root",
     "issueType": "IncorrectValue",
     "similarityID": "2ea2da4a204c267cbb6eacf1241f88451c2205817a4f5360139ded684a47d565",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Last User Is 'root'",
@@ -192,6 +192,6 @@
     "actualValue": "Last User is root",
     "issueType": "IncorrectValue",
     "similarityID": "57e0ed6044a17d9991b734d5caf95499b9e50cce0418329e7102ca125b508402",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

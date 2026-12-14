@@ -12,6 +12,6 @@
     "actualValue": "azure_rm_cosmosdbaccount.tags is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "8b7d0bf6c487df975a493308c78750e74f4e746704dbe53044343f764229f33e",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

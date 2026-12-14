@@ -12,7 +12,7 @@
     "actualValue": "Resources.ConfigRule.InputParameters.maxAccessKeyAge is more than 90 (days).",
     "issueType": "IncorrectValue",
     "similarityID": "6bc99eb87d140a4465de9e2d48d62ac5069ae27615c3a15f0cf36e3c9a16375e",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "High Access Key Rotation Period",
@@ -27,6 +27,6 @@
     "actualValue": "Resources.ConfigRule.InputParameters.maxAccessKeyAge is more than 90 (days).",
     "issueType": "IncorrectValue",
     "similarityID": "1e665019adeec5cdeb91ae96e921fda9a580d7daefe4c492861f81ec1fa25ba9",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "aws_efs_file_system[positive1].encrypted' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "9220ddd50c6a30a739db0cfced0cdfeb54783dad8fc28fac94e233585c1fcf19",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "EFS Not Encrypted",
@@ -27,6 +27,6 @@
     "actualValue": "aws_efs_file_system[positive2].encrypted' is false",
     "issueType": "IncorrectValue",
     "similarityID": "af301a2d051356a8f6400454289be4206830f49f057432fc4323994f101f9cd0",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

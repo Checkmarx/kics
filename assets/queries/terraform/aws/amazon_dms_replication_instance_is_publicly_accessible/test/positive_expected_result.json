@@ -12,6 +12,6 @@
     "actualValue": "aws_dms_replication_instance[test].publicly_accessible is set to true",
     "issueType": "IncorrectValue",
     "similarityID": "56b93e34f86c231482ec61e0eb464974d8c9ef1e1f24af95772ef208a5299012",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

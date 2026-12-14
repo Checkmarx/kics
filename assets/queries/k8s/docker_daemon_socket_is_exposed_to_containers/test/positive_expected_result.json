@@ -12,7 +12,7 @@
     "actualValue": "metadata.name={{test-pd}}.spec.volumes.name={{test-volume}}.hostPath.path is '/var/run/docker.sock'",
     "issueType": "IncorrectValue",
     "similarityID": "c15d22a597aa508f28108b61fc2f7b494fd05804ba91eedce476961adae7c94a",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Docker Daemon Socket is Exposed to Containers",
@@ -27,7 +27,7 @@
     "actualValue": "metadata.name={{node-manager}}.spec.template.spec.volumes.name={{test-volume}}.hostPath.path is '/var/run/docker.sock'",
     "issueType": "IncorrectValue",
     "similarityID": "89b2288e3c6f66d1b8fcaed1e2cf3214fc0e94c39c4e88a89d91eb478f25a348",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Docker Daemon Socket is Exposed to Containers",
@@ -42,6 +42,6 @@
     "actualValue": "metadata.name={{hello}}.spec.jobTemplate.spec.template.spec.volumes.name={{test-volume}}.hostPath.path is '/var/run/docker.sock'",
     "issueType": "IncorrectValue",
     "similarityID": "88358b45115ae90e65e471e21de8e286c472706fc6de65814f58fe197d2aa64f",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

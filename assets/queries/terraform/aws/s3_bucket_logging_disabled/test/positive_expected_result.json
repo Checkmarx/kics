@@ -12,7 +12,7 @@
     "actualValue": "'logging' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "c5bfbfcfbeb892b33511a79a6bffd823bb9b9b490a7d11925bcd1e59209181c2",
-    "search_line": 14
+    "searchLine": 14
   },
   {
     "queryName": "S3 Bucket Logging Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "'logging' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "c7d2bb1acaea85f3a4af934dce4b08f3020e233c6908b238458204c872d15acc",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "S3 Bucket Logging Disabled",
@@ -42,6 +42,6 @@
     "actualValue": "'logging' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "f8a13afed64df0b67eedf5b80a23c7a84a345552e9ca92d87a7eee46f39839dc",
-    "search_line": 14
+    "searchLine": 14
   }
 ]

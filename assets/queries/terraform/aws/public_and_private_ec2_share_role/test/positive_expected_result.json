@@ -12,7 +12,7 @@
     "actualValue": "Public and private instances share the same role",
     "issueType": "IncorrectValue",
     "similarityID": "b298ec946bd77f7e2face0090d3fb9abf563fd943ecaa0aeac10ddf96f3b5a27",
-    "search_line": 103
+    "searchLine": 103
   },
   {
     "queryName": "Public and Private EC2 Share Role",
@@ -27,6 +27,6 @@
     "actualValue": "Public and private instances share the same role",
     "issueType": "IncorrectValue",
     "similarityID": "7ec00828620a4b8768092259084f7923419adc967693765ac61bfa863aa50635",
-    "search_line": 38
+    "searchLine": 38
   }
 ]

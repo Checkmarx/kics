@@ -12,7 +12,7 @@
     "actualValue": "",
     "issueType": "BillOfMaterials",
     "similarityID": "03046bbe8286e437246fbd71698b86c909a0fcbdb34e6974159036184d015192",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "BOM - AWS MQ",
@@ -27,6 +27,6 @@
     "actualValue": "",
     "issueType": "BillOfMaterials",
     "similarityID": "43dc908a6561014a31109494e8c33fb58edcc39a76bac7ef46475a65e5ef8be5",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

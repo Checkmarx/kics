@@ -12,7 +12,7 @@
     "actualValue": "Azure AKS cluster network policy is istio",
     "issueType": "IncorrectValue",
     "similarityID": "771cbe5f57168414145266bdf3d3ac0c6173a374a94d1eb2d2e1adaff8101194",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "AKS Network Policy Misconfigured",
@@ -27,6 +27,6 @@
     "actualValue": "Azure AKS cluster network profile is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "8d6055e2794c1f2fecf911ecee796f6b838aa865df50c74088b6831ea75d0e6d",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "'Resources.s3Permission.Properties.Action' is not lambda:InvokeFunction",
     "issueType": "IncorrectValue",
     "similarityID": "d9c32db1774355d73800756ffc97b31fad163ad9fa46e44c7ad2c9226a4058cf",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Lambda Permission Misconfigured",
@@ -27,6 +27,6 @@
     "actualValue": "'Resources.s3Permission.Properties.Action' is not lambda:InvokeFunction",
     "issueType": "IncorrectValue",
     "similarityID": "daea3b3465327d5f88ee567a2e6186d5ad7c452b48957b1c027b368a4a6de4c0",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

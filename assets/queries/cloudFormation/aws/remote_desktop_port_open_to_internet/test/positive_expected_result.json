@@ -12,7 +12,7 @@
     "actualValue": "'Resources.Positive1IPv4_1.Properties.SecurityGroupIngress[0]' opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "42c181b3e6f793fa1d655d5993ef8e0f3c45d5179b0820f0516342eb2e2d0bf3",
-    "search_line": 10
+    "searchLine": 10
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -27,7 +27,7 @@
     "actualValue": "'Resources.Positive1IPv4_2.Properties.SecurityGroupIngress[0]' opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "55c9c0079503f16bab12c1be6c6e4b98cd976f3a88cdae83d8ec43db109a9779",
-    "search_line": 22
+    "searchLine": 22
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -42,7 +42,7 @@
     "actualValue": "'Resources.Positive1ArrayTestIPv4.Properties.SecurityGroupIngress[1]' opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "daa1a104d045223fab99614731646fa65086882b0fbeaa420e03661c5dc032ae",
-    "search_line": 38
+    "searchLine": 38
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -57,7 +57,7 @@
     "actualValue": "'Resources.Positive1IPv6_1.Properties.SecurityGroupIngress[0]' opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "f8565605ca22312ed4c53210f195b8b3177b4023251d6464df79275212991fba",
-    "search_line": 51
+    "searchLine": 51
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -72,7 +72,7 @@
     "actualValue": "'Resources.Positive1IPv6_2.Properties.SecurityGroupIngress[0]' opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "5c8214d40af85536854b729d62df724a63cc01d054c80cc60bf69dee2eed2745",
-    "search_line": 63
+    "searchLine": 63
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -87,7 +87,7 @@
     "actualValue": "'Resources.Positive1ArrayTestIPv6.Properties.SecurityGroupIngress[1]' opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "85a392733ff98733941c59ca5f11abedca6dbfb5f9a47a2ef18bbdd751a3e561",
-    "search_line": 79
+    "searchLine": 79
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -102,7 +102,7 @@
     "actualValue": "'Resources.IPv4Ingress1.Properties' opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "6d4d932fc2d3b4a0e361752cff1ea4f8f92bf763be650fa08d27f1c3482990b6",
-    "search_line": 12
+    "searchLine": 12
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -117,7 +117,7 @@
     "actualValue": "'Resources.IPv4Ingress2.Properties' opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "4cbf26494af7461e379ec5ac201a6f72f8436a521b8360e227d2c1050ab46e4a",
-    "search_line": 21
+    "searchLine": 21
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -132,7 +132,7 @@
     "actualValue": "'Resources.IPv6Ingress1.Properties' opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "b30711c8513a3b2bbf88c5b801a38f6e096af3211827232b2521c8a1e4cc99ab",
-    "search_line": 31
+    "searchLine": 31
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -147,7 +147,7 @@
     "actualValue": "'Resources.IPv6Ingress2.Properties' opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "c9fc213f3a656b3f45d43bc902acc819cc330db53b20f3f0b6a93f400f1dc112",
-    "search_line": 40
+    "searchLine": 40
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -162,7 +162,7 @@
     "actualValue": "'Resources.IPv6Ingress3.Properties' opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "7dad35e1b8ca8def31ec5a013ee400f48fbebc9f342b70b297e9277892681189",
-    "search_line": 49
+    "searchLine": 49
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -177,7 +177,7 @@
     "actualValue": "'Resources.Positive1IPv4_1.Properties.SecurityGroupIngress[0]' opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "0008517ce58ddb4ceab403175bbf67d3dc59f34bd3e5a70a96f87793c5082e47",
-    "search_line": 10
+    "searchLine": 10
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -192,7 +192,7 @@
     "actualValue": "'Resources.Positive1IPv4_2.Properties.SecurityGroupIngress[0]' opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "fae2de184c4240a91760a250031cf0ba310543b9b501338d9bf7c9e44ff00a1c",
-    "search_line": 25
+    "searchLine": 25
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -207,7 +207,7 @@
     "actualValue": "'Resources.Positive1ArrayTestIPv4.Properties.SecurityGroupIngress[1]' opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "e9d256a4fedecd94d0f6a612f41a35b0810b1179049fb0bd24bc6feebe9559c3",
-    "search_line": 46
+    "searchLine": 46
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -222,7 +222,7 @@
     "actualValue": "'Resources.Positive1IPv6_1.Properties.SecurityGroupIngress[0]' opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "b0095a7e5d8b3e4ad7f5473b3a853cc00b9167e504b4a37d81040e108a3b8bdf",
-    "search_line": 61
+    "searchLine": 61
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -237,7 +237,7 @@
     "actualValue": "'Resources.Positive1IPv6_2.Properties.SecurityGroupIngress[0]' opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "4eea0f7cfde51d1d272bc3250518712a5a9323546a338c54d865047a68e8c8a4",
-    "search_line": 76
+    "searchLine": 76
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -252,7 +252,7 @@
     "actualValue": "'Resources.Positive1ArrayTestIPv6.Properties.SecurityGroupIngress[1]' opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "c3ed43560c0a67ad5d840969bf1df47e559ed3be3323aa5574da2f03a7d714d1",
-    "search_line": 97
+    "searchLine": 97
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -267,7 +267,7 @@
     "actualValue": "'Resources.IPv4Ingress1.Properties' opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "a7476de4c10e01b0be60c1609e7281855aba737e466bb6009b89c441be05d532",
-    "search_line": 14
+    "searchLine": 14
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -282,7 +282,7 @@
     "actualValue": "'Resources.IPv4Ingress2.Properties' opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "9ef6d0997e01a4d67745c70bd82a4e3e5169fb6290e6444d11f66df795ab1f3a",
-    "search_line": 26
+    "searchLine": 26
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -297,7 +297,7 @@
     "actualValue": "'Resources.IPv6Ingress1.Properties' opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "10b4761dd6785c0c7b4f12963085ef56b2ab373a7c680e78fd15b0f9280a2e30",
-    "search_line": 38
+    "searchLine": 38
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -312,7 +312,7 @@
     "actualValue": "'Resources.IPv6Ingress2.Properties' opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "bd80a2ac978e3c17d6adc1f7c944d06155b02e717d933085a3a21527605240b9",
-    "search_line": 50
+    "searchLine": 50
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -327,6 +327,6 @@
     "actualValue": "'Resources.IPv6Ingress3.Properties' opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "a3a68d41116bced7410fdaf191b9676bb64c179fc2ab93033fb5b6b5d2fb9975",
-    "search_line": 62
+    "searchLine": 62
   }
 ]

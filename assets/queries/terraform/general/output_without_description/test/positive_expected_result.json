@@ -12,7 +12,7 @@
     "actualValue": "'description' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "f90244563fcc44ee124417d2a46f186d9b05d2aa0a29a25828f9b038716eed41",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Output Without Description",
@@ -27,7 +27,7 @@
     "actualValue": "'description' is empty",
     "issueType": "IncorrectValue",
     "similarityID": "b9ca614423988f31bc7f5f37d29908315a2bbfaccc854c4220a95664972c5bbf",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Output Without Description",
@@ -42,6 +42,6 @@
     "actualValue": "'description' is empty",
     "issueType": "IncorrectValue",
     "similarityID": "46e40cd11c4daec252460fab26deb01609b6d73da0ecc60527b20fd564fc1c8d",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

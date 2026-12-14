@@ -12,7 +12,7 @@
     "actualValue": "",
     "issueType": "BillOfMaterials",
     "similarityID": "17275acc97a95d1eece69329241b6a38acbba3faa481c5e44aef5569578737bc",
-    "search_line": 2
+    "searchLine": 2
   },
   {
     "queryName": "BOM - AWS Elasticache",
@@ -27,7 +27,7 @@
     "actualValue": "",
     "issueType": "BillOfMaterials",
     "similarityID": "aa37cf454d48c04ba499445093d2e142af7ea1b883a0ea41e553cacb9ca542fe",
-    "search_line": 3
+    "searchLine": 3
   },
   {
     "queryName": "BOM - AWS Elasticache",
@@ -42,6 +42,6 @@
     "actualValue": "",
     "issueType": "BillOfMaterials",
     "similarityID": "20a20355276133529a52f07ae327f1815fca2bfb1b13806de4bb212da745be14",
-    "search_line": 2
+    "searchLine": 2
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "RotateKubeletServerCertificate is false",
     "issueType": "IncorrectValue",
     "similarityID": "71dd78b62a650cab4702c4767ecc2b820842cd190f483253ced05e8ddffbdac5",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Rotate Kubelet Server Certificate Not Active",
@@ -27,7 +27,7 @@
     "actualValue": "--feature-gates=RotateKubeletServerCertificate flag is false",
     "issueType": "IncorrectValue",
     "similarityID": "8a17116713347a0fdb3657e68bd67a8f2a0d79433bd99b5324f15dfee94475f3",
-    "search_line": 11
+    "searchLine": 11
   },
   {
     "queryName": "Rotate Kubelet Server Certificate Not Active",
@@ -42,7 +42,7 @@
     "actualValue": "RotateKubeletServerCertificate is false",
     "issueType": "IncorrectValue",
     "similarityID": "05dd37d62c76c432799279aa7474d806d75aaf34df8569415d9be046b8321133",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Rotate Kubelet Server Certificate Not Active",
@@ -57,6 +57,6 @@
     "actualValue": "--feature-gates=RotateKubeletServerCertificate flag is false",
     "issueType": "IncorrectValue",
     "similarityID": "42802e72c7fa2c4c5e6eed32da87944956aa2956ea0075d368526d85f98ac329",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

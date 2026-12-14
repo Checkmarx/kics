@@ -12,7 +12,7 @@
     "actualValue": "'ADD' ${JAR_FILE}",
     "issueType": "IncorrectValue",
     "similarityID": "36c0bb20bdf14539faf21bdc98b5247a22dd07bd58a87216138cefacdb5fee06",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Add Instead of Copy",
@@ -27,6 +27,6 @@
     "actualValue": "'ADD' ${JAR_FILE}",
     "issueType": "IncorrectValue",
     "similarityID": "db351795a915c2ad294d780dc6b609afc5cf0c790cc8b56a739d23ca8538d460",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

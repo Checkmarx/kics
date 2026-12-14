@@ -12,6 +12,6 @@
     "actualValue": "aws_batch_job_definition[positive1].container_properties.privileged is 'true'",
     "issueType": "IncorrectValue",
     "similarityID": "a032abbaf02eb728fc0baf3ad77feb08ac56baf8a911296becea445a723a67f6",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

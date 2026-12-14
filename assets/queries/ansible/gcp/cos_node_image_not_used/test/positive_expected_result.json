@@ -12,6 +12,6 @@
     "actualValue": "gcp_container_node_pool.config.image_type does not start with 'COS'",
     "issueType": "IncorrectValue",
     "similarityID": "d8c429653cca3434294f00c1a6ea0ff9fa1f8024efebf0ad160346f53c8bd426",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "aws_lambda_permission[all].action has wildcard",
     "issueType": "IncorrectValue",
     "similarityID": "7407677c5289cdf7a8c339406ac9984e0c78d6e11a61a1d946ec0db2a6209159",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

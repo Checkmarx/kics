@@ -12,7 +12,7 @@
     "actualValue": "'threat_detection_policy.state' equal 'Disabled'",
     "issueType": "IncorrectValue",
     "similarityID": "c94f95a84232a32788354c5ec07ec26ebc1f44283aaba706974cbd693bac16f1",
-    "search_line": 34
+    "searchLine": 34
   },
   {
     "queryName": "SQL Database Audit Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "'threat_detection_policy' is missing",
     "issueType": "MissingAttribute",
     "similarityID": "e88c3c3ffc4ad70ad23505b51745fa2e2158970717fb3270e97c3260ae8ce4cb",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

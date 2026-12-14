@@ -12,6 +12,6 @@
     "actualValue": "Resource name 'tiller-clusterrolebinding' of kind 'ClusterRoleBinding' is binding 'cluster-admin' role with superuser permissions",
     "issueType": "IncorrectValue",
     "similarityID": "bec99fa67519284bd5aecc16e39166618454a1939ae413655d40cb72b0033ff0",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

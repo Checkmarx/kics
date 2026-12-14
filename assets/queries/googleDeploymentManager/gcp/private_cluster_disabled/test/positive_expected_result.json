@@ -12,7 +12,7 @@
     "actualValue": "'privateClusterConfig' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "59802b122b5e1057790d8476f5e71cd1399e5e5d3101e4e4ad4010f1273e2f7b",
-    "search_line": 4
+    "searchLine": 4
   },
   {
     "queryName": "Private Cluster Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "'enablePrivateNodes' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "825889c00f9be083bd7c8628cb99612f8bd45c595a048d9039c8b4535ebc2d92",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "Private Cluster Disabled",
@@ -42,6 +42,6 @@
     "actualValue": "'enablePrivateEndpoint' is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "bf1f4c2561137ca84dc3de87f120b0d51496d15614e221b6ed302b8837772650",
-    "search_line": 7
+    "searchLine": 7
   }
 ]

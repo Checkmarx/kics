@@ -12,6 +12,6 @@
     "actualValue": "iam_managed_policy.policy.Statement.Action contains '*'",
     "issueType": "MissingAttribute",
     "similarityID": "f8ade327fc8d4ea20b2219ea0f9fba0e7d94bf8fce1d6feb76aed1e3addbcc87",
-    "search_line": 4
+    "searchLine": 4
   }
 ]

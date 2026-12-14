@@ -12,6 +12,6 @@
     "actualValue": "'resourceLabels' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "f6b9d435d5a6627ce76113f7e75fbc7b99308978c9d2124fc6684702fc969b17",
-    "search_line": 4
+    "searchLine": 4
   }
 ]

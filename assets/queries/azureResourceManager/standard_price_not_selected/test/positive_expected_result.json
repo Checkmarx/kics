@@ -12,7 +12,7 @@
     "actualValue": "'pricingTier' property value is set to Free",
     "issueType": "IncorrectValue",
     "similarityID": "35cbcce6cc962e01bede9e46beea22c00faaed40ec666368dd70da5d5262f92d",
-    "search_line": 18
+    "searchLine": 18
   },
   {
     "queryName": "Standard Price Is Not Selected",
@@ -27,7 +27,7 @@
     "actualValue": "'pricingTier' property value is set to Free",
     "issueType": "IncorrectValue",
     "similarityID": "88c04e18403265fc1b54ffd401ccf912cf0e8da44b3b9f1e6b268671dea3e967",
-    "search_line": 27
+    "searchLine": 27
   },
   {
     "queryName": "Standard Price Is Not Selected",
@@ -42,7 +42,7 @@
     "actualValue": "'pricingTier' property value is set to Free",
     "issueType": "IncorrectValue",
     "similarityID": "4930bb73094fc199d9623c63fe8b712683d0ff8e18bd560b5df08e58f3fba0fe",
-    "search_line": 18
+    "searchLine": 18
   },
   {
     "queryName": "Standard Price Is Not Selected",
@@ -57,7 +57,7 @@
     "actualValue": "'pricingTier' property value is set to Free",
     "issueType": "IncorrectValue",
     "similarityID": "d81b68f0f08b1d86a5c013a77eb135499c12f543672eb6c8173831836d001841",
-    "search_line": 29
+    "searchLine": 29
   },
   {
     "queryName": "Standard Price Is Not Selected",
@@ -72,7 +72,7 @@
     "actualValue": "'pricingTier' parameter default value is set to Free",
     "issueType": "IncorrectValue",
     "similarityID": "19a512d37e8eabbe7555231569180b8c7d67c942d154d14090acce1a055f9467",
-    "search_line": 10
+    "searchLine": 10
   },
   {
     "queryName": "Standard Price Is Not Selected",
@@ -87,6 +87,6 @@
     "actualValue": "'pricingTier' parameter default value is set to Free",
     "issueType": "IncorrectValue",
     "similarityID": "cdda7be84e8d73d555bebe41ced11e0ee25158aa8b88814153fc623291b6e83f",
-    "search_line": 23
+    "searchLine": 23
   }
 ]

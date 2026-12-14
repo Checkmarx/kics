@@ -12,7 +12,7 @@
     "actualValue": "gcp_storage_bucket.versioning is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "2d24280b69a17a81903e10b840f444f0c21a7e4ac12c61d90c7f05d5b60e617f",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Cloud Storage Bucket Versioning Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "gcp_storage_bucket.versioning.enabled is false",
     "issueType": "IncorrectValue",
     "similarityID": "78302be24155f285cee5d43964c0af5046672c3833a2974472e116bcd3dc6dd4",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

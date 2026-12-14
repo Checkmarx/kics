@@ -12,7 +12,7 @@
     "actualValue": "",
     "issueType": "BillOfMaterials",
     "similarityID": "605078a89809815594e244bc1f5d22ddb86d02d93ddd9e9f201db831439a42a8",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "BOM - AWS EFS",
@@ -27,6 +27,6 @@
     "actualValue": "",
     "issueType": "BillOfMaterials",
     "similarityID": "c663a1738d748ead3dee223ff2b84dc277f11ba226a6ca36b77524826d22a240",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

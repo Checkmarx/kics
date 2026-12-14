@@ -12,7 +12,7 @@
     "actualValue": "'users' exists",
     "issueType": "RedundantAttribute",
     "similarityID": "05e99bd2d4d483edd29a08d2f4d97639558c1b9c78ee95e68415432e580bae67",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "IAM Policies Attached To User",
@@ -27,7 +27,7 @@
     "actualValue": "'user' exists",
     "issueType": "RedundantAttribute",
     "similarityID": "60239549bf82e006353275e32c4e2413d5fe852818ade9417c92c5838bd9c4c3",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "IAM Policies Attached To User",
@@ -42,6 +42,6 @@
     "actualValue": "'user' exists",
     "issueType": "RedundantAttribute",
     "similarityID": "f260469ac90b1bf29c54ef848971d48e70a189696ac409d7cf4d667463817351",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "azure_rm_appgateway.sku.tier is standard",
     "issueType": "IncorrectValue",
     "similarityID": "70d933c87cca00ebfd3708e302ac711f6f840ce191b83feb5dd78cc3f93298e7",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

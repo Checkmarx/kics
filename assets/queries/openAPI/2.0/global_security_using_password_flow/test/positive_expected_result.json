@@ -12,7 +12,7 @@
     "actualValue": "'security' is using 'password' flow in OAuth2 authentication",
     "issueType": "IncorrectValue",
     "similarityID": "597f31434f25e7f2d325f6575238b3aa7630879a3d325d8ae83bfd615cdf40ae",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Global Security Using Password Flow",
@@ -27,6 +27,6 @@
     "actualValue": "'security' is using 'password' flow in OAuth2 authentication",
     "issueType": "IncorrectValue",
     "similarityID": "61c685c1d3da3828467551f1109e1e13c39ac2895fd0e57bb6b9e30eea7fd9ea",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

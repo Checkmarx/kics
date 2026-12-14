@@ -12,6 +12,6 @@
     "actualValue": "aws_sagemaker_endpoint_configuration[positive] is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "c5d4722dfa6a54e9418fd854a405dfa660faacb313abf7a119b44ff1de879d99",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

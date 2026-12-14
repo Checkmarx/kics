@@ -12,6 +12,6 @@
     "actualValue": "'onError' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "a926c22c2509b4f87cf17c22f61d2a1804843891bb457d8f14d73004456d0e27",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

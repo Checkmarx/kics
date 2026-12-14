@@ -12,7 +12,7 @@
     "actualValue": "aws_s3_bucket_policy[positive1].policy.Principal is equal to or contains '*'",
     "issueType": "IncorrectValue",
     "similarityID": "34f30494bdad1f92fb293165f9e5db0522187c832489e1e6d0f42ad674050a5e",
-    "search_line": 4
+    "searchLine": 4
   },
   {
     "queryName": "S3 Bucket Access to Any Principal",
@@ -27,6 +27,6 @@
     "actualValue": "'policy.Principal' is equal to or contains '*'",
     "issueType": "IncorrectValue",
     "similarityID": "143e6e7b34b6bb0a6855abcc8de381a7604eca3903d9819ecc60e3920e8df96a",
-    "search_line": 12
+    "searchLine": 12
   }
 ]

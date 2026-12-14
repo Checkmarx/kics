@@ -12,7 +12,7 @@
     "actualValue": "{{RUN ln -sfv /bin/bash /bin/sh}} uses the RUN command to change the default shell",
     "issueType": "IncorrectValue",
     "similarityID": "a4baeda61dc820fad3c74dbee690d5e8cf1adaca5696dbe2d4c67f05a90cc7f8",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Changing Default Shell Using RUN Command",
@@ -27,7 +27,7 @@
     "actualValue": "{{RUN powershell -command}} uses the RUN command to change the default shell",
     "issueType": "IncorrectValue",
     "similarityID": "7dd5be1d2a71ae39f3a4e65bb9daad97c0cccc05da7c422d90d8e02b5a57667d",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Changing Default Shell Using RUN Command",
@@ -42,6 +42,6 @@
     "actualValue": "{{run ln -sfv /bin/bash /bin/sh}} uses the RUN command to change the default shell",
     "issueType": "IncorrectValue",
     "similarityID": "ae752fb009ea15014e948cba000899c3d62952cc833e9c2a5a4c61d1c165bef8",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

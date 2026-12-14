@@ -6,6 +6,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from typing import Optional
 
 from models import (
     FIELD_ORDER,
@@ -30,11 +31,31 @@ def parse_args():
     return parser.parse_args()
 
 
-def build_command(query_id: str, scan_path: str, payload_path: str, output_path: str, output_name: str) -> list[str]:
-    main_go = os.path.join(REPO_ROOT, "cmd", "console", "main.go")
+def build_kics_binary(build_dir: str) -> Optional[str]:
+    """Compile KICS once so every scan runs the binary directly.
 
+    Running the binary (instead of `go run`) keeps the real KICS exit code: `go run` exits with 1
+    whenever the program exits non-zero, which hides engine errors behind a "success" code.
+    """
+    binary = os.path.join(build_dir, "kics.exe" if os.name == "nt" else "kics")
+    command = ["go", "build", "-o", binary, "./cmd/console"]
+    print("Building KICS:")
+    print(" ".join(command))
+    try:
+        result = subprocess.run(command, cwd=REPO_ROOT)
+    except FileNotFoundError:
+        print("\n[ERROR] 'go' not found. Make sure Go is installed and in your PATH.", file=sys.stderr)
+        return None
+    if result.returncode != 0:
+        print(f"\n[ERROR] Failed to build KICS (exit {result.returncode}).", file=sys.stderr)
+        return None
+    return binary
+
+
+def build_command(kics_bin: str, query_id: str, scan_path: str, payload_path: str, output_path: str,
+                  output_name: str) -> list[str]:
     return [
-        "go", "run", main_go,
+        kics_bin,
         "scan",
         "-p", scan_path,
         "-o", output_path,
@@ -60,22 +81,18 @@ def _copy_auxiliary_files(src_dir: str, dst_dir: str) -> None:
             shutil.copy2(src, dst)
 
 
-def _run_kics(query_id: str, scan_root: str, payload_path: str,
+def _run_kics(kics_bin: str, query_id: str, scan_root: str, payload_path: str,
               output_path: str, output_name: str) -> int:
-    command = build_command(query_id, scan_root, payload_path, output_path, output_name)
+    command = build_command(kics_bin, query_id, scan_root, payload_path, output_path, output_name)
     print("Running command:")
     print(" ".join(command))
     print("-" * 60)
-    try:
-        result = subprocess.run(command, cwd=REPO_ROOT)
-        if result.returncode not in KICS_RESULT_CODES:
-            print(f"\n[ERROR] Scan failed with return code {result.returncode}.", file=sys.stderr)
-        return result.returncode
-    except FileNotFoundError:
-        print("\n[ERROR] 'go' not found. Make sure Go is installed and in your PATH.", file=sys.stderr)
-        return 1
+    result = subprocess.run(command, cwd=REPO_ROOT)
+    if result.returncode not in KICS_RESULT_CODES:
+        print(f"\n[ERROR] Scan failed with return code {result.returncode}.", file=sys.stderr)
+    return result.returncode
 
-def run_scan(query_id: str, scan_path: str, payload_path: str, output_path: str,
+def run_scan(kics_bin: str, query_id: str, scan_path: str, payload_path: str, output_path: str,
              output_name: str) -> int:
     """Run a KICS scan using a temporary directory that mirrors the assets/queries/structure for a single file."""
     rel_to_queries = os.path.relpath(scan_path, QUERIES_DIR)
@@ -90,11 +107,11 @@ def run_scan(query_id: str, scan_path: str, payload_path: str, output_path: str,
 
         _copy_auxiliary_files(os.path.dirname(scan_path), os.path.dirname(target_path))
 
-        return _run_kics(query_id, tmpdir, payload_path, output_path, output_name)
+        return _run_kics(kics_bin, query_id, tmpdir, payload_path, output_path, output_name)
 
 
-def run_directory_scan(query_id: str, scan_paths: list[str], payload_path: str, output_path: str,
-                       output_name: str) -> int:
+def run_directory_scan(kics_bin: str, query_id: str, scan_paths: list[str], payload_path: str,
+                       output_path: str, output_name: str) -> int:
     """Run a KICS scan with all given files copied into a single temporary directory
     that mirrors the assets/queries/ structure for an entire directory.
     """
@@ -115,7 +132,7 @@ def run_directory_scan(query_id: str, scan_paths: list[str], payload_path: str, 
 
         _copy_auxiliary_files(src_dir, target_dir)
 
-        return _run_kics(query_id, tmpdir, payload_path, output_path, output_name)
+        return _run_kics(kics_bin, query_id, tmpdir, payload_path, output_path, output_name)
 
 
 def find_positive_tests(query_path: str) -> list[PositiveTest]:
@@ -150,7 +167,7 @@ def find_positive_tests(query_path: str) -> list[PositiveTest]:
     return positives
 
 
-def run_query_scans(query_id: str, query_path: str) -> tuple[list[ScanFailure], bool]:
+def run_query_scans(kics_bin: str, query_id: str, query_path: str) -> tuple[list[ScanFailure], bool]:
     positives = find_positive_tests(query_path)
     if not positives:
         print(f"[WARN] No positive tests found in {query_path}/test, skipping.", file=sys.stderr)
@@ -179,7 +196,7 @@ def run_query_scans(query_id: str, query_path: str) -> tuple[list[ScanFailure], 
             payload_path = os.path.join(payloads_dir, f"{dir_label}.json")
             output_name  = f"{dir_label}.json"
             print(f"\n  -> directory scan: {[os.path.relpath(p, REPO_ROOT) for p in all_paths]}")
-            rc = run_directory_scan(query_id, all_paths, payload_path, results_dir + os.sep, output_name)
+            rc = run_directory_scan(kics_bin, query_id, all_paths, payload_path, results_dir + os.sep, output_name)
             if rc not in KICS_RESULT_CODES:
                 failed.append(ScanFailure(query_path, payload_path, rc))
 
@@ -190,7 +207,7 @@ def run_query_scans(query_id: str, query_path: str) -> tuple[list[ScanFailure], 
                     payload_path = os.path.join(payloads_dir, f"{test.label}.json")
                     output_name  = f"{test.label}.json"
                     print(f"\n  -> {test.label}: {os.path.relpath(test.scan_path, REPO_ROOT)}")
-                    rc = run_scan(query_id, test.scan_path, payload_path, results_dir + os.sep, output_name)
+                    rc = run_scan(kics_bin, query_id, test.scan_path, payload_path, results_dir + os.sep, output_name)
                     if rc not in KICS_RESULT_CODES:
                         failed.append(ScanFailure(test.scan_path, payload_path, rc))
         else:
@@ -202,7 +219,7 @@ def run_query_scans(query_id: str, query_path: str) -> tuple[list[ScanFailure], 
                 payload_path = os.path.join(payloads_dir, f"{dir_label}.json")
                 output_name  = f"{dir_label}.json"
                 print(f"\n  -> directory scan (loose): {[os.path.relpath(p, REPO_ROOT) for p in all_loose_paths]}")
-                rc = run_directory_scan(query_id, all_loose_paths, payload_path, results_dir + os.sep, output_name)
+                rc = run_directory_scan(kics_bin, query_id, all_loose_paths, payload_path, results_dir + os.sep, output_name)
                 if rc not in KICS_RESULT_CODES:
                     failed.append(ScanFailure(query_path, payload_path, rc))
 
@@ -219,7 +236,7 @@ def run_query_scans(query_id: str, query_path: str) -> tuple[list[ScanFailure], 
                 payload_path = os.path.join(payloads_dir, f"{dir_label}.json")
                 output_name  = f"{dir_label}.json"
                 print(f"\n  -> directory scan ({group}): {[os.path.relpath(p, REPO_ROOT) for p in all_paths]}")
-                rc = run_directory_scan(query_id, all_paths, payload_path, results_dir + os.sep, output_name)
+                rc = run_directory_scan(kics_bin, query_id, all_paths, payload_path, results_dir + os.sep, output_name)
                 if rc not in KICS_RESULT_CODES:
                     failed.append(ScanFailure(query_path, payload_path, rc))
 
@@ -396,7 +413,18 @@ def iter_queries():
 
 def main():
     args = parse_args()
+    if not args.run_all and not args.queryPath:
+        print("[ERROR] --queryPath is required when not using --run-all.", file=sys.stderr)
+        sys.exit(1)
 
+    with tempfile.TemporaryDirectory() as build_dir:
+        kics_bin = build_kics_binary(build_dir)
+        if kics_bin is None:
+            sys.exit(1)
+        run(args, kics_bin)
+
+
+def run(args: argparse.Namespace, kics_bin: str) -> None:
     if args.run_all:
         all_failed    = []
         written_count = 0
@@ -406,7 +434,7 @@ def main():
         print(f"Found {total} queries. Starting scans...\n")
         for idx, (query_id, query_path) in enumerate(queries, start=1):
             print(f"\n[{idx:{width}d}/{total}] {os.path.relpath(query_path, REPO_ROOT)}")
-            failed, written = run_query_scans(query_id, query_path)
+            failed, written = run_query_scans(kics_bin, query_id, query_path)
             all_failed.extend(failed)
             if written:
                 written_count += 1
@@ -422,11 +450,8 @@ def main():
             print("          All scans completed successfully.")
             sys.exit(0)
     else:
-        if not args.queryPath:
-            print("[ERROR] --queryPath is required when not using --run-all.", file=sys.stderr)
-            sys.exit(1)
         query_path = os.path.normpath(os.path.join(REPO_ROOT, args.queryPath))
-        failed, _ = run_query_scans(args.queryID, query_path)
+        failed, _ = run_query_scans(kics_bin, args.queryID, query_path)
         sys.exit(1 if failed else 0)
 
 

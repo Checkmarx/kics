@@ -12,6 +12,6 @@
     "actualValue": "Attribute 'clientCertificateId' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "7e07eebe96f13ea778923ae26d8138a4f429a2113cbf230c7c3528a2b58748a2",
-    "search_line": 7
+    "searchLine": 7
   }
 ]

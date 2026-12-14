@@ -12,7 +12,7 @@
     "actualValue": "'alicloud_oss_bucket[actiontrail3].oss_bucket_name' is public-read",
     "issueType": "IncorrectValue",
     "similarityID": "a8c7414f4fa1f4da6ea837cf9d2abe1cdd991077f1c14b3942b36e842e1fb634",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "ActionTrail Trail OSS Bucket is Publicly Accessible",
@@ -27,6 +27,6 @@
     "actualValue": "'alicloud_oss_bucket[actiontrail4].oss_bucket_name' is public-read-write",
     "issueType": "IncorrectValue",
     "similarityID": "990cd0dfdd6900cac5b70d7e9f94ac52cd1a5b7376d3106470a36453c81f3f69",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

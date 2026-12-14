@@ -12,6 +12,6 @@
     "actualValue": "'resources.default.properties.publiclyAccessible' is set to 'true'",
     "issueType": "IncorrectValue",
     "similarityID": "f2aca6cfd3132391466760146abb5fb5a1034477d800f5b078cf780ca67ed4bd",
-    "search_line": 17
+    "searchLine": 17
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "Dynamodb VPC Endpoint is not associated with Route Table Association",
     "issueType": "MissingAttribute",
     "similarityID": "fe092c73c57cce460b10a7b521e53532b071a50b8fe723eea595e7fe4977d922",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

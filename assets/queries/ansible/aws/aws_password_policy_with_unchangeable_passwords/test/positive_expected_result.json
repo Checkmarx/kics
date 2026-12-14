@@ -12,7 +12,7 @@
     "actualValue": "iam_password_policy has the property 'allow_pw_change/allow_password_change' undefined or false",
     "issueType": "IncorrectValue",
     "similarityID": "d15d103018f96e42227509deb5eef7654f49fb3e842b2543c4879a1719a1fd3f",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "AWS Password Policy With Unchangeable Passwords",
@@ -27,6 +27,6 @@
     "actualValue": "iam_password_policy has the property 'allow_pw_change/allow_password_change' undefined or false",
     "issueType": "IncorrectValue",
     "similarityID": "4680ee3a12cff8b0ae04d1d210db68184be0153295932923803d19c88985fd53",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

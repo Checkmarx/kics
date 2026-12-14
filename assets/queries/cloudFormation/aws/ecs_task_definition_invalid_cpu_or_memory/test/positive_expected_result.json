@@ -12,7 +12,7 @@
     "actualValue": "'Resources.taskdefinition.Properties.ContainerDefinitions.Memory' has incorrect value",
     "issueType": "IncorrectValue",
     "similarityID": "0760f23e8092221b1d2a5f812afc7ebc8b309f2f4604e32609807b5f78cc1be5",
-    "search_line": 42
+    "searchLine": 42
   },
   {
     "queryName": "ECS Task Definition Invalid CPU or Memory",
@@ -27,7 +27,7 @@
     "actualValue": "'Resources.taskdefinition2.Properties.ContainerDefinitions.Cpu' has incorrect value",
     "issueType": "IncorrectValue",
     "similarityID": "80392e0fd6ab4066bcea56af074dcdab655444739ffcc4c2bcc996e7afe5e48f",
-    "search_line": 58
+    "searchLine": 58
   },
   {
     "queryName": "ECS Task Definition Invalid CPU or Memory",
@@ -42,7 +42,7 @@
     "actualValue": "'Resources.taskdefinition.Properties.ContainerDefinitions.Memory' has incorrect value",
     "issueType": "IncorrectValue",
     "similarityID": "e50b4a3084eecc33adcc0c46f87b49fe3f6543bf68d0357bab4810c87052b833",
-    "search_line": 63
+    "searchLine": 63
   },
   {
     "queryName": "ECS Task Definition Invalid CPU or Memory",
@@ -57,6 +57,6 @@
     "actualValue": "'Resources.taskdefinition2.Properties.ContainerDefinitions.Cpu' has incorrect value",
     "issueType": "IncorrectValue",
     "similarityID": "660d90a763386a36d8be973b2ab841fd8d887ebb5c2ebd5368f5c87500dc6dc4",
-    "search_line": 93
+    "searchLine": 93
   }
 ]

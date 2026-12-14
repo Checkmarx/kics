@@ -12,7 +12,7 @@
     "actualValue": "azure_rm_storageaccount.https_only is undefined (defaults to false)",
     "issueType": "MissingAttribute",
     "similarityID": "c8138cfb4146f5f0560300cb51daca4035ae5620b4ac1078b23363b5571e1cc9",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Storage Account Not Forcing HTTPS",
@@ -27,7 +27,7 @@
     "actualValue": "azure_rm_storageaccount has https_only set to false",
     "issueType": "IncorrectValue",
     "similarityID": "09646974e358470ea017a6af7d912c589ba4eb9e58de71e5349e71258e7c351f",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Storage Account Not Forcing HTTPS",
@@ -42,7 +42,7 @@
     "actualValue": "azure_rm_storageaccount has https_only set to false",
     "issueType": "IncorrectValue",
     "similarityID": "13f0dd5a29ab95b0c35d44b563f29642d15ba120899859ac76887685fc5fed2e",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Storage Account Not Forcing HTTPS",
@@ -57,7 +57,7 @@
     "actualValue": "azure_rm_storageaccount has https_only set to false",
     "issueType": "IncorrectValue",
     "similarityID": "931a6516098bf4e7470be7243d17e24023fdc65e0e2f22a7d76f398d75a084f3",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Storage Account Not Forcing HTTPS",
@@ -72,7 +72,7 @@
     "actualValue": "azure_rm_storageaccount has https_only set to false",
     "issueType": "IncorrectValue",
     "similarityID": "9386dd45dd69a3a776d5b65a4aa9feccd39f4caf10d585e595d7733397c48d2b",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Storage Account Not Forcing HTTPS",
@@ -87,7 +87,7 @@
     "actualValue": "azure_rm_storageaccount has https_only set to false",
     "issueType": "IncorrectValue",
     "similarityID": "0ba8de8d55d73114f490df791278696336e0d50fa8306c529d0f402dd0195883",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Storage Account Not Forcing HTTPS",
@@ -102,7 +102,7 @@
     "actualValue": "azure_rm_storageaccount has https_only set to false",
     "issueType": "IncorrectValue",
     "similarityID": "46a9063104f24bb8adc1b92dc317d39f00c880c98355eea4f64d6b5a96841eac",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Storage Account Not Forcing HTTPS",
@@ -117,7 +117,7 @@
     "actualValue": "azure_rm_storageaccount has https_only set to false",
     "issueType": "IncorrectValue",
     "similarityID": "fcc70c0633ebb0faedcd2d10ad7a3d4ade3a51cc06f6543e06d391aa551a6a1e",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Storage Account Not Forcing HTTPS",
@@ -132,6 +132,6 @@
     "actualValue": "azure_rm_storageaccount has https_only set to false",
     "issueType": "IncorrectValue",
     "similarityID": "a967e37259950f1e08e43b8fd92de6aafb6f88319883211726182aad5934dfdc",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "The 'azurerm_monitor_activity_log_alert[positive3_1]' resource monitors 'create or update SQL server firewall rule' events but is missing an 'action.action_group_id' field",
     "issueType": "MissingAttribute",
     "similarityID": "40e95ce38b5d393e6701d915efc4d46f4f799664d10ab930cb68fe3f0a917e9e",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "Beta - Activity Log Alert For Create or Update SQL Server Firewall Rule Not Configured",
@@ -27,6 +27,6 @@
     "actualValue": "The 'azurerm_monitor_activity_log_alert[positive3_2]' resource monitors 'create or update SQL server firewall rule' events but is missing an 'action.action_group_id' field",
     "issueType": "MissingAttribute",
     "similarityID": "67bdad156a27020a92c1974cfc7d6d05c5e25dfcb5b75b15cae78cb0ab9d6199",
-    "search_line": 9
+    "searchLine": 9
   }
 ]

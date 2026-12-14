@@ -12,7 +12,7 @@
     "actualValue": "'azurerm_subscription[positive1_1]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "bb4fad08c6d90c7852e566a322432fa5c64d4b56632dcadb0331a815a47d1996",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -27,7 +27,7 @@
     "actualValue": "'azurerm_subscription[positive1_2]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "5e6c3168e3b37500e2064ee98eae3dc06795fa5f6299db27b8736ee0ae67e9fd",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -42,7 +42,7 @@
     "actualValue": "'azurerm_key_vault[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "457ceb4696478dff52a0e20fd242e2f4e68e11e8b63c5067ef497ab79bc2dc84",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -57,7 +57,7 @@
     "actualValue": "'azurerm_application_gateway[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "0a0e2f5f567bb3a3653e935e74e62dc938121df6119882194f895d36e2222cf6",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -72,7 +72,7 @@
     "actualValue": "'azurerm_firewall[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "9656e2d818dfb2f484a0638f597b3d19cd80b55985f873e009ec6b8f02a318ee",
-    "search_line": 15
+    "searchLine": 15
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -87,7 +87,7 @@
     "actualValue": "'azurerm_lb[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "3cad942ecf3b51f776ba091fac8b0b07a16a07a7aca6a07fa39ac117ccfff7f1",
-    "search_line": 23
+    "searchLine": 23
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -102,7 +102,7 @@
     "actualValue": "'azurerm_public_ip[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "0009ea3a94a33ae143aa3123bf7a5a3fe8ae0ac1b00fa94b7f6ad31934e0680f",
-    "search_line": 29
+    "searchLine": 29
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -117,7 +117,7 @@
     "actualValue": "'azurerm_frontdoor[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "07109de0c84c33e7b2c4bdfa38487f2b221acda5ec7541ed4e65dc1106a039f3",
-    "search_line": 36
+    "searchLine": 36
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -132,7 +132,7 @@
     "actualValue": "'azurerm_cdn_frontdoor_profile[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "b8e4e3db9e7203c61cfab478695e28882f35433b545fe12eae810f3c1529ce91",
-    "search_line": 41
+    "searchLine": 41
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -147,7 +147,7 @@
     "actualValue": "'azurerm_cdn_frontdoor_endpoint[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "00ca034844554edcfba669d1de01baed716db6ac6acec60c2531d2cfa27d2202",
-    "search_line": 48
+    "searchLine": 48
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -162,7 +162,7 @@
     "actualValue": "'azurerm_cdn_profile[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "97fdd0576e2aff4fcf6708132ca347afae7221230afacd35fbe1297208e1499b",
-    "search_line": 53
+    "searchLine": 53
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -177,7 +177,7 @@
     "actualValue": "'azurerm_cdn_endpoint[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "ebf5f77082f8051ad0cda7118d7eeb013114b4ed5495cd2eff17ed903eb83547",
-    "search_line": 60
+    "searchLine": 60
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -192,7 +192,7 @@
     "actualValue": "'azurerm_storage_account[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "dde18af485df7b880efb0868f3a4ffe3680d9dd8665dac3b9fe22fdc8d02e57a",
-    "search_line": 67
+    "searchLine": 67
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -207,7 +207,7 @@
     "actualValue": "'azurerm_mssql_server[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "46abafd6fe3b0f9efab1e381767c887461460cb72caf497ab4863a75b874ae94",
-    "search_line": 75
+    "searchLine": 75
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -222,7 +222,7 @@
     "actualValue": "'azurerm_mssql_managed_instance[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "d4fbbcf7de207459679438c1344833b8bd8f5b83b9757818d45d1c83c2513065",
-    "search_line": 85
+    "searchLine": 85
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -237,7 +237,7 @@
     "actualValue": "'azurerm_mssql_database[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "d2b8dfca3ff3c6cd64cbaac9ffe6c79234eb33e69948d50de3981937a7ea02f3",
-    "search_line": 91
+    "searchLine": 91
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -252,7 +252,7 @@
     "actualValue": "'azurerm_cosmosdb_account[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "219e69cbaaf6aebfc97159b5d607dc1c4945c060263feaf1542f55d9221e1240",
-    "search_line": 101
+    "searchLine": 101
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -267,7 +267,7 @@
     "actualValue": "'azurerm_linux_web_app[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "6fd0445b77044ddc1737f0e4c99b6f93a9c10de424daa80ecca51fcc49c0c9f3",
-    "search_line": 109
+    "searchLine": 109
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -282,7 +282,7 @@
     "actualValue": "'azurerm_windows_web_app[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "8c4cb932ec8b7311a23e56db43adc24f83a318b7d2f0b0cde4a117d08a5e0639",
-    "search_line": 118
+    "searchLine": 118
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -297,7 +297,7 @@
     "actualValue": "'azurerm_linux_function_app[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "297b30c1de28b216bbbcaf707c84ecf653ba9c85ad196ae6b22627ee64e74bb3",
-    "search_line": 127
+    "searchLine": 127
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -312,7 +312,7 @@
     "actualValue": "'azurerm_windows_function_app[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "2dbd5c26a2175520d3c3ee234f2e222dacb071d9170785e298dd20f8e63971cd",
-    "search_line": 139
+    "searchLine": 139
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -327,7 +327,7 @@
     "actualValue": "'azurerm_kubernetes_cluster[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "3e9bf071b2e8b3fad02c4b64aa4b957bb5647981188bc7569d21a50f4e89c9f6",
-    "search_line": 151
+    "searchLine": 151
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -342,7 +342,7 @@
     "actualValue": "'azurerm_eventhub_namespace[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "38ed2f619451d0d95e5c5429d1214eda35658b0d8d4950ccacdc2de4bb8f4c0a",
-    "search_line": 158
+    "searchLine": 158
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -357,7 +357,7 @@
     "actualValue": "'azurerm_servicebus_namespace[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "f9bd2e94490c0da785f4338ba7282dd671fea9f7a9a17f3169c1e5a4cc00e788",
-    "search_line": 166
+    "searchLine": 166
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -372,7 +372,7 @@
     "actualValue": "'azurerm_container_registry[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "004d178e242ad9e0dc23bdf34fdf1a6295419f3394af577e6e44b923089ca6d9",
-    "search_line": 173
+    "searchLine": 173
   },
   {
     "queryName": "Beta - Resource Without Diagnostic Settings",
@@ -387,6 +387,6 @@
     "actualValue": "'azurerm_api_management[pos_example]' is not associated with a 'azurerm_monitor_diagnostic_setting' resource",
     "issueType": "MissingAttribute",
     "similarityID": "211a6853e8b17bf6e57e727065fa2141524aba91281edecd87a61b8e4a6f61c1",
-    "search_line": 181
+    "searchLine": 181
   }
 ]

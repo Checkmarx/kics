@@ -12,6 +12,6 @@
     "actualValue": "aws_cloudtrail[positive1].kms_key_id is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "70028be52284cbee58478c52b0fc02a98ddcba881dcc827159ec9766a9879b0b",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

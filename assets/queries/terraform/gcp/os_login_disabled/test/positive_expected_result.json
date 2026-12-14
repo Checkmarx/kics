@@ -12,7 +12,7 @@
     "actualValue": "google_compute_project_metadata[positive1].metadata['enable-oslogin'] is false",
     "issueType": "IncorrectValue",
     "similarityID": "a11f4d7f45008b71e0c4afe3c8e01a2523322f1700a4ecbe7cd509b1855649e0",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "OSLogin Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "google_compute_project_metadata[positive2].metadata['enable-oslogin'] is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "ea452f59073ecf25b80fb56e07ab62801decf4bcea1331578b4a3e1a10f76435",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

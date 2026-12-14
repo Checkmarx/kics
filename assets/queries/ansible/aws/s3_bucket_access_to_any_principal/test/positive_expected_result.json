@@ -12,6 +12,6 @@
     "actualValue": "s3_bucket.policy.Statement does make the bucket accessible to all AWS Accounts",
     "issueType": "IncorrectValue",
     "similarityID": "effcffb03bc23addb0b24e2d3ceeeb43a5760f03a233b966fd4446bb7c5f64d2",
-    "search_line": 4
+    "searchLine": 4
   }
 ]

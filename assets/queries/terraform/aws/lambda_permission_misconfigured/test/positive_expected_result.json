@@ -12,6 +12,6 @@
     "actualValue": "aws_lambda_permission[name].action is positive1%!(EXTRA string=lambda:DeleteFunction)",
     "issueType": "IncorrectValue",
     "similarityID": "893a591e640cc1873874f7ce28a0b2013391cd6d7e17b5b5939a753270962eb2",
-    "search_line": 2
+    "searchLine": 2
   }
 ]

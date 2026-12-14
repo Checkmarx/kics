@@ -12,7 +12,7 @@
     "actualValue": "Parameter Object with location 'header' has duplicate names (name=id)",
     "issueType": "IncorrectValue",
     "similarityID": "055990ec8345735d84bef2958aad18ecae56d683de5803bbe796ae24cfe7ca9e",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameter Objects Headers With Duplicated Name (v3)",
@@ -27,7 +27,7 @@
     "actualValue": "Parameter Object with location 'header' has duplicate names (name=ID)",
     "issueType": "IncorrectValue",
     "similarityID": "772e35033303391ff4bc724510d43d8ca185ec308684d09b43b306a150a0c856",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameter Objects Headers With Duplicated Name (v3)",
@@ -42,7 +42,7 @@
     "actualValue": "Parameter Object with location 'header' has duplicate names (name=token)",
     "issueType": "IncorrectValue",
     "similarityID": "06663b012eecd1b353f493d8348aeb50415c02e774a833a6506e94e0d09fa865",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameter Objects Headers With Duplicated Name (v3)",
@@ -57,7 +57,7 @@
     "actualValue": "Parameter Object with location 'header' has duplicate names (name=Token)",
     "issueType": "IncorrectValue",
     "similarityID": "1914e70d2a7300cf91b173578745b02b18c98bd2a00330c80c9fb333a5a71803",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameter Objects Headers With Duplicated Name (v3)",
@@ -72,7 +72,7 @@
     "actualValue": "Parameter Object with location 'header' has duplicate names (name=id)",
     "issueType": "IncorrectValue",
     "similarityID": "4a37bf15edc0ff2fb046db292cf55a9eadfc425f9495238ddc4d4236647ea782",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameter Objects Headers With Duplicated Name (v3)",
@@ -87,7 +87,7 @@
     "actualValue": "Parameter Object with location 'header' has duplicate names (name=ID)",
     "issueType": "IncorrectValue",
     "similarityID": "affc4b99cf2b0bcd6f5e547ec7e6c5957844f437ce5d7a77cc7c5d4729a37fc1",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameter Objects Headers With Duplicated Name (v3)",
@@ -102,7 +102,7 @@
     "actualValue": "Parameter Object with location 'header' has duplicate names (name=token)",
     "issueType": "IncorrectValue",
     "similarityID": "9d173dd2d03930433033442fce9aaae5463ab5dafe2697e8cd40617c436f563c",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameter Objects Headers With Duplicated Name (v3)",
@@ -117,7 +117,7 @@
     "actualValue": "Parameter Object with location 'header' has duplicate names (name=Token)",
     "issueType": "IncorrectValue",
     "similarityID": "5cfb32d0ee39e8d5e52e6dfe3181f927f1804aa836a27566a841701f95fadeb9",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameter Objects Headers With Duplicated Name (v3)",
@@ -132,7 +132,7 @@
     "actualValue": "Parameter Object with location 'header' has duplicate names (name=token)",
     "issueType": "IncorrectValue",
     "similarityID": "98ade7171414b37dd612e663d07a29029fe2c21ee1d3c732c5231c60c34aea9f",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameter Objects Headers With Duplicated Name (v3)",
@@ -147,7 +147,7 @@
     "actualValue": "Parameter Object with location 'header' has duplicate names (name=Token)",
     "issueType": "IncorrectValue",
     "similarityID": "818554b91cb75819f5c100978a06e53b9c6c63b780c3f967adf566419c070879",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameter Objects Headers With Duplicated Name (v3)",
@@ -162,7 +162,7 @@
     "actualValue": "Parameter Object with location 'header' has duplicate names (name=token)",
     "issueType": "IncorrectValue",
     "similarityID": "2c253155934f54fd95ed9dc2fa9e8262e0de7562adc556c7f9298d7d1fef8e03",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameter Objects Headers With Duplicated Name (v3)",
@@ -177,7 +177,7 @@
     "actualValue": "Parameter Object with location 'header' has duplicate names (name=Token)",
     "issueType": "IncorrectValue",
     "similarityID": "bf7e83ebba46f3a83a922819ba118ac6ca45152e214f23f6d944c33a660918c5",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameter Objects Headers With Duplicated Name (v2)",
@@ -192,7 +192,7 @@
     "actualValue": "Parameter Object with location 'header' has duplicate names (name=Token)",
     "issueType": "IncorrectValue",
     "similarityID": "8ac89bf55bd0610e313239eb3f81f8def95e43d8464f144a5ca9d3fd5834129a",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameter Objects Headers With Duplicated Name (v2)",
@@ -207,7 +207,7 @@
     "actualValue": "Parameter Object with location 'header' has duplicate names (name=token)",
     "issueType": "IncorrectValue",
     "similarityID": "b8f6ab236e3e9faa9ddf28893ea63987234e8f428569158eeb21996095eee104",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameter Objects Headers With Duplicated Name (v2)",
@@ -222,7 +222,7 @@
     "actualValue": "Parameter Object with location 'header' has duplicate names (name=Token2)",
     "issueType": "IncorrectValue",
     "similarityID": "6ab13ac64fe53169548145b55dc065979dad7aeacb095e77ccdddf2fb5a276d7",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameter Objects Headers With Duplicated Name (v2)",
@@ -237,7 +237,7 @@
     "actualValue": "Parameter Object with location 'header' has duplicate names (name=token2)",
     "issueType": "IncorrectValue",
     "similarityID": "6b2a81e4aaed85d9624efc2bbbea39370ce4a0c0e975a031b75ace7240d9022a",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameter Objects Headers With Duplicated Name (v2)",
@@ -252,7 +252,7 @@
     "actualValue": "Parameter Object with location 'header' has duplicate names (name=Token)",
     "issueType": "IncorrectValue",
     "similarityID": "8df478c15e3b5d51c967a3e7b998d35e37abd2fd55a7052087a27721bd4046f3",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameter Objects Headers With Duplicated Name (v2)",
@@ -267,7 +267,7 @@
     "actualValue": "Parameter Object with location 'header' has duplicate names (name=token)",
     "issueType": "IncorrectValue",
     "similarityID": "7c6b72ad212bfa70ada9250c97feecdd859baa1b9fb3f4149070e8a78e6d63f3",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameter Objects Headers With Duplicated Name (v2)",
@@ -282,7 +282,7 @@
     "actualValue": "Parameter Object with location 'header' has duplicate names (name=Token2)",
     "issueType": "IncorrectValue",
     "similarityID": "513ff40d47fffe2210ac494fdf3d729cabbaa46076e3e1889260b1beda17f4ef",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameter Objects Headers With Duplicated Name (v2)",
@@ -297,6 +297,6 @@
     "actualValue": "Parameter Object with location 'header' has duplicate names (name=token2)",
     "issueType": "IncorrectValue",
     "similarityID": "43cefaeac12467e768027f968139e4ba8b14bab308b486ab094d8afba7790e65",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

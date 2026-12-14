@@ -12,6 +12,6 @@
     "actualValue": "'accessConfigs' is defined and not null",
     "issueType": "IncorrectValue",
     "similarityID": "3b0e6124f05aeec7a2a92e9737c3e3e2ddd83dc69a9eb2e8c9ee8d9ba94188d5",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

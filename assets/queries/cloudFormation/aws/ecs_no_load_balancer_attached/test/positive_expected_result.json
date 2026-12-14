@@ -12,7 +12,7 @@
     "actualValue": "'Resources.ECSService.Properties.LoadBalancers' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "cb4066849eb338dbfa1fdd8ec0e675e9c8e61f70afbe9d9a6f8e7f916c45fde9",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "ECS No Load Balancer Attached",
@@ -27,7 +27,7 @@
     "actualValue": "'Resources.ECSService2.Properties.LoadBalancers' is empty",
     "issueType": "IncorrectValue",
     "similarityID": "3372f5b012225a7143a9e46fc248f873558f927ebcbec644b0150f8b20154975",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "ECS No Load Balancer Attached",
@@ -42,7 +42,7 @@
     "actualValue": "'Resources.ECSService.Properties.LoadBalancers' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "3dffc812ed939cbb130b6fe6b8808f36aec875db83a537025e9487c7b4475228",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "ECS No Load Balancer Attached",
@@ -57,6 +57,6 @@
     "actualValue": "'Resources.ECSService2.Properties.LoadBalancers' is empty",
     "issueType": "IncorrectValue",
     "similarityID": "6a8bdf5af9bd3f6dc36c1a846694da4a23a74f047b04c6ac642f186c41e1ac72",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

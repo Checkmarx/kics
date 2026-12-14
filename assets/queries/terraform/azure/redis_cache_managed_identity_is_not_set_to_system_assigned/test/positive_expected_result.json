@@ -12,7 +12,7 @@
     "actualValue": "'identity' block is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "2a8fb37f747bfb3a682531681add988549409df3f8dafca40a7e9136de012905",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "Beta - Redis Cache Managed Identity Is Not Set To System Assigned",
@@ -27,6 +27,6 @@
     "actualValue": "'identity' block does not have 'SystemAssigned' defined on 'type' field",
     "issueType": "MissingAttribute",
     "similarityID": "0fa0a4b4c6efcf044df66244eb9f79ab9ef7f67754366b7d0df1e68e51bdbc1a",
-    "search_line": 10
+    "searchLine": 10
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "rds_instance.auto_minor_version_upgrade is false",
     "issueType": "IncorrectValue",
     "similarityID": "165d6ffa941d25645b4dbcf858af810bbe6846008a56dd62cb6ed00ca7b1205d",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Automatic Minor Upgrades Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "rds_instance.auto_minor_version_upgrade is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "7801469296e86bf6441223d1b3c2e47db80b5f89b9e77cc8776ea22ed378e628",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "[example] has 'internet_service' set to 1",
     "issueType": "IncorrectValue",
     "similarityID": "9b4108ff8a3f05739f6d90238755d64f12c5a409bacd6006853783b719c4aee3",
-    "search_line": 24
+    "searchLine": 24
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "Attribute 'logPublishingOptions' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "d66a467de5c017718c0fd7e5d518e33db4ae2d8e5957c6c07cf5c6984d1db07a",
-    "search_line": 14
+    "searchLine": 14
   },
   {
     "queryName": "Elasticsearch Logs Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "Attribute 'enabled' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "e868e1588511d3a8b263d5b2d1b08bf77858bb9968476d25db9bed9d1cfa07d9",
-    "search_line": 17
+    "searchLine": 17
   },
   {
     "queryName": "Elasticsearch Logs Disabled",
@@ -42,6 +42,6 @@
     "actualValue": "Attribute 'enabled' is set to 'false'",
     "issueType": "IncorrectValue",
     "similarityID": "53bf4e5d01e69eafe010ca56b8844e0f883bcc7981f205079ae8701ac0e2bfdf",
-    "search_line": 18
+    "searchLine": 18
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "'spec.hostNetwork' is true",
     "issueType": "IncorrectValue",
     "similarityID": "03bd24bac5377450ee89daf7c57577834f49acac9ffd5b2716d623c2c20f9f01",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "'spec.hostIPC' is true",
     "issueType": "IncorrectValue",
     "similarityID": "53efb854bb67d8e8d74ba7457c8c6c52b573af76236af619f8f42f4902e5d4ca",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

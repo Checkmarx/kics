@@ -12,7 +12,7 @@
     "actualValue": "'cors_rule' allows all methods, all headers or several origins",
     "issueType": "IncorrectValue",
     "similarityID": "32cfb31234e9c8e7cda9cd126e1045af6f46f240a05a65262294c4ae9235ba20",
-    "search_line": 27
+    "searchLine": 27
   },
   {
     "queryName": "S3 Bucket with Unsecured CORS Rule",
@@ -27,7 +27,7 @@
     "actualValue": "'cors_rule' allows all methods, all headers or several origins",
     "issueType": "IncorrectValue",
     "similarityID": "66399dbcb7ed08edbc724900391646d4e451ac7a75903c81a54ea776a436176d",
-    "search_line": 27
+    "searchLine": 27
   },
   {
     "queryName": "S3 Bucket with Unsecured CORS Rule",
@@ -42,7 +42,7 @@
     "actualValue": "'cors_rule' allows all methods, all headers or several origins",
     "issueType": "IncorrectValue",
     "similarityID": "7935f5b4f176fe573d15a81076453fa1273742aaccdd7c887dfa5a435ed860ce",
-    "search_line": 16
+    "searchLine": 16
   },
   {
     "queryName": "S3 Bucket with Unsecured CORS Rule",
@@ -57,7 +57,7 @@
     "actualValue": "'cors_rule' allows all methods, all headers or several origins",
     "issueType": "IncorrectValue",
     "similarityID": "13db4e20cdab81dbb59286314b7b95d01f95c944bc475626c16a1ca90eedce69",
-    "search_line": 16
+    "searchLine": 16
   },
   {
     "queryName": "S3 Bucket with Unsecured CORS Rule",
@@ -72,6 +72,6 @@
     "actualValue": "'cors_rule' allows all methods, all headers or several origins",
     "issueType": "IncorrectValue",
     "similarityID": "cbd08b99b9f975c059d86ab99055ea6e2849c26866018e0a2141c493cd67726d",
-    "search_line": 26
+    "searchLine": 26
   }
 ]

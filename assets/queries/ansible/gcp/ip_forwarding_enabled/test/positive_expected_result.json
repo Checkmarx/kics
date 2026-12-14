@@ -12,6 +12,6 @@
     "actualValue": "gcp_compute_instance.can_ip_forward is true",
     "issueType": "IncorrectValue",
     "similarityID": "21eca875e7a7e787b1e7d96f46214c77af02d11abc97158dee484ec040da3f7c",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "aws_api_gateway_rest_api_policy[test].policy has wildcard in 'Action' or 'Principal'",
     "issueType": "IncorrectValue",
     "similarityID": "e404fa00b7b5f1bc19864e7ae11418fe843707b9843dbd5b826cb6a044dd4bbe",
-    "search_line": 15
+    "searchLine": 15
   }
 ]

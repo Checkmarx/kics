@@ -12,7 +12,7 @@
     "actualValue": "'Resources.MyRestApi.EndpointConfiguration' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "dbbbe7ec889e7f0b6ff104110df23a80b2d60946e0f6d45119f71e4c7a12166a",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "API Gateway Endpoint Config is Not Private",
@@ -27,7 +27,7 @@
     "actualValue": "'Resources.MyRestApi2.EndpointConfiguration.Types' does not contain 'PRIVATE'",
     "issueType": "IncorrectValue",
     "similarityID": "e548570aec53d28a9fe5ec4d3b149eea83bf03218124cd775cde0dde4c24c55b",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "API Gateway Endpoint Config is Not Private",
@@ -42,7 +42,7 @@
     "actualValue": "'Resources.MyRestApi.EndpointConfiguration' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "0b8fbd578b8e31d0de6702695362ca3575a56bdbf7152724a42526d924266599",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "API Gateway Endpoint Config is Not Private",
@@ -57,6 +57,6 @@
     "actualValue": "'Resources.MyRestApi2.EndpointConfiguration.Types' does not contain 'PRIVATE'",
     "issueType": "IncorrectValue",
     "similarityID": "32d54a5f03d33802bace15efaa264b60474c934c5a4506ebf250c6494d14dd77",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

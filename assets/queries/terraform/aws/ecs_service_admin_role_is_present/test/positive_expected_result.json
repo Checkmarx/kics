@@ -12,6 +12,6 @@
     "actualValue": "'aws_ecs_service[positive1].iam_role' is equal to 'admin'",
     "issueType": "IncorrectValue",
     "similarityID": "cb3b10cbf6ba554618c345120598175692bff02052fd2c11d3e0c66d91de5d6a",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

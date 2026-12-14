@@ -12,7 +12,7 @@
     "actualValue": "kubernetes_pod[positive1].spec.container[0].security_context.capabilities.add is set",
     "issueType": "IncorrectValue",
     "similarityID": "c41f3e3c1ebe04b3a60ac2be6123a3bb04c836b77deb5558a86a61ca64ee7adc",
-    "search_line": 14
+    "searchLine": 14
   },
   {
     "queryName": "Containers With Added Capabilities",
@@ -27,7 +27,7 @@
     "actualValue": "kubernetes_pod[positive1].spec.container[1].security_context.capabilities.add is set",
     "issueType": "IncorrectValue",
     "similarityID": "8b175117583e30db3400f9139ddb6d1eb8f28a47e46a4cfde5b9fe017408b19c",
-    "search_line": 49
+    "searchLine": 49
   },
   {
     "queryName": "Containers With Added Capabilities",
@@ -42,6 +42,6 @@
     "actualValue": "kkubernetes_pod[positive2].spec.container.security_context.capabilities.add is set",
     "issueType": "IncorrectValue",
     "similarityID": "8ecef6c86f6792337ef82dfa9c91484c1d514158cb80ef59f914e2d928f28cbf",
-    "search_line": 110
+    "searchLine": 110
   }
 ]

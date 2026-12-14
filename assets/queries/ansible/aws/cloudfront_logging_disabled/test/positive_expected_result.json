@@ -12,7 +12,7 @@
     "actualValue": "cloudfront_distribution.logging is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "fa4b9512a6758bd0aff6aeb07f3863eb018b184fac2162c3a7be81a379111ed5",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "CloudFront Logging Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "cloudfront_distribution.logging.enabled is false",
     "issueType": "IncorrectValue",
     "similarityID": "6c2e50be37514f6860360fd203fe7fe63ca464f695f26dd3c640684ec0200c2a",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

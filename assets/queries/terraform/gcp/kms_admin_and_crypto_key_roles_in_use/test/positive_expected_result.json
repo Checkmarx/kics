@@ -12,6 +12,6 @@
     "actualValue": "google_iam_policy[positive1].policy_data assigns a KMS admin role and CryptoKey role to the same member",
     "issueType": "IncorrectValue",
     "similarityID": "f119ac9708363d4d047267e5f5172da560f82ffdd71137244542b0bd177bf0f1",
-    "search_line": 3
+    "searchLine": 3
   }
 ]

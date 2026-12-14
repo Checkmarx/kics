@@ -12,7 +12,7 @@
     "actualValue": "",
     "issueType": "BillOfMaterials",
     "similarityID": "de4068af8084505d0f869d243525eb0d57ea1cadcb1e7e1b3f31b899d9b56c13",
-    "search_line": 3
+    "searchLine": 3
   },
   {
     "queryName": "BOM - AWS MSK",
@@ -27,6 +27,6 @@
     "actualValue": "",
     "issueType": "BillOfMaterials",
     "similarityID": "d6bcb825498f3c195f63b57d9b2ccc2f3914ea3224007f15351511e25cedb74a",
-    "search_line": 4
+    "searchLine": 4
   }
 ]

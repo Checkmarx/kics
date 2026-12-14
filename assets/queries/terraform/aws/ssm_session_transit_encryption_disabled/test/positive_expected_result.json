@@ -12,7 +12,7 @@
     "actualValue": "'inputs' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "dd5aeb15543d03b5ba5233acd3787b7fde01e36168a02b8960f5b3b30791d5cd",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "SSM Session Transit Encryption Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "'inputs.kmsKeyId' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "942235e4ff9395317b7aae600d5b433b5363b4650f38bd5473cd3fc1095cd4a1",
-    "search_line": 5
+    "searchLine": 5
   }
 ]

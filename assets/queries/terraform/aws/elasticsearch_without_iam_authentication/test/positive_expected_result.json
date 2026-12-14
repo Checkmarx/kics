@@ -12,7 +12,7 @@
     "actualValue": "Elasticsearch Domain does not ensure IAM Authentication",
     "issueType": "IncorrectValue",
     "similarityID": "1b5e23235b839762174e5046dbbc88640835a42561ff69f5a7149281f3c1d6b4",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "Elasticsearch Without IAM Authentication",
@@ -27,6 +27,6 @@
     "actualValue": "Elasticsearch Domain does not ensure IAM Authentication",
     "issueType": "IncorrectValue",
     "similarityID": "422d370c177dd5ee1ad604a29ebb37ebd18d7951158f3fa5d1e5deea84faa318",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

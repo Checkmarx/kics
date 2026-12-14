@@ -12,7 +12,7 @@
     "actualValue": "kics.io/test is not valid IP or name",
     "issueType": "IncorrectValue",
     "similarityID": "22b36f4e991cea557f559d40a3fd8085064fcf40da797dd871485edbece15625",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Host With Invalid Pattern",
@@ -27,6 +27,6 @@
     "actualValue": "kics.io/test is not valid IP or name",
     "issueType": "IncorrectValue",
     "similarityID": "7bb0ee95489e40deff3d3758f6eecab26be650935233e586b28744e59de4a5dc",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

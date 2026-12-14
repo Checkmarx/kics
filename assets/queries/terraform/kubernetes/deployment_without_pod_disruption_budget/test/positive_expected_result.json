@@ -12,6 +12,6 @@
     "actualValue": "kubernetes_deployment[example].spec.selector.match_labels is not targeted by a PodDisruptionBudget",
     "issueType": "MissingAttribute",
     "similarityID": "c5afd5daddaf35eca028771c2617f5dee729ab872a96d3cea2b703790111afdf",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "paths.{{/}}.{{delete}}.responses.{{204}}.content is defined",
     "issueType": "IncorrectValue",
     "similarityID": "3ee09c705cccd9184431b2e7c934e40c19a0ea755ceba90a024b1d8451c01ea8",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Response on operations that should not have a body has declared content (v3)",
@@ -27,7 +27,7 @@
     "actualValue": "paths.{{/}}.responses.{{200}}.content is defined",
     "issueType": "IncorrectValue",
     "similarityID": "a5cdcd48ac6725caacb88174e7015fd50f2842d25d36ff52172d2daeb08a5248",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Response on operations that should not have a body has declared content (v3)",
@@ -42,7 +42,7 @@
     "actualValue": "paths.{{/}}.{{delete}}.responses.{{204}}.content is defined",
     "issueType": "IncorrectValue",
     "similarityID": "a86bb1c6e12f73b3eeed0671d40c97955a271f3e64001e8e5ed509597ddf6c5b",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Response on operations that should not have a body has declared content (v3)",
@@ -57,7 +57,7 @@
     "actualValue": "paths.{{/}}.responses.{{200}}.content is defined",
     "issueType": "IncorrectValue",
     "similarityID": "abfb30c556aeabcee9d57fdcde5a23efc29ddb3d2be0fc4919580209d2dccd92",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Response on operations that should not have a body has declared content (v2)",
@@ -72,7 +72,7 @@
     "actualValue": "paths.{{/}}.responses.{{200}}.schema is defined",
     "issueType": "IncorrectValue",
     "similarityID": "ff9ac85677cdb2ceda70a4714042f58bd87d4d82633c07b44cd7a010bfa73291",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Response on operations that should not have a body has declared content (v2)",
@@ -87,6 +87,6 @@
     "actualValue": "paths.{{/}}.responses.{{200}}.schema is defined",
     "issueType": "IncorrectValue",
     "similarityID": "9355e86e3a5a30ed224158c60198e85d9005af429cc17be74dee1f2711ca5d45",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

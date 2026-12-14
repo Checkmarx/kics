@@ -12,7 +12,7 @@
     "actualValue": "'policy.Statement' allows all actions to all principal",
     "issueType": "IncorrectValue",
     "similarityID": "029a88e69190b8476b2930a495bfe57dda3f13fabf01ec1f15cc6a47836ad30a",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "S3 Bucket With All Permissions",
@@ -27,6 +27,6 @@
     "actualValue": "'policy.Statement' allows all actions to all principal",
     "issueType": "IncorrectValue",
     "similarityID": "3692cf1f5fb3f83f9f07eaf4de6390003d50a05e03099826750311181c3ff2d1",
-    "search_line": 12
+    "searchLine": 12
   }
 ]

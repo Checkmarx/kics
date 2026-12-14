@@ -12,6 +12,6 @@
     "actualValue": "Attribute 'accessLogSettings' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "7b8f569921e9748f397531cb7c0c033b0cff6726b45ceb5908ae144c96d6eeab",
-    "search_line": 7
+    "searchLine": 7
   }
 ]

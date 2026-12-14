@@ -12,7 +12,7 @@
     "actualValue": "'azurerm_storage_account[positive1].share_properties' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "fead845bdaac8f62fc4f691d10fbd558b8b07f17c20f5928007ebbf5f645509f",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "Beta - File Share Without Soft Delete",
@@ -27,6 +27,6 @@
     "actualValue": "'azurerm_storage_account[positive2].share_properties.retention_policy' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "a2ad90d0b45194ba096e8180d3fe04d8f1a53b57cc961b4af17c9d977266e77b",
-    "search_line": 18
+    "searchLine": 18
   }
 ]

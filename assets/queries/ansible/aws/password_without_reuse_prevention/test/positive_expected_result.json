@@ -12,7 +12,7 @@
     "actualValue": "iam_password_policy has the property 'password_reuse_prevent' unassigned or assigned to 0",
     "issueType": "MissingAttribute",
     "similarityID": "0b9e703a97d0b8eb7221d896c372e4ee1fc680c4f8473e5b74e649e283e9f884",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Password Without Reuse Prevention",
@@ -27,7 +27,7 @@
     "actualValue": "iam_password_policy has the property 'password_reuse_prevent' unassigned or assigned to 0",
     "issueType": "IncorrectValue",
     "similarityID": "c03178a6abee7b5770dd35b1595719e4b5a04ea64acf7a9b3d3ef25ae7b333de",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Password Without Reuse Prevention",
@@ -42,6 +42,6 @@
     "actualValue": "iam_password_policy has the property 'password_reuse_prevent' unassigned or assigned to 0",
     "issueType": "MissingAttribute",
     "similarityID": "f81fdb8982d54b43df01b7f522aa20b13f507382345948d4e95cc9957b20bda1",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

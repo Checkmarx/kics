@@ -12,7 +12,7 @@
     "actualValue": "Resources.RootRole.Properties.AssumeRolePolicyDocument.Statement.Principal.AWS contains ':root'",
     "issueType": "IncorrectValue",
     "similarityID": "948e314a1119934a67d46c44ce8c96d1f91f1fe640d5ce7a9ce1e73017b94d6c",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "IAM Role Allows All Principals To Assume",
@@ -27,6 +27,6 @@
     "actualValue": "Resources.RootRole.Properties.AssumeRolePolicyDocument.Statement.Principal.AWS contains ':root'",
     "issueType": "IncorrectValue",
     "similarityID": "dff558d87f86586dc7b1aa2a2cfad54462caf2b3fc4135c794750111529cdb96",
-    "search_line": 7
+    "searchLine": 7
   }
 ]

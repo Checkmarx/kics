@@ -12,7 +12,7 @@
     "actualValue": "azure_rm_aks.addon is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "1ba88d322401f4586a081b9078df9f4a8149dcb3cd6e1d16b399ed63e461e033",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "AKS Monitoring Logging Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "azure_rm_aks.addon.monitoring is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "010d168a5530c2b2593e18c98642cb61178674be5cbe40f96c3d6a61016bc665",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "AKS Monitoring Logging Disabled",
@@ -42,7 +42,7 @@
     "actualValue": "azure_rm_aks.addon.monitoring.{\"enabled\", \"log_analytics_workspace_resource_id\"} is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "3f0bea81da363f7e994f3d201a2e25d5ade21721cbaaa793eccd5641546380ac",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "AKS Monitoring Logging Disabled",
@@ -57,6 +57,6 @@
     "actualValue": "azure_rm_aks.addon.monitoring.enabled is not set to 'yes' or 'false'",
     "issueType": "IncorrectValue",
     "similarityID": "8b606b08a51fa4b81fa7cd32bf8010a98066f6fce671a79310e6147429988cea",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

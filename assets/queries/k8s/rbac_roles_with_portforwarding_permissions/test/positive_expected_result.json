@@ -12,6 +12,6 @@
     "actualValue": "metadata.name={{allow-port-forward}}.rules[0].resources includes the 'pods/portforward' resource",
     "issueType": "IncorrectValue",
     "similarityID": "da32ae6562779526f18f9b57dd82775a9bde6f1230ae955590ef8f20acc4045b",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

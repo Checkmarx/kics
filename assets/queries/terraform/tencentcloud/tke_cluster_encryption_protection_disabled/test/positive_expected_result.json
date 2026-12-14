@@ -12,6 +12,6 @@
     "actualValue": "tencentcloud_kubernetes_cluster[none_encryption_protection] does not have 'tencentcloud_kubernetes_encryption_protection' enabled or is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "e0bc02c474a0e42ba6204f42d394558ab18c681dc3ebff43c387b6c643a743c5",
-    "search_line": 6
+    "searchLine": 6
   }
 ]

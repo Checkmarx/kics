@@ -12,7 +12,7 @@
     "actualValue": "'Resources.MyDB.Properties.BackupRetentionPeriod' is equal to zero",
     "issueType": "IncorrectValue",
     "similarityID": "fcd855f03b90c1a528c9010d0665f32ecba7b221818bb29a5e16464f90901236",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "RDS With Backup Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "'Resources.MyDB.Properties.BackupRetentionPeriod' is equal to zero",
     "issueType": "IncorrectValue",
     "similarityID": "9cff00dbc551759fc0bff601a4b5fd0ce81ba9914d4f6a6fc534ef8e8e2ebf76",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

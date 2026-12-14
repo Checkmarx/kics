@@ -12,6 +12,6 @@
     "actualValue": "iam_managed_policy.policy.Statement.Principal.AWS contains '*'",
     "issueType": "IncorrectValue",
     "similarityID": "49c802666b586a073e0fc8816f7fec5d76a13835be48858ef57494986428d2df",
-    "search_line": 4
+    "searchLine": 4
   }
 ]

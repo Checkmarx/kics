@@ -12,6 +12,6 @@
     "actualValue": "metadata.name={{rbac-binder}}.rules[0].verbs includes the 'bind' and/or 'escalate' permission",
     "issueType": "IncorrectValue",
     "similarityID": "06faaf61917a3feef54b50d94b81cb393ff17d968d0811ae91a9f4afbfac532b",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

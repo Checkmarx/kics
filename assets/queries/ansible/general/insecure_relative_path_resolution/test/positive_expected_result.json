@@ -12,7 +12,7 @@
     "actualValue": "ansible.builtin.template.src is a relative path",
     "issueType": "IncorrectValue",
     "similarityID": "3d5473a5d0506edf9757368555b71a22a8dfc40023e5fe04a989bb37085161f6",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Insecure Relative Path Resolution",
@@ -27,6 +27,6 @@
     "actualValue": "ansible.builtin.copy.src is a relative path",
     "issueType": "IncorrectValue",
     "similarityID": "e90879bf8499dec2fec635ba0f3b5e9854acaae35524781cf5013bbd9c79608f",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

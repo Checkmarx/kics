@@ -12,7 +12,7 @@
     "actualValue": "'Resources.MyLoadBalancer.Listeners.Protocol' equals to 'HTTP'",
     "issueType": "IncorrectValue",
     "similarityID": "11e116344c3fc1cb66e5ba3965ce21bb42be676297259d9db7d7afd37f14a5fb",
-    "search_line": 13
+    "searchLine": 13
   },
   {
     "queryName": "ALB Listening on HTTP",
@@ -27,7 +27,7 @@
     "actualValue": "'Resources.HTTPlistener.Protocol' equals to 'HTTP'",
     "issueType": "IncorrectValue",
     "similarityID": "8ac0a22227f13ac440cb5927924e73dc3f66a9045f012092145ba601e88a0f7a",
-    "search_line": 25
+    "searchLine": 25
   },
   {
     "queryName": "ALB Listening on HTTP",
@@ -42,7 +42,7 @@
     "actualValue": "'Resources.MyLoadBalancer.Listeners.Protocol' equals to 'HTTP'",
     "issueType": "IncorrectValue",
     "similarityID": "147084d49c5c0df6d63bbd9c3671c75463866e10d564f8fd7ebbf300b0bcd231",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "ALB Listening on HTTP",
@@ -57,7 +57,7 @@
     "actualValue": "'Resources.HTTPlistener.Protocol' equals to 'HTTP'",
     "issueType": "IncorrectValue",
     "similarityID": "43fc448a9e5e7dd9c8b08227962599dea46d50d9800324665aafb283e1fa9896",
-    "search_line": 35
+    "searchLine": 35
   },
   {
     "queryName": "ALB Listening on HTTP",
@@ -72,6 +72,6 @@
     "actualValue": "'Resources.HTTPlistener.Protocol' equals to 'HTTP'",
     "issueType": "IncorrectValue",
     "similarityID": "ed9f4ae9233e2985d6140beac9aaf22fa028352429aecaad0229c4189828a19c",
-    "search_line": 16
+    "searchLine": 16
   }
 ]

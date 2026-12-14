@@ -12,7 +12,7 @@
     "actualValue": "stack 'notification_urls' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "bc42264597e71aee98dfa9a0b58b3fbd70fbd5776e795e31e0988ee4b4d4e480",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "ROS Stack Notifications Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "stack 'notification_urls' is empty",
     "issueType": "IncorrectValue",
     "similarityID": "8dc2dc73c776f4d5438e2b4b17549ca7be88d1355b0923d7d4298ccc2fe85af6",
-    "search_line": 3
+    "searchLine": 3
   }
 ]

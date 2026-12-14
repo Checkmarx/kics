@@ -12,7 +12,7 @@
     "actualValue": "'metadata.namespace' is set to default",
     "issueType": "IncorrectValue",
     "similarityID": "0be3f98f7ba1ca262fd31d9446f2e80c9401386a33894dd6af6235aa1bc86220",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "Using Unrecommended Namespace",
@@ -27,7 +27,7 @@
     "actualValue": "metadata.namespace is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "698bde8011bba82450e4433e794df2459efd674d2c484b5bd103a4051052ea2e",
-    "search_line": 4
+    "searchLine": 4
   },
   {
     "queryName": "Using Unrecommended Namespace",
@@ -42,7 +42,7 @@
     "actualValue": "'metadata.namespace' is set to kube-public",
     "issueType": "IncorrectValue",
     "similarityID": "1297d4f1a9d169ceba0fe3d3988febb511b5d3e5b3a8c66386728a66b6cf1cba",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "Using Unrecommended Namespace",
@@ -57,7 +57,7 @@
     "actualValue": "'metadata.namespace' is set to kube-system",
     "issueType": "IncorrectValue",
     "similarityID": "42e0276d020c5f2d3559a33352765a92607ed4e6643240af0fac4c1d72f965b0",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "Using Unrecommended Namespace",
@@ -72,6 +72,6 @@
     "actualValue": "'metadata.namespace' is set to default",
     "issueType": "IncorrectValue",
     "similarityID": "734d3cfd161d9b169b31cd64ba0a632523c6c35e87bcf8ea699d743b2baebf73",
-    "search_line": 5
+    "searchLine": 5
   }
 ]

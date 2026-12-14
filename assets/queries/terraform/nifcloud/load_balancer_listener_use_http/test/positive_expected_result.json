@@ -12,6 +12,6 @@
     "actualValue": "'nifcloud_load_balancer_listener[positive]' using HTTP port.",
     "issueType": "IncorrectValue",
     "similarityID": "7788c2433ab0e3dcd227d73f1a83dbc8234adaf70d8c2dfde541bcf147f3bff6",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "user cosmic is associated with a policy that has Action set to 'iam:CreateAccessKey' and Resource set to '*'",
     "issueType": "IncorrectValue",
     "similarityID": "14cbf6522227f5d21a6b271d9c7ec9e96058e469bcbeea900b210dd6d8230cea",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

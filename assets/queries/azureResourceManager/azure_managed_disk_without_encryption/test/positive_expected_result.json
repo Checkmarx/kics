@@ -12,7 +12,7 @@
     "actualValue": "'encryptionSettingsCollection.enabled' property value is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "f7e8f8f8f785ce4fa6edc8285dbfff867fd40ff069cb2d3f47d740b716869016",
-    "search_line": 18
+    "searchLine": 18
   },
   {
     "queryName": "Azure Managed Disk Without Encryption",
@@ -27,7 +27,7 @@
     "actualValue": "'encryptionSettingsCollection.enabled' property value is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "ee6922678caefeb182370eeaa23846211acc162c719a59ab12fcabd0d2810ca1",
-    "search_line": 30
+    "searchLine": 30
   },
   {
     "queryName": "Azure Managed Disk Without Encryption",
@@ -42,7 +42,7 @@
     "actualValue": "'encryptionSettingsCollection.enabled' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "153f42c6991dfb918a9e2737092446f77a0c0ec98c7bf9f1ce74db9fed74beaa",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "Azure Managed Disk Without Encryption",
@@ -57,7 +57,7 @@
     "actualValue": "'encryptionSettingsCollection.enabled' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "9cab4ea9145e71a348bc794ec58319b5b8fbf85a9cf37e0c65b65011719cf093",
-    "search_line": 19
+    "searchLine": 19
   },
   {
     "queryName": "Azure Managed Disk Without Encryption",
@@ -72,7 +72,7 @@
     "actualValue": "'encryptionSettingsCollection.enabled' property value is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "a0f1985c1a95a6159f5078d5dfc4f27fca980a5bbcbc361745aac8c18f01e3d5",
-    "search_line": 18
+    "searchLine": 18
   },
   {
     "queryName": "Azure Managed Disk Without Encryption",
@@ -87,7 +87,7 @@
     "actualValue": "'encryptionSettingsCollection.enabled' property value is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "c7346068e73b8717e02bca00a381f598f7f315149cb31c3752138289fc0fd596",
-    "search_line": 32
+    "searchLine": 32
   },
   {
     "queryName": "Azure Managed Disk Without Encryption",
@@ -102,7 +102,7 @@
     "actualValue": "'encryptionSettingsCollection.enabled' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "fe5e5756950fb78805afca482070afa82ceca3efd6531c9d62dde7300a8b0111",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "Azure Managed Disk Without Encryption",
@@ -117,6 +117,6 @@
     "actualValue": "'encryptionSettingsCollection.enabled' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "2a4e919d1bbd596b7b4a623eaac813ef1d2216faf2443aba61014b0b8be48583",
-    "search_line": 21
+    "searchLine": 21
   }
 ]

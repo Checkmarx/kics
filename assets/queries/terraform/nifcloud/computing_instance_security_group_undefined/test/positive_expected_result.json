@@ -12,6 +12,6 @@
     "actualValue": "'nifcloud_instance[positive]' does not have a security_group",
     "issueType": "MissingAttribute",
     "similarityID": "e98608652b4e21a68eac63a9f88a0676ff23ce58bc962c17e30b0d16a4e23302",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "user cosmic is associated with a policy that has Action set to 'cloudformation:CreateStack' and 'iam:PassRole' and Resource set to '*'",
     "issueType": "IncorrectValue",
     "similarityID": "9c72bad5b58cbf618d66bc6edd64d3c5291373a5ea8ce1d285e2dca07817e598",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

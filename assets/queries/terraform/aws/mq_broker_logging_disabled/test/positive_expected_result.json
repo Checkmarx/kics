@@ -12,7 +12,7 @@
     "actualValue": "'logs' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "b95395b11a38b1da4260fe5535bacb4f1e6cf27e326d2780b4f231c988104cce",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "MQ Broker Logging Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "'general' and/or 'audit' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "287a87753eb3eec58f3038eddab8973621baaa41120f455f577884880ef5e03e",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "MQ Broker Logging Disabled",
@@ -42,6 +42,6 @@
     "actualValue": "'general' is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "2ccc16e21b009cbb359662560960b397c90a34ea6ce4d0065238cd88e2a9536e",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

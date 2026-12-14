@@ -12,6 +12,6 @@
     "actualValue": "'aws_api_gateway_rest_api.aws_api_gateway_rest_api.types' is not 'PRIVATE'.",
     "issueType": "IncorrectValue",
     "similarityID": "f4afb7d2c6db90e72d33603544ee3850b7f5a11500eab706459a459db6367821",
-    "search_line": 5
+    "searchLine": 5
   }
 ]

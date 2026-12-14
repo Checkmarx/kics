@@ -12,6 +12,6 @@
     "actualValue": "[cvm_postpaid] 'allocate_public_ip' is true",
     "issueType": "IncorrectValue",
     "similarityID": "6b0812d4069ad83b433307eeb9cc8a807b2970926f06dd61fa2763b7118d8559",
-    "search_line": 13
+    "searchLine": 13
   }
 ]

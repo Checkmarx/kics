@@ -12,7 +12,7 @@
     "actualValue": "Resources.SampleBucketPolicy3.Properties.PolicyDocument.Statement allows a 'Get' action from all principals",
     "issueType": "IncorrectValue",
     "similarityID": "eb638d861afd430b928d9c515adba5ac89cbd0c495893f83c44dd644ce62a60d",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "S3 Bucket Allows Get Action From All Principals",
@@ -27,7 +27,7 @@
     "actualValue": "Resources.SampleBucketPolicy4.Properties.PolicyDocument.Statement allows a 'Get' action from all principals",
     "issueType": "IncorrectValue",
     "similarityID": "2361484aee5dc1990c8c91c79d5b4e1c125751abb0a3346e57c38efcbc405964",
-    "search_line": 22
+    "searchLine": 22
   },
   {
     "queryName": "S3 Bucket Allows Get Action From All Principals",
@@ -42,7 +42,7 @@
     "actualValue": "Resources.SampleBucketPolicy5.Properties.PolicyDocument.Statement allows a 'Get' action from all principals",
     "issueType": "IncorrectValue",
     "similarityID": "6e680867693e96fea51bc021219bda80ebb56fa728154b6afd3971f25283ef26",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "S3 Bucket Allows Get Action From All Principals",
@@ -57,6 +57,6 @@
     "actualValue": "Resources.SampleBucketPolicy6.Properties.PolicyDocument.Statement allows a 'Get' action from all principals",
     "issueType": "IncorrectValue",
     "similarityID": "0876c4448549e0da120b02e1f9e0c9c3b8a11a13201c7070053f5bb5fa2e43b6",
-    "search_line": 35
+    "searchLine": 35
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "'aws_api_gateway.endpoint_type' is not 'PRIVATE'",
     "issueType": "IncorrectValue",
     "similarityID": "afbad0b8491f6423e427a5b02ade6b0dda8368c355eb2377d9b774291cf0b4e7",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

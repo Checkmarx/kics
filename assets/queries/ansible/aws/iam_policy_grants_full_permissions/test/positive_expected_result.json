@@ -12,6 +12,6 @@
     "actualValue": "'policy.Statement.Resource' and 'policy.Statement.Action' are equal to '*'",
     "issueType": "IncorrectValue",
     "similarityID": "ab60ac9b03d8fa441f2f39ff385ecead11b5607f957a3d9a3caf7024fa4c7491",
-    "search_line": 4
+    "searchLine": 4
   }
 ]

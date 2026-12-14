@@ -12,7 +12,7 @@
     "actualValue": "'iam_database_authentication_enabled' is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "d9c28d9736e0abcf1a4aaaf34a3769f52a7334079747a28fff154537e73d74e6",
-    "search_line": 10
+    "searchLine": 10
   },
   {
     "queryName": "IAM Database Auth Not Enabled",
@@ -27,7 +27,7 @@
     "actualValue": "'iam_database_authentication_enabled' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "f203394628604489c39b0ffd79cbc3befe720f738b95039da9cdb9b809bd3e27",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "IAM Database Auth Not Enabled",
@@ -42,7 +42,7 @@
     "actualValue": "'iam_database_authentication_enabled' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "0f6495292348074ef7b7333f71be5dd1926769bb233d50b8b1818732baf935a0",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "IAM Database Auth Not Enabled",
@@ -57,6 +57,6 @@
     "actualValue": "'iam_database_authentication_enabled' is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "b34a95ffa93898546ae96d653099854591e389901c9550b5d48224b4f31f5b01",
-    "search_line": 17
+    "searchLine": 17
   }
 ]

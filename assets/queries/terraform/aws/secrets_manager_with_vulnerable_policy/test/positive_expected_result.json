@@ -12,6 +12,6 @@
     "actualValue": "aws_secretsmanager_secret_policy[example].policy has wildcard in 'Principal' or 'Action'",
     "issueType": "IncorrectValue",
     "similarityID": "f43e90b9e54b093b47d2c6ff2196d980c7ac80a1e1a83662e11bdf1cfb77bdff",
-    "search_line": 12
+    "searchLine": 12
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "'auto_create_subnetworks' is defined to true",
     "issueType": "IncorrectValue",
     "similarityID": "cba67f103431d169b9cb5d6e37306df618bbdd336aafdd744fa83041ab64a1de",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Beta - Legacy Networks Do Not Exist For Older Google Projects",
@@ -27,7 +27,7 @@
     "actualValue": "'auto_create_subnetworks' is defined to true",
     "issueType": "IncorrectValue",
     "similarityID": "e9239e32d338014a391097eede56d256d35c309158fb8c968fc739f8f0623d90",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Beta - Legacy Networks Do Not Exist For Older Google Projects",
@@ -42,7 +42,7 @@
     "actualValue": "'auto_create_subnetworks' is defined to true",
     "issueType": "IncorrectValue",
     "similarityID": "86229b79f6acd8b9ca78c137550c4df137923dd531eb3b9de88c20fdbda6f003",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Beta - Legacy Networks Do Not Exist For Older Google Projects",
@@ -57,7 +57,7 @@
     "actualValue": "'auto_create_subnetworks' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "1d6b5eecd7b47685154c4d0f2d81ac60b7b43e4a5bc614b6b11425395cf176df",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "Beta - Legacy Networks Do Not Exist For Older Google Projects",
@@ -72,7 +72,7 @@
     "actualValue": "'auto_create_subnetworks' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "23d551b5efa09f0164b7fef91616fa21de19571065b35610896d6ff96bcf0d2f",
-    "search_line": 12
+    "searchLine": 12
   },
   {
     "queryName": "Beta - Legacy Networks Do Not Exist For Older Google Projects",
@@ -87,6 +87,6 @@
     "actualValue": "'auto_create_subnetworks' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "60534e967b11c49718ce2b063d0735720220c7370a37894e2a2944268db55e53",
-    "search_line": 12
+    "searchLine": 12
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "allowed_proc_mount_types contains the value Unmasked",
     "issueType": "IncorrectValue",
     "similarityID": "a2c43963b652e57da3610a0aa409ecd75a8d83b8fd063df1f440d80e62745083",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

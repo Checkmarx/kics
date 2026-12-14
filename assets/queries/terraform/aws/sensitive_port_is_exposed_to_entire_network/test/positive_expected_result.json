@@ -12,7 +12,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "197835cd05f441839d599cf2eb50da022e3c67e776d024c7c020ea33f67b9427",
-    "search_line": 3
+    "searchLine": 3
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -27,7 +27,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "7c3097db4a97ebfc92cae55437ae8b6e1563feef5138267700ac98c31e24b601",
-    "search_line": 3
+    "searchLine": 3
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -42,7 +42,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "24b8d82f95585d172628dbcfb813fb138cbe68f157c4e3c40d1537f3109425af",
-    "search_line": 12
+    "searchLine": 12
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -57,7 +57,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "42adb6854ba8bf69d9e4b23450b7aff684989c06414bf9351d4594e50e0502f4",
-    "search_line": 21
+    "searchLine": 21
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -72,7 +72,7 @@
     "actualValue": "POP3 (UDP:110) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "438c3c04d2a4be33b4225c47b41f526f9ec5d61bd7877531c160a693f4ad5f29",
-    "search_line": 27
+    "searchLine": 27
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -87,7 +87,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "6e660200871c5b819390fe05fcb7f2a4a914c7d2ab0a88ec8a6be021ba456a6e",
-    "search_line": 38
+    "searchLine": 38
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -102,7 +102,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "be13f5076374829e2ba2266e32f6c0019eaa6fd5d2a298cb1d0357284d1e2d9d",
-    "search_line": 38
+    "searchLine": 38
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -117,7 +117,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "1952e3b68198094e4537b5803f1984427a6519508cbdb9ccba134cc7f8bb1523",
-    "search_line": 47
+    "searchLine": 47
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -132,7 +132,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "9506300a4deba794644979a06ffb172a4814ce72140bb9047000b0f83286659f",
-    "search_line": 56
+    "searchLine": 56
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -147,7 +147,7 @@
     "actualValue": "POP3 (UDP:110) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "aaeceb46e6c1469eaa839a68536d7837036ab58b36d6c1fb9d7a311f69e6013d",
-    "search_line": 63
+    "searchLine": 63
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -162,7 +162,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "44c1322ab2304063fe0e2339aa67c093087b5edadf220644bf8b060bcc246e47",
-    "search_line": 2
+    "searchLine": 2
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -177,7 +177,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "d70de24545bc585e17dbdacdd4113c3729378fd060a0d4508f151b356ac349f4",
-    "search_line": 2
+    "searchLine": 2
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -192,7 +192,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "328a908227cdaa4035105b3ec4992deff303a8c249807ca84d99a7aceeb1584e",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -207,7 +207,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "3b7e0558391d9c6051c6edb894e34da5bd6d765140ee5a69f32fabe305ed3918",
-    "search_line": 16
+    "searchLine": 16
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -222,7 +222,7 @@
     "actualValue": "POP3 (UDP:110) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "cf9e2764ed1890ad2f9604e5875b1daaa0d459cd7fd3d8d700a4832be730e037",
-    "search_line": 23
+    "searchLine": 23
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -237,7 +237,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "608945abb99535af5f2e8b56961927f51e581e505e9e010c47834b25bbe557df",
-    "search_line": 32
+    "searchLine": 32
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -252,7 +252,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "8d595f396afd4d0d82a5e469618681d423a3ebda92079f782cb1d9a4de879a7e",
-    "search_line": 32
+    "searchLine": 32
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -267,7 +267,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "57ab621af8b86ffdc8c558a2a329d28a0038728a2522e2bdc2007bef525e4e92",
-    "search_line": 39
+    "searchLine": 39
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -282,7 +282,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "3a02e3a46b8d04c2d8fd7459407cd47a8820ee87d80bd19ec9471c715c476be3",
-    "search_line": 46
+    "searchLine": 46
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -297,7 +297,7 @@
     "actualValue": "POP3 (UDP:110) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "261dddc425b1254d98cb44e33473f078322553aab54e16e74afd77480627e504",
-    "search_line": 53
+    "searchLine": 53
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -312,7 +312,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "7d1b2ffe230e3c570011220f3ef5b702d9fbb76107bb0d50fc7c1e8f4017a67f",
-    "search_line": 2
+    "searchLine": 2
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -327,7 +327,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "fe4d67f9f6b0e1298bb292d18e5d5dfc594b36b92221a12480603ec19dde10cc",
-    "search_line": 2
+    "searchLine": 2
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -342,7 +342,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "521d00fa7335aa999030bcfee46429c77a82b494bb4e7a2ad38954d5811b84f4",
-    "search_line": 10
+    "searchLine": 10
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -357,7 +357,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "a6506763156043425b797f2aab021f69e37797da53e8f094acc0cd62e0c7f8cd",
-    "search_line": 18
+    "searchLine": 18
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -372,7 +372,7 @@
     "actualValue": "POP3 (UDP:110) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "ae986a649277494db5c8b710787c9a46e0c2903a7dd5d6bf4f4d2f8c5cc4a37e",
-    "search_line": 26
+    "searchLine": 26
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -387,7 +387,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "c22f65efacfb5da50c1feca4a3bc35a66fc874b72f046f33ac362a8ebd17fae1",
-    "search_line": 36
+    "searchLine": 36
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -402,7 +402,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "c1850ce8c40fd31115db4c6e53bd86b8ad1549dafbffbd80c52f22a430565bf9",
-    "search_line": 36
+    "searchLine": 36
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -417,7 +417,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "9a38955fe341ae01e8e60965bc0427d10ae00a5b01b1deca873282a67057f37d",
-    "search_line": 44
+    "searchLine": 44
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -432,7 +432,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "8c29d323f5b575b6fa17836460975320924e0ff0f25acbdb64d181c99a0e81eb",
-    "search_line": 52
+    "searchLine": 52
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -447,7 +447,7 @@
     "actualValue": "POP3 (UDP:110) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "b9d4dee9568111cfcc17844de617165b196a679164c156da5a7d6ab5f1164a50",
-    "search_line": 60
+    "searchLine": 60
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -462,7 +462,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "d7cf33a65439d3041cec0c8985d9eac72d66e33bce68c8a659bc5d4dc4828bd7",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -477,7 +477,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "2c4e7c075a500b809e3355e05ba4df75b2e4be9e78d25b5ed16a63c0dc8f2c50",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -492,7 +492,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "02e8d065dfb0479d155779e9afe147c1ee3bf11726d1b8cc7352a6cc5e0e752a",
-    "search_line": 11
+    "searchLine": 11
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -507,7 +507,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "e0cc7b430a05877521e84d5d0528ff369aaa3ee1a1510d418ccbbc00c98197a1",
-    "search_line": 17
+    "searchLine": 17
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -522,7 +522,7 @@
     "actualValue": "POP3 (UDP:110) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "c522af6d6251154e26b98bd34218b534dfb35be6619257667341b602665b315f",
-    "search_line": 23
+    "searchLine": 23
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -537,7 +537,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "dc6ea155ea5705d918d09ecc25d25f6390d482e91679b695b61da312ba9c90a6",
-    "search_line": 35
+    "searchLine": 35
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -552,7 +552,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "166b01e0967bc60433250f02e8917bf0b1d19db52134ae5605d1b7ee2de33120",
-    "search_line": 35
+    "searchLine": 35
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -567,7 +567,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "d2c57ccba17ce6f85febe790b98883f5ba0ac6b0ba2c80249ed10197bc074281",
-    "search_line": 41
+    "searchLine": 41
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -582,7 +582,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "fa1eda550974d3a4a6af913d0148f6d6ec24a801d731c9f25892182a38742e46",
-    "search_line": 47
+    "searchLine": 47
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -597,6 +597,6 @@
     "actualValue": "POP3 (UDP:110) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "7a405c5b9c3d2342f9783cb7d95b2e8ca02a7f36fb5eb0bfeca746121dec69fc",
-    "search_line": 53
+    "searchLine": 53
   }
 ]

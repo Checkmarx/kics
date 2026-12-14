@@ -12,6 +12,6 @@
     "actualValue": "'nifcloud_db_security_group[positive]' allows traffic from /0",
     "issueType": "IncorrectValue",
     "similarityID": "eadc36d5f5d6bdcf9386819318cca2da5901e0686336f17b61feb1535eba91e5",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "'Resources.Properties' does not contain Groups",
     "issueType": "MissingAttribute",
     "similarityID": "b9a1326bd5d11d2f24d67e75ea8aed68724b840f1e9a54247fe51288218b9f98",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "IAM User With No Group",
@@ -27,7 +27,7 @@
     "actualValue": "'Resources.Properties.Groups' is empty",
     "issueType": "IncorrectValue",
     "similarityID": "3a1c2da8779126c51e51d0e2887671f7cc2da510d5d30fae2c7f69c67d3aade2",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "IAM User With No Group",
@@ -42,7 +42,7 @@
     "actualValue": "'Resources.Properties' does not contain Groups",
     "issueType": "MissingAttribute",
     "similarityID": "bbf6d4f2efd6508466d1e3acc4cdaf6264cbce71ebdfdb68542ac8a48d3337ac",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "IAM User With No Group",
@@ -57,6 +57,6 @@
     "actualValue": "'Resources.Properties.Groups' is empty",
     "issueType": "IncorrectValue",
     "similarityID": "d18882d12cc0bff491990bf185481796d175b4368816f16091578f08ba7ba511",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

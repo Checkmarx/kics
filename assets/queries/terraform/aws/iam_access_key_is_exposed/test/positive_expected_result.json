@@ -12,7 +12,7 @@
     "actualValue": "'aws_iam_access_key[positive1].user' is 'root' for an active access key",
     "issueType": "IncorrectValue",
     "similarityID": "f0befacc003c12b7f430e75c031115320fa221b2e77ec88f5885d03b0cdf4439",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "IAM Access Key Is Exposed",
@@ -27,6 +27,6 @@
     "actualValue": "'aws_iam_access_key[positive2].user' is 'root' for an active access key",
     "issueType": "IncorrectValue",
     "similarityID": "904f1ae9ace03bf30527565da9707dad040cf3853dedacbd3cf0f756d80b11ef",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

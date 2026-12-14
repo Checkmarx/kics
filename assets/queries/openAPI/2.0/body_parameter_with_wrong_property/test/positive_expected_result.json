@@ -12,7 +12,7 @@
     "actualValue": "{\"type\": \"string\"} is not a valid property for body parameter",
     "issueType": "IncorrectValue",
     "similarityID": "1d2fa63b9c08010508a4643726cc5838b1b74c5650076fc0c5d38f8995e0aa41",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Body Parameter With Wrong Property",
@@ -27,7 +27,7 @@
     "actualValue": "{\"type\": \"string\"} is not a valid property for body parameter",
     "issueType": "IncorrectValue",
     "similarityID": "39c55cca76e7c3d8903f5e011ae29a7111050ae25f49a2963ee4c6912f5647fb",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Body Parameter With Wrong Property",
@@ -42,7 +42,7 @@
     "actualValue": "{\"type\": \"string\"} is not a valid property for body parameter",
     "issueType": "IncorrectValue",
     "similarityID": "4025ac923aaa18b4116f31d0626a983328afe2da4616df853d584afa3a505d2b",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Body Parameter With Wrong Property",
@@ -57,6 +57,6 @@
     "actualValue": "{\"type\": \"string\"} is not a valid property for body parameter",
     "issueType": "IncorrectValue",
     "similarityID": "0866f032fe9f1eb4c148f570d876436e86367862bc3193874150dcfdea36e646",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

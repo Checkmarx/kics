@@ -12,7 +12,7 @@
     "actualValue": "paths.{{/}}.{{get}}.responses.{{200}}.links.{{address}}.server.url does not use server object variables defined in the server object variables",
     "issueType": "IncorrectValue",
     "similarityID": "f2b5d8bd92932ecc42bc0ff1f3895f451065d8fc5f7f8bdd9c1195be3647e388",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Server URL Uses Undefined Variables",
@@ -27,7 +27,7 @@
     "actualValue": "paths.{{/}}.{{get}}.servers.{{0}}.url does not use server object variables defined in the server object variables",
     "issueType": "IncorrectValue",
     "similarityID": "c11b4df3536d8c572821b93b95c0a64d87c90895c585881282a1663ec1c44e7b",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Server URL Uses Undefined Variables",
@@ -42,7 +42,7 @@
     "actualValue": "paths.{{/}}.{{get}}.responses.{{200}}.links.{{address}}.server.url does not use server object variables defined in the server object variables",
     "issueType": "IncorrectValue",
     "similarityID": "9440aa939562934e27c81f1a8381b368fe8966101aacff6ccdfa9321abb049db",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Server URL Uses Undefined Variables",
@@ -57,6 +57,6 @@
     "actualValue": "paths.{{/}}.{{get}}.servers.{{0}}.url does not use server object variables defined in the server object variables",
     "issueType": "IncorrectValue",
     "similarityID": "8507e1156f0a439ce219895dfc282d9cc45f3c079cf9bbd84b17fe54b7f3cf06",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

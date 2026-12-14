@@ -12,7 +12,7 @@
     "actualValue": "kubernetes_pod_security_policy[example].spec.allow_privilege_escalation is set to true",
     "issueType": "IncorrectValue",
     "similarityID": "827b83092ba3a52cfaf01d768afecacac84b7c836c535246d05c47c090faaeb9",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "PSP Allows Privilege Escalation",
@@ -27,6 +27,6 @@
     "actualValue": "kubernetes_pod_security_policy[example2].spec.allow_privilege_escalation is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "c5de43955a6575b44450788b11577e99f124894104be31f86ef4d911c6865296",
-    "search_line": 50
+    "searchLine": 50
   }
 ]

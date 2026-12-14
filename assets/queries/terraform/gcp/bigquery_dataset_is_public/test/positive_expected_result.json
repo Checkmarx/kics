@@ -12,6 +12,6 @@
     "actualValue": "'access.special_group' is equal to 'allAuthenticatedUsers'",
     "issueType": "IncorrectValue",
     "similarityID": "6fa7f2ed6cf90b1e2521603ad41c1197b0d957e3d379761cf8fecf3c0260094a",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

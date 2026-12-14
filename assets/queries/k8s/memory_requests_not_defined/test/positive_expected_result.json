@@ -12,7 +12,7 @@
     "actualValue": "metadata.name={{memory-demo}}.spec.containers.name={{memory-demo-ctr-1}}.resources.requests.memory is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "404325384b8fdb074e83f2915637797155452a2655e570f658c15f47959064a6",
-    "search_line": 13
+    "searchLine": 13
   },
   {
     "queryName": "Memory Requests Not Defined",
@@ -27,7 +27,7 @@
     "actualValue": "metadata.name={{memory-demo-1}}.spec.containers.name={{memory-demo-ctr-2}}.resources.requests.memory is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "5997d1913819ded7f05177ee7b5fe371618bce5aae9667e1155f631504d8ff66",
-    "search_line": 27
+    "searchLine": 27
   },
   {
     "queryName": "Memory Requests Not Defined",
@@ -42,7 +42,7 @@
     "actualValue": "metadata.name={{memory-demo-2}}.spec.containers.name={{memory-demo-ctr-3}}.resources.requests.memory is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "cd62db406876dfb8fd1682185300301f8d8ad213852965ede97e6535404bc6d5",
-    "search_line": 40
+    "searchLine": 40
   },
   {
     "queryName": "Memory Requests Not Defined",
@@ -57,7 +57,7 @@
     "actualValue": "metadata.name={{memory-demo-3}}.spec.containers.name={{memory-demo-ctr-4}}.resources.requests.memory is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "2a92c59ae247bfa71bc24adf9534b030daa39ff71a11135be0753d563346e742",
-    "search_line": 59
+    "searchLine": 59
   },
   {
     "queryName": "Memory Requests Not Defined",
@@ -72,6 +72,6 @@
     "actualValue": "metadata.name={{test-deployment2}}.spec.template.spec.containers.name={{pause}}.resources.requests.memory is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "05fb663e3a5ae7e5fe4376a30fbb42a1cb1541ddf66d5ccdce1ac6df5d8f822e",
-    "search_line": 20
+    "searchLine": 20
   }
 ]

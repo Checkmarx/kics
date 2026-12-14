@@ -12,6 +12,6 @@
     "actualValue": "Docker compose file does not have 'security_opt' attribute",
     "issueType": "MissingAttribute",
     "similarityID": "17bd0bcfce4e41039a4b51ed436035d739e6842db0953ba6e693cce4dfc61a82",
-    "search_line": 4
+    "searchLine": 4
   }
 ]

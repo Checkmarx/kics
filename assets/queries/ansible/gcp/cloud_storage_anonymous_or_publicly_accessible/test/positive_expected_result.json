@@ -12,7 +12,7 @@
     "actualValue": "gcp_storage_bucket.default_object_acl.entity is 'allUsers' or 'allAuthenticatedUsers'",
     "issueType": "IncorrectValue",
     "similarityID": "9f7e6f735043378cec2d8f42c15413d12a81413003b6000560957da289b77988",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Cloud Storage Anonymous or Publicly Accessible",
@@ -27,7 +27,7 @@
     "actualValue": "gcp_storage_bucket.acl.entity is 'allUsers' or 'allAuthenticatedUsers'",
     "issueType": "IncorrectValue",
     "similarityID": "236333b5c675aa0fb8055441dcc268915b49d36949ec4f0ac19b8d42d6a4f188",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Cloud Storage Anonymous or Publicly Accessible",
@@ -42,6 +42,6 @@
     "actualValue": "gcp_storage_bucket.default_object_acl is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "5bfca4be0a579da3be3419751da202a5d7414c707f9166e298ac3e2cb07d6016",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

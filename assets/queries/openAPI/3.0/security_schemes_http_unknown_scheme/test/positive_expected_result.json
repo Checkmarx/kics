@@ -12,7 +12,7 @@
     "actualValue": "components.securitySchemes.{{petstore_auth}}.scheme is not registered in the IANA Authentication Scheme registry",
     "issueType": "IncorrectValue",
     "similarityID": "1b4e74559d20007731bd1c61daf96bc9deab84110fac828922491875bd16f9a7",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Security Scheme HTTP Unknown Scheme",
@@ -27,6 +27,6 @@
     "actualValue": "components.securitySchemes.{{petstore_auth}}.scheme is not registered in the IANA Authentication Scheme registry",
     "issueType": "IncorrectValue",
     "similarityID": "549c8b2a365e175997769ad98ed81641c31810da1b4e078e3d4cef14232fbe87",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

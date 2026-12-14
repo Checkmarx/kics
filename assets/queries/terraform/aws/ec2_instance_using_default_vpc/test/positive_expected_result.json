@@ -12,6 +12,6 @@
     "actualValue": "aws_instance[positive1].subnet_id is associated with a default VPC",
     "issueType": "IncorrectValue",
     "similarityID": "5fa312676b2c55265a88fc327e7c5b713596ff1fc97bf7e623ef2cdc90b41ac7",
-    "search_line": 6
+    "searchLine": 6
   }
 ]

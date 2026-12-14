@@ -12,6 +12,6 @@
     "actualValue": "metadata.name={{private-image-test-1}}.spec.containers.name={{uses-private-image}}.image does not include an image digest",
     "issueType": "IncorrectValue",
     "similarityID": "e1e2a413e7d000706301a0bd5a7274254aa93cb29fc5f2dd2006888a3e6e204a",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "'config.imageType' is ubuntu",
     "issueType": "IncorrectValue",
     "similarityID": "bdaca958f9dd1eee44fec53a984b94318e5e166079eec314b6d77e08489c31f6",
-    "search_line": 7
+    "searchLine": 7
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "Resources.s3Permission.Properties.Principal is wildcard",
     "issueType": "IncorrectValue",
     "similarityID": "d39a774849e2fcefc42bb906e5732fe2f0e13c7dda73518eac296f099c6ea43f",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Lambda Permission Principal Is Wildcard",
@@ -27,6 +27,6 @@
     "actualValue": "Resources.s3Permission.Properties.Principal is wildcard",
     "issueType": "IncorrectValue",
     "similarityID": "b4c3c6bf24a191f5490cb520b419f2c658243965be54f8f7f0520a7f7a1b46fc",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

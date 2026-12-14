@@ -12,7 +12,7 @@
     "actualValue": "SSLPolicy 'minTlsVersion' attribute is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "2fd803a384fe45498255e6dffb5de542e94ff73c41537f8bbb10005f9c827e9f",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "Google Compute SSL Policy Weak Cipher In Use",
@@ -27,6 +27,6 @@
     "actualValue": "SSLPolicy 'minTlsVersion' attribute is set to TLS_1_1",
     "issueType": "IncorrectValue",
     "similarityID": "c5a4a4440b9f3b1f15f63dc9afd41335960ea3fec0e1dce6c8c8ce13383569d1",
-    "search_line": 16
+    "searchLine": 16
   }
 ]

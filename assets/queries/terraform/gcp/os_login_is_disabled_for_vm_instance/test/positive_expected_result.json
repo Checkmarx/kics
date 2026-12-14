@@ -12,6 +12,6 @@
     "actualValue": "google_compute_instance[positive1].metadata.enable-oslogin is false",
     "issueType": "IncorrectValue",
     "similarityID": "8bff87fd59e09c254713229da2cde5fde42dd537c6949da27beb7a9a9067dd93",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

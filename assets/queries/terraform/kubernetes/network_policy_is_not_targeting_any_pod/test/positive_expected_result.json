@@ -12,6 +12,6 @@
     "actualValue": "kubernetes_network_policy[example].spec.pod_selector.match_labels is not targeting any pod",
     "issueType": "IncorrectValue",
     "similarityID": "95fa12507f4f20997da2701846a1541d11c4f00f236e3a113a68a8caa9476f6c",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

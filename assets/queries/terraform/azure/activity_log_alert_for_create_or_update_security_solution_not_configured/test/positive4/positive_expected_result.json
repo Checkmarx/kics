@@ -12,6 +12,6 @@
     "actualValue": "The 'azurerm_monitor_activity_log_alert[positive4_1]' resource monitors 'create or update security solution' events but is missing an 'action.action_group_id' field",
     "issueType": "MissingAttribute",
     "similarityID": "f51c42d9c3e9c596db49abf4128f333692125d74491ed3ac06eb3ac92b7f2774",
-    "search_line": 9
+    "searchLine": 9
   }
 ]

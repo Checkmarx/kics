@@ -12,7 +12,7 @@
     "actualValue": "'kuberneters_dashboard' is enabled inside the 'addons_config block'",
     "issueType": "IncorrectValue",
     "similarityID": "6679c333d5d25144060faae89d96c18bd94a554837824cfa9cf89a20c1b83fee",
-    "search_line": 8
+    "searchLine": 8
   },
   {
     "queryName": "Beta - Kubernetes Web UI Is Not Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "'addons_config' block is not defined with the 'kubernetes_dashboard' disabled",
     "issueType": "MissingAttribute",
     "similarityID": "55a1043bfa449434aa955355b7b1c4f62be49cb99e311ea8d1faa42de55a312f",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "Beta - Kubernetes Web UI Is Not Disabled",
@@ -42,7 +42,7 @@
     "actualValue": "'kubernetes_dashboard' is not defined inside the 'addons_config_version' block",
     "issueType": "MissingAttribute",
     "similarityID": "2dd924673b1b3f8240e44444314bdb9a4fd1d934d4f905467bf08fa2e1a35fc3",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "Beta - Kubernetes Web UI Is Not Disabled",
@@ -57,7 +57,7 @@
     "actualValue": "'kuberneters_dashboard' is enabled inside the 'addons_config block'",
     "issueType": "IncorrectValue",
     "similarityID": "d8c7617d65403d3b1e6d94c34c8e9f0c6b3aa52763618f940fa15b21b9a15deb",
-    "search_line": 8
+    "searchLine": 8
   },
   {
     "queryName": "Beta - Kubernetes Web UI Is Not Disabled",
@@ -72,6 +72,6 @@
     "actualValue": "'kuberneters_dashboard' is enabled inside the 'addons_config block'",
     "issueType": "IncorrectValue",
     "similarityID": "b40b0800f3d9700ec960818202939afd45333e51c3acfed06c5d218c28ebb6ea",
-    "search_line": 9
+    "searchLine": 9
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "gcp_compute_firewall.allowed.ip_protocol=tcp.ports contain SSH port (22) with unrestricted ingress traffic",
     "issueType": "IncorrectValue",
     "similarityID": "758a56bce1cf963f4fb8cb6f03fc8f047ec2682b3b3dd261e26ed62e2c86c861",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

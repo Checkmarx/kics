@@ -12,7 +12,7 @@
     "actualValue": "#/components/schemas/Address is not declared on components.schemas",
     "issueType": "MissingAttribute",
     "similarityID": "65072a7f86fa0210d1549a12bc1c33295dca4e069d5be2b59a50bcf784d0282d",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Example JSON Reference Outside Components Examples",
@@ -27,6 +27,6 @@
     "actualValue": "#/components/schemas/Address is not declared on components.schemas",
     "issueType": "MissingAttribute",
     "similarityID": "e3de07fa6e735cf8582cb5799288e5743acd2375c0c8e270d4695b6c8b87a438",
-    "search_line": 0
+    "searchLine": 0
   }
 ]

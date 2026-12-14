@@ -12,7 +12,7 @@
     "actualValue": "Resources.LambdaFunction3.Properties.Environment.Variables contains access key",
     "issueType": "IncorrectValue",
     "similarityID": "8a2841b8da21b94e9543c85cb3ab15951731221e3af8454e4f4c1973eec0a2be",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Hardcoded AWS Access Key In Lambda",
@@ -27,7 +27,7 @@
     "actualValue": "Resources.LambdaFunction4.Properties.Environment.Variables contains access key",
     "issueType": "IncorrectValue",
     "similarityID": "6caed1b228d47ae686ff328be82a24c3ecbc944fb61d66b21fbb462211014038",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Hardcoded AWS Access Key In Lambda",
@@ -42,7 +42,7 @@
     "actualValue": "Resources.LambdaFunction5.Properties.Environment.Variables contains access key",
     "issueType": "IncorrectValue",
     "similarityID": "9de08d872871cb30100e04977785e3aeb5ca8fce5fc874025a949e8361a9dc03",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Hardcoded AWS Access Key In Lambda",
@@ -57,6 +57,6 @@
     "actualValue": "Resources.LambdaFunction6.Properties.Environment.Variables contains access key",
     "issueType": "IncorrectValue",
     "similarityID": "5dcab68603be1a6777e0f461f043a7467874e1efa1d7cdcc13d8b5413d31aacc",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

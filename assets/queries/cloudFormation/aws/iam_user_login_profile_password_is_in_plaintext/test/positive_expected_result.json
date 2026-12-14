@@ -12,7 +12,7 @@
     "actualValue": "'Resources.myuser.Properties.LoginProfile.Password' is a string literal",
     "issueType": "IncorrectValue",
     "similarityID": "903c378ac9e178e1f7842ccfbf2fbbb45e2b3196159f7c4a6482455998ca733b",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "IAM User LoginProfile Password Is In Plaintext",
@@ -27,6 +27,6 @@
     "actualValue": "'Resources.myuser.Properties.LoginProfile.Password' is a string literal",
     "issueType": "IncorrectValue",
     "similarityID": "f35f1f839febfe4e38f47e90d1015ba28e94494330f0570e6f03da53716f8183",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

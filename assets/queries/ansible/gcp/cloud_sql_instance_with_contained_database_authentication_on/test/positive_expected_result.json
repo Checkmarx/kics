@@ -12,6 +12,6 @@
     "actualValue": "cloud_gcp_sql_instance.settings.database_flags.name is 'contained database authentication' and cloud_gcp_sql_instance.settings.database_flags.value is not 'off'",
     "issueType": "IncorrectValue",
     "similarityID": "cafb04c25a4a29306b68f516c01416f448439287239f3a9eb5fcdbcddd40fdd8",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

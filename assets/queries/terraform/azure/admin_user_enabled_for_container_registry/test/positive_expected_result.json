@@ -12,6 +12,6 @@
     "actualValue": "'admin_enabled' equal 'true'",
     "issueType": "IncorrectValue",
     "similarityID": "e8a2c3fe42c42441bb04c4882a8e9db173b8f5100678ed3e8aff3d59fbd4c38f",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

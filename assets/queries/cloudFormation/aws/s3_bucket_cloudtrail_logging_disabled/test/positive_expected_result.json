@@ -12,7 +12,7 @@
     "actualValue": "S3 bucket 'mybucketVulnerable' doesn't have logging enabled",
     "issueType": "MissingAttribute",
     "similarityID": "a79b84a2df283ef3ab2a11604ec63a0fdaf44166138b424138ea9c747e7d2336",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "S3 Bucket CloudTrail Logging Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "S3 bucket 'mybucketVulnerable' doesn't have logging enabled",
     "issueType": "MissingAttribute",
     "similarityID": "8c79c2de09453c7f9eb1b91b0ebc8d201110c4d3adf6bbe6e4a83d9d9702524b",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

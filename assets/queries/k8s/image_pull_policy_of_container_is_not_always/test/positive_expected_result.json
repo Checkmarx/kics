@@ -12,7 +12,7 @@
     "actualValue": "metadata.name={{private-image-test-always}}.spec.containers.name={{uses-private-image}}.imagePullPolicy relies on mutable images in cache",
     "issueType": "IncorrectValue",
     "similarityID": "c74339891995d9c00530ea1561340097b8fb6f18bd314d56137d0b9774f6c5a8",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "Image Pull Policy Of The Container Is Not Set To Always",
@@ -27,7 +27,7 @@
     "actualValue": "metadata.name={{deployment-with-image-pull-policy}}.spec.template.spec.containers.name={{nginx}}.imagePullPolicy relies on mutable images in cache",
     "issueType": "IncorrectValue",
     "similarityID": "0a14c1e2c1ad9b1d635ae7b4e539f6d36199c471ffcdc8f4711d9ef4e5c421c4",
-    "search_line": 18
+    "searchLine": 18
   },
   {
     "queryName": "Image Pull Policy Of The Container Is Not Set To Always",
@@ -42,6 +42,6 @@
     "actualValue": "metadata.name={{deployment-with-image-pull-policy1}}.spec.template.spec.containers.name={{nginx}}.imagePullPolicy relies on mutable images in cache",
     "issueType": "MissingAttribute",
     "similarityID": "a4f7d2f3bc91c2f7df97224a70760355288e237ac115ae079fc45423714b0e9f",
-    "search_line": 16
+    "searchLine": 16
   }
 ]

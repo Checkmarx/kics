@@ -12,7 +12,7 @@
     "actualValue": "Resources.ElasticacheCluster.Properties.CacheSubnetGroupName is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "090112d4e7ee690638d4d257825628d2aa0d102e473aba83a9267e056c6f3517",
-    "search_line": 4
+    "searchLine": 4
   },
   {
     "queryName": "ElastiCache Without VPC",
@@ -27,6 +27,6 @@
     "actualValue": "Resources.ElasticacheCluster.Properties.CacheSubnetGroupName is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "a1e3227d59979966544e1b91bea05de04cde08febc80926b98bab41397d0b1f3",
-    "search_line": 5
+    "searchLine": 5
   }
 ]

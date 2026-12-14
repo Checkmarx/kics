@@ -12,6 +12,6 @@
     "actualValue": "'ssl_minimal_tls_version_enforced' is defined to 'TLS1_1'",
     "issueType": "IncorrectValue",
     "similarityID": "ea35140c5682af776cda944589bb298454fa02dd1ca0eb42a9743d66ef7871e9",
-    "search_line": 10
+    "searchLine": 10
   }
 ]

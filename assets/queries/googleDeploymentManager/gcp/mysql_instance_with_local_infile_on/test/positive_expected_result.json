@@ -12,6 +12,6 @@
     "actualValue": "'settings.databaseFlags[0]' is equal to 'on'",
     "issueType": "IncorrectValue",
     "similarityID": "d693fffb7ed1b4ab2f7b36adb454763c3006c7be77c2f4dfd340971f7bbb425d",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

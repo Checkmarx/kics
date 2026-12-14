@@ -12,7 +12,7 @@
     "actualValue": "'aws_alb[foo]' is not 'internal' and does not have a 'aws_wafregional_web_acl_association' associated",
     "issueType": "MissingAttribute",
     "similarityID": "b33d55a182d1ab6d16c419fe459e09f8560f5947acacd19b87f940c012055cbd",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "ALB Is Not Integrated With WAF",
@@ -27,6 +27,6 @@
     "actualValue": "'aws_lb[alb]' is not 'internal' and does not have a 'aws_wafregional_web_acl_association' associated",
     "issueType": "MissingAttribute",
     "similarityID": "2271993c6a2a87b5c95e9016952071bc2c07171ad77b9c1f4b503d4edac1ef0b",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

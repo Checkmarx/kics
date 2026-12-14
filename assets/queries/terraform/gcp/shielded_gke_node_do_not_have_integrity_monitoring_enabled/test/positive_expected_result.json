@@ -12,7 +12,7 @@
     "actualValue": "'node_config.shielded_instance_config.enable_integrity_monitoring' is not defined to 'true'",
     "issueType": "IncorrectValue",
     "similarityID": "c82d5b77b9fe9d9d9aabc0c286a75b9d792b031b1881f47c175b0e73f03ab421",
-    "search_line": 8
+    "searchLine": 8
   },
   {
     "queryName": "Beta - Shielded GKE Node Do Not Have Integrity Monitoring Enabled",
@@ -27,6 +27,6 @@
     "actualValue": "'node_config.shielded_instance_config.enable_integrity_monitoring' is not defined to 'true'",
     "issueType": "IncorrectValue",
     "similarityID": "4e1991a8aa37922766bb900c24684e05b0c6d5b6c036ca8b5ef0044d8c6df259",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

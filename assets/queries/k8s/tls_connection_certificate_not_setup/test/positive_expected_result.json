@@ -12,7 +12,7 @@
     "actualValue": "TLS --tls-cert-file connection not set",
     "issueType": "MissingAttribute",
     "similarityID": "39808c5e9b140ba2cdabefca6260a14d35416fa971e4b97b3a22d0843c227aae",
-    "search_line": 11
+    "searchLine": 11
   },
   {
     "queryName": "TSL Connection Certificate Not Setup",
@@ -27,7 +27,7 @@
     "actualValue": "TLS --tls-private-key-file connection not set",
     "issueType": "MissingAttribute",
     "similarityID": "40c017b864d1e05911c7a2205954a5a1033c9f32c28bdea1b05015a6c7b6ef3e",
-    "search_line": 11
+    "searchLine": 11
   },
   {
     "queryName": "TSL Connection Certificate Not Setup",
@@ -42,7 +42,7 @@
     "actualValue": "TLS tlsCertFile connection not set",
     "issueType": "MissingAttribute",
     "similarityID": "a4c69270f56643c01f7791204dcae53159ff11ac265edf47bc6b15dd33a36f90",
-    "search_line": 2
+    "searchLine": 2
   },
   {
     "queryName": "TSL Connection Certificate Not Setup",
@@ -57,7 +57,7 @@
     "actualValue": "TLS tlsPrivateKeyFile connection not set",
     "issueType": "MissingAttribute",
     "similarityID": "8b1fe23a5c17aef9b86bef4b92d59551faf57f5c61df2565e114206192a4745e",
-    "search_line": 2
+    "searchLine": 2
   },
   {
     "queryName": "TSL Connection Certificate Not Setup",
@@ -72,6 +72,6 @@
     "actualValue": "TLS tlsPrivateKeyFile connection not set",
     "issueType": "MissingAttribute",
     "similarityID": "926e202a5b0e07e2b68c7e3237e18a601716426feb612e31dd353828f1be841c",
-    "search_line": 2
+    "searchLine": 2
   }
 ]

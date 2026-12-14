@@ -12,7 +12,7 @@
     "actualValue": "gcp_dns_managed_zone.dnssec_config is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "cd3422112730a0623905f72579857c2d253f59a39ec1cc414aa83806fc339aad",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Cloud DNS Without DNSSEC",
@@ -27,7 +27,7 @@
     "actualValue": "gcp_dns_managed_zone.dnssec_config.state is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "4f60d691d90cf9de9051f1d1c1d2f39a225b6a894a206c73972c0cd32cc4e519",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Cloud DNS Without DNSSEC",
@@ -42,6 +42,6 @@
     "actualValue": "gcp_dns_managed_zone.dnssec_config.state is not equal to 'on'",
     "issueType": "IncorrectValue",
     "similarityID": "6214324194a3e593b9c09ce76d0bd484611a9de64eed15ecf06c98fc268391df",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "'aws_ecs_cluster[foo].setting.name' is not set to 'containerInsights' and/or 'aws_ecs_cluster[foo].setting.value' is not set to 'enabled'",
     "issueType": "IncorrectValue",
     "similarityID": "1c969081093b3aac33b217a9c778d2ee8a5fdde6249647c04a59fdb1d22b6a32",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "metadata.name={{example}}.spec.privileged is true",
     "issueType": "IncorrectValue",
     "similarityID": "af994f63f8f3bb611624960410d1843b339b637855b9c6d9ca6a57441d198f6a",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

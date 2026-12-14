@@ -12,6 +12,6 @@
     "actualValue": "role cosmic is associated with a policy that has Action set to 'iam:SetDefaultPolicyVersion' and Resource set to '*'",
     "issueType": "IncorrectValue",
     "similarityID": "fc7c33f0b52abf485e0724a9920ba04b646cc9cdfeecc31768113342adc3934b",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

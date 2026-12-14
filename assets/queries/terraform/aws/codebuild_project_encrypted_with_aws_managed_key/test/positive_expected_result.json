@@ -12,6 +12,6 @@
     "actualValue": "CodeBuild Project is encrypted with AWS managed key",
     "issueType": "IncorrectValue",
     "similarityID": "d09b258100bca147b19b8b12f6a296541c814579c7a8a767fe7d1a6c2c62e63a",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

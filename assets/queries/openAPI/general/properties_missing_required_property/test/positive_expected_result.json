@@ -12,7 +12,7 @@
     "actualValue": "components.requestBodies.NewItem.content.{{application/x-www-form-urlencoded}}.schema.properties.code.required.name is missing",
     "issueType": "MissingAttribute",
     "similarityID": "d8ab3ee03851198753d21c60bea649cdb033e685043522d4b9731183556eebfb",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Properties Missing Required Property (v3)",
@@ -27,7 +27,7 @@
     "actualValue": "components.requestBodies.NewItem.content.{{application/x-www-form-urlencoded}}.schema.properties.code.required.name is missing",
     "issueType": "MissingAttribute",
     "similarityID": "45dbb3e6819afa2b361a008efa438bef2ab853131d9c1a800f95e008df07959b",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Properties Missing Required Property (v3)",
@@ -42,7 +42,7 @@
     "actualValue": "paths.{{/}}.parameters.schema.properties.code.required.name is missing",
     "issueType": "MissingAttribute",
     "similarityID": "3156298b13727cbb4a9d57faf7ab47b3369d05e17dd0b4d469424365276d7a7e",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Properties Missing Required Property (v3)",
@@ -57,7 +57,7 @@
     "actualValue": "paths.{{/}}.parameters.schema.properties.code.required.name is missing",
     "issueType": "MissingAttribute",
     "similarityID": "9dd1585cb770ea725ab4390ae09537c82dc5a632fc61cba6a97632aa6a492e96",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Properties Missing Required Property (v2)",
@@ -72,7 +72,7 @@
     "actualValue": "definitions.MyObject.properties.code.required.name is missing",
     "issueType": "MissingAttribute",
     "similarityID": "edc31e6de5c437fff1ea967d2d82d22b80c6b8b9d6348f1219e7c0a9e39565ea",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Properties Missing Required Property (v2)",
@@ -87,6 +87,6 @@
     "actualValue": "definitions.MyObject.properties.code.required.name is missing",
     "issueType": "MissingAttribute",
     "similarityID": "3f0069688c75e20085e285aa8d11abebf731c078df1698bf75fbb5ddbab8abc0",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "'policy.Statement.Action' is a 'List' action when 'policy.Statement.Principal' contains '*'",
     "issueType": "IncorrectValue",
     "similarityID": "64008ee65b8949de857e301e03f7898ef50759eacccfcc8705df0ff49c39a23a",
-    "search_line": 4
+    "searchLine": 4
   },
   {
     "queryName": "S3 Bucket Allows List Action From All Principals",
@@ -27,7 +27,7 @@
     "actualValue": "'policy.Statement.Action' is a 'List' action when 'policy.Statement.Principal' contains '*'",
     "issueType": "IncorrectValue",
     "similarityID": "95253dd82765a9ec55c0067f18291de1e9ce82af6df873940c2acac8d9fc31f6",
-    "search_line": 4
+    "searchLine": 4
   },
   {
     "queryName": "S3 Bucket Allows List Action From All Principals",
@@ -42,6 +42,6 @@
     "actualValue": "'policy.Statement.Action' is a 'List' action when 'policy.Statement.Principal' contains '*'",
     "issueType": "IncorrectValue",
     "similarityID": "4c65a85b6fd9fdf7241e795a1b2c66def114bdb5eb68d46ee51012298206d17a",
-    "search_line": 12
+    "searchLine": 12
   }
 ]

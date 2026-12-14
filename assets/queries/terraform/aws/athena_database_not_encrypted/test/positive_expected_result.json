@@ -12,6 +12,6 @@
     "actualValue": "aws_athena_database[{{hoge}}] encryption_configuration is missing",
     "issueType": "MissingAttribute",
     "similarityID": "fd8ca5d948c70dc7499a17ef4171b3cb832115f8fcfe1a3074899da0733c225d",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

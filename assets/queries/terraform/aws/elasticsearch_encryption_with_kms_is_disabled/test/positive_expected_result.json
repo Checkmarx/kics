@@ -12,6 +12,6 @@
     "actualValue": "'aws_elasticsearch_domain[positive1].encrypt_at_rest.kms_key_id' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "0c7750524064e21e5f226ae0be612857f6820fdfae57a966226391ac8c2ffb5f",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

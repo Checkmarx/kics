@@ -12,7 +12,7 @@
     "actualValue": "'become' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "8cf6517f331237327c182aae7c355313225bae5e7d3bd6705e1864c771156115",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Privilege Escalation Using Become Plugin",
@@ -27,7 +27,7 @@
     "actualValue": "'become' is set to 'false'",
     "issueType": "MissingAttribute",
     "similarityID": "0a89b1b82f1f702ca00522bec4b494513a58bac39787351704f83f00acc7e6fa",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Privilege Escalation Using Become Plugin",
@@ -42,7 +42,7 @@
     "actualValue": "'become' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "69e448b190e043a33bb14eb9fb31323c5f82dc9264235f39adbc36753aee5886",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Privilege Escalation Using Become Plugin",
@@ -57,7 +57,7 @@
     "actualValue": "'become' is set to 'false'",
     "issueType": "MissingAttribute",
     "similarityID": "d531cd6e59488524c28027c2f998ffb6bf4f83c6c0680609072a9d887994e8f0",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Privilege Escalation Using Become Plugin",
@@ -72,7 +72,7 @@
     "actualValue": "'become' is set to 'false'",
     "issueType": "MissingAttribute",
     "similarityID": "7db61dcf575267907570fe3c5748155a06a6924937b9236d39cf5f6f49329003",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Privilege Escalation Using Become Plugin",
@@ -87,6 +87,6 @@
     "actualValue": "'become' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "46c739ccd4c4b667e0a337a4172e37e60357ebff19f3bc729f7450d5d16d565a",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

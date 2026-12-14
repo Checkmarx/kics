@@ -12,7 +12,7 @@
     "actualValue": "Resources.myCacheCluster3.Properties.AZMode is 'single-az",
     "issueType": "IncorrectValue",
     "similarityID": "47cf39490c5f2445a59ff08379d607db9e18ae4c0d9465fdffc79434d728f53c",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "ElastiCache Nodes Not Created Across Multi AZ",
@@ -27,7 +27,7 @@
     "actualValue": "Resources.myCacheCluster4.Properties.AZMode is not defined, default value is 'single-az'",
     "issueType": "MissingAttribute",
     "similarityID": "8f5c1e2e44b55b104749c518e82cb1460b3a463c622b9245b62b8fa42c5cb6f8",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "ElastiCache Nodes Not Created Across Multi AZ",
@@ -42,7 +42,7 @@
     "actualValue": "Resources.myCacheCluster5.Properties.AZMode is 'single-az",
     "issueType": "IncorrectValue",
     "similarityID": "8070523e8dd2d443ce2b689f824adf59e1e668303056301973677ac1ab83dbf0",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "ElastiCache Nodes Not Created Across Multi AZ",
@@ -57,6 +57,6 @@
     "actualValue": "Resources.myCacheCluster6.Properties.AZMode is not defined, default value is 'single-az'",
     "issueType": "MissingAttribute",
     "similarityID": "6a5b56eea6302d1bdad01826d54a4ff8f8b224cf7d2e414cd8c1940931f9b3ac",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

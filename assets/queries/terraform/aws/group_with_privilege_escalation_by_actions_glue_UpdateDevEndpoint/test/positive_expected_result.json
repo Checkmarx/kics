@@ -12,6 +12,6 @@
     "actualValue": "group cosmic is associated with a policy that has Action set to 'glue:UpdateDevEndpoint' and Resource set to '*'",
     "issueType": "IncorrectValue",
     "similarityID": "5268d10fe6546653fa882389bc14936770dbe2e7e8526a08c2d5642ec57f1b98",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

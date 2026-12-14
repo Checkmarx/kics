@@ -12,7 +12,7 @@
     "actualValue": "metadata.name={{frontend1}} does not have a 'LimitRange' policy associated",
     "issueType": "MissingAttribute",
     "similarityID": "6e145e941f601639b0bc8bbd19a5564083192d7311883620eff67d344474f903",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "Pod or Container Without LimitRange",
@@ -27,7 +27,7 @@
     "actualValue": "metadata.name={{frontend2}} does not have a 'LimitRange' policy associated",
     "issueType": "MissingAttribute",
     "similarityID": "40c0690b8278167588efccdcea8b10b52de21198c773c6c0d8f125cb78977fd3",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Pod or Container Without LimitRange",
@@ -42,7 +42,7 @@
     "actualValue": "metadata.name={{fluentd-elasticsearch}} does not have a 'LimitRange' policy associated",
     "issueType": "MissingAttribute",
     "similarityID": "ccccc4bea2c9e51899a6e943ebbc069b3b0ef79bf7794b5a194521d9d4b4c5a4",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "Pod or Container Without LimitRange",
@@ -57,6 +57,6 @@
     "actualValue": "metadata.name={{webcontent}} does not have a 'LimitRange' policy associated",
     "issueType": "MissingAttribute",
     "similarityID": "8b323d447f0b76979b30ab8e813d91206206b477a08392d4cf74bf835ddba6ed",
-    "search_line": 5
+    "searchLine": 5
   }
 ]

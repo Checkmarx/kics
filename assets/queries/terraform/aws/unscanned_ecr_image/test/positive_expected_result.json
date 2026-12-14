@@ -12,7 +12,7 @@
     "actualValue": "aws_ecr_repository[positive1].image_scanning_configuration is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "67e0445ccba8ae94167cd967c4f2a2357ae6052152287b0c37bc2b33a0da0026",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "Unscanned ECR Image",
@@ -27,6 +27,6 @@
     "actualValue": "aws_ecr_repository[positive2].image_scanning_configuration.scan_on_push is false",
     "issueType": "IncorrectValue",
     "similarityID": "7b0aeeaaef2089b7551f160222464b56bb54faa8a10cf92f153841d6325f77df",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

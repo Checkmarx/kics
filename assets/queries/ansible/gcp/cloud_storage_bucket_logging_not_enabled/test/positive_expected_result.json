@@ -12,6 +12,6 @@
     "actualValue": "gcp_storage_bucket.logging is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "7c64f208fcd63b95ec78d3987860ae2f7995708267a5243b3d72d80eb497bbf4",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "'azurerm_redis_cache[positive1].patch_schedule' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "11a990f105cce543130a2015c7fde0efffab2b190b57b313c58d470664516485",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

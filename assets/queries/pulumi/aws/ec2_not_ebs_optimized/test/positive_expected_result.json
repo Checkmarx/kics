@@ -12,7 +12,7 @@
     "actualValue": "Attribute 'ebsOptimized' is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "1f9aa3142bb4ffa22ff1b9aed7156e46199b945fcbeeacb2da0ee9d949a3c563",
-    "search_line": 10
+    "searchLine": 10
   },
   {
     "queryName": "EC2 Not EBS Optimized",
@@ -27,6 +27,6 @@
     "actualValue": "Attribute 'ebsOptimized' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "124dcf1e0374378bcacd405b6703fecc97b5c53d6bd7b13898bf7acb136d9878",
-    "search_line": 18
+    "searchLine": 18
   }
 ]

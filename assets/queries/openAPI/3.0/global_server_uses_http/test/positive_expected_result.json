@@ -12,7 +12,7 @@
     "actualValue": "Global servers' URL are not using HTTPS protocol",
     "issueType": "IncorrectValue",
     "similarityID": "460b56fd2abcbb21027225854a77b7069d96dd4955a81ece7dd2e967636f1029",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Global Server Object Uses HTTP",
@@ -27,7 +27,7 @@
     "actualValue": "Global servers' URL are not using HTTPS protocol",
     "issueType": "IncorrectValue",
     "similarityID": "67d38b07b6fe383622eea9620018ae44fd357ca1811b7586181581d393445b49",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Global Server Object Uses HTTP",
@@ -42,6 +42,6 @@
     "actualValue": "Global servers array is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "24e62432980c7b57fad53ae30030956670f254f70a274eaba9acb62910061804",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

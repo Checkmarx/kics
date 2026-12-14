@@ -12,7 +12,7 @@
     "actualValue": "DBCluster.enableCloudwatchLogsExports is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "4f2aa8422793e870503917c8e4bfe916b14ea29b628341eaf48666cd01c76458",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "DocDB Logging Is Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "DBCluster.enableCloudwatchLogsExports has the following missing values: audit, profiler",
     "issueType": "IncorrectValue",
     "similarityID": "b219b9e0038478725917a0c2eb32ff214520940d6aba14a33acd9226e8d951f0",
-    "search_line": 26
+    "searchLine": 26
   },
   {
     "queryName": "DocDB Logging Is Disabled",
@@ -42,6 +42,6 @@
     "actualValue": "DBCluster.enableCloudwatchLogsExports has the following missing values: profiler",
     "issueType": "IncorrectValue",
     "similarityID": "2de4613e22fdfd350802f6311f59083dbdda4ff710ee618ae8c2f5261d67483a",
-    "search_line": 26
+    "searchLine": 26
   }
 ]

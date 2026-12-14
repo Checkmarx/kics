@@ -12,6 +12,6 @@
     "actualValue": "'azurerm_data_protection_backup_vault[positive].soft_delete' is set to 'off'",
     "issueType": "IncorrectValue",
     "similarityID": "42a3baf13950902ff7622687759fa4302c6739b6e6a61a4c4888fdb91ae44763",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

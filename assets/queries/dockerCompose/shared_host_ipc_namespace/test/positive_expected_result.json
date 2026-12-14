@@ -12,7 +12,7 @@
     "actualValue": "Docker compose file has 'ipc' attribute as host",
     "issueType": "IncorrectValue",
     "similarityID": "483a6009279eed88c424416edcfd25feae9e49a2bc28ea5c7a5b6bdac9538b47",
-    "search_line": 10
+    "searchLine": 10
   },
   {
     "queryName": "Shared Host IPC Namespace",
@@ -27,6 +27,6 @@
     "actualValue": "Docker compose file has 'ipc' attribute as host",
     "issueType": "IncorrectValue",
     "similarityID": "cb347a46a84d1f50b8831638ed408f241ed27e5da46c92e9017f6d7e80e97d25",
-    "search_line": 13
+    "searchLine": 13
   }
 ]

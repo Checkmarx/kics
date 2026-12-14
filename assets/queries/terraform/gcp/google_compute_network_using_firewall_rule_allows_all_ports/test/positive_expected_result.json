@@ -12,6 +12,6 @@
     "actualValue": "'google_compute_network[positive1]' is using a firewall rule that allows access to all ports",
     "issueType": "IncorrectValue",
     "similarityID": "680af2837ab4db7c5b71f558f8bd60aad0787bdb30061dddb23419a9545d01d3",
-    "search_line": 17
+    "searchLine": 17
   }
 ]

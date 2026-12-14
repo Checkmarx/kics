@@ -12,7 +12,7 @@
     "actualValue": "'Resources.mybucket.Properties' doesn't have property 'LoggingConfiguration'",
     "issueType": "MissingAttribute",
     "similarityID": "69e07186c3b36f0cc894deda662aaa9d39fdd3fc3705ac17a92b3278043cfe69",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "S3 Bucket Logging Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "'Resources.mybucket.Properties' doesn't have property 'LoggingConfiguration'",
     "issueType": "MissingAttribute",
     "similarityID": "a476bba3227e688a0f8e71d8457741356eade888facab9142a24f21d1646dfbf",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

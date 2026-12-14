@@ -12,6 +12,6 @@
     "actualValue": "'azurerm_security_center_contact[positive].email' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "a7da8d11606369bbdcff9c529e91a6e4632340e9dcec1c03ff9b0858fee44d66",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

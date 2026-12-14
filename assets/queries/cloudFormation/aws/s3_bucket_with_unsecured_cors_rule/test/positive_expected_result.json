@@ -12,7 +12,7 @@
     "actualValue": "Resources.S3Bucket.Properties.CorsConfiguration.CorsRules[0] allows all methods, all headers or several origins",
     "issueType": "IncorrectValue",
     "similarityID": "2549fde51b787ebbdc715aea66b189333f93c56cca84da25ffa6278f0158d20f",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "S3 Bucket With Unsecured CORS Rule",
@@ -27,6 +27,6 @@
     "actualValue": "Resources.S3Bucket.Properties.CorsConfiguration.CorsRules[0] allows all methods, all headers or several origins",
     "issueType": "IncorrectValue",
     "similarityID": "00f6d77b083230ee9c7d68bc821ba50127e93dd97f1a4708e1e384312ff6e2ab",
-    "search_line": 14
+    "searchLine": 14
   }
 ]

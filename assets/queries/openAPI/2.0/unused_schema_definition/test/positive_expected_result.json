@@ -12,7 +12,7 @@
     "actualValue": "responses definition 'Tag' is not being used",
     "issueType": "MissingAttribute",
     "similarityID": "532f0b657e0ceb5034546a03a32fa58889129e741ed5567eb1a2c6bccde3307e",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Global Schema Definition Not Being Used",
@@ -27,6 +27,6 @@
     "actualValue": "responses definition 'Tag' is not being used",
     "issueType": "MissingAttribute",
     "similarityID": "62b357cfdbb449c1fb47c46ca2369d803d4bd4d2603ea553aefa8d9fca51f5c9",
-    "search_line": 0
+    "searchLine": 0
   }
 ]

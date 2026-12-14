@@ -12,7 +12,7 @@
     "actualValue": "COPY --from references the current FROM alias",
     "issueType": "IncorrectValue",
     "similarityID": "8a71739619c9913839bc39086f4ae1efc646243aa5d5b0e29f754edcaaab4f01",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "COPY '--from' References Current FROM Alias",
@@ -27,6 +27,6 @@
     "actualValue": "COPY --from references the current FROM alias",
     "issueType": "IncorrectValue",
     "similarityID": "c1fdda660579d25f07f5fc4a3778343928acee099187f107e78b0afc9019ea64",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

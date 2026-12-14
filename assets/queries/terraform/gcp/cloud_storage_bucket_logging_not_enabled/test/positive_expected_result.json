@@ -12,6 +12,6 @@
     "actualValue": "'google_storage_bucket.logging' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "1b88e96832d3ba86cc161031054bbd15788a733f9beed64d989663c35f142653",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "resource with type 'Microsoft.Storage/storageAccounts' has the 'properties.networkAcls.defaultAction' set to 'Allow'",
     "issueType": "IncorrectValue",
     "similarityID": "f33806146ab15fbe38516977a24693f1fa1e46f22542aea19e1ea13709abfc1f",
-    "search_line": 19
+    "searchLine": 19
   },
   {
     "queryName": "Storage Account Allows Default Network Access",
@@ -27,7 +27,7 @@
     "actualValue": "resource with type 'Microsoft.Storage/storageAccounts' has the 'properties.networkAcls.defaultAction' set to 'Allow'",
     "issueType": "IncorrectValue",
     "similarityID": "07e6f7478ec906bed971a90508bbc161178932318525c0e5563fc99342260238",
-    "search_line": 41
+    "searchLine": 41
   },
   {
     "queryName": "Storage Account Allows Default Network Access",
@@ -42,7 +42,7 @@
     "actualValue": "resource with type 'Microsoft.Storage/storageAccounts' doesn't have 'properties.networkAcls.defaultAction' defined",
     "issueType": "MissingAttribute",
     "similarityID": "4863139fa310c3fd6645d967a90196c0a04ddede3b173eb3a16664d1940f2523",
-    "search_line": 12
+    "searchLine": 12
   },
   {
     "queryName": "Storage Account Allows Default Network Access",
@@ -57,7 +57,7 @@
     "actualValue": "resource with type 'Microsoft.Storage/storageAccounts' doesn't have 'properties.networkAcls.defaultAction' defined",
     "issueType": "MissingAttribute",
     "similarityID": "2c30938fd4273cff9c90c76b7cd6b1607295934fb291725e910e040a69b9c046",
-    "search_line": 18
+    "searchLine": 18
   },
   {
     "queryName": "Storage Account Allows Default Network Access",
@@ -72,7 +72,7 @@
     "actualValue": "resource with type 'Microsoft.Storage/storageAccounts' apiVersion is older than 2017 and doesn't enable setting networkAcls",
     "issueType": "IncorrectValue",
     "similarityID": "be4cf2937163526b0801ad56b04502a129bb72b2ae80bccb46d75785b98bbfeb",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "Storage Account Allows Default Network Access",
@@ -87,7 +87,7 @@
     "actualValue": "resource with type 'Microsoft.Storage/storageAccounts' apiVersion is older than 2017 and doesn't enable setting networkAcls",
     "issueType": "IncorrectValue",
     "similarityID": "8af0ce4ee97f94cc6e188433ca4479a91fadc477f3339fd07c2922e1d0cc2966",
-    "search_line": 8
+    "searchLine": 8
   },
   {
     "queryName": "Storage Account Allows Default Network Access",
@@ -102,7 +102,7 @@
     "actualValue": "resource with type 'Microsoft.Storage/storageAccounts' has the 'properties.networkAcls.defaultAction' set to 'Allow'",
     "issueType": "IncorrectValue",
     "similarityID": "7bd4185f48864ced6ccbd83a3d907c30816fa677d16889c823a58fa2c522003f",
-    "search_line": 19
+    "searchLine": 19
   },
   {
     "queryName": "Storage Account Allows Default Network Access",
@@ -117,7 +117,7 @@
     "actualValue": "resource with type 'Microsoft.Storage/storageAccounts' has the 'properties.networkAcls.defaultAction' set to 'Allow'",
     "issueType": "IncorrectValue",
     "similarityID": "665699adc3fbce468e02edc60c89b6e241d78e3dfcb0008586de996dcfd2c6fe",
-    "search_line": 43
+    "searchLine": 43
   },
   {
     "queryName": "Storage Account Allows Default Network Access",
@@ -132,7 +132,7 @@
     "actualValue": "resource with type 'Microsoft.Storage/storageAccounts' doesn't have 'properties.networkAcls.defaultAction' defined",
     "issueType": "MissingAttribute",
     "similarityID": "7e940af577b23c01ee4cc3952283ff24993ca8b42dff390b4462432aac1eb4b6",
-    "search_line": 12
+    "searchLine": 12
   },
   {
     "queryName": "Storage Account Allows Default Network Access",
@@ -147,7 +147,7 @@
     "actualValue": "resource with type 'Microsoft.Storage/storageAccounts' doesn't have 'properties.networkAcls.defaultAction' defined",
     "issueType": "MissingAttribute",
     "similarityID": "cc1ebe959e773e1d7d87386f7f8581a5d3366845fc20795f0624758cceb9d727",
-    "search_line": 20
+    "searchLine": 20
   },
   {
     "queryName": "Storage Account Allows Default Network Access",
@@ -162,7 +162,7 @@
     "actualValue": "resource with type 'Microsoft.Storage/storageAccounts' apiVersion is older than 2017 and doesn't enable setting networkAcls",
     "issueType": "IncorrectValue",
     "similarityID": "331fa07adce78ddbbaf9a2e7ab5f8cb0d0341057cb5db178bd98fff0285ceefb",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "Storage Account Allows Default Network Access",
@@ -177,6 +177,6 @@
     "actualValue": "resource with type 'Microsoft.Storage/storageAccounts' apiVersion is older than 2017 and doesn't enable setting networkAcls",
     "issueType": "IncorrectValue",
     "similarityID": "febc01557f4a85e69a6962a28d80d1c27aaee3bd3d4485fdd88fbe36c3517ed0",
-    "search_line": 10
+    "searchLine": 10
   }
 ]

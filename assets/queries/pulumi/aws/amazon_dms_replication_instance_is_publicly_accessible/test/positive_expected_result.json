@@ -12,7 +12,7 @@
     "actualValue": "Attribute 'publiclyAccessible' is defined to 'true'",
     "issueType": "IncorrectValue",
     "similarityID": "4100151b5ae77aa2d404847b6639892fa01a7ec41c69bb9e2c94eded3dad9ed7",
-    "search_line": 44
+    "searchLine": 44
   },
   {
     "queryName": "Amazon DMS Replication Instance Is Publicly Accessible",
@@ -27,6 +27,6 @@
     "actualValue": "Attribute 'publiclyAccessible' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "d3d0c736e58e836b633160bef96717b2b3eef7833ef780fda2a9bc574de1d8a7",
-    "search_line": 35
+    "searchLine": 35
   }
 ]

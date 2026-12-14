@@ -12,7 +12,7 @@
     "actualValue": "google_compute_instance[positive1].metadata.serial-port-enable is true",
     "issueType": "IncorrectValue",
     "similarityID": "c9c86d13770d795fbbef91d238cb07701951c8919df1112b95b7e7f35c02f343",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Serial Ports Are Enabled For VM Instances",
@@ -27,7 +27,7 @@
     "actualValue": "google_compute_project_metadata[positive2].metadata.serial-port-enable is true",
     "issueType": "IncorrectValue",
     "similarityID": "82e965959c37d4aeadac8e9748012c8849c5bb36231f25f9304d6da768e153d2",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Serial Ports Are Enabled For VM Instances",
@@ -42,6 +42,6 @@
     "actualValue": "google_compute_project_metadata[positive3].value is true",
     "issueType": "IncorrectValue",
     "similarityID": "97550b5c00fbe572679c16c5d41e56ac83e4ff8a311e6b9e17555473f094e192",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

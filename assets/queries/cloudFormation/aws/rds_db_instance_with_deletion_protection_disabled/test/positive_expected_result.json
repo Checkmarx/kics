@@ -12,7 +12,7 @@
     "actualValue": "Resources.MyDBSmall.Properties.DeletionProtection is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "8bbb6da736c91605fdf8c1d94455f8c1d4ea0ed186902c9390d298c7ea962884",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "RDS DB Instance With Deletion Protection Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "Resources.MyDBSmall1.Properties.DeletionProtection is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "a4e54570f4eab1192bacbd6cbebf21c74aabc2d8ebe4c5caec3a1cefb57fd5bb",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "RDS DB Instance With Deletion Protection Disabled",
@@ -42,7 +42,7 @@
     "actualValue": "Resources.MyDBSmall.Properties.DeletionProtection is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "c5e952339a2dae6222d4488e7bfcce3acd33688ac5296d05787d53691edbdebb",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "RDS DB Instance With Deletion Protection Disabled",
@@ -57,7 +57,7 @@
     "actualValue": "Resources.MyDBSmall1.Properties.DeletionProtection is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "949dea03b6a976a7e7e99d72bf2265fd303c35ff3472387b7026269fd042a614",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "RDS DB Instance With Deletion Protection Disabled",
@@ -72,6 +72,6 @@
     "actualValue": "Resources.MyDBSmall.Properties.DeletionProtection is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "f90038d6f552557f9a12cbf28a1bcf0ca51d8d8a0105344bf8bd01809ec7c160",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

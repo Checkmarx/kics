@@ -12,7 +12,7 @@
     "actualValue": "'az_mode' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "d6399b3503d592fdaea7a37df8046afba7070c4cab038304a0ded1c6f7191f20",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "ElastiCache Nodes Not Created Across Multi AZ",
@@ -27,6 +27,6 @@
     "actualValue": "'az_mode' is 'single-az'",
     "issueType": "IncorrectValue",
     "similarityID": "974728ec6c9029b6759e5952ad6e6e3e00073d6187e96ae1cc6ed271317c614e",
-    "search_line": 12
+    "searchLine": 12
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "metadata.name=secret-reader.rules.verbs contains the value 'create' and metadata.name=secret-reader.rules.resources contains the value 'pods'",
     "issueType": "IncorrectValue",
     "similarityID": "274b55ac531f835abf7f1b3dbb079f04b69dcc5e874180a0165284bd3e377f5c",
-    "search_line": 12
+    "searchLine": 12
   },
   {
     "queryName": "Permissive Access to Create Pods",
@@ -27,7 +27,7 @@
     "actualValue": "metadata.name=secret-reader2.rules.verbs contains the value 'create' and metadata.name=secret-reader2.rules.resources contains a wildcard value",
     "issueType": "IncorrectValue",
     "similarityID": "126f23072baf33430e35da9ec44823f6ec858266f849b360642aa6ad3f54a73c",
-    "search_line": 21
+    "searchLine": 21
   },
   {
     "queryName": "Permissive Access to Create Pods",
@@ -42,7 +42,7 @@
     "actualValue": "metadata.name=secret-reader3.rules.verbs contains a wildcard value and metadata.name=secret-reader3.rules.resources contains the value 'pods'",
     "issueType": "IncorrectValue",
     "similarityID": "3b6809eb756deb200b66447fca834242a9b951affbf142f087879a5952491b9d",
-    "search_line": 30
+    "searchLine": 30
   },
   {
     "queryName": "Permissive Access to Create Pods",
@@ -57,7 +57,7 @@
     "actualValue": "metadata.name=secret-reader4.rules.verbs contains a wildcard value and metadata.name=secret-reader4.rules.resources contains a wildcard value",
     "issueType": "IncorrectValue",
     "similarityID": "6af6b63cf1bbfedd2c15445764953b5bb0ca557f4c423f00c72272e7dbca85c8",
-    "search_line": 39
+    "searchLine": 39
   },
   {
     "queryName": "Permissive Access to Create Pods",
@@ -72,7 +72,7 @@
     "actualValue": "metadata.name=secret-reader5.rules.verbs contains a wildcard value and metadata.name=secret-reader5.rules.resources contains the value 'pods'",
     "issueType": "IncorrectValue",
     "similarityID": "b2d03b0987f5be7abbd0ac8fb918dfdaae9a1181a70c8d8706f166822a7c6f40",
-    "search_line": 48
+    "searchLine": 48
   },
   {
     "queryName": "Permissive Access to Create Pods",
@@ -87,7 +87,7 @@
     "actualValue": "metadata.name=secret-reader6.rules.verbs contains the value 'create' and metadata.name=secret-reader6.rules.resources contains a wildcard value",
     "issueType": "IncorrectValue",
     "similarityID": "71a9873c5885a309f620785574af16dc517d4d095a77f90b4fd7ee302657e6fe",
-    "search_line": 60
+    "searchLine": 60
   },
   {
     "queryName": "Permissive Access to Create Pods",
@@ -102,6 +102,6 @@
     "actualValue": "metadata.name=secret-reader.rules.verbs contains the value 'create' and metadata.name=secret-reader.rules.resources contains a wildcard value",
     "issueType": "IncorrectValue",
     "similarityID": "5a1a841e61ea54680619797113cc4e52b9175078fa48d013fa8ca376be7978a0",
-    "search_line": 26
+    "searchLine": 26
   }
 ]

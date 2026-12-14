@@ -12,6 +12,6 @@
     "actualValue": "subjects.kind=ServiceAccount.name is default",
     "issueType": "IncorrectValue",
     "similarityID": "a3b2002c3f85700586ea410803a160541d84f050478b632fc99544507127833d",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

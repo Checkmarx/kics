@@ -12,6 +12,6 @@
     "actualValue": "user cosmic is associated with a policy that has Action set to 'iam:UpdateAssumeRolePolicy' and 'sts:AssumeRole' and Resource set to '*'",
     "issueType": "IncorrectValue",
     "similarityID": "eed6c5b182e0d7b74f67f3e14785d7841524a39c0ea5bd474a364b46524e47ab",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

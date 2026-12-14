@@ -12,7 +12,7 @@
     "actualValue": "google.cloud.gcp_container_cluster is undefined and null",
     "issueType": "MissingAttribute",
     "similarityID": "2692ee7cd48c1d40c28788d1d630da34acdff38cd57d45c46548c4c1bec32f27",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Cluster Labels Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "google.cloud.gcp_container_cluster is undefined and null",
     "issueType": "MissingAttribute",
     "similarityID": "4287eb431ed3280c4cd4e6541f92a96f86a9b4f7ca2286138ada3ec1f2ed502f",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Cluster Labels Disabled",
@@ -42,6 +42,6 @@
     "actualValue": "google.cloud.gcp_container_cluster is empty",
     "issueType": "IncorrectValue",
     "similarityID": "11f47e8dcab2a937353f05f97b1ee5238d8c00b2c0104b078dd711470b3c0019",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

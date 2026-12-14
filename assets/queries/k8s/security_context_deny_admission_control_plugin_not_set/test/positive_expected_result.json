@@ -12,6 +12,6 @@
     "actualValue": "--enable-admission-plugins flag does not contain 'SecurityContextDeny' plugin",
     "issueType": "MissingAttribute",
     "similarityID": "b771245635bbbe4e2664921c4a901e0f9049a068a193980c64da00967024e343",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "Resources.HostedZone does not have shield advanced associated",
     "issueType": "MissingAttribute",
     "similarityID": "33f56597433e88e396f6c2b8fbb71ad45b4425387c0736eb2b2bebf0f610d8cf",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Shield Advanced Not In Use",
@@ -27,6 +27,6 @@
     "actualValue": "Resources.HostedZone does not have shield advanced associated",
     "issueType": "MissingAttribute",
     "similarityID": "bd2d722f3b7ed06d1464d3833a3ee458027ba7dec79fd2b16de451252fa79a07",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

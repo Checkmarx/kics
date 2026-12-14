@@ -12,6 +12,6 @@
     "actualValue": "'azurerm_key_vault_secret[positive].content_type' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "467c85d4fbf410a4e5c006ef12db6ef16534825fce76095fbd8f849b653cfffc",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

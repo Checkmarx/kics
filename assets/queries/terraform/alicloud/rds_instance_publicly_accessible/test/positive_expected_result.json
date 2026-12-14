@@ -12,7 +12,7 @@
     "actualValue": "'0.0.0.0' is in 'security_ips' list",
     "issueType": "IncorrectValue",
     "similarityID": "1aee1c59ec3b136bbcc0ef89762a500d0fba1489679de4a7ffb265a797f8180c",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "RDS DB Instance Publicly Accessible",
@@ -27,6 +27,6 @@
     "actualValue": "'0.0.0.0/0' is in 'security_ips' list",
     "issueType": "IncorrectValue",
     "similarityID": "8ef000b0449f4ad399e99947c208133fcaec4dd5a7bd2c78be7811bc73bb959c",
-    "search_line": 7
+    "searchLine": 7
   }
 ]

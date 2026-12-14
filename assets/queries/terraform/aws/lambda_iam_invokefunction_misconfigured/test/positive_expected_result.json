@@ -12,7 +12,7 @@
     "actualValue": "[positive1policy].policy allows access to function (unqualified ARN) and its sub-resources, add another statement with \":*\" to function name",
     "issueType": "IncorrectValue",
     "similarityID": "a0ba36953c9836056c21a95a71b60a5b0cc559b659b94c48fe077879bd25b044",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Lambda IAM InvokeFunction Misconfigured",
@@ -27,7 +27,7 @@
     "actualValue": "[positive2policy].policy allows access to function (unqualified ARN) and its sub-resources, add another statement with \":*\" to function name",
     "issueType": "IncorrectValue",
     "similarityID": "3779e20958e132a63d17fe864587434a32b5cf644ae331ad78430bbd4934d73f",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Lambda IAM InvokeFunction Misconfigured",
@@ -42,7 +42,7 @@
     "actualValue": "[positive3policy].policy allows access to function (unqualified ARN) and its sub-resources, add another statement with \":*\" to function name",
     "issueType": "IncorrectValue",
     "similarityID": "866270da9775226c6d60eefeeb382905cf065201c4d8488a6f180f553478d947",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Lambda IAM InvokeFunction Misconfigured",
@@ -57,7 +57,7 @@
     "actualValue": "[positive4policy].policy allows access to function (unqualified ARN) and its sub-resources, add another statement with \":*\" to function name",
     "issueType": "IncorrectValue",
     "similarityID": "86b0f67e3349f362d9929c1ee302f594924255fc451b174da7371ac724ed3caa",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Lambda IAM InvokeFunction Misconfigured",
@@ -72,7 +72,7 @@
     "actualValue": "[positive5policy].policy allows access to function (unqualified ARN) and its sub-resources, add another statement with \":*\" to function name",
     "issueType": "IncorrectValue",
     "similarityID": "a5b1363280c9289ebf0993f07684307aa902ac1c5c2840b8c8392b24877a626d",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Lambda IAM InvokeFunction Misconfigured",
@@ -87,6 +87,6 @@
     "actualValue": "[positive6policy].policy allows access to function (unqualified ARN) and its sub-resources, add another statement with \":*\" to function name",
     "issueType": "IncorrectValue",
     "similarityID": "cf42107e12ffc8b17f7d295b46287c1433f8bc4386197a15af82c39dae7c809b",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

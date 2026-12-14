@@ -12,6 +12,6 @@
     "actualValue": "cloudfront_distribution.viewer_certificate.minimum_protocol_version isn't TLSv1.1 or TLSv1.2",
     "issueType": "IncorrectValue",
     "similarityID": "8241f49867575f313f9a7240640d1fc317dbbb8ae465e77a1561bcd468eefe84",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "kubernetes_stateful_set[prometheus].spec.selector.match_labels is not targeted by a PodDisruptionBudget",
     "issueType": "MissingAttribute",
     "similarityID": "e002b6f58efe519806c29ed4407545dfe9e4ad1c10f53ac00524be96e50f7419",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

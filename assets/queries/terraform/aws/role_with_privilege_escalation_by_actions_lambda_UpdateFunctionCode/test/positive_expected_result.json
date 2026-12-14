@@ -12,6 +12,6 @@
     "actualValue": "role cosmic is associated with a policy that has Action set to 'lambda:UpdateFunctionCode' and Resource set to '*'",
     "issueType": "IncorrectValue",
     "similarityID": "82e47520323e832670b5ee109c04e1fb840a386fa417869a6a9e8b46593ccc7d",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

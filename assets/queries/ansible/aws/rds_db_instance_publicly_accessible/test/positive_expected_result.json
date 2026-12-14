@@ -12,7 +12,7 @@
     "actualValue": "community.aws.rds_instance.publicly_accessible is true",
     "issueType": "IncorrectValue",
     "similarityID": "fc7bb3ddd326352ff14582e4028d1e41fcab9f3e85df6ad23b0bd9790c4eb8d9",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "RDS DB Instance Publicly Accessible",
@@ -27,6 +27,6 @@
     "actualValue": "community.aws.rds.publicly_accessible is true",
     "issueType": "IncorrectValue",
     "similarityID": "38c68c855f23ec35d93c28ecb8855d13264d3778ce76a64a1cf35db6aeaa675a",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

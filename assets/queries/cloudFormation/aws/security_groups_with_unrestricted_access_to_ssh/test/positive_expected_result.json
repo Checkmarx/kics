@@ -12,7 +12,7 @@
     "actualValue": "'Resources.Positive1IPv4_1.Properties.SecurityGroupIngress[0]' opens the SSH port (22)",
     "issueType": "IncorrectValue",
     "similarityID": "629609afcb7b971e3cda3b368c150d52eb0493570eb581e5934e2be5572f195a",
-    "search_line": 10
+    "searchLine": 10
   },
   {
     "queryName": "Security Group With Unrestricted Access To SSH",
@@ -27,7 +27,7 @@
     "actualValue": "'Resources.Positive1IPv4_2.Properties.SecurityGroupIngress[0]' opens the SSH port (22)",
     "issueType": "IncorrectValue",
     "similarityID": "89bdd752d525c9bfb90265729f5aa3742255f6a6e404262d8b8ec7ab625d9b4c",
-    "search_line": 22
+    "searchLine": 22
   },
   {
     "queryName": "Security Group With Unrestricted Access To SSH",
@@ -42,7 +42,7 @@
     "actualValue": "'Resources.Positive1ArrayTestIPv4.Properties.SecurityGroupIngress[1]' opens the SSH port (22)",
     "issueType": "IncorrectValue",
     "similarityID": "0d7356acd0ea17d37de48773f9d5a58e442e2ad349634d77987d1c0ac28e26be",
-    "search_line": 38
+    "searchLine": 38
   },
   {
     "queryName": "Security Group With Unrestricted Access To SSH",
@@ -57,7 +57,7 @@
     "actualValue": "'Resources.Positive1IPv6_1.Properties.SecurityGroupIngress[0]' opens the SSH port (22)",
     "issueType": "IncorrectValue",
     "similarityID": "cbcb9e6471cebf29ab0e02b99f1ddc80b3ca5c7d309facaf42f29e32d33106fa",
-    "search_line": 51
+    "searchLine": 51
   },
   {
     "queryName": "Security Group With Unrestricted Access To SSH",
@@ -72,7 +72,7 @@
     "actualValue": "'Resources.Positive1IPv6_2.Properties.SecurityGroupIngress[0]' opens the SSH port (22)",
     "issueType": "IncorrectValue",
     "similarityID": "c56c095f89a418b3dc4b7649dce66ef640d3c224a498e4e0ce7925e46b315bbc",
-    "search_line": 63
+    "searchLine": 63
   },
   {
     "queryName": "Security Group With Unrestricted Access To SSH",
@@ -87,7 +87,7 @@
     "actualValue": "'Resources.Positive1ArrayTestIPv6.Properties.SecurityGroupIngress[1]' opens the SSH port (22)",
     "issueType": "IncorrectValue",
     "similarityID": "6534c2854ae91f3ad64ee93929547bdc6bbc20b45f884a27f1f56e9e8acab93d",
-    "search_line": 79
+    "searchLine": 79
   },
   {
     "queryName": "Security Group With Unrestricted Access To SSH",
@@ -102,7 +102,7 @@
     "actualValue": "'Resources.IPv4Ingress1.Properties' opens the SSH port (22)",
     "issueType": "IncorrectValue",
     "similarityID": "51a0b883f23caeecbea33ba8c968e8fe92884644c7edb66d4e475c94bc6a6dc4",
-    "search_line": 12
+    "searchLine": 12
   },
   {
     "queryName": "Security Group With Unrestricted Access To SSH",
@@ -117,7 +117,7 @@
     "actualValue": "'Resources.IPv4Ingress2.Properties' opens the SSH port (22)",
     "issueType": "IncorrectValue",
     "similarityID": "f1d7ee8809b4ceb6db8d0443048200cc389f94e7d18678038c7362c2df6855a9",
-    "search_line": 21
+    "searchLine": 21
   },
   {
     "queryName": "Security Group With Unrestricted Access To SSH",
@@ -132,7 +132,7 @@
     "actualValue": "'Resources.IPv6Ingress1.Properties' opens the SSH port (22)",
     "issueType": "IncorrectValue",
     "similarityID": "106fa8cb0776f6f0f19df9f44f3d95122f80d25f1a88a47a30f8dea0600413df",
-    "search_line": 31
+    "searchLine": 31
   },
   {
     "queryName": "Security Group With Unrestricted Access To SSH",
@@ -147,7 +147,7 @@
     "actualValue": "'Resources.IPv6Ingress2.Properties' opens the SSH port (22)",
     "issueType": "IncorrectValue",
     "similarityID": "5202a9f26eddb0d4b3fd0577b07a849f761753ff6af35304c68b1dd6b1208da6",
-    "search_line": 40
+    "searchLine": 40
   },
   {
     "queryName": "Security Group With Unrestricted Access To SSH",
@@ -162,7 +162,7 @@
     "actualValue": "'Resources.IPv6Ingress3.Properties' opens the SSH port (22)",
     "issueType": "IncorrectValue",
     "similarityID": "a1c5c95edaaeaa86efa66c32b40a2c50b4c0809e761b61f90f4122d163ae2080",
-    "search_line": 49
+    "searchLine": 49
   },
   {
     "queryName": "Security Group With Unrestricted Access To SSH",
@@ -177,7 +177,7 @@
     "actualValue": "'Resources.Positive1IPv4_1.Properties.SecurityGroupIngress[0]' opens the SSH port (22)",
     "issueType": "IncorrectValue",
     "similarityID": "80c0aee11392569da9b8e6bbccef8b4c27346dae1f2a887e407fa70bf8f421b8",
-    "search_line": 10
+    "searchLine": 10
   },
   {
     "queryName": "Security Group With Unrestricted Access To SSH",
@@ -192,7 +192,7 @@
     "actualValue": "'Resources.Positive1IPv4_2.Properties.SecurityGroupIngress[0]' opens the SSH port (22)",
     "issueType": "IncorrectValue",
     "similarityID": "7e65d0610285931b8818636277907c34e9ab9cb692b0e036c37cc1aba9d9aad8",
-    "search_line": 25
+    "searchLine": 25
   },
   {
     "queryName": "Security Group With Unrestricted Access To SSH",
@@ -207,7 +207,7 @@
     "actualValue": "'Resources.Positive1ArrayTestIPv4.Properties.SecurityGroupIngress[1]' opens the SSH port (22)",
     "issueType": "IncorrectValue",
     "similarityID": "d379ec7f6d07ac9c582cc05346c48482557a0867eb9b18872f6a5c80f0ef7426",
-    "search_line": 46
+    "searchLine": 46
   },
   {
     "queryName": "Security Group With Unrestricted Access To SSH",
@@ -222,7 +222,7 @@
     "actualValue": "'Resources.Positive1IPv6_1.Properties.SecurityGroupIngress[0]' opens the SSH port (22)",
     "issueType": "IncorrectValue",
     "similarityID": "882d013aae2b5581fe61a7572d7de175e52f89fb62a3579ed4c7e6b28bc22dba",
-    "search_line": 61
+    "searchLine": 61
   },
   {
     "queryName": "Security Group With Unrestricted Access To SSH",
@@ -237,7 +237,7 @@
     "actualValue": "'Resources.Positive1IPv6_2.Properties.SecurityGroupIngress[0]' opens the SSH port (22)",
     "issueType": "IncorrectValue",
     "similarityID": "7864eba057e87859be94d83104f9784bcc1add5edadaa54aa5090920643f5d68",
-    "search_line": 76
+    "searchLine": 76
   },
   {
     "queryName": "Security Group With Unrestricted Access To SSH",
@@ -252,7 +252,7 @@
     "actualValue": "'Resources.Positive1ArrayTestIPv6.Properties.SecurityGroupIngress[1]' opens the SSH port (22)",
     "issueType": "IncorrectValue",
     "similarityID": "78257a6f1156b4ef16a7d8cb2b7b30c0a266d09af7cfa548e0aa23aef2c8085b",
-    "search_line": 97
+    "searchLine": 97
   },
   {
     "queryName": "Security Group With Unrestricted Access To SSH",
@@ -267,7 +267,7 @@
     "actualValue": "'Resources.IPv4Ingress1.Properties' opens the SSH port (22)",
     "issueType": "IncorrectValue",
     "similarityID": "705a218499e5ddf13220812de3fb502c81b34a60247bf1b9393ffdc0724e8b9b",
-    "search_line": 14
+    "searchLine": 14
   },
   {
     "queryName": "Security Group With Unrestricted Access To SSH",
@@ -282,7 +282,7 @@
     "actualValue": "'Resources.IPv4Ingress2.Properties' opens the SSH port (22)",
     "issueType": "IncorrectValue",
     "similarityID": "f4b93f9afd20b04097761dd87f56c1390fdeacdea5e42350796ddb7f3b966945",
-    "search_line": 26
+    "searchLine": 26
   },
   {
     "queryName": "Security Group With Unrestricted Access To SSH",
@@ -297,7 +297,7 @@
     "actualValue": "'Resources.IPv6Ingress1.Properties' opens the SSH port (22)",
     "issueType": "IncorrectValue",
     "similarityID": "b8bb7294a0499aca5a524a5dccc70c23ced3b591d5a846d60b57387f63d9ad7e",
-    "search_line": 38
+    "searchLine": 38
   },
   {
     "queryName": "Security Group With Unrestricted Access To SSH",
@@ -312,7 +312,7 @@
     "actualValue": "'Resources.IPv6Ingress2.Properties' opens the SSH port (22)",
     "issueType": "IncorrectValue",
     "similarityID": "7f170b4917addc9ba4dcc6a150200983bf66fd391a07f8b3720b741e4a11eacc",
-    "search_line": 50
+    "searchLine": 50
   },
   {
     "queryName": "Security Group With Unrestricted Access To SSH",
@@ -327,6 +327,6 @@
     "actualValue": "'Resources.IPv6Ingress3.Properties' opens the SSH port (22)",
     "issueType": "IncorrectValue",
     "similarityID": "827f246d059f0e44e1babc405bddf82aa9c841c265ec88a194c329420fea47b1",
-    "search_line": 62
+    "searchLine": 62
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "'aws_iam_role_policy.policy.Statement.Action' iam:passrole has Resource '*'",
     "issueType": "IncorrectValue",
     "similarityID": "402675e657828d1b40721672d17f87a3d06262698b3b85505fbd3c5b17820e2a",
-    "search_line": 5
+    "searchLine": 5
   }
 ]

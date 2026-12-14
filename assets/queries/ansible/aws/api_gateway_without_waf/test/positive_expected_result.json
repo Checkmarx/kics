@@ -12,6 +12,6 @@
     "actualValue": "API Gateway Stage is not associated with a Web Application Firewall",
     "issueType": "MissingAttribute",
     "similarityID": "9cbcfe5e8565dc00849abb844c7886491dce873e260d7f53facca6fb5384b4fa",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

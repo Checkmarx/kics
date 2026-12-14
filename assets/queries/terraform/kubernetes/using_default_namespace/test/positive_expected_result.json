@@ -12,7 +12,7 @@
     "actualValue": "kubernetes_pod[test].metadata.namespace is set to 'default'",
     "issueType": "IncorrectValue",
     "similarityID": "a053fbfafb8bf28d42a351be56238f5763780110e2e3f9be4aa6725fd3245e29",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Using Default Namespace",
@@ -27,6 +27,6 @@
     "actualValue": "kubernetes_cron_job[test2].metadata is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "d9eff41b884fcd725809792d8df4356df765fd5ccbb12cdfadc799625a005074",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "aws_ecr_repository.foo2.image_tag_mutability is 'MUTABLE'",
     "issueType": "IncorrectValue",
     "similarityID": "2be5637a54bd0dc5b6f7f8426c4c2b7275745927ee26a7f951b4d916ec491896",
-    "search_line": 3
+    "searchLine": 3
   },
   {
     "queryName": "ECR Image Tag Not Immutable",
@@ -27,6 +27,6 @@
     "actualValue": "aws_ecr_repository.foo3.image_tag_mutability is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "bc13210a5cf0ec1a14be24fce473bab198194621382265bc5bd27e6b2624b9b9",
-    "search_line": 10
+    "searchLine": 10
   }
 ]

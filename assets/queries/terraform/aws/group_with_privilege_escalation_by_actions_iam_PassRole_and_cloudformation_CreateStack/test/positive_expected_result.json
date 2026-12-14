@@ -12,6 +12,6 @@
     "actualValue": "group cosmic is associated with a policy that has Action set to 'cloudformation:CreateStack' and 'iam:PassRole' and Resource set to '*'",
     "issueType": "IncorrectValue",
     "similarityID": "c2057ab9cbe60474f1edddd18dd38685d5014b7553be5ab924ddd2aeefa8bc26",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

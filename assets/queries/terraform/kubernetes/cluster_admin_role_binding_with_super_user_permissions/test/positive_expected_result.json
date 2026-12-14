@@ -12,6 +12,6 @@
     "actualValue": "Resource name 'example2' is binding 'cluster-admin' role with superuser permissions",
     "issueType": "IncorrectValue",
     "similarityID": "f90537d3c14536a3a7d9cb18a16e5134cb38bc63ee191f01dbda744ec579abfe",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

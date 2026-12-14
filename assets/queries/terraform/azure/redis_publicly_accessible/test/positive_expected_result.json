@@ -12,6 +12,6 @@
     "actualValue": "'azurerm_redis_firewall_rule[positive2]' ip range is not private",
     "issueType": "IncorrectValue",
     "similarityID": "b362bdfafe2539cdbf1a2a446b37ba4cbf291584df329ab2e6bbb3196b8308e9",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

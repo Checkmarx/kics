@@ -12,7 +12,7 @@
     "actualValue": "--token-auth-file flag is set",
     "issueType": "IncorrectValue",
     "similarityID": "0c4cce42bcb9e94626f3d1f2f8edc01300b0ca53d3f4360202241672f97d969a",
-    "search_line": 11
+    "searchLine": 11
   },
   {
     "queryName": "Token Auth File Is Set",
@@ -27,6 +27,6 @@
     "actualValue": "--token-auth-file flag is set",
     "issueType": "IncorrectValue",
     "similarityID": "359bff1a7c206c71c519dbc1835183b778b5ab148eba37324afbee7085ee41ec",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

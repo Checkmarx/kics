@@ -12,7 +12,7 @@
     "actualValue": "iam_group.users is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "728da82af31e061560eca75b356fbfc127e565fed7ef4aa2f83b869c6077dbc2",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "IAM Group Without Users",
@@ -27,6 +27,6 @@
     "actualValue": "iam_group.users is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "50f515d066b99d486a1875a63d2e7663071b382489007737d0f157606721c11f",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

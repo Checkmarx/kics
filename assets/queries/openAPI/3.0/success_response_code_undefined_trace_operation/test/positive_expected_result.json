@@ -12,7 +12,7 @@
     "actualValue": "Trace does not have the '200' successful code set",
     "issueType": "MissingAttribute",
     "similarityID": "6ed8a5c8703ab63c9d6cb9a3accc4e1de264e5eda35cedbc4151312a1e095402",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Success Response Code Undefined for Trace Operation",
@@ -27,6 +27,6 @@
     "actualValue": "Trace does not have the '200' successful code set",
     "issueType": "MissingAttribute",
     "similarityID": "043686d8ffc696135033666074738853aefa72c8f88f0430e3ecabd3f922aa99",
-    "search_line": 0
+    "searchLine": 0
   }
 ]

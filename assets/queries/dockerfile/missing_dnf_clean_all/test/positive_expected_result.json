@@ -12,7 +12,7 @@
     "actualValue": "Command `dnf clean all` is not being run after installing packages.",
     "issueType": "IncorrectValue",
     "similarityID": "6bd9699a68a24a2d4f21b9d2199a279de7876f9d56d07661c48ecd40e02711cd",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Missing Dnf Clean All",
@@ -27,6 +27,6 @@
     "actualValue": "Command `dnf clean all` is not being run after installing packages.",
     "issueType": "IncorrectValue",
     "similarityID": "a625ff29ab8e0448e7a1ade9abf6c73156b0bb89b398adf1c5c1b1782376c46b",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

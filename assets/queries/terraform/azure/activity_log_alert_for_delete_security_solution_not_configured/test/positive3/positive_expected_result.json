@@ -12,7 +12,7 @@
     "actualValue": "The 'azurerm_monitor_activity_log_alert[positive3_1]' resource monitors 'delete security solution' events but is missing an 'action.action_group_id' field",
     "issueType": "MissingAttribute",
     "similarityID": "8418e544263c1cb5aeebbb1c04cf5bda45a8307dd571e9a041faa23c18a0c875",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "Beta - Activity Log Alert For Delete Security Solution Not Configured",
@@ -27,6 +27,6 @@
     "actualValue": "The 'azurerm_monitor_activity_log_alert[positive3_2]' resource monitors 'delete security solution' events but is missing an 'action.action_group_id' field",
     "issueType": "MissingAttribute",
     "similarityID": "002b768a855fb3b74ae0ffe3be014ca8ba5055778f296884613b51f8667c533d",
-    "search_line": 9
+    "searchLine": 9
   }
 ]

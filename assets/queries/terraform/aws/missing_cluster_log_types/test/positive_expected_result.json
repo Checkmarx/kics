@@ -12,6 +12,6 @@
     "actualValue": "'enabled_cluster_log_types' has missing log types",
     "issueType": "IncorrectValue",
     "similarityID": "586c5fe9c45c09def412bad722619a656ee4518cdff439fc210db647db7991d0",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

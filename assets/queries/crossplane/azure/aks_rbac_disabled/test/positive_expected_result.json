@@ -12,7 +12,7 @@
     "actualValue": "disableRBAC is set to true",
     "issueType": "IncorrectValue",
     "similarityID": "1d12b5bcaf4e3cb9089ef43aca6a3dc0bc460519f33031a2d5397e461b669428",
-    "search_line": 13
+    "searchLine": 13
   },
   {
     "queryName": "AKS RBAC Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "disableRBAC is set to true",
     "issueType": "IncorrectValue",
     "similarityID": "7135551b97d537375c8c7ffeeef4b09d46edd7241209d6f4396f2f7008d39045",
-    "search_line": 40
+    "searchLine": 40
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "role cosmic is associated with a policy that has Action set to 'glue:CreateDevEndpoint' and 'iam:PassRole' and Resource set to '*'",
     "issueType": "IncorrectValue",
     "similarityID": "e645d3046256014e806ef88eaa547c941db75c7a4efbc9839499a69f2f835782",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

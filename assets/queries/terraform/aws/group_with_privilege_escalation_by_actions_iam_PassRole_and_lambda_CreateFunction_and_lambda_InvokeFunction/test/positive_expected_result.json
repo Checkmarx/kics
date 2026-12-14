@@ -12,6 +12,6 @@
     "actualValue": "group cosmic is associated with a policy that has Action set to 'lambda:CreateFunction' and 'iam:PassRole' and 'lambda:InvokeFunction' and Resource set to '*'",
     "issueType": "IncorrectValue",
     "similarityID": "5f2b5ea6c0c97df2658e155ad994f745cb91f39b7dc65c93851cfe32a0b8a647",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

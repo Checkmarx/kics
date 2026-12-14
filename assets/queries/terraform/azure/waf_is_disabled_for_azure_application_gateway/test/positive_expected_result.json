@@ -12,7 +12,7 @@
     "actualValue": "'azurerm_application_gateway[positive1].waf_configuration.enabled' is false",
     "issueType": "IncorrectValue",
     "similarityID": "62ac3c60860adc0aa5ad7b62ee3c3d0d4b7136b704496ecb3efb2c3d4141ee02",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "WAF Is Disabled For Azure Application Gateway",
@@ -27,6 +27,6 @@
     "actualValue": "'azurerm_application_gateway[positive2]' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "acc2871ee81c3c02b692b3e7313e03de8bd0d1fecd27b86050e99ec84c0d138d",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

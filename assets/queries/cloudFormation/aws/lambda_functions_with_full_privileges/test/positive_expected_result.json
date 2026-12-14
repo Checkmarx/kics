@@ -12,7 +12,7 @@
     "actualValue": "Resources.LambdaExecutionRole.Properties.Policies[root].PolicyDocument gives admin privileges to Resources.AppendItemToListFunction ",
     "issueType": "IncorrectValue",
     "similarityID": "091609324540d23952213df9cb2fde6a0c5fc9eb1b4ff557be832ee4bdbf0397",
-    "search_line": 76
+    "searchLine": 76
   },
   {
     "queryName": "Lambda Functions With Full Privileges",
@@ -27,6 +27,6 @@
     "actualValue": "Resources.LambdaExecutionRole.Properties.Policies[root].PolicyDocument gives admin privileges to Resources.AppendItemToListFunction ",
     "issueType": "IncorrectValue",
     "similarityID": "c08191aaf204ba9828c99d8a451d58f2a7d40b92f745761060e91a13ce155a05",
-    "search_line": 101
+    "searchLine": 101
   }
 ]

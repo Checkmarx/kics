@@ -12,7 +12,7 @@
     "actualValue": "Numeric schema value has 'minimum' larger than 'maximum'",
     "issueType": "IncorrectValue",
     "similarityID": "0774bc074e27163f70d5461890ff58f6f258a9a08b7deeda74ac017854c8f686",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Property Defining Minimum Greater Than Maximum (v3)",
@@ -27,7 +27,7 @@
     "actualValue": "Numeric schema value has 'minimum' larger than 'maximum'",
     "issueType": "IncorrectValue",
     "similarityID": "f07bbab747fc4e7517da97f0270c564ff73014a413c690a3229b3548c2c8d481",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Property Defining Minimum Greater Than Maximum (v3)",
@@ -42,7 +42,7 @@
     "actualValue": "Numeric schema value has 'minimum' larger than 'maximum'",
     "issueType": "IncorrectValue",
     "similarityID": "26657f10f0a299d838426405b5e62732e748bb3d57c1b2845cf4f387eee6a820",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Property Defining Minimum Greater Than Maximum (v3)",
@@ -57,7 +57,7 @@
     "actualValue": "Numeric schema value has 'minimum' larger than 'maximum'",
     "issueType": "IncorrectValue",
     "similarityID": "c580f709bcf9ae3bba305954f071109304610fb30cd4386d857792c62ec71464",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Property Defining Minimum Greater Than Maximum (v3)",
@@ -72,7 +72,7 @@
     "actualValue": "Numeric schema value has 'minimum' larger than 'maximum'",
     "issueType": "IncorrectValue",
     "similarityID": "aeb6afd89c2caa8c9855a195a9f8d6cc8961f803df9216422ec8a2c33c5a4f28",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Property Defining Minimum Greater Than Maximum (v3)",
@@ -87,7 +87,7 @@
     "actualValue": "Numeric schema value has 'minimum' larger than 'maximum'",
     "issueType": "IncorrectValue",
     "similarityID": "9a2f011aa5c6fdbf369ac6d224114c3572443fd65ff7bef1a9385d644a470d7a",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Property Defining Minimum Greater Than Maximum (v3)",
@@ -102,7 +102,7 @@
     "actualValue": "String schema value has 'minLength' larger than 'maxLength'",
     "issueType": "IncorrectValue",
     "similarityID": "4719890c478b5d5c977c19e85ce8c6b393078920ee07bd065dff051df81c4253",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Property Defining Minimum Greater Than Maximum (v3)",
@@ -117,7 +117,7 @@
     "actualValue": "String schema value has 'minLength' larger than 'maxLength'",
     "issueType": "IncorrectValue",
     "similarityID": "a1ef4bfb7ca308fc11688c658f7220f7c8d17fb4007750d6e089adc49a9d0f1f",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Property Defining Minimum Greater Than Maximum (v3)",
@@ -132,7 +132,7 @@
     "actualValue": "Array schema value has 'minItems' larger than 'maxItems'",
     "issueType": "IncorrectValue",
     "similarityID": "2ed30bef3b2a88947c0088da48579726a401c72de4590c0c51d57ca1f2869f0a",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Property Defining Minimum Greater Than Maximum (v2)",
@@ -147,6 +147,6 @@
     "actualValue": "Numeric schema value has 'minimum' larger than 'maximum'",
     "issueType": "IncorrectValue",
     "similarityID": "5486f82499b829aec11f46cbd7311508f202e1dc1b997e6c7e5db3839d906b7e",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

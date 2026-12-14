@@ -12,7 +12,7 @@
     "actualValue": "'azurerm_kubernetes_cluster[positive1].role_based_access_control_enabled' is not set to true",
     "issueType": "IncorrectValue",
     "similarityID": "0d15309b68491031f4893783fc208eacad31a5bbc92778469ba2cacc50a8479e",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "AKS RBAC Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "'azurerm_kubernetes_cluster[positive2].role_based_access_control.enabled' is not set to true",
     "issueType": "IncorrectValue",
     "similarityID": "3786cb02aca05062c5369ebc20ca4cbbda1a1404324fe6269fb142c11015a8f1",
-    "search_line": 35
+    "searchLine": 35
   }
 ]

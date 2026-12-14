@@ -12,6 +12,6 @@
     "actualValue": "gcp_bigquery_dataset.access.special_group is equal to 'allAuthenticatedUsers'",
     "issueType": "IncorrectValue",
     "similarityID": "4a679980a9a759bd96cf8af04e06fa9953b9d906cf160712f4fbb71291c52226",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

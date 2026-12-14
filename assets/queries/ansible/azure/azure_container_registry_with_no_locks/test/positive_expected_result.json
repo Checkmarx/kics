@@ -12,7 +12,7 @@
     "actualValue": "'azure_rm_containerregistry' is not referenced by an existing lock",
     "issueType": "IncorrectValue",
     "similarityID": "2061ed01060d31281febed1249cfd0339049ace5d8b5599d1450d4cd0eb99de7",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Azure Container Registry With No Locks",
@@ -27,7 +27,7 @@
     "actualValue": "'azure.azcollection.azure_rm_containerregistry' is not referenced by an existing lock",
     "issueType": "IncorrectValue",
     "similarityID": "356a4b0d3e7206e74aa4c8a8f93f7acba43ebaaf794834594f828633ba34b7b8",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Azure Container Registry With No Locks",
@@ -42,6 +42,6 @@
     "actualValue": "'azure.azcollection.azure_rm_containerregistry' is not referenced by an existing lock",
     "issueType": "IncorrectValue",
     "similarityID": "cf8a7eb56240c55ba957dc4eff8c96f3a38694f430caaa6ac74633906fcc836c",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

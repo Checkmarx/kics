@@ -12,7 +12,7 @@
     "actualValue": "There are RUN instructions that could be grouped",
     "issueType": "RedundantAttribute",
     "similarityID": "0bcc8d4c913b014a3e736c1d4039394d127857d1adfc1a7b3fe69221a0a3ae1c",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Multiple RUN, ADD, COPY, Instructions Listed",
@@ -27,7 +27,7 @@
     "actualValue": "There are COPY instructions that could be grouped",
     "issueType": "RedundantAttribute",
     "similarityID": "19157fe9f1662bdbe370f47ffc2c65f4187955dd2ba8828eee5f4c471c693bdd",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Multiple RUN, ADD, COPY, Instructions Listed",
@@ -42,7 +42,7 @@
     "actualValue": "There are ADD instructions that could be grouped",
     "issueType": "RedundantAttribute",
     "similarityID": "f1de0824f227342b7b5d9f6150d2ec1a3bfb3f657365240ad29a6d3663fba8d4",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Multiple RUN, ADD, COPY, Instructions Listed",
@@ -57,6 +57,6 @@
     "actualValue": "There are RUN instructions that could be grouped",
     "issueType": "RedundantAttribute",
     "similarityID": "144f845f27eb9b07283e212263083720309426da29192c45b1b5890ee3cacf7c",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

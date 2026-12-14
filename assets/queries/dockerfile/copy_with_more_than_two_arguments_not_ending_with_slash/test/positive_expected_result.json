@@ -12,7 +12,7 @@
     "actualValue": "COPY command has more than two arguments and the last one does not end with a slash",
     "issueType": "IncorrectValue",
     "similarityID": "6a6db0fc2e0217fe567bfb69e1daa5f3ce17a87d9ea1783f43036e533cc8c5b1",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Copy With More Than Two Arguments Not Ending With Slash",
@@ -27,7 +27,7 @@
     "actualValue": "COPY command has more than two arguments and the last one does not end with a slash",
     "issueType": "IncorrectValue",
     "similarityID": "9f653a669ae27970b780b1b7ac158dce49d11fc8e989f4ab5cfc1f37e340ad70",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Copy With More Than Two Arguments Not Ending With Slash",
@@ -42,7 +42,7 @@
     "actualValue": "COPY command has more than two arguments and the last one does not end with a slash",
     "issueType": "IncorrectValue",
     "similarityID": "ab1a7a0a082091ed64811a69ab83370330632ca7570aba09d271acf27f4b20d6",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Copy With More Than Two Arguments Not Ending With Slash",
@@ -57,6 +57,6 @@
     "actualValue": "COPY command has more than two arguments and the last one does not end with a slash",
     "issueType": "IncorrectValue",
     "similarityID": "2e9b78b61f313be500287937c3a7caff399f990049478b93dbb5b72f7f9225d7",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

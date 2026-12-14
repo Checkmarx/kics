@@ -12,6 +12,6 @@
     "actualValue": "user cosmic is associated with a policy that has Action set to 'iam:PutGroupPolicy' and Resource set to '*'",
     "issueType": "IncorrectValue",
     "similarityID": "34a317c183ba95f0152de3da1e783fe6c25f4c508fefd93247404e477ef8bdc7",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

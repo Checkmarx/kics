@@ -12,6 +12,6 @@
     "actualValue": "cloudtrail.kms_key_id is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "0b266385091bf46d58a859af45ce3c5bfb27cf4e9e2b56b91e9133a7be99ecac",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

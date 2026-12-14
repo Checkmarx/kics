@@ -12,7 +12,7 @@
     "actualValue": "Response is not used as reference",
     "issueType": "IncorrectValue",
     "similarityID": "09c4b14fab7c499cc60afeb7501863b2768d136f079b195732e850297afbccaf",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Components Response Definition Is Unused",
@@ -27,6 +27,6 @@
     "actualValue": "Response is not used as reference",
     "issueType": "IncorrectValue",
     "similarityID": "2b6d0dcd981fa9e8a74573fc31d1e246f56c1da71304eee489bfafa2f5cde77c",
-    "search_line": 0
+    "searchLine": 0
   }
 ]

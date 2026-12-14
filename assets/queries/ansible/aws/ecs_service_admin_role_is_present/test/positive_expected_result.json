@@ -12,6 +12,6 @@
     "actualValue": "ecs_service.role is an admin role",
     "issueType": "IncorrectValue",
     "similarityID": "263d85c6d8b3e8d013beafe65de16b2446fc7cce1dedfef4142689de50130ead",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

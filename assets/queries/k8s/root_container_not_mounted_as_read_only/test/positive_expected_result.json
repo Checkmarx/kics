@@ -12,7 +12,7 @@
     "actualValue": "metadata.name={{rootfalse}}.spec.containers.name={{contain1_1}}.securityContext.readOnlyRootFilesystem is false",
     "issueType": "IncorrectValue",
     "similarityID": "fd0182e767d01d31645277804c7ad36e350f1553ed4b48fa1d812448c5d3fdea",
-    "search_line": 12
+    "searchLine": 12
   },
   {
     "queryName": "Root Container Not Mounted Read-only",
@@ -27,6 +27,6 @@
     "actualValue": "metadata.name={{noroot}}.spec.containers.name={{contain1_2}}.securityContext.readOnlyRootFilesystem is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "b93456434a6a29244dd5c64bed546e001dbbf4d4e05c29048670b88a8ea6ad4c",
-    "search_line": 24
+    "searchLine": 24
   }
 ]

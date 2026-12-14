@@ -12,6 +12,6 @@
     "actualValue": "allow_unsafe_lookups is set to 'True'",
     "issueType": "IncorrectValue",
     "similarityID": "125aa7cafdebda2e4096ff53acc3fd3a4a60374d51d9d9cdc94ca6ca35564ca0",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

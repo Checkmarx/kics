@@ -12,6 +12,6 @@
     "actualValue": "'minimum_tls_version' is defined to '1.1'",
     "issueType": "IncorrectValue",
     "similarityID": "d7052252d4eb675e2b4f7654e478acb028ea6447f7fb111aa89fdfd89d384dea",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

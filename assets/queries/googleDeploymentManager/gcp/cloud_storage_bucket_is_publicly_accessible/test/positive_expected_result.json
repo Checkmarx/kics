@@ -12,7 +12,7 @@
     "actualValue": "'entity' is equal to 'allUsers'",
     "issueType": "IncorrectValue",
     "similarityID": "135ed1b7ca5df38ad4682accc222a95db25d169a22b6bf34baacca97e9d57b3b",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "Cloud Storage Bucket Is Publicly Accessible",
@@ -27,6 +27,6 @@
     "actualValue": "'entity' is equal to 'allAuthenticatedUsers'",
     "issueType": "IncorrectValue",
     "similarityID": "a78c64359ea5007b13677d17bd36dc840f56f9df2bae8a3a32367e325b454ef2",
-    "search_line": 5
+    "searchLine": 5
   }
 ]

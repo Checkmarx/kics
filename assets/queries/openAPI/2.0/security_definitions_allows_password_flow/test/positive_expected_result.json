@@ -12,7 +12,7 @@
     "actualValue": "security definition allows 'password' flow in OAuth2 authentication",
     "issueType": "IncorrectValue",
     "similarityID": "61a194863512d9b131217925be1c2c6a1ac0744d717aaae6106e9e61d33965e5",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Security Definitions Allows Password Flow",
@@ -27,6 +27,6 @@
     "actualValue": "security definition allows 'password' flow in OAuth2 authentication",
     "issueType": "IncorrectValue",
     "similarityID": "a1fcedac15215544f578727d3e27aa35b8e1d3ad648a2da968a87d61984ceb8f",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

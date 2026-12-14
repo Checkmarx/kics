@@ -12,7 +12,7 @@
     "actualValue": "'Resources.FileSystem.Properties.FileSystemTags' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "dae7ce2fc0101a888608f94789a445fb512d1eb6328e835a7169a54716f4f274",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "EFS Without Tags",
@@ -27,6 +27,6 @@
     "actualValue": "'Resources.FileSystem.Properties.FileSystemTags' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "6b023613d8fff416ce1e01d5767aac736d646b8972e1a366d82a3676cfe2bdfa",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

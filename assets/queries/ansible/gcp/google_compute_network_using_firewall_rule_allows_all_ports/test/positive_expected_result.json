@@ -12,6 +12,6 @@
     "actualValue": "'google.cloud.gcp_compute_network' is using a firewall rule that allows access to all ports",
     "issueType": "IncorrectValue",
     "similarityID": "d7cef941e9b63e3ffd8971fe5489ddf8e80573bf724aba147cb4b478e13e4ea7",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "Resources.myDistribution.Properties.Restrictions.GeoRestriction.RestrictionTypeallows is configured with none. Therefore, Geo Restriction is not enabled and it should be",
     "issueType": "IncorrectValue",
     "similarityID": "7f5fa56bd294d3a4a5d39cb873f977fbb281135004e02bc37a60816a74db4f66",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Geo Restriction Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "Resources.myDistribution.Properties.Restrictions.GeoRestriction.RestrictionTypeallows is configured with none. Therefore, Geo Restriction is not enabled and it should be",
     "issueType": "IncorrectValue",
     "similarityID": "60ef3dbcf3634e91bafb366fe8fe74099105d0a8f8115a279604b0e96cbeabef",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

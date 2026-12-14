@@ -12,6 +12,6 @@
     "actualValue": "ansible.builtin.uri.url is accessed via the HTTP protocol'",
     "issueType": "IncorrectValue",
     "similarityID": "d34e875c990392aa46227141581e84e8c98ac53752024edbd29d622e81752998",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

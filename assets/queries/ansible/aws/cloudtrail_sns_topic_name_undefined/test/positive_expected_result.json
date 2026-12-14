@@ -12,7 +12,7 @@
     "actualValue": "cloudtrail.sns_topic_name is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "c0f8058b38e395c5fc591d023627791a6d361cc02b1f0479fba6d28adb4fad09",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "CloudTrail SNS Topic Name Undefined",
@@ -27,6 +27,6 @@
     "actualValue": "cloudtrail.sns_topic_name is empty",
     "issueType": "IncorrectValue",
     "similarityID": "1f84dbf2b99809cd6d4ab050c8bbfde4297bb95a05b1e5bb6f5b5be5a1152d95",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

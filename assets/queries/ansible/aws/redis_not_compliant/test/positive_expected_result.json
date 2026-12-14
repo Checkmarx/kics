@@ -12,6 +12,6 @@
     "actualValue": "elasticache.cache_engine_version isn't compliant with the AWS PCI DSS requirements",
     "issueType": "IncorrectValue",
     "similarityID": "4f8f37af2386143649977e45d0c75f4245b541bc89487abe36545c6f2779ddb4",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

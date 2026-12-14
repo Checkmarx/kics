@@ -12,6 +12,6 @@
     "actualValue": "'nifcloud_db_instance[positive]' has publicly accessible set to true.",
     "issueType": "IncorrectValue",
     "similarityID": "9062d9469a7dd2710b33300cc8f7f8d5d5d30b1c33d04175af3e99896faeb25e",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

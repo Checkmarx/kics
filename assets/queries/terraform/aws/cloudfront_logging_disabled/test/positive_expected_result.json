@@ -12,6 +12,6 @@
     "actualValue": "aws_cloudfront_distribution[positive1].logging_config is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "846332a28b9319f0e222398bd082224d6f2f8dc6e7a5f3c8194a8d1c219632b5",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

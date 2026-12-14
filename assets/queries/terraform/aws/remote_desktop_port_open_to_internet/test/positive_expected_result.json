@@ -12,7 +12,7 @@
     "actualValue": "aws_security_group[positive1-1].ingress opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "a79627090c3a18dd3e7e726483550cb1364164ec2b663355fcf50e9aff4b2748",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -27,7 +27,7 @@
     "actualValue": "aws_security_group[positive1-2].ingress[1] opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "8b7522eb56af6ecdb4efa40679420512d47dc48503e386bf694e360238337907",
-    "search_line": 26
+    "searchLine": 26
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -42,7 +42,7 @@
     "actualValue": "aws_security_group[positive1-3].ingress opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "d955dcdce3ca86dbb18da30545e9f88bbcc842ad64ebe31346515ff01fb7690f",
-    "search_line": 39
+    "searchLine": 39
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -57,7 +57,7 @@
     "actualValue": "aws_security_group[positive1-4].ingress[1] opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "804d63b9126e385d61073f3a26543e87eca0ad9a1f0e848a0d2d7d166092a38b",
-    "search_line": 60
+    "searchLine": 60
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -72,7 +72,7 @@
     "actualValue": "aws_security_group[positive1-5].ingress opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "2e983cdb0d85bffadad5debf1201bd38d8acfadea5694d5a36d50f41863495d7",
-    "search_line": 73
+    "searchLine": 73
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -87,7 +87,7 @@
     "actualValue": "aws_security_group[positive1-6].ingress opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "c5b765348574a3cf433e3b56e8c614be992100ecebeb96733448bf3724b20005",
-    "search_line": 87
+    "searchLine": 87
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -102,7 +102,7 @@
     "actualValue": "aws_security_group[positive1-7].ingress opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "a7cca2e6fcc6712415cad28e652089cf286bfbb3e4b5d423c281bbbb9d3dc416",
-    "search_line": 101
+    "searchLine": 101
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -117,7 +117,7 @@
     "actualValue": "aws_vpc_security_group_ingress_rule[positive2-1] opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "2d8496e366cd47bcb3f351aed6d8ea1404518d20731633e97a62b1deb5a2cd9a",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -132,7 +132,7 @@
     "actualValue": "aws_vpc_security_group_ingress_rule[positive2-2] opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "37d0c8dc06aeac7fa82590b3d163db213527d66b3d504d0b1db2d6bab103243c",
-    "search_line": 17
+    "searchLine": 17
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -147,7 +147,7 @@
     "actualValue": "aws_security_group_rule[positive3-1] opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "7ebdc80c87657b152fc1bca1796e98b1dedba47ef80b62cea3aef455a7c4cde3",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -162,7 +162,7 @@
     "actualValue": "aws_security_group_rule[positive3-2] opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "c8a97b4e7cf317890befc0fdf196d99dd4f1fecdb3250cdabaaef7c02c3073f4",
-    "search_line": 17
+    "searchLine": 17
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -177,7 +177,7 @@
     "actualValue": "module[vote_service_sg_ipv4].ingress_with_cidr_blocks.0 opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "b6a2875d4890032fbea83cf87e66ee450d1cbc7afdb3a5fefafb4ddcea9ee3f8",
-    "search_line": 11
+    "searchLine": 11
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -192,7 +192,7 @@
     "actualValue": "module[vote_service_sg_ipv6].ingress_with_ipv6_cidr_blocks.0 opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "8337a41a8dc862739eee6acc6177826095ce248113098e5a5545f790fe7157b3",
-    "search_line": 30
+    "searchLine": 30
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -207,7 +207,7 @@
     "actualValue": "module[vote_service_sg_ipv4_array].ingress_with_cidr_blocks.0 opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "a6dec9e10cde623b6a7fc3c0e103118967a8cdf9205281d629d24488452ee678",
-    "search_line": 49
+    "searchLine": 49
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -222,7 +222,7 @@
     "actualValue": "module[vote_service_sg_ipv4_array].ingress_with_cidr_blocks.2 opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "bed5e7c420ef720fd14399386c1a2a75f8dddf4cb55634f10a2254f64d5c19b4",
-    "search_line": 63
+    "searchLine": 63
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -237,7 +237,7 @@
     "actualValue": "module[vote_service_sg_ipv6_array].ingress_with_ipv6_cidr_blocks.0 opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "40542eedf7c2b41a155f88968e46151fa63484b25ecd2512d29c124dce889f60",
-    "search_line": 82
+    "searchLine": 82
   },
   {
     "queryName": "Remote Desktop Port Open To Internet",
@@ -252,6 +252,6 @@
     "actualValue": "module[vote_service_sg_ipv6_array].ingress_with_ipv6_cidr_blocks.2 opens the remote desktop port (3389)",
     "issueType": "IncorrectValue",
     "similarityID": "e762e57ef877efa51165c1db24152ebb49db29e996f75fb81f5230e38957367f",
-    "search_line": 96
+    "searchLine": 96
   }
 ]

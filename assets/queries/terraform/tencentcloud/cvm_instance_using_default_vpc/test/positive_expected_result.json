@@ -12,7 +12,7 @@
     "actualValue": "tencentcloud_instance[cvm_postpaid].vpc_id contains 'default'",
     "issueType": "IncorrectValue",
     "similarityID": "77eed246a60c4e48a446a8950e869310511684750e23706895c39b74b34b4b37",
-    "search_line": 22
+    "searchLine": 22
   },
   {
     "queryName": "CVM Instance Using Default VPC",
@@ -27,6 +27,6 @@
     "actualValue": "tencentcloud_instance[cvm_postpaid].subnet_id is associated with a default Subnet",
     "issueType": "IncorrectValue",
     "similarityID": "c82d862470294de103098a9cfa97793cde3e0b88033c3adda5d9e1553e4d163e",
-    "search_line": 23
+    "searchLine": 23
   }
 ]

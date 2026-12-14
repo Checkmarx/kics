@@ -12,7 +12,7 @@
     "actualValue": "Link is not used as reference",
     "issueType": "IncorrectValue",
     "similarityID": "b6dc3fca7879096e247c422bc95db00408860d84e3ea54f3241a58cd350da0c6",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Components Link Definition Is Unused",
@@ -27,6 +27,6 @@
     "actualValue": "Link is not used as reference",
     "issueType": "IncorrectValue",
     "similarityID": "67532b8030617be429f44769e4aafb3d818c1a05c4b48b5876b1b61954db611b",
-    "search_line": 0
+    "searchLine": 0
   }
 ]

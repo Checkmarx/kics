@@ -12,7 +12,7 @@
     "actualValue": "gcp_compute_instance.metadata.block-project-ssh-keys is false",
     "issueType": "IncorrectValue",
     "similarityID": "522028039ece31e652ed60f40db4e7f4a975d7c5d5f5355dca173892f0c0f4aa",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Project-wide SSH Keys Are Enabled In VM Instances",
@@ -27,7 +27,7 @@
     "actualValue": "gcp_compute_instance.metadata.block-project-ssh-keys is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "7caf13daeee207a2858a7335073d97a546ca7b3fd3b96b74453f315d01a37f60",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Project-wide SSH Keys Are Enabled In VM Instances",
@@ -42,6 +42,6 @@
     "actualValue": "gcp_compute_instance.metadata is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "a49caab94bd8192a564cecc1d7bc177616bf1e339e7e15b318fe7c7938ff6558",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

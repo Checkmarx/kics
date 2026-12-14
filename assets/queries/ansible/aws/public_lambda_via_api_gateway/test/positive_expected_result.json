@@ -12,6 +12,6 @@
     "actualValue": "lambda_policy.source_arn is equal to '/*/*'",
     "issueType": "IncorrectValue",
     "similarityID": "771e465e0deef547d2a94820f06c91e8f50d7db138524ef3b2f90e7a954b95b8",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

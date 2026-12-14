@@ -12,6 +12,6 @@
     "actualValue": "azurerm_role_assignment[example].role_definition_id does not limit guest user permissions",
     "issueType": "IncorrectValue",
     "similarityID": "62087862f8348fe5848e2298c5b525f9a7e29dc589711194b3d4c6725bddf3b1",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

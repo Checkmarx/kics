@@ -8,11 +8,11 @@
     "resourceName": "",
     "searchKey": "security.api_key",
     "searchValue": "",
-    "expectedValue": "'security.api_key' has no scopes defined for security scheme of type 'apiKey'",
-    "actualValue": "'security.api_key' has no scopes defined for security scheme of type 'apiKey'",
+    "expectedValue": "'security.api_key' should have no scopes defined for security scheme of type 'apiKey'",
+    "actualValue": "'security.api_key' has scopes defined for security scheme of type 'apiKey'",
     "issueType": "IncorrectValue",
     "similarityID": "0ab38a1d2649b9fb6fd48bd486167ffc4b1ca9153a6e950ead88b5850727be15",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Security Requirement Object With Wrong Scopes",
@@ -23,11 +23,11 @@
     "resourceName": "",
     "searchKey": "security.api_key",
     "searchValue": "",
-    "expectedValue": "'security.api_key' has no scopes defined for security scheme of type 'apiKey'",
-    "actualValue": "'security.api_key' has no scopes defined for security scheme of type 'apiKey'",
+    "expectedValue": "'security.api_key' should have no scopes defined for security scheme of type 'apiKey'",
+    "actualValue": "'security.api_key' has scopes defined for security scheme of type 'apiKey'",
     "issueType": "IncorrectValue",
     "similarityID": "9c8b8d10370cd7079742bfae7aa2aaf93cca17c34e3dd86cb4bf006f726f8339",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Security Requirement Object With Wrong Scopes",
@@ -38,11 +38,11 @@
     "resourceName": "",
     "searchKey": "paths.{{/pets}}.get.security.api_key",
     "searchValue": "",
-    "expectedValue": "'security.api_key' has no scopes defined for security scheme of type 'apiKey'",
-    "actualValue": "'security.api_key' has no scopes defined for security scheme of type 'apiKey'",
+    "expectedValue": "'security.api_key' should have no scopes defined for security scheme of type 'apiKey'",
+    "actualValue": "'security.api_key' has scopes defined for security scheme of type 'apiKey'",
     "issueType": "IncorrectValue",
     "similarityID": "60cd531459a6fa309cee5a86075ba10f7749f67272424cceb01c9ae2f668e005",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Security Requirement Object With Wrong Scopes",
@@ -53,10 +53,10 @@
     "resourceName": "",
     "searchKey": "paths.{{/pets}}.get.security.api_key",
     "searchValue": "",
-    "expectedValue": "'security.api_key' has no scopes defined for security scheme of type 'apiKey'",
-    "actualValue": "'security.api_key' has no scopes defined for security scheme of type 'apiKey'",
+    "expectedValue": "'security.api_key' should have no scopes defined for security scheme of type 'apiKey'",
+    "actualValue": "'security.api_key' has scopes defined for security scheme of type 'apiKey'",
     "issueType": "IncorrectValue",
     "similarityID": "feb56edd7a5ef9721d10fc7e2cb9ebc02ed32f6c64a39dc2edba723cd6009c20",
-    "search_line": 0
+    "searchLine": 0
   }
 ]

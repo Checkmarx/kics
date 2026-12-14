@@ -12,6 +12,6 @@
     "actualValue": "'vpc_subnet_id' is associated with a default VPC",
     "issueType": "IncorrectValue",
     "similarityID": "dc793eb868e1a1312bb7d2fc39f9c70c1a8105a921b802097a5398946adb449b",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

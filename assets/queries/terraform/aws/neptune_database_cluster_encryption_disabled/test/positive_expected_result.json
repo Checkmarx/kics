@@ -12,7 +12,7 @@
     "actualValue": "'storage_encrypted' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "d9a71cffae1a611b3d234ce656c76a91f1d788be99bd809909aa3da58b55d9f0",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "Neptune Database Cluster Encryption Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "'storage_encrypted' is false",
     "issueType": "IncorrectValue",
     "similarityID": "d662f0a8643e9debfeb78be2e2e994c31bbbc07481508db47e93612e22f8bafc",
-    "search_line": 19
+    "searchLine": 19
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "google_project_iam_member[positive1].role is admin",
     "issueType": "IncorrectValue",
     "similarityID": "e277478ddeb67265253edd47f1ec110811b91ebeda7cea287f35b96f914dfa5e",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Google Project IAM Member Service Account Has Admin Role",
@@ -27,6 +27,6 @@
     "actualValue": "google_project_iam_member[positive2].role is admin",
     "issueType": "IncorrectValue",
     "similarityID": "4683307d598f19ed6b0366c04aeeb8f5f2e00c2c4e83d0dd308595ae3b1d4525",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

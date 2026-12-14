@@ -12,7 +12,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "9d968e8ceb5b9460952bf1794094f8af1369f609db2269de1268ba1f1aa952a0",
-    "search_line": 15
+    "searchLine": 15
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -27,7 +27,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "e5d6743000def497111f33e2e86d464c67aac15be866e2e2641ff36449b38b9e",
-    "search_line": 21
+    "searchLine": 21
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -42,7 +42,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is not defined (disabled by default)",
     "issueType": "MissingAttribute",
     "similarityID": "d4e49bdd07e2cd7f61d666373485161a423de8635d8aaf34be9e9e428d0875f4",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -57,7 +57,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is not defined (disabled by default)",
     "issueType": "MissingAttribute",
     "similarityID": "645e16716cce62ffec8d3d2d31b623cd59d7159f925877e26489b4ae1870ab5f",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -72,7 +72,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "33ec6b83cb8e3127e2c3a01f2cd3a7e74f69c8b099fbdffa0c41a0ab450a0f36",
-    "search_line": 15
+    "searchLine": 15
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -87,7 +87,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "7f2967ee49d9704782f3cadc9c68cb8ae8ff9edc130280ece6b0aef579a7f686",
-    "search_line": 21
+    "searchLine": 21
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -102,7 +102,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "623924b8d33ce9edc44c4a4299729843559c3abe91f7b62d4e23164e1d4c5a0e",
-    "search_line": 14
+    "searchLine": 14
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -117,7 +117,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "f4445c85d12361c866bdf265e40b545e9af997fdb3499788130ae5a0a49fa649",
-    "search_line": 22
+    "searchLine": 22
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -132,7 +132,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "a1c5185212695badd9906de62e0b493be9c3e8c4735a5b59e800ff7778bc2c61",
-    "search_line": 14
+    "searchLine": 14
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -147,7 +147,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "635e59d0a8d59a71b790e358583ca93a91822127dafdca1b1d30dda47875a198",
-    "search_line": 22
+    "searchLine": 22
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -162,7 +162,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is not defined (disabled by default)",
     "issueType": "MissingAttribute",
     "similarityID": "53ae48165e70e4e16a8f4c7a91daea89a55206c5644cbb0769de7123d9b3f9fb",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -177,7 +177,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is not defined (disabled by default)",
     "issueType": "MissingAttribute",
     "similarityID": "ad6367f8a950f246276e17f7b336e0a356ab257f90f53b063e743681bc659086",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -192,7 +192,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "6737343db7bbd3eff59b4df840ab2314b95af8b22c13c6e1f21e8348e6dd9763",
-    "search_line": 14
+    "searchLine": 14
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -207,7 +207,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "0fb9da3de9a0a60a23ec9f315c7a2c9289d37b60b5f4071efa4367099e208e70",
-    "search_line": 22
+    "searchLine": 22
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -222,7 +222,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "8a9c68d0cde10053a5052daabe394b7df5ffb33eb6e2367995bcc0a7a07234d7",
-    "search_line": 14
+    "searchLine": 14
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -237,7 +237,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "7c741e33f0a22719706da98603fd019bca17f4f0a23892966c230256bf701f27",
-    "search_line": 22
+    "searchLine": 22
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -252,7 +252,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is not defined (disabled by default)",
     "issueType": "MissingAttribute",
     "similarityID": "e9aacc566125ec71f730b21deffb0ede6630e78e8aa542544b00183ca1892c80",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -267,7 +267,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is not defined (disabled by default)",
     "issueType": "MissingAttribute",
     "similarityID": "b533d516b6e355edae29452b0c37bc42891177a05b597f12093bcf60c89f036f",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -282,7 +282,7 @@
     "actualValue": "'Resources.PostgresDBCluster.Properties.EnableIAMDatabaseAuthentication' is not defined (disabled by default)",
     "issueType": "MissingAttribute",
     "similarityID": "3483d0fabdd2a637ca5486de49b4f11df6c62812b391d7a4d8b8e5c7931ee870",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -297,7 +297,7 @@
     "actualValue": "'Resources.PostgresDBCluster.Properties.EnableIAMDatabaseAuthentication' is not defined (disabled by default)",
     "issueType": "MissingAttribute",
     "similarityID": "4ec1b39a81fed51d8e47654e8f342a61e793c200863f257e030d86b883b50b55",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -312,7 +312,7 @@
     "actualValue": "'Resources.PostgresDBCluster.Properties.EnableIAMDatabaseAuthentication' is not defined (disabled by default)",
     "issueType": "MissingAttribute",
     "similarityID": "46a6847fae494c1f7b0f7bbe0c543a830a83d95829723c62686f41ddb713b252",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -327,7 +327,7 @@
     "actualValue": "'Resources.PostgresDBCluster.Properties.EnableIAMDatabaseAuthentication' is not defined (disabled by default)",
     "issueType": "MissingAttribute",
     "similarityID": "5c53984ce89e5381324b9a675d0a2c031562563442ab3d9b3029daa97ee2e3d1",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -342,7 +342,7 @@
     "actualValue": "'Resources.PostgresDBCluster.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "da81c0178ffcc3d57737d9e6b8b74254d44a8fded250faffa1dc4494b9da6b18",
-    "search_line": 15
+    "searchLine": 15
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -357,7 +357,7 @@
     "actualValue": "'Resources.PostgresDBCluster.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "002f43e1c8198fb4e14341a063024e48d655b1dbf7587475f8f515271adcda9f",
-    "search_line": 21
+    "searchLine": 21
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -372,7 +372,7 @@
     "actualValue": "'Resources.PostgresDBCluster.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "e2303513370adf1e410a76bc37a443231c0de71941860a8718c0dfa528436973",
-    "search_line": 15
+    "searchLine": 15
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -387,7 +387,7 @@
     "actualValue": "'Resources.PostgresDBCluster.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "cf43c1327cb0af81dae1e66e16273d60a7e48ccb155eb82484bed4205e7e988d",
-    "search_line": 21
+    "searchLine": 21
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -402,7 +402,7 @@
     "actualValue": "'Resources.PostgresDBCluster.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "675f064257e38562b1aac8950aa43fec95003acaf59a9f1d693ce40e0a4c9b3f",
-    "search_line": 14
+    "searchLine": 14
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -417,7 +417,7 @@
     "actualValue": "'Resources.PostgresDBCluster.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "13a4d93e6435e2da33c7b7df35c9b52ffd92ac47494fbfe255084d0a9817d185",
-    "search_line": 20
+    "searchLine": 20
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -432,7 +432,7 @@
     "actualValue": "'Resources.PostgresDBCluster.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "12172db01fdc5b88cc0f2bfbf13ef40ed4e0160ed182668627e32433bbf5d18c",
-    "search_line": 14
+    "searchLine": 14
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -447,7 +447,7 @@
     "actualValue": "'Resources.PostgresDBCluster.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "dd9c053efaf04b5065cdc4c0e6e1fef651c4e6ccc7a73f2aa9c0255283a4d33e",
-    "search_line": 20
+    "searchLine": 20
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -462,7 +462,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "159d2d2d5437cee54f4de30dd43bdda1139fc58c82572f6312ad8a40adb59a6f",
-    "search_line": 15
+    "searchLine": 15
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -477,7 +477,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "a4e17d5342348f72d847f489e119466c05dd195bbe8f3961f39bcd81ad80301e",
-    "search_line": 23
+    "searchLine": 23
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -492,7 +492,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "0ebaa35fdac0292b6bd90675cbae3744fc651a7a9359df6d221a397625cf13f9",
-    "search_line": 15
+    "searchLine": 15
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -507,7 +507,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is defined to false",
     "issueType": "IncorrectValue",
     "similarityID": "5dcb7b05d06292078947bd7673d50e3b7970eb8439327be721ca417a9fe00269",
-    "search_line": 23
+    "searchLine": 23
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -522,7 +522,7 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is not defined (disabled by default)",
     "issueType": "MissingAttribute",
     "similarityID": "51ef71cfa3431230958d4142ea3a8ba3572c33b8f232f6811e43148e7e8bfd1e",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "IAM DB Cluster Auth Not Enabled",
@@ -537,6 +537,6 @@
     "actualValue": "'Resources.sample.Properties.EnableIAMDatabaseAuthentication' is not defined (disabled by default)",
     "issueType": "MissingAttribute",
     "similarityID": "38535ae65331d3959c4ff814a06db50792927421fc74ac64bad802c7bdc6f175",
-    "search_line": 6
+    "searchLine": 6
   }
 ]

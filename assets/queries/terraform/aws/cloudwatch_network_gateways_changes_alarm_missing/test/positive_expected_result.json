@@ -12,7 +12,7 @@
     "actualValue": "aws_cloudwatch_log_metric_filter not filtering pattern { ($.eventName = CreateTrail) || ($.eventName = UpdateTrail) || ($.eventName = DeleteTrail) || ($.eventName = StartLogging) || ($.eventName = StopLogging) } or not associated with any aws_cloudwatch_metric_alarm",
     "issueType": "MissingAttribute",
     "similarityID": "a7414f8157d82971c97e83542fef3ea704cefcb9dd7e6e3579e77098ebbce8c0",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "CloudWatch Network Gateways Changes Alarm Missing",
@@ -27,7 +27,7 @@
     "actualValue": "aws_cloudwatch_log_metric_filter not filtering pattern { ($.eventName = CreateTrail) || ($.eventName = UpdateTrail) || ($.eventName = DeleteTrail) || ($.eventName = StartLogging) || ($.eventName = StopLogging) } or not associated with any aws_cloudwatch_metric_alarm",
     "issueType": "MissingAttribute",
     "similarityID": "54ccf9c44265cf90f7ec6ef6565813ad50671cc24b2e3f4bd0434f9dd9d40ad5",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "CloudWatch Network Gateways Changes Alarm Missing",
@@ -42,6 +42,6 @@
     "actualValue": "aws_cloudwatch_log_metric_filter not filtering pattern { ($.eventName = CreateTrail) || ($.eventName = UpdateTrail) || ($.eventName = DeleteTrail) || ($.eventName = StartLogging) || ($.eventName = StopLogging) } or not associated with any aws_cloudwatch_metric_alarm",
     "issueType": "MissingAttribute",
     "similarityID": "2925f67e182cec585c5cd8d50cf5cbd05df8b40b72cd2cba8ce1a5777ca355a6",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

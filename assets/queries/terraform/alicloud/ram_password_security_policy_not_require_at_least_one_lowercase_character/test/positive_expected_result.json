@@ -12,6 +12,6 @@
     "actualValue": "'require_lowercase_characters' is false",
     "issueType": "IncorrectValue",
     "similarityID": "16dce26eadc713ac77cadcde33849b15c91a64d85c7dfc66f0dac82d0b72bc2c",
-    "search_line": 3
+    "searchLine": 3
   }
 ]

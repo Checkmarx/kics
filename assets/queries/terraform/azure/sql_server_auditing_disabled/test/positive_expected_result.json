@@ -12,6 +12,6 @@
     "actualValue": "'azurerm_sql_server.positive1.extended_auditing_policy' does not exist",
     "issueType": "MissingAttribute",
     "similarityID": "06ce40694319dae1b71804c04120cfee18b46ce59a43604b17ff3bd3277421b8",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "'google_compute_network[positive1]' is using a default firewall rule",
     "issueType": "IncorrectValue",
     "similarityID": "4a4a3013fd106d23d5bea028471a857b9d560b44614c7bef6269cde912d6529b",
-    "search_line": 6
+    "searchLine": 6
   }
 ]

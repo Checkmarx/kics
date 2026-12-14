@@ -12,7 +12,7 @@
     "actualValue": "amazon.aws.cloudformation does not have template, template_body or template_url set",
     "issueType": "MissingAttribute",
     "similarityID": "8d6fd643093ead4acbe42d82297b8d17045d1002d6fa0348f363afc055dbe8a3",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Stack Without Template",
@@ -27,7 +27,7 @@
     "actualValue": "amazon.aws.cloudformation has more than one of the attributes template, template_body and template_url set",
     "issueType": "IncorrectValue",
     "similarityID": "281c2f523a3d9f1653351985e762c8c0608b73a07a9069b7b694b2ac45ed8529",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Stack Without Template",
@@ -42,7 +42,7 @@
     "actualValue": "community.aws.cloudformation_stack_set has more than one of the attributes template, template_body and template_url set",
     "issueType": "IncorrectValue",
     "similarityID": "8d41e3b091381cae9cbf2bd25adc713c68e560debdc59c4a682ceed85765e123",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Stack Without Template",
@@ -57,6 +57,6 @@
     "actualValue": "community.aws.cloudformation_stack_set does not have template, template_body or template_url set",
     "issueType": "MissingAttribute",
     "similarityID": "b6132b892c6073890e390b8741232be13593a72d2c3041871da51878f3f527fa",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

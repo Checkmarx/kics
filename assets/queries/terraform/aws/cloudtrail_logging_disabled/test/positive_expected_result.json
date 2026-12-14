@@ -12,6 +12,6 @@
     "actualValue": "aws_cloudtrail.positive1.enable_logging is false",
     "issueType": "IncorrectValue",
     "similarityID": "96869cb65845e99623cba1cf83ad2d912187a8837d76ab5b604357adbc78da31",
-    "search_line": 5
+    "searchLine": 5
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "user cosmic is associated with a policy that has Action set to 'iam:UpdateLoginProfile' and Resource set to '*'",
     "issueType": "IncorrectValue",
     "similarityID": "8cf8f28c0c527e1a9a545694f24ed75e5175dae90786686056c3cc9d6bbb0067",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

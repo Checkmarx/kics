@@ -12,7 +12,7 @@
     "actualValue": "'Resources.MySecret.Properties.KmsKeyId' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "9d4d12a6b5672e88e7cc7e6c5d0f96f07a323a5f96080802692f97f42b178e59",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "Secretsmanager Secret Without KMS",
@@ -27,7 +27,7 @@
     "actualValue": "'Resources.MySecret.Properties.KmsKeyId' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "cdba9f5f35d4e45fb338f35b108460500b09dd4a652d03443cb32f99b3304f3d",
-    "search_line": 4
+    "searchLine": 4
   },
   {
     "queryName": "Secretsmanager Secret Without KMS",
@@ -42,7 +42,7 @@
     "actualValue": "'Resources.MySecretB.Properties.KmsKeyId' is undefined or null",
     "issueType": "IncorrectValue",
     "similarityID": "dbe4de605f120f7aef8c465ba1f1b32b7273b49a15bae80f26af29b4f4bbd7a6",
-    "search_line": 8
+    "searchLine": 8
   },
   {
     "queryName": "Secretsmanager Secret Without KMS",
@@ -57,6 +57,6 @@
     "actualValue": "'Resources.MySecretB.Properties.KmsKeyId' is undefined or null",
     "issueType": "IncorrectValue",
     "similarityID": "cfdb76ebbbdba53d46a1c5a30dbd6df23031c3bb59c1e9513c9bee0520ff6ef4",
-    "search_line": 7
+    "searchLine": 7
   }
 ]

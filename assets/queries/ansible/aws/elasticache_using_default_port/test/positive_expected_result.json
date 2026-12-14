@@ -12,7 +12,7 @@
     "actualValue": "'cache_port' is set to 11211",
     "issueType": "IncorrectValue",
     "similarityID": "0fb4ef1f0e47cc6df56d9363527c4c7faa2afa069b04854dd867d11b0fa07dac",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "ElastiCache Using Default Port",
@@ -27,6 +27,6 @@
     "actualValue": "'cache_port' is set to 6379",
     "issueType": "IncorrectValue",
     "similarityID": "7a43aab58e513c90febce284a82c02ae8ebe2e4a39d56ab85ea555d56bd07570",
-    "search_line": 9
+    "searchLine": 9
   }
 ]

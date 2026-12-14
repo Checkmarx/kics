@@ -12,7 +12,7 @@
     "actualValue": "'spec.template.spec.hostPID' is true",
     "issueType": "IncorrectValue",
     "similarityID": "8530125b81aa7e4f34e94ce209e3b04a9be003a96c5ee9cb01c9b77e9b7e56e2",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Shared Host PID Namespace",
@@ -27,6 +27,6 @@
     "actualValue": "'spec.hostPID' is true",
     "issueType": "IncorrectValue",
     "similarityID": "221b86992263152cb916d1b3599a36e3f4fd751b7e27299af687c38733e691f0",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "cloudformation.notification_arns is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "5167dd162f00d3ad855e1e7165989376c16d05a3424d24711a4600392fe418fd",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

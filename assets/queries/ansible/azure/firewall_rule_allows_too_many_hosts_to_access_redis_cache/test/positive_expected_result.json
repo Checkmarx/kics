@@ -12,6 +12,6 @@
     "actualValue": "azure_rm_rediscachefirewallrule.start_ip_address and end_ip_address allow 65539 hosts",
     "issueType": "IncorrectValue",
     "similarityID": "386436cce36b9646979b30a87099fecc3d679cb717bf4de74b840751eb5e9650",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

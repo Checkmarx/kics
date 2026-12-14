@@ -12,7 +12,7 @@
     "actualValue": "Parameter Object ref doesn't point to '#/components/parameters'",
     "issueType": "IncorrectValue",
     "similarityID": "195af19caa4f2f120b280c7aafa90382251dd2e4d4945f3a4808a69e2b68ca74",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Parameter Object With Incorrect Ref (v3)",
@@ -27,7 +27,7 @@
     "actualValue": "Parameter Object ref doesn't point to '#/components/parameters'",
     "issueType": "IncorrectValue",
     "similarityID": "620b4734ca45022adfd6fac2db6428754fe913afa9a7e6dc3ca8fe93e36a7542",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Parameter Object With Incorrect Ref (v3)",
@@ -42,7 +42,7 @@
     "actualValue": "Parameter Object ref doesn't point to '#/components/parameters'",
     "issueType": "IncorrectValue",
     "similarityID": "d1424d6b293d08eefb42a3a75f75114ff68855a597ab1f187bd6c2b6f25351cf",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Parameter Object With Incorrect Ref (v3)",
@@ -57,7 +57,7 @@
     "actualValue": "Parameter Object ref doesn't point to '#/components/parameters'",
     "issueType": "IncorrectValue",
     "similarityID": "49e34af79919d47b379aa479ea8e4b517b9db49d27848b40fdc753d369260638",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Parameter Object With Incorrect Ref (v3)",
@@ -72,7 +72,7 @@
     "actualValue": "Parameter Object ref doesn't point to '#/components/parameters'",
     "issueType": "IncorrectValue",
     "similarityID": "ca7ea95189aaeedec0d7090392ae568f5964ba9b8a403a0f772500f1890d69dc",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Parameter Object With Incorrect Ref (v3)",
@@ -87,6 +87,6 @@
     "actualValue": "Parameter Object ref doesn't point to '#/components/parameters'",
     "issueType": "IncorrectValue",
     "similarityID": "f2cdf1bcd36d9dac3a59d6cf0c0ff7fcde190b5c7f979793d44a37ac1e58ce9e",
-    "search_line": 0
+    "searchLine": 0
   }
 ]

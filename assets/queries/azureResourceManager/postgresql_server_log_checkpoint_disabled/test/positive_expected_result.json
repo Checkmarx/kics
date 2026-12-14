@@ -12,7 +12,7 @@
     "actualValue": "child resource with 'configurations' of resource type 'Microsoft.DBforPostgreSQL/servers' 'log_checkpoints' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "15dc5a867b0abea4f3152cd852c223df38aa6972c4421f81c60454d51adbf502",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "PostgreSQL Database Server Log Checkpoints Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "child resource with 'configurations' of resource type 'Microsoft.DBforPostgreSQL/servers' 'log_checkpoints' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "31162bae648338f74d06f38ca9205b39f5c5d1e6cff2aefc0b25f02cadc372cd",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "PostgreSQL Database Server Log Checkpoints Disabled",
@@ -42,7 +42,7 @@
     "actualValue": "child resource with 'configurations' of resource type 'Microsoft.DBforPostgreSQL/servers' has 'log_checkpoints' set to 'off'",
     "issueType": "IncorrectValue",
     "similarityID": "fbcd8117deaa88446a816f878e6c5b2a8008195846d45e016d7974f3854c5ccc",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "PostgreSQL Database Server Log Checkpoints Disabled",
@@ -57,7 +57,7 @@
     "actualValue": "child resource with 'configurations' of resource type 'Microsoft.DBforPostgreSQL/servers' has 'log_checkpoints' set to 'off'",
     "issueType": "IncorrectValue",
     "similarityID": "8c16bfddcfed420d751c1db734f40ae4233d291923abe0f5f8d06642dcca2bc7",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "PostgreSQL Database Server Log Checkpoints Disabled",
@@ -72,7 +72,7 @@
     "actualValue": "resource with type 'Microsoft.DBforPostgreSQL/servers/configurations' doesn't have 'log_checkpoints' property set to 'off'",
     "issueType": "IncorrectValue",
     "similarityID": "9c7de78fe65d64964a742676d8cb1e9655cf097a7d8d75383e5fb38c65bdd869",
-    "search_line": 32
+    "searchLine": 32
   },
   {
     "queryName": "PostgreSQL Database Server Log Checkpoints Disabled",
@@ -87,7 +87,7 @@
     "actualValue": "resource with type 'Microsoft.DBforPostgreSQL/servers/configurations' doesn't have 'log_checkpoints' property set to 'off'",
     "issueType": "IncorrectValue",
     "similarityID": "f19a688279c6be7cccefaa3fe41b817065f455ecda038c9b6125bc30533d3746",
-    "search_line": 44
+    "searchLine": 44
   },
   {
     "queryName": "PostgreSQL Database Server Log Checkpoints Disabled",
@@ -102,7 +102,7 @@
     "actualValue": "resource with type 'Microsoft.DBforPostgreSQL/servers/configurations' 'log_checkpoints' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "420e9f7af228d4890d74ced4fda1b1fe916bb0728323c5569f929df2ef4b2b09",
-    "search_line": 31
+    "searchLine": 31
   },
   {
     "queryName": "PostgreSQL Database Server Log Checkpoints Disabled",
@@ -117,7 +117,7 @@
     "actualValue": "resource with type 'Microsoft.DBforPostgreSQL/servers/configurations' 'log_checkpoints' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "18fb1a6c10f4135b56b90d04dc781cc57d0c2a8dca6e72e8bd816d5708d048a7",
-    "search_line": 43
+    "searchLine": 43
   },
   {
     "queryName": "PostgreSQL Database Server Log Checkpoints Disabled",
@@ -132,7 +132,7 @@
     "actualValue": "child resource with 'configurations' of resource type 'Microsoft.DBforPostgreSQL/servers' 'log_checkpoints' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "fc6c2f633f255e601aa70eba75fe2a595fc7621b77128797221aeff0bf084236",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "PostgreSQL Database Server Log Checkpoints Disabled",
@@ -147,7 +147,7 @@
     "actualValue": "child resource with 'configurations' of resource type 'Microsoft.DBforPostgreSQL/servers' 'log_checkpoints' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "a2bb46869b01bc4d9a6c1a1b92dd6e2cb058cc6a5ad82cf40d5bee5777c848be",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "PostgreSQL Database Server Log Checkpoints Disabled",
@@ -162,7 +162,7 @@
     "actualValue": "child resource with 'configurations' of resource type 'Microsoft.DBforPostgreSQL/servers' has 'log_checkpoints' set to 'off'",
     "issueType": "IncorrectValue",
     "similarityID": "ac1c3f8b943ec5ce6cc0d57491dc442f0d626f478777601fcd046564e0dc17fe",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "PostgreSQL Database Server Log Checkpoints Disabled",
@@ -177,7 +177,7 @@
     "actualValue": "child resource with 'configurations' of resource type 'Microsoft.DBforPostgreSQL/servers' has 'log_checkpoints' set to 'off'",
     "issueType": "IncorrectValue",
     "similarityID": "3f95f5dde0b38bb29229c646f59c07ade390857662c6fab9e3359e8eedfdf060",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "PostgreSQL Database Server Log Checkpoints Disabled",
@@ -192,7 +192,7 @@
     "actualValue": "resource with type 'Microsoft.DBforPostgreSQL/servers/configurations' doesn't have 'log_checkpoints' property set to 'off'",
     "issueType": "IncorrectValue",
     "similarityID": "a657fd1437b8a540c33e92c36612b638604e1eec20759d020e03c0597e65dfe0",
-    "search_line": 32
+    "searchLine": 32
   },
   {
     "queryName": "PostgreSQL Database Server Log Checkpoints Disabled",
@@ -207,7 +207,7 @@
     "actualValue": "resource with type 'Microsoft.DBforPostgreSQL/servers/configurations' doesn't have 'log_checkpoints' property set to 'off'",
     "issueType": "IncorrectValue",
     "similarityID": "a1a943e6b3b7e44e5e53d4a433758cce28f034dbb18bb33b557e66a851556bae",
-    "search_line": 46
+    "searchLine": 46
   },
   {
     "queryName": "PostgreSQL Database Server Log Checkpoints Disabled",
@@ -222,7 +222,7 @@
     "actualValue": "resource with type 'Microsoft.DBforPostgreSQL/servers/configurations' 'log_checkpoints' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "dae41948526f9fa502f569ecb22dff4a0fb70e94391ecc240a14eb35abf9cacc",
-    "search_line": 31
+    "searchLine": 31
   },
   {
     "queryName": "PostgreSQL Database Server Log Checkpoints Disabled",
@@ -237,6 +237,6 @@
     "actualValue": "resource with type 'Microsoft.DBforPostgreSQL/servers/configurations' 'log_checkpoints' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "27035bf0e77cfc87bfeac1f25bc9b46f0b43d0aa0e38cc16b9f9a725cea2b6db",
-    "search_line": 45
+    "searchLine": 45
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "'deploy.resources.limits.cpus' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "4fb2fe485d164cfda1382717e4253023c924c879da77df642b663c5b25a4b435",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "Cpus Not Limited",
@@ -27,7 +27,7 @@
     "actualValue": "There is no cpus priority declared.",
     "issueType": "MissingAttribute",
     "similarityID": "01e0f5ea29c9b5869f0a69c40b29a8bfccdf4c286bf81a64e362652168fe301a",
-    "search_line": 4
+    "searchLine": 4
   },
   {
     "queryName": "Cpus Not Limited",
@@ -42,7 +42,7 @@
     "actualValue": "'deploy' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "e2a249f23dcada6fc9ee0595b186f3712f573f0aad91cb7fc48a6f97353ba765",
-    "search_line": 3
+    "searchLine": 3
   },
   {
     "queryName": "Cpus Not Limited",
@@ -57,7 +57,7 @@
     "actualValue": "'deploy.resources' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "411ff1d7fb0c8b91cef184449620032920cfa171133c99b2be56f2f19ced3442",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "Cpus Not Limited",
@@ -72,7 +72,7 @@
     "actualValue": "'deploy.resources' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "e11fb7a793c40ac63373f7634b4ef19ef794208181ce97caeef16b5b2e084e27",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "Cpus Not Limited",
@@ -87,6 +87,6 @@
     "actualValue": "'deploy.resources.limits' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "98429a58e19804dc5ed7858a77db86fa59a513944a41ad50436a20a3e26c47b4",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

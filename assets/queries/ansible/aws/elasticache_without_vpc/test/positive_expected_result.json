@@ -12,6 +12,6 @@
     "actualValue": "'cache_subnet_group' is undefined or null",
     "issueType": "IncorrectValue",
     "similarityID": "e137d9fc9c4f0f8ef22bdf0f75e2084c6044495431aa6967a1b5eaaa402e1a69",
-    "search_line": 2
+    "searchLine": 2
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "'EncryptionConfig' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "b70b61478902fc0c03d737d4f5410ee15bdedc3bd35734c9ddf40677990d7430",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "EKS Cluster Encryption Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "'EncryptionConfig' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "64d643c2f1f399c6afadd04b3d5baa9f955f7f133a66e487edef2842e80c23a6",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "EKS Cluster Encryption Disabled",
@@ -42,7 +42,7 @@
     "actualValue": "'secrets' is undefined on the Resources field",
     "issueType": "IncorrectValue",
     "similarityID": "4b78a75ce32b33a7b5ad911f95de94099fc3f4280e9759dcbdd9f2651524139d",
-    "search_line": 16
+    "searchLine": 16
   },
   {
     "queryName": "EKS Cluster Encryption Disabled",
@@ -57,6 +57,6 @@
     "actualValue": "'secrets' is undefined on the Resources field",
     "issueType": "IncorrectValue",
     "similarityID": "bcfdd22d97777d0b9ef3b77162c9c0bed4d2901702039da8361c29f4abc9fe81",
-    "search_line": 19
+    "searchLine": 19
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "aws_s3_bucket[b] is publicly accessible",
     "issueType": "IncorrectValue",
     "similarityID": "1ac3e78817a71314e571ab6443e57176fc7c85d2d11b7c8ce658ec0fd6fd800e",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "CloudTrail Log Files S3 Bucket is Publicly Accessible",
@@ -27,7 +27,7 @@
     "actualValue": "module[s3_bucket] is publicly accessible",
     "issueType": "IncorrectValue",
     "similarityID": "880eba88f283595e71e1f81e985dd20c75c983430fea9c1775c0138ec1faa9aa",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "CloudTrail Log Files S3 Bucket is Publicly Accessible",
@@ -42,6 +42,6 @@
     "actualValue": "module[s3_bucket] is publicly accessible",
     "issueType": "IncorrectValue",
     "similarityID": "1fe4f8b775122a9831d4dccdcfb7a6f5437975c0df3d0bf50a4ca08a0b20e733",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

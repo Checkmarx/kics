@@ -12,7 +12,7 @@
     "actualValue": "The attribute 'node_to_node_encryption' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "8edc6f87cc795101d420af9f5c908ccdd369ed61d944c0a28a45f94aba500103",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "Elasticsearch Domain Not Encrypted Node To Node",
@@ -27,6 +27,6 @@
     "actualValue": "The attribute 'node_to_node_encryption' is not set to true",
     "issueType": "IncorrectValue",
     "similarityID": "7c1db9300a5dd315c90cd35ffd05969b07918324ed636739aaaad5d87a086ddf",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "NotRight from #/components/responses/NotRight is not declared on components.responses",
     "issueType": "MissingAttribute",
     "similarityID": "56540122a442b6b4a6117705c0dd18dbe009e24d8ea19b170eb9d70f9a14991c",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Response JSON Reference Does Not Exist (v3)",
@@ -27,6 +27,6 @@
     "actualValue": "NotRight from #/components/responses/NotRight is not declared on components.responses",
     "issueType": "MissingAttribute",
     "similarityID": "3b0b1e119a133a59b353c97660e6a5fe1d6c04154c61ba2e23de324b033c4ca4",
-    "search_line": 0
+    "searchLine": 0
   }
 ]

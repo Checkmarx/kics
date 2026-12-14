@@ -12,7 +12,7 @@
     "actualValue": "ec2.assign_public_ip is 'yes'",
     "issueType": "IncorrectValue",
     "similarityID": "5123aaacae434949dece62fb54db57ea1eb3cad33f62dc0383b8387c43e4d7e8",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "EC2 Instance Has Public IP",
@@ -27,7 +27,7 @@
     "actualValue": "ec2_launch_template.network_interfaces.associate_public_ip_address is 'true'",
     "issueType": "IncorrectValue",
     "similarityID": "4fdbb169956852a32f254f98057c6745cfbd4cdbaa592c8315eadd3a41c47983",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "EC2 Instance Has Public IP",
@@ -42,6 +42,6 @@
     "actualValue": "ec2_instance.network.assign_public_ip is 'true'",
     "issueType": "IncorrectValue",
     "similarityID": "554c07fc19f434d85e5bef4f17f3a4816d088b5cea6a111e5ea8350d0c3bd061",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

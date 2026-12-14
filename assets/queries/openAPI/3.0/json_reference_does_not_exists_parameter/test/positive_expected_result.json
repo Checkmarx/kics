@@ -12,7 +12,7 @@
     "actualValue": "wrongParameter from #/components/parameters/wrongParameter is not declared on components.parameters",
     "issueType": "MissingAttribute",
     "similarityID": "5e0cb99e99cbc01db669c239d2b3e599ce5a1c8a56f9eb69e849d5a074f199fa",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Parameter JSON Reference Does Not Exist (v3)",
@@ -27,6 +27,6 @@
     "actualValue": "wrongParameter from #/components/parameters/wrongParameter is not declared on components.parameters",
     "issueType": "MissingAttribute",
     "similarityID": "01022ae5547c45ceccea9b2a5805a9c219390e23c0a867bc67f7f8ae018aa829",
-    "search_line": 0
+    "searchLine": 0
   }
 ]

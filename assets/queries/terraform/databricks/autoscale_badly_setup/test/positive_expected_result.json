@@ -12,7 +12,7 @@
     "actualValue": "'databricks_cluster[positive1].autoscale.max_workers' is not setup'",
     "issueType": "MissingAttribute",
     "similarityID": "eee03c9d9dad1b724bbef6795578aa8591db43c880242f72250ae4545b77565b",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "Databricks Autoscale Badly Setup",
@@ -27,6 +27,6 @@
     "actualValue": "'databricks_cluster[positive2].autoscale.min_workers' is not setup'",
     "issueType": "MissingAttribute",
     "similarityID": "72c247b564ccf8f857874ffe2e9b37c294fa041bce7c0daf563ccc0f285b1a3c",
-    "search_line": 6
+    "searchLine": 6
   }
 ]

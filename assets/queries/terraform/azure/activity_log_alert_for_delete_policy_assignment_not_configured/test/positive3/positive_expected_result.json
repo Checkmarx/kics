@@ -12,7 +12,7 @@
     "actualValue": "The 'azurerm_monitor_activity_log_alert[positive3_1]' resource monitors 'delete policy assignment' events but is missing an 'action.action_group_id' field",
     "issueType": "MissingAttribute",
     "similarityID": "06d9149b77448708e24a1e4c42d3dcc47a6dd8aac52fe3496117f8b385abd0c6",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "Beta - Activity Log Alert For Delete Policy Assignment Not Configured",
@@ -27,6 +27,6 @@
     "actualValue": "The 'azurerm_monitor_activity_log_alert[positive3_2]' resource monitors 'delete policy assignment' events but is missing an 'action.action_group_id' field",
     "issueType": "MissingAttribute",
     "similarityID": "1abc97d2443d1494c8e0c0fc47955757ada3dc62d4aa33e1d51ba83d81915a0d",
-    "search_line": 9
+    "searchLine": 9
   }
 ]

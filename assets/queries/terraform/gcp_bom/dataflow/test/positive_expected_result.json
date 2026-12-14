@@ -12,7 +12,7 @@
     "actualValue": "",
     "issueType": "BillOfMaterials",
     "similarityID": "622447c94949e17cea33d190d7d5e892121993254e1035e2e3f7398777b6f320",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "BOM - GCP Dataflow",
@@ -27,6 +27,6 @@
     "actualValue": "",
     "issueType": "BillOfMaterials",
     "similarityID": "83ace12a4c1e05f315f3b6b573037828ad82c758f2ca129431a91fc8e07fc5a4",
-    "search_line": 17
+    "searchLine": 17
   }
 ]

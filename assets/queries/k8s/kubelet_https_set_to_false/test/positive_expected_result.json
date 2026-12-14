@@ -12,6 +12,6 @@
     "actualValue": "--kubelet-https flag is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "2f14960a23d914d87741caa528f697a984857d82f07db78393bbc907c08b3faf",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

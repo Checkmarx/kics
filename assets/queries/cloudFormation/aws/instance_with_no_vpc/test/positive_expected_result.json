@@ -12,7 +12,7 @@
     "actualValue": "Resources.PublicSubnetA.Properties.VpcId is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "25d0b1c150779082b4c4cc79ddc1b5425692f3a40f2af499296ed453f8153326",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Instance With No VPC",
@@ -27,7 +27,7 @@
     "actualValue": "Resources.Ec2Instance-02.Properties.NetworkInterfaces is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "38ef4731b3531b3e464f774029f6ef70282f579a24d03254b59e8445a21e3d58",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Instance With No VPC",
@@ -42,7 +42,7 @@
     "actualValue": "Resources.PublicSubnetA.Properties.VpcId is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "0630bbeaaf9a65cb32296f0680900cfb9878c45cd191aaa11eb594020729edd8",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Instance With No VPC",
@@ -57,6 +57,6 @@
     "actualValue": "Resources.Ec2Instance-02.Properties.NetworkInterfaces is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "94f42ca9577530a33256158a1c35108353cc30adfc262a1218a413ad7f88da10",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

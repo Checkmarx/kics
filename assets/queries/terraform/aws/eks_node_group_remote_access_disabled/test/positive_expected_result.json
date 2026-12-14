@@ -12,6 +12,6 @@
     "actualValue": "'aws_eks_node_group[positive].remote_access.source_security_groups_ids' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "cb898c045bfc522c314092a47097cdb73078fd6827e1fec7b0a05731d96d96b7",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

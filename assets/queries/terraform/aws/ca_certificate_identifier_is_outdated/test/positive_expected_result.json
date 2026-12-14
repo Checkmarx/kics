@@ -12,7 +12,7 @@
     "actualValue": "'aws_db_instance.ca_cert_identifier' is 'rds-ca-2015'",
     "issueType": "IncorrectValue",
     "similarityID": "6710af6251fbf726a811348edf2f5ed52982fe94c962d3506dd11bc3fc22c644",
-    "search_line": 12
+    "searchLine": 12
   },
   {
     "queryName": "CA Certificate Identifier Is Outdated",
@@ -27,6 +27,6 @@
     "actualValue": "'ca_cert_identifier' is 'rds-ca-2015'",
     "issueType": "IncorrectValue",
     "similarityID": "af1b9139b586c7cc1c4bd84933b04f1383540681c691bf2c9291d971d4374884",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

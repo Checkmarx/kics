@@ -12,6 +12,6 @@
     "actualValue": "There is a docker socket named 'docker.sock' mounted in a volume",
     "issueType": "IncorrectValue",
     "similarityID": "bbb7781cc66360dc020635d3c8cc7f81b7b9d5746e41d86c7586f21c4c502032",
-    "search_line": 9
+    "searchLine": 9
   }
 ]

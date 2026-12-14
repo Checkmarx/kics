@@ -12,7 +12,7 @@
     "actualValue": "'Resources.Bucket2.Properties.WebsiteConfiguration' is defined",
     "issueType": "IncorrectValue",
     "similarityID": "e5e1824938d898a0160a3efa94a2f0b3a73718c0afc8dfed4ddfd54bcbed8e67",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "S3 Static Website Host Enabled",
@@ -27,6 +27,6 @@
     "actualValue": "'Resources.Bucket2.Properties.WebsiteConfiguration' is defined",
     "issueType": "IncorrectValue",
     "similarityID": "085d742555eb2beec513f4f573022a2a9effeff4d3c906a9c009d43ad39c5479",
-    "search_line": 7
+    "searchLine": 7
   }
 ]

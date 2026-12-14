@@ -12,7 +12,7 @@
     "actualValue": "'Resources.BasicNotebookInstance.Properties.KmsKeyId' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "b1f358c3d5e166866ded8b51c3974a56a2aad00a73ccf0dfea3dbff2f315141b",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "SageMaker Data Encryption Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "'Resources.BasicNotebookInstance3.Properties.KmsKeyId' is empty",
     "issueType": "IncorrectValue",
     "similarityID": "3f42860ef6d431a531e4080a7ad28fb27d6bb0471fa8e7c5cb8583f7a1916244",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "SageMaker Data Encryption Disabled",
@@ -42,7 +42,7 @@
     "actualValue": "'Resources.BasicNotebookInstance3.Properties.KmsKeyId' is empty",
     "issueType": "IncorrectValue",
     "similarityID": "5e70fc8452b39fcb2954940387f64f542244d9cdeec2508093fa61f30ea583f6",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "SageMaker Data Encryption Disabled",
@@ -57,6 +57,6 @@
     "actualValue": "'Resources.BasicNotebookInstance.Properties.KmsKeyId' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "62e2d7bb8f41a9a482245c48df6ce4bea8a5c841579f0815bf8eba8978f8c9d2",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

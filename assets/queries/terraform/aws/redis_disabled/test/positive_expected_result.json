@@ -12,6 +12,6 @@
     "actualValue": "resource.aws_elasticache_cluster[positive1].engine doesn't enable Redis",
     "issueType": "IncorrectValue",
     "similarityID": "22f055851807d5ed15970eba299eea95a22a5a857cbe8b27d8f8c91117adefe8",
-    "search_line": 4
+    "searchLine": 4
   }
 ]

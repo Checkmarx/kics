@@ -12,7 +12,7 @@
     "actualValue": "rds_instance.enable_iam_database_authentication is disabled",
     "issueType": "IncorrectValue",
     "similarityID": "cab4310cf75d611f35ad438a5169befd12111a0ef1b5c13d9010ce359a16f324",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "IAM Database Auth Not Enabled",
@@ -27,6 +27,6 @@
     "actualValue": "rds_instance.enable_iam_database_authentication is disabled",
     "issueType": "IncorrectValue",
     "similarityID": "66f5eb1942ececf787127d172aeeaac23f7e5b21e8c1d31d2c5b1ad9355a6d88",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

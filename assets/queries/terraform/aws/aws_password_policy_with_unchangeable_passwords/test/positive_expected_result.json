@@ -12,6 +12,6 @@
     "actualValue": "'allow_users_to_change_password' is equal 'false'",
     "issueType": "IncorrectValue",
     "similarityID": "f945235f3dd54013feef1ac8b82e09dba8da3b3bddff34fec5562312acc5bda1",
-    "search_line": 12
+    "searchLine": 12
   }
 ]

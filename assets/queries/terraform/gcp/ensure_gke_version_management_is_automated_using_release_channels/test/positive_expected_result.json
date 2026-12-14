@@ -12,7 +12,7 @@
     "actualValue": "'release_channel' block is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "7e8425095eec73527113aa3f12ef1e9b028ac380b1366d2e92503716d61f6e0a",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "Beta - Ensure GKE Version Management Is Automated Using Release Channels",
@@ -27,7 +27,7 @@
     "actualValue": "'release_channel.channel' is defined to 'UNSPECIFIED'",
     "issueType": "IncorrectValue",
     "similarityID": "23fbf2a944fe76145f2f44e2e351a5ab32cf1d8f98e00641973d93b3eb18ae05",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "Beta - Ensure GKE Version Management Is Automated Using Release Channels",
@@ -42,7 +42,7 @@
     "actualValue": "'release_channel.channel' is defined to 'RAPID'",
     "issueType": "IncorrectValue",
     "similarityID": "55dd0fa412100440994d6e515d87c1e83641372867d80b261187de76140a43cd",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "Beta - Ensure GKE Version Management Is Automated Using Release Channels",
@@ -57,6 +57,6 @@
     "actualValue": "'release_channel.channel' is defined to 'EXTENDED'",
     "issueType": "IncorrectValue",
     "similarityID": "7bcfd4aeb9d02cea16d9794b3e76837854502e9adf896cabdd7a6aaf4b948302",
-    "search_line": 6
+    "searchLine": 6
   }
 ]

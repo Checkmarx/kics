@@ -12,6 +12,6 @@
     "actualValue": "metadata.name={{impersonator-role}}.rules[0].verbs includes the 'impersonate' verb",
     "issueType": "IncorrectValue",
     "similarityID": "650dbb41119e77496a0c563f370810a6327e60e712c400405b727c42fab627bf",
-    "search_line": 9
+    "searchLine": 9
   }
 ]

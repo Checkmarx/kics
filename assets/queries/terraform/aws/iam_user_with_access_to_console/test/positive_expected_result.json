@@ -12,6 +12,6 @@
     "actualValue": "aws_iam_user.example.name has aws_iam_user_login_profile",
     "issueType": "IncorrectValue",
     "similarityID": "c1b4550c848a33e1754bc43d6bfad03ff0be2d59078ba314bec4091fb80358db",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "'associate_public_ip_address' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "193c0c4fc1eaa42951e69fd6413c52ced96d31029ef414be5fdafe05972cb586",
-    "search_line": 17
+    "searchLine": 17
   },
   {
     "queryName": "EC2 Instance Has Public IP",
@@ -27,7 +27,7 @@
     "actualValue": "'associate_public_ip_address' is true",
     "issueType": "IncorrectValue",
     "similarityID": "087080a66deb5ab597b6336ec62d32d5c3329f2e94661ab9c81b10a642b2f2b6",
-    "search_line": 28
+    "searchLine": 28
   },
   {
     "queryName": "EC2 Instance Has Public IP",
@@ -42,7 +42,7 @@
     "actualValue": "'associate_public_ip_address' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "6936cfc66743a8ab7cedbdd632d4df03ad99c302343c84a4c9fc8e77753a42ca",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "EC2 Instance Has Public IP",
@@ -57,6 +57,6 @@
     "actualValue": "'associate_public_ip_address' is true",
     "issueType": "IncorrectValue",
     "similarityID": "97e9cedbb06c6070fc8ca0e11ad44c6f6dd867ccb6d1e4c76058ee1693dece71",
-    "search_line": 13
+    "searchLine": 13
   }
 ]

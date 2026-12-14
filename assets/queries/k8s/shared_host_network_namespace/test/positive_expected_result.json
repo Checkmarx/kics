@@ -12,7 +12,7 @@
     "actualValue": "'spec.template.spec.hostNetwork' is true",
     "issueType": "IncorrectValue",
     "similarityID": "2f33c9eedd0866ae2d9447000a38591fd4b48e3ddae4e1a53eddc13a850eb1e4",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Shared Host Network Namespace",
@@ -27,6 +27,6 @@
     "actualValue": "'spec.hostNetwork' is true",
     "issueType": "IncorrectValue",
     "similarityID": "bb0532cd2eb747e4af82f822db6f636c80aaee953dc5408b0f4e61a50947d429",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

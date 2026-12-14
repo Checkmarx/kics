@@ -12,7 +12,7 @@
     "actualValue": "--audit-log-path flag is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "625c59f9cb7b644721b870e8338bfb9b71a3e12d0689b30213d3f9d0efc4a738",
-    "search_line": 11
+    "searchLine": 11
   },
   {
     "queryName": "Audit Log Path Not Set",
@@ -27,7 +27,7 @@
     "actualValue": "--audit-log-path flag is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "667341c955f5a5dc415683292750100bb789b732d3609546462ceb20c662c45d",
-    "search_line": 12
+    "searchLine": 12
   },
   {
     "queryName": "Audit Log Path Not Set",
@@ -42,7 +42,7 @@
     "actualValue": "--audit-log-path flag is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "f8e494c95fd78ac695d152c6409532535abd924ae1a2e9bc04ee457e616996d9",
-    "search_line": 27
+    "searchLine": 27
   },
   {
     "queryName": "Audit Log Path Not Set",
@@ -57,7 +57,7 @@
     "actualValue": "--audit-log-path flag is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "004c119e73be1207c6e9ee9f05924cf47bc663455993df5574e1b65a8cfe2f7a",
-    "search_line": 40
+    "searchLine": 40
   },
   {
     "queryName": "Audit Log Path Not Set",
@@ -72,6 +72,6 @@
     "actualValue": "--audit-log-path flag is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "a953477dd17b8c376ae445f10171dd1991c8a19e30f3f8b8aaf1f0ee5ac6b49f",
-    "search_line": 55
+    "searchLine": 55
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "'ec2_group.rules.cidr_ip' is 0.0.0.0/0",
     "issueType": "IncorrectValue",
     "similarityID": "ca9b0f6e89feec49abb7ab0a2abb5383ebd35b093b0c7ce1fbb1a024da59a0b4",
-    "search_line": 22
+    "searchLine": 22
   }
 ]

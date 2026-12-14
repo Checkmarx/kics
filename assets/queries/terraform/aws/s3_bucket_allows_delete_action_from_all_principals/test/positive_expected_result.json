@@ -12,7 +12,7 @@
     "actualValue": "aws_s3_bucket_policy[positive1].policy.Action is a 'Delete' action",
     "issueType": "IncorrectValue",
     "similarityID": "12c9a0ba10edb786ed5f1bc19d8c8bee77d98455ec2872319ed7a46a1af75e83",
-    "search_line": 4
+    "searchLine": 4
   },
   {
     "queryName": "S3 Bucket Allows Delete Action From All Principals",
@@ -27,7 +27,7 @@
     "actualValue": "aws_s3_bucket_policy[positive2].policy.Action is a 'Delete' action",
     "issueType": "IncorrectValue",
     "similarityID": "b56cb7953ce2fe19fa04552b2c7b2f872e296d6a39583958a29d710e2084d17e",
-    "search_line": 4
+    "searchLine": 4
   },
   {
     "queryName": "S3 Bucket Allows Delete Action From All Principals",
@@ -42,7 +42,7 @@
     "actualValue": "'policy.Statement.Action' is a 'Delete' action",
     "issueType": "IncorrectValue",
     "similarityID": "08e5156c4822569653dc190c041dd1b8e5844e68e9ee46b4202303fc5a1a21d0",
-    "search_line": 12
+    "searchLine": 12
   },
   {
     "queryName": "S3 Bucket Allows Delete Action From All Principals",
@@ -57,7 +57,7 @@
     "actualValue": "aws_s3_bucket_policy[positive4].policy.Action is a 'Delete' action",
     "issueType": "IncorrectValue",
     "similarityID": "cbc96cef609bfb467f0324dd64c2410761c4d25b218d45f803767780d72c9172",
-    "search_line": 37
+    "searchLine": 37
   },
   {
     "queryName": "S3 Bucket Allows Delete Action From All Principals",
@@ -72,7 +72,7 @@
     "actualValue": "aws_s3_bucket_policy[positive5].policy.Action is a 'Delete' action",
     "issueType": "IncorrectValue",
     "similarityID": "90c104ec5c7ff1e2e15500cae45cf0689d54f63c2a3b3f1f58a92b4458b6f9f5",
-    "search_line": 37
+    "searchLine": 37
   },
   {
     "queryName": "S3 Bucket Allows Delete Action From All Principals",
@@ -87,6 +87,6 @@
     "actualValue": "aws_s3_bucket_policy[positive6].policy.Action is a 'Delete' action",
     "issueType": "IncorrectValue",
     "similarityID": "f9b1d86f722dda882e4aa14b0f2b6693088ee532e0a24bfb2af787e64e5c7457",
-    "search_line": 37
+    "searchLine": 37
   }
 ]

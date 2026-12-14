@@ -12,7 +12,7 @@
     "actualValue": "Resources.NewVolume.Properties.Encrypted is false",
     "issueType": "IncorrectValue",
     "similarityID": "5e5308f1cc7a76218bf0d9e53a1c325f3fae9e26ba5110e1d4a490b05c60448e",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "EBS Volume Encryption Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "Resources.NewVolume02.Properties.Encrypted is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "538738a942530a0848df80e10c8dd76fb19dabd6d69943c827c092f4ccf7fe6e",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "EBS Volume Encryption Disabled",
@@ -42,7 +42,7 @@
     "actualValue": "Resources.NewVolume.Properties.Encrypted is false",
     "issueType": "IncorrectValue",
     "similarityID": "41137defb8d6b404879b28b16a67167678e36fb13c591b585b7d9ee0089ff24f",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "EBS Volume Encryption Disabled",
@@ -57,7 +57,7 @@
     "actualValue": "Resources.NewVolume02.Properties.Encrypted is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "bf647376c3edb214a881633b1e37690fdc75a68a3382be8b5e4da576e29760af",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "EBS Volume Encryption Disabled",
@@ -72,6 +72,6 @@
     "actualValue": "Resources.NewVolume.Properties.Encrypted is false",
     "issueType": "IncorrectValue",
     "similarityID": "39216c134af3b85bffb252622c8ba5f4403a50fb73ee1233df35c1bc6a7c38ce",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "gcp_compute_instance.service_account_email is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "c4a95efda7565da58d03e5738b29bd29f5efdcf1b2cb083cd13b235481ae6057",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Using Default Service Account",
@@ -27,7 +27,7 @@
     "actualValue": "gcp_compute_instance.service_account_email is empty",
     "issueType": "IncorrectValue",
     "similarityID": "924b0ae7e150caa6a09d4429a693febd143fb20ac36ebfc4e652408d7a8200f4",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Using Default Service Account",
@@ -42,7 +42,7 @@
     "actualValue": "gcp_compute_instance.service_account_email is not an email",
     "issueType": "IncorrectValue",
     "similarityID": "a46b5e48d7bc178f3c4271005e405856a630a6004ba92559d72e6afd040b419e",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Using Default Service Account",
@@ -57,6 +57,6 @@
     "actualValue": "gcp_compute_instance.service_account_email is a default Google Compute Engine service account",
     "issueType": "IncorrectValue",
     "similarityID": "bb1839bcef70b1da342d0fde04dc28662ebaa8a165aeaddc1d37ce1df852efaa",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

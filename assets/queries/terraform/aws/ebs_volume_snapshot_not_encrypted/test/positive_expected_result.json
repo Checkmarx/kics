@@ -12,7 +12,7 @@
     "actualValue": "'aws_ebs_volume[positive1].encrypted' associated with aws_ebs_snapshot[positive1] is false",
     "issueType": "IncorrectValue",
     "similarityID": "1456df18ac01939c2244863c847ebd2d186afcbab2981fd74e6194e58ec134f9",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "EBS Volume Snapshot Not Encrypted",
@@ -27,6 +27,6 @@
     "actualValue": "'aws_ebs_volume[positive2].encrypted' associated with aws_ebs_snapshot[positive2] is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "00bb4b9c56693ac46f85733b066abdcb6aece8afb2651082ba45c3db14e1b72d",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

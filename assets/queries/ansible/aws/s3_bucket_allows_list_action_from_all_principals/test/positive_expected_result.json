@@ -12,6 +12,6 @@
     "actualValue": "s3_bucket[mys3bucket] allows List Action From All Principals",
     "issueType": "IncorrectValue",
     "similarityID": "bba3039d4bb7d8daf66b4db6efcedef6ae449b8e2b33c6d008d3ad29658feeba",
-    "search_line": 6
+    "searchLine": 6
   }
 ]

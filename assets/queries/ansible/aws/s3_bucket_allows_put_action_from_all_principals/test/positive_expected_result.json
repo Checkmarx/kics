@@ -12,6 +12,6 @@
     "actualValue": "s3_bucket[mys3bucket] allows Put Action From All Principals",
     "issueType": "IncorrectValue",
     "similarityID": "60387de560eb1f3b39223c938c8f299cc9aed7cc7a01406e3b746610ee2f1036",
-    "search_line": 6
+    "searchLine": 6
   }
 ]

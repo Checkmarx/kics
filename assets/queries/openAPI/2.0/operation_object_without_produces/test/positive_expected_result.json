@@ -12,7 +12,7 @@
     "actualValue": "paths.{{/}}.get 'produces' is missing",
     "issueType": "MissingAttribute",
     "similarityID": "c150fbd684af6039da7707d4bfdb6e88f3e025efb1a5560bccaba99958f97039",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Operation Object Without 'produces'",
@@ -27,6 +27,6 @@
     "actualValue": "paths.{{/}}.get 'produces' is missing",
     "issueType": "MissingAttribute",
     "similarityID": "3bc02251e5bb89b8e072368a3ced41e1c2d8b80eb3f3a078c64a665d51ccfe2e",
-    "search_line": 0
+    "searchLine": 0
   }
 ]

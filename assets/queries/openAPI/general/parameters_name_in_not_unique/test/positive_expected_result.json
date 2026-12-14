@@ -12,7 +12,7 @@
     "actualValue": "Parameter does not have unique 'name' and 'in' combinations",
     "issueType": "IncorrectValue",
     "similarityID": "e9b72bfaca9a4f4446ef169e84aa7d40163b66d6151c1fc879a0bb349e81e0b6",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Parameters Name In Combination Not Unique (v3)",
@@ -27,7 +27,7 @@
     "actualValue": "Parameter does not have unique 'name' and 'in' combinations",
     "issueType": "IncorrectValue",
     "similarityID": "ab5bf1de39f65ba3907c343f5e9d9fc229997abcc94bd213eaa2ab115375377d",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Parameters Name In Combination Not Unique (v3)",
@@ -42,7 +42,7 @@
     "actualValue": "Parameter does not have unique 'name' and 'in' combinations",
     "issueType": "IncorrectValue",
     "similarityID": "a4a5975b22e20836f83061ae94a7d0182ac3b907afe41a7519ce2673e0ba5ca6",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Parameters Name In Combination Not Unique (v3)",
@@ -57,7 +57,7 @@
     "actualValue": "Parameter does not have unique 'name' and 'in' combinations",
     "issueType": "IncorrectValue",
     "similarityID": "4cf7298b6b417b1a9e7c80c1d2041ae67a4fcda395ac78ae8de3efc35f67a15c",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Parameters Name In Combination Not Unique (v2)",
@@ -72,7 +72,7 @@
     "actualValue": "Parameter does not have unique 'name' and 'in' combinations",
     "issueType": "IncorrectValue",
     "similarityID": "ca354d412853a071bad8f89aab70ab4cf888d66db0ab4e423ab0ed4bbfe9bb89",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameters Name In Combination Not Unique (v2)",
@@ -87,6 +87,6 @@
     "actualValue": "Parameter does not have unique 'name' and 'in' combinations",
     "issueType": "IncorrectValue",
     "similarityID": "acd9da963bb300a2a60d854ff6627a4db3064311263092f3a2515bba6d69229c",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

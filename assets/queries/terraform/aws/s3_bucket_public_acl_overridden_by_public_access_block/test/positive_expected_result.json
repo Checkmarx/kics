@@ -12,7 +12,7 @@
     "actualValue": "S3 Bucket public ACL is overridden by S3 bucket Public Access Block",
     "issueType": "IncorrectValue",
     "similarityID": "c85d14b73aaf1412a898721d41ac09028ed148806cdb92ba963e18cb65421921",
-    "search_line": 16
+    "searchLine": 16
   },
   {
     "queryName": "S3 Bucket Public ACL Overridden By Public Access Block",
@@ -27,7 +27,7 @@
     "actualValue": "S3 Bucket public ACL is overridden by public access block",
     "issueType": "IncorrectValue",
     "similarityID": "308300e0223f5983f09bbc50bc5a337a314e8112416418c9499a748ab323bc55",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "S3 Bucket Public ACL Overridden By Public Access Block",
@@ -42,6 +42,6 @@
     "actualValue": "S3 Bucket public ACL is overridden by S3 bucket Public Access Block",
     "issueType": "IncorrectValue",
     "similarityID": "34713cc0137b5858667fd676d3d0c43374fe5f54d907b6413ac320deea2ba89b",
-    "search_line": 20
+    "searchLine": 20
   }
 ]

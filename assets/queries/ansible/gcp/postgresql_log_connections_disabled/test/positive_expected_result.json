@@ -12,7 +12,7 @@
     "actualValue": "gcp_sql_instance.settings.databaseFlags has 'log_connections' flag set to 'off'",
     "issueType": "IncorrectValue",
     "similarityID": "62caa46c25304d1acf0469f6b40117515a6fc89a162c1827f558b1a600475544",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "PostgreSQL Log Connections Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "gcp_sql_instance.settings.databaseFlags is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "9dd7f620cba4d637c5a9eb1bfcf4c5072141f68950d18a89a9f85946500ebe84",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

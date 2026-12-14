@@ -12,6 +12,6 @@
     "actualValue": "name={{EFS provisioning without tags}}.{{community.aws.efs}}.tags is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "85c4c0a4b5db626c2fe10434fe747f42032f6c5ac3838a4a89bfc1253ee5cfda",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

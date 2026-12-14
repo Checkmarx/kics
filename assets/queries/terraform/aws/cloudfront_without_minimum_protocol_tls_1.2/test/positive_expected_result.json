@@ -12,7 +12,7 @@
     "actualValue": "resource.aws_cloudfront_distribution[positive1].viewer_certificate' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "1e3363e27db837ea181a1b1c1605518bdf1ff0593859a15f134b08858f4e786b",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "CloudFront Without Minimum Protocol TLS 1.2",
@@ -27,7 +27,7 @@
     "actualValue": "resource.aws_cloudfront_distribution[positive2].viewer_certificate.minimum_protocol_version' is TLSv1_2016",
     "issueType": "IncorrectValue",
     "similarityID": "d270e4d4285377b7dbeebf3ddadb8ac9ce2a53ca4277c78be09c8791cc0eaac3",
-    "search_line": 25
+    "searchLine": 25
   },
   {
     "queryName": "CloudFront Without Minimum Protocol TLS 1.2",
@@ -42,7 +42,7 @@
     "actualValue": "resource.aws_cloudfront_distribution[positive3].viewer_certificate.cloudfront_default_certificate' is 'true'",
     "issueType": "IncorrectValue",
     "similarityID": "feaba1e5d7949ce3bcb4465329555cd8b65da3e9f159f72de852b0cfd853a1d2",
-    "search_line": 24
+    "searchLine": 24
   },
   {
     "queryName": "CloudFront Without Minimum Protocol TLS 1.2",
@@ -57,6 +57,6 @@
     "actualValue": "resource.aws_cloudfront_distribution[positive4].viewer_certificate.minimum_protocol_version' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "098b854d43175daf1c800f8d3bdedb72e87c9a10d13f3d1d9003c3bb6d03f7b7",
-    "search_line": 23
+    "searchLine": 23
   }
 ]

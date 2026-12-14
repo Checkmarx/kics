@@ -12,6 +12,6 @@
     "actualValue": "gcp_compute_instance.service_accounts.scopes contains 'cloud-platform'",
     "issueType": "IncorrectValue",
     "similarityID": "a22aea8747cf76a885ee832d89ab46a692ba24feb6efa8501265bc0de9cebf49",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

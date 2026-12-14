@@ -12,7 +12,7 @@
     "actualValue": "'retention_policy.days' is less than 90 [89])",
     "issueType": "IncorrectValue",
     "similarityID": "01118e8124317ac34e4572cc3c15caa3f9df1201f01d596cdd2dadb5ce171835",
-    "search_line": 10
+    "searchLine": 10
   },
   {
     "queryName": "Small Flow Logs Retention Period",
@@ -27,7 +27,7 @@
     "actualValue": "'retention_policy.days' is less than 90 [3])",
     "issueType": "IncorrectValue",
     "similarityID": "b14d41bbc384cc91ad2233652ae0153699b347616cd1da8cee5209b9179cdbab",
-    "search_line": 23
+    "searchLine": 23
   },
   {
     "queryName": "Small Flow Logs Retention Period",
@@ -42,7 +42,7 @@
     "actualValue": "'positive3.retention_policy' doesn't exist)",
     "issueType": "MissingAttribute",
     "similarityID": "5497a01a186ddd6b8146e38742bfc8341f53bc3ce0c9c09c944a0d74a21870f5",
-    "search_line": 27
+    "searchLine": 27
   },
   {
     "queryName": "Small Flow Logs Retention Period",
@@ -57,6 +57,6 @@
     "actualValue": "'positive4.retention_policy' is disabled)",
     "issueType": "IncorrectValue",
     "similarityID": "9d8ec9503994deb75b326d6d08f8f92f6f27ca6d5ccdac2d2f4097bc9c09e42a",
-    "search_line": 43
+    "searchLine": 43
   }
 ]

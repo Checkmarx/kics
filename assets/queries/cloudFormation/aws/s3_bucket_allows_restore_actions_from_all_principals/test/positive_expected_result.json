@@ -12,7 +12,7 @@
     "actualValue": "Resources.SampleBucketPolicy3.Properties.PolicyDocument.Statement allows a 'Restore' action from all principals",
     "issueType": "IncorrectValue",
     "similarityID": "36d5dc4aaebbb032df36a95ea83339a41f08d80b45e741d55c06e2368a1807ca",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "S3 Bucket Allows Restore Actions From All Principals",
@@ -27,7 +27,7 @@
     "actualValue": "Resources.SampleBucketPolicy4.Properties.PolicyDocument.Statement allows a 'Restore' action from all principals",
     "issueType": "IncorrectValue",
     "similarityID": "134529dccb8b6ebf2a7473fb5420b2ae28fc4a4346bd7e4ae8968342a7f5f8fa",
-    "search_line": 22
+    "searchLine": 22
   },
   {
     "queryName": "S3 Bucket Allows Restore Actions From All Principals",
@@ -42,7 +42,7 @@
     "actualValue": "Resources.SampleBucketPolicy5.Properties.PolicyDocument.Statement allows a 'Restore' action from all principals",
     "issueType": "IncorrectValue",
     "similarityID": "b1e54cdcb6a2eb87054c9aabd911952f00caf287a2b6a83826a87e3f6e891a33",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "S3 Bucket Allows Restore Actions From All Principals",
@@ -57,6 +57,6 @@
     "actualValue": "Resources.SampleBucketPolicy6.Properties.PolicyDocument.Statement allows a 'Restore' action from all principals",
     "issueType": "IncorrectValue",
     "similarityID": "753e8e98611841daf5106a6cb05e3120e0304d92c53a8c2b77c981dcbb12b368",
-    "search_line": 35
+    "searchLine": 35
   }
 ]

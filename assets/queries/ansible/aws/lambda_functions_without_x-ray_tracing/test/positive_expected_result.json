@@ -12,7 +12,7 @@
     "actualValue": "lambda.tracing_mode is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "68663363deae21e41fb8ac4070e69b85b2c5d91f16e7dad233a18495c3b4f680",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Lambda Functions Without X-Ray Tracing",
@@ -27,6 +27,6 @@
     "actualValue": "lambda.tracing_mode is not set to 'Active'",
     "issueType": "IncorrectValue",
     "similarityID": "8a0329ab660c443d5c9c7ef7ebb1eb6bdfeaae60a1ab2c7f0b9319ca7eeeef45",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

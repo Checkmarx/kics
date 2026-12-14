@@ -12,6 +12,6 @@
     "actualValue": "--enable-admission-plugins flag does not contain 'NodeRestriction' plugin",
     "issueType": "MissingAttribute",
     "similarityID": "43adcb719949ba6996fa440f9d1efef819e08e848b4864717ac57c3afae230d1",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

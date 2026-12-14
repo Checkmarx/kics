@@ -12,7 +12,7 @@
     "actualValue": "'max_password_age' is higher than 90",
     "issueType": "IncorrectValue",
     "similarityID": "ae5236c8fd393098c2b87cf6e203135ce6fb3b64085dce28a8f5efb3db4c243d",
-    "search_line": 8
+    "searchLine": 8
   },
   {
     "queryName": "Misconfigured Password Policy Expiration",
@@ -27,6 +27,6 @@
     "actualValue": "'max_password_age' is missing",
     "issueType": "MissingAttribute",
     "similarityID": "2916155480237f0520be7ae42d925dc3601056cd74c0c5a7a7ef28056a632dea",
-    "search_line": 12
+    "searchLine": 12
   }
 ]

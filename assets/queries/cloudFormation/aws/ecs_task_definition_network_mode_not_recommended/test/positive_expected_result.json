@@ -12,7 +12,7 @@
     "actualValue": "'Resources.taskdefinition.Properties.NetworkMode' is 'none'",
     "issueType": "IncorrectValue",
     "similarityID": "8b26b6c75549915a2b3b4f2f69b69223863ceda3cf5e4b516e87054df574dd92",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "ECS Task Definition Network Mode Not Recommended",
@@ -27,6 +27,6 @@
     "actualValue": "'Resources.taskdefinition.Properties.NetworkMode' is undefined and defaults to 'bridge'",
     "issueType": "MissingAttribute",
     "similarityID": "0ca0e1117fc06eaa1b852767bfcfdada3e613f042dddfb707f940a0b9502d6b7",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

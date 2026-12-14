@@ -12,6 +12,6 @@
     "actualValue": "'databricks_cluster[positive].gcp_attributes.availability' is equal to 'SPOT'",
     "issueType": "IncorrectValue",
     "similarityID": "c818d11a74b07b0ab82819f991e7faf386c2924e624af9ba8b9b00388ab97192",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

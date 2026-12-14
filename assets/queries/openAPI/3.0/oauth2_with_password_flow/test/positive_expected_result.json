@@ -12,7 +12,7 @@
     "actualValue": "components.securitySchemes.{{petstore_auth}}.flows contain an 'password' flow",
     "issueType": "IncorrectValue",
     "similarityID": "18ba0494dd0a0577abbf4d3f71825e4b1f9b910608d623eefd6873c636326764",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "OAuth2 With Password Flow",
@@ -27,6 +27,6 @@
     "actualValue": "components.securitySchemes.{{petstore_auth}}.flows contain an 'password' flow",
     "issueType": "IncorrectValue",
     "similarityID": "f43c0ae899a3f6cc571d3dfbdcd1d384e80a68259b77c21accefe294828ac9ff",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

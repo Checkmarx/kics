@@ -12,6 +12,6 @@
     "actualValue": "No 'aws_config_config_rule' resource has source id: 'ENCRYPTED_VOLUMES'",
     "issueType": "MissingAttribute",
     "similarityID": "f265ffc54b4c1647a94eca039f7f7309e712d43f54c3d41951db15443d654ec5",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

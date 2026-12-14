@@ -12,7 +12,7 @@
     "actualValue": "azure_rm_aks.enable_rbac is not set to 'yes' or 'true'",
     "issueType": "IncorrectValue",
     "similarityID": "1bc4ea3d4a25c1986ba194b76f91affddc1ef85524522f022a6978ca51e712da",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "AKS RBAC Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "azure_rm_aks.enable_rbac is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "52f670c7e4b250774c41aedbdfb46e61400ff475eb1f346e1bc8f01f131554fc",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

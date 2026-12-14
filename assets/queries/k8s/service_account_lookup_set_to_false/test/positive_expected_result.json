@@ -12,6 +12,6 @@
     "actualValue": "--service-account-lookup flag is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "a7128edf4ea7449aa28a5f76557bce1085e4fb648e7c5fc88e907499e71b09e4",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

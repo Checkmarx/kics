@@ -12,7 +12,7 @@
     "actualValue": "Pod positive1-pod has no ingress or egress rules in matching NetworkPolicy",
     "issueType": "MissingAttribute",
     "similarityID": "82b3cfeeda7e76c54263ff4b349d42879d10ed9519b1141a9231971966a13147",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Pod Misconfigured Network Policy",
@@ -27,6 +27,6 @@
     "actualValue": "Pod positive2-pod has no ingress or egress rules in matching NetworkPolicy",
     "issueType": "MissingAttribute",
     "similarityID": "5be66a127bd44adc4a0f3cf6eaf1f6b0c260aba2f545a1e56e94107992174a32",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

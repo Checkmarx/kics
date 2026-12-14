@@ -12,7 +12,7 @@
     "actualValue": "'aws_default_vpc' exists",
     "issueType": "IncorrectValue",
     "similarityID": "57089b35eb1038a73e3ba96cc84ac3fa4b54e6756ec58ecf94c237b7a92cf225",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "Default VPC Exists",
@@ -27,6 +27,6 @@
     "actualValue": "'aws_default_vpc' exists",
     "issueType": "IncorrectValue",
     "similarityID": "75c23bdd15a61f22b3e193a58023838dbfea3b3524ca888b575257f2bc89814f",
-    "search_line": 14
+    "searchLine": 14
   }
 ]

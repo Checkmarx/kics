@@ -12,6 +12,6 @@
     "actualValue": "Attribute 'can_ip_forward' is true",
     "issueType": "IncorrectValue",
     "similarityID": "7e325ba821308c4d8b3a27aa973a8f04f4af82d340e42a0bf555ba8ebf445c41",
-    "search_line": 4
+    "searchLine": 4
   }
 ]

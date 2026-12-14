@@ -12,6 +12,6 @@
     "actualValue": "--encryption-provider-config flag is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "18748a3a58b07bdb67e9c69587b94270716b2c88bf7615b01295bccf55affc36",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

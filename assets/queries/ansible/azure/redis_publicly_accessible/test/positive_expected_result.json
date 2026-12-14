@@ -12,6 +12,6 @@
     "actualValue": "azure_rm_rediscachefirewallrule ip range is public",
     "issueType": "IncorrectValue",
     "similarityID": "36c7de9f370f4ba91a879cb01277796d1bede764ecf07005fe907bb3698658b1",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

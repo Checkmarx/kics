@@ -12,7 +12,7 @@
     "actualValue": "azure_rm_storageblob.public_access is equal to 'blob' or 'container'",
     "issueType": "IncorrectValue",
     "similarityID": "1349a6e1434486c73f0184c0931c8cda22cf813353f54e073787c4131903b4a5",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Storage Container Is Publicly Accessible",
@@ -27,6 +27,6 @@
     "actualValue": "azure_rm_storageblob.public_access is equal to 'blob' or 'container'",
     "issueType": "IncorrectValue",
     "similarityID": "f5eaa5d1626c6dc7b966224127fa4d1198d4b5b1834df6fbcbb53bb33b4fdfbf",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

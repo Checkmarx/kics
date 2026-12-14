@@ -12,7 +12,7 @@
     "actualValue": "cloudformation_stack_set.purge_stacks is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "0dfca63641a83836cc0a2c8b172abab80e3a786d974fc575e634ef6ab9c366ef",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Stack Retention Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "cloudformation_stack_set.purge_stacks is true",
     "issueType": "IncorrectValue",
     "similarityID": "f28f94f94f999df50e6904c68ce440c58b7c1f5b122226a3ec27f85ec55c433d",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

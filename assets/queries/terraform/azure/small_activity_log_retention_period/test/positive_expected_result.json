@@ -12,7 +12,7 @@
     "actualValue": "'azurerm_monitor_log_profile[positive1].retention_policy.days' is less than 365 days or different than 0 (indefinitely)",
     "issueType": "IncorrectValue",
     "similarityID": "dc903c6d0679b6d9dd466a717187ef5ad80657219285e672f0ba7f30c64b4147",
-    "search_line": 20
+    "searchLine": 20
   },
   {
     "queryName": "Small Activity Log Retention Period",
@@ -27,7 +27,7 @@
     "actualValue": "'azurerm_monitor_log_profile[positive2].retention_policy.days' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "150c0d1fb2c77f8528b87ea5b6b023abe73ca4ca2a7f4d00df3d042330464154",
-    "search_line": 41
+    "searchLine": 41
   },
   {
     "queryName": "Small Activity Log Retention Period",
@@ -42,6 +42,6 @@
     "actualValue": "'azurerm_monitor_log_profile[positive3].retention_policy.enabled' is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "c01bb677a151fa6cd715ad4aa502f9daf8834ebf3f7053f2d16d89fe9d5e68ef",
-    "search_line": 64
+    "searchLine": 64
   }
 ]

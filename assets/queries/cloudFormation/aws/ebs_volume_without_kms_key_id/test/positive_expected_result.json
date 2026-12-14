@@ -12,7 +12,7 @@
     "actualValue": "Resources.NewVolume.Properties.KmsKeyId is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "833cb68e1ff42c49e559518e2a281bea000f871696016752700a4f1886ef25e1",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "EBS Volume Without KmsKeyId",
@@ -27,6 +27,6 @@
     "actualValue": "Resources.NewVolume.Properties.KmsKeyId is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "6514ad222e5e2938c1ad2525c2abf672f8a60b2be2c854a5b347b00897e402b4",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

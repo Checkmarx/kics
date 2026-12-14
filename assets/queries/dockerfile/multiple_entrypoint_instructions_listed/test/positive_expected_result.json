@@ -12,7 +12,7 @@
     "actualValue": "There are 2 ENTRYPOINT instructions",
     "issueType": "RedundantAttribute",
     "similarityID": "9ceab63604de6dfa55a84891c30fdc70ceeff2a07df04dbda0c5f57175f9d251",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Multiple ENTRYPOINT Instructions Listed",
@@ -27,6 +27,6 @@
     "actualValue": "There are 2 ENTRYPOINT instructions",
     "issueType": "RedundantAttribute",
     "similarityID": "b63a9485fed3f6b802bb4f02684150d544a02766811d358945fed52cd49ee08b",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

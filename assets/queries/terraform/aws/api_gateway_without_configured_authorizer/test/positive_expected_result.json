@@ -12,6 +12,6 @@
     "actualValue": "API Gateway REST API is not associated with an API Gateway Authorizer",
     "issueType": "IncorrectValue",
     "similarityID": "d21b4209a408edc97cb094f54391a87339408b8d87db6cc8749a4b46cd1fe1b3",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

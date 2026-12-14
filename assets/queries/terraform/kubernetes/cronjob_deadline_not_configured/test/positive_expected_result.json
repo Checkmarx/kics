@@ -12,6 +12,6 @@
     "actualValue": "kubernetes_cron_job[demo].spec.starting_deadline_seconds is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "252a589029fd7ed7f691abb8271070db14bd3dd9dea1ff6915509f4d7df41031",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

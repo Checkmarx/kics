@@ -409,7 +409,7 @@ func requireEqualVulnerabilities(tb testing.TB, expected, actual []model.Vulnera
 		require.Equal(tb, expectedItem.Line, actualItem.Line, "Incorrect detected line for query %s \n%v\n---\n%v",
 			dir, filterFileNameAndLine(expected), filterFileNameAndLine(actual))
 		require.Equal(tb, expectedItem.Severity, actualItem.Severity, "Invalid severity for query %s", dir)
-		require.Equal(tb, expectedItem.QueryName, actualItem.QueryName, "Invalid query name for query %s :: Actual: %s | Expected: %s", dir, actualItem.FileName)
+		require.Equal(tb, expectedItem.QueryName, actualItem.QueryName, "Invalid query name for query %s\n Expected: %s\n Actual: %s", dir, expectedItem.QueryName, actualItem.QueryName)
 		if expectedItem.Value != nil {
 			require.NotNil(tb, actualItem.Value)
 			require.Equal(tb, *expectedItem.Value, *actualItem.Value)
@@ -420,9 +420,9 @@ func requireEqualVulnerabilities(tb testing.TB, expected, actual []model.Vulnera
 		require.Equal(tb, expectedItem.SearchValue, actualItem.SearchValue, "Invalid searchValue for query %s\n Expected: %s\n Actual: %s", dir, expectedItem.SearchValue, actualItem.SearchValue)
 		require.Equal(tb, expectedItem.KeyExpectedValue, actualItem.KeyExpectedValue, "Invalid expected value for query: %s\n Expected: %s\n Actual: %s", dir, expectedItem.KeyExpectedValue, actualItem.KeyExpectedValue)
 		require.Equal(tb, expectedItem.KeyActualValue, actualItem.KeyActualValue, "Invalid actual value for query: %s\n Expected: %s\n Actual: %s", dir, expectedItem.KeyActualValue, actualItem.KeyActualValue)
-		require.Equal(tb, expectedItem.IssueType, actualItem.IssueType, "Invalid issue type for query %s\n Expected[%s]%s: %s\n Actual[%s]: %s\n Ex\n", dir, expectedItem.FileName, expectedItem.IssueType, actualItem.FileName, actualItem.IssueType)
+		require.Equal(tb, expectedItem.IssueType, actualItem.IssueType, "Invalid issue type for query %s\n Expected[%s]: %s\n Actual[%s]: %s", dir, expectedItem.FileName, expectedItem.IssueType, actualItem.FileName, actualItem.IssueType)
 		require.Equal(tb, expectedItem.SimilarityID, actualItem.SimilarityID, "Invalid similarity id for query %s\n Expected: %s\n Actual: %s", dir, expectedItem.SimilarityID, actualItem.SimilarityID)
-		require.Equal(tb, expectedItem.SearchLine, actualItem.SearchLine, "Invalid search line for query %s\n Expected: %s\n Actual: %s", dir, expectedItem.SearchLine, actualItem.SearchLine)
+		require.Equal(tb, expectedItem.SearchLine, actualItem.SearchLine, "Invalid search line for query %s\n Expected: %d\n Actual: %d", dir, expectedItem.SearchLine, actualItem.SearchLine)
 	}
 }
 

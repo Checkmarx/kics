@@ -12,6 +12,6 @@
     "actualValue": "'dnssec_config.state' is not equal to 'on'",
     "issueType": "IncorrectValue",
     "similarityID": "05aa68fb56e32f56beb80fefde6d736e92bf8561597813d3572dd931a9fa86a7",
-    "search_line": 10
+    "searchLine": 10
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "wrongExample from #/components/examples/wrongExample is not declared on components.examples",
     "issueType": "MissingAttribute",
     "similarityID": "77e10f65e9f32bbb455487863b402cba14b5a201409ab1d8f4c62aece1e66d2a",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Example JSON Reference Does Not Exist",
@@ -27,6 +27,6 @@
     "actualValue": "wrongExample from #/components/examples/wrongExample is not declared on components.examples",
     "issueType": "MissingAttribute",
     "similarityID": "ac6438c6b9378d5f62328f4a78af8bc3aab155237d351d796c53405f627054b8",
-    "search_line": 0
+    "searchLine": 0
   }
 ]

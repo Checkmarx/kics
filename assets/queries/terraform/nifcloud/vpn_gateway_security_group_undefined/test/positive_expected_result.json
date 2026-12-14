@@ -12,6 +12,6 @@
     "actualValue": "'nifcloud_vpn_gateway[positive]' does not have a security_group defined.",
     "issueType": "MissingAttribute",
     "similarityID": "6d050cad9e0faa59ffd83bfb5c1a59a4e1cdd97b45284844e0fedcf9637e5f63",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

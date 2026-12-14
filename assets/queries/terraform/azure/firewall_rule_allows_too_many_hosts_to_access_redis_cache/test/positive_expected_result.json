@@ -12,6 +12,6 @@
     "actualValue": "'azurerm_redis_firewall_rule[positive1].start_ip' and 'end_ip' allow %!s(int=33554432) hosts",
     "issueType": "IncorrectValue",
     "similarityID": "34bf54701f41f5dad09c4a0dc2ff23cd45f96f78331d52f09e42fcfcc16e2711",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

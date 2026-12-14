@@ -12,7 +12,7 @@
     "actualValue": "Example is not used as reference",
     "issueType": "IncorrectValue",
     "similarityID": "b5c3f2d910a5e40ebdea43e858c9afc47b4c1f33774d950b00a2fcd50c781c84",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Components Example Definition Is Unused",
@@ -27,6 +27,6 @@
     "actualValue": "Example is not used as reference",
     "issueType": "IncorrectValue",
     "similarityID": "743622987c7f9df67f3097f7aa98dea1bfb8c9e2dc28a19cdd1ba516279a041a",
-    "search_line": 0
+    "searchLine": 0
   }
 ]

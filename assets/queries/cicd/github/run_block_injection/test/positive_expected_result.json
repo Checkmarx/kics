@@ -12,7 +12,7 @@
     "actualValue": "Run block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "0f773966eb88be045738d41c4c7ee1e38798d47990fc2e6a9f58231619044449",
-    "search_line": 10
+    "searchLine": 10
   },
   {
     "queryName": "Run Block Injection",
@@ -27,7 +27,7 @@
     "actualValue": "Run block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "f077832391af7e9d3a8463e122ea71f6dac5810b4cde24db9a69336783194220",
-    "search_line": 10
+    "searchLine": 10
   },
   {
     "queryName": "Run Block Injection",
@@ -42,7 +42,7 @@
     "actualValue": "Run block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "52dc1aaad31937470da62b0de12e4683589ed6d859f71c406dfd0302e600fe62",
-    "search_line": 13
+    "searchLine": 13
   },
   {
     "queryName": "Run Block Injection",
@@ -57,7 +57,7 @@
     "actualValue": "Run block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "c744e65590333fea5763a3f05a7163691912d9f5e276adcd913778565427f75e",
-    "search_line": 13
+    "searchLine": 13
   },
   {
     "queryName": "Run Block Injection",
@@ -72,7 +72,7 @@
     "actualValue": "Run block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "b2092967df2fee24ae366bb1fcb36580f981cd856ce3bdbeb0dad67e23c9beac",
-    "search_line": 13
+    "searchLine": 13
   },
   {
     "queryName": "Run Block Injection",
@@ -87,7 +87,7 @@
     "actualValue": "Run block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "fe7ea4c0aeb26f65726900931561b8242e8064f57eedb3f33a0f35e4b9cc4698",
-    "search_line": 13
+    "searchLine": 13
   },
   {
     "queryName": "Run Block Injection",
@@ -102,7 +102,7 @@
     "actualValue": "Run block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "9013cc77c95a519e054311d946c0936b8f4ef572ef24aa42340e8b5f8da1ec96",
-    "search_line": 13
+    "searchLine": 13
   },
   {
     "queryName": "Run Block Injection",
@@ -117,7 +117,7 @@
     "actualValue": "Run block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "d766181ce75b7bcad754b7a79aaeee8f8da2ad4bdb91e2b371f5527e326f1f0d",
-    "search_line": 13
+    "searchLine": 13
   },
   {
     "queryName": "Run Block Injection",
@@ -132,7 +132,7 @@
     "actualValue": "Run block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "79b3f1e91928f3f9c05ae19a26ad3ebec58587694299d6e53af1d7dd5d38e682",
-    "search_line": 13
+    "searchLine": 13
   },
   {
     "queryName": "Run Block Injection",
@@ -147,7 +147,7 @@
     "actualValue": "Run block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "b5ae753ad9a83e27c552b823abea4c041220f94f44f84845ff6503621b0aed83",
-    "search_line": 13
+    "searchLine": 13
   },
   {
     "queryName": "Run Block Injection",
@@ -162,7 +162,7 @@
     "actualValue": "Run block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "4e1a68555a81a221c65c6176aec489f683e4fca13a8db8d848c62bcd4a01350b",
-    "search_line": 13
+    "searchLine": 13
   },
   {
     "queryName": "Run Block Injection",
@@ -177,7 +177,7 @@
     "actualValue": "Run block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "ec574f6427709cab36b3975c0ff9c45a0db82e937ddc22ecf95b77b0cde2eee8",
-    "search_line": 13
+    "searchLine": 13
   },
   {
     "queryName": "Run Block Injection",
@@ -192,7 +192,7 @@
     "actualValue": "Run block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "8b80247a87fb00a99fe3a9f14c2f7545b587d8db0465c327dcecb8a1ad21df1c",
-    "search_line": 13
+    "searchLine": 13
   },
   {
     "queryName": "Run Block Injection",
@@ -207,6 +207,6 @@
     "actualValue": "Run block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "2d13293e7b556d0d980dd905167543ddc6de4f5ae7365f299f836598cbb0e80e",
-    "search_line": 13
+    "searchLine": 13
   }
 ]

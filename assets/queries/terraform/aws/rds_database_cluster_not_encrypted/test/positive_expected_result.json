@@ -12,7 +12,7 @@
     "actualValue": "aws_db_cluster_snapshot.db_cluster_identifier' is not encrypted",
     "issueType": "IncorrectValue",
     "similarityID": "5cad8b64d74706d44a28730322f5d966073b7c5ad06ac72e710d367551f4fe4e",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "RDS Database Cluster not Encrypted",
@@ -27,6 +27,6 @@
     "actualValue": "aws_db_cluster_snapshot.db_cluster_identifier' is not encrypted",
     "issueType": "IncorrectValue",
     "similarityID": "de80b59af224d0281dacee071f1a3d3c934b8999ec20fc8a670957c840cd50c6",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

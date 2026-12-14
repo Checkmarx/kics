@@ -12,7 +12,7 @@
     "actualValue": "--authorization-mode flag does not contain 'RBAC' mode",
     "issueType": "MissingAttribute",
     "similarityID": "8c375047eeed625beaf2a855bc297ab18471ddc67d29f3f24808dde7e723ecd5",
-    "search_line": 11
+    "searchLine": 11
   },
   {
     "queryName": "Authorization Mode RBAC Not Set",
@@ -27,6 +27,6 @@
     "actualValue": "--authorization-mode flag does not contain 'RBAC' mode",
     "issueType": "MissingAttribute",
     "similarityID": "297c546842e06d3b535c2b6689201b50166185361af61188d9474b9ed3c39fce",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "group cosmic is associated with a policy that has Action set to 'iam:UpdateLoginProfile' and Resource set to '*'",
     "issueType": "IncorrectValue",
     "similarityID": "e8ba7d941091b509f8d4a21952b7b043533d4020110cc82fe8f07834adeb224b",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

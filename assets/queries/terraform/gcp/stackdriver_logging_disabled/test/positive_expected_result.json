@@ -12,7 +12,7 @@
     "actualValue": "Attribute 'logging_service' is 'none'",
     "issueType": "IncorrectValue",
     "similarityID": "5cdce7aa4018948518a4a98ffdfc4dbcbf3f5d5e8056107eebafbd4eabef185d",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Stackdriver Logging Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "Attribute 'logging_service' is 'logging.googleapis.com'",
     "issueType": "IncorrectValue",
     "similarityID": "8a2a3fed4ae67bd0d8db4120d7b4f558ce142447da54c64250a37efa54173553",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

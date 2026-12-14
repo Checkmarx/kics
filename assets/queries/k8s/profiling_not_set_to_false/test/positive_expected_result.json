@@ -12,7 +12,7 @@
     "actualValue": "--profiling flag is set to true",
     "issueType": "IncorrectValue",
     "similarityID": "969ae16c62c7dca3fde2f79be6d3700c861c84230dcb8519ad46b72c74b8a28b",
-    "search_line": 11
+    "searchLine": 11
   },
   {
     "queryName": "Profiling Not Set To False",
@@ -27,7 +27,7 @@
     "actualValue": "--profiling flag is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "fe49695ae6cf5d033069d607ad89e370e500bcb3b07e4fb5efdae2a7ae9a99ef",
-    "search_line": 11
+    "searchLine": 11
   },
   {
     "queryName": "Profiling Not Set To False",
@@ -42,7 +42,7 @@
     "actualValue": "--profiling flag is set to true",
     "issueType": "IncorrectValue",
     "similarityID": "5cdea7b889078a1bdd0893217113d61adeb644f0860725b0cb9c853cc6a5fe9d",
-    "search_line": 21
+    "searchLine": 21
   },
   {
     "queryName": "Profiling Not Set To False",
@@ -57,7 +57,7 @@
     "actualValue": "--profiling flag is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "4191eada266f25de63109a840a00f339bf3c0b2fc607db6f86063357f43baf4b",
-    "search_line": 21
+    "searchLine": 21
   },
   {
     "queryName": "Profiling Not Set To False",
@@ -72,7 +72,7 @@
     "actualValue": "enableProfiling argument is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "b91afcf1e5df9a0b6efe13484356d52307cb2cb110ff2194f54613bb0cd4a9d1",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Profiling Not Set To False",
@@ -87,7 +87,7 @@
     "actualValue": "enableProfiling argument is set to true",
     "issueType": "IncorrectValue",
     "similarityID": "ddfdd4f91cfedf167b29f74c4418054477084614e11c10c7f2590cc109c64991",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Profiling Not Set To False",
@@ -102,6 +102,6 @@
     "actualValue": "--profiling flag is set to true",
     "issueType": "IncorrectValue",
     "similarityID": "1d01c7e70b54109a0d0a2b234edd646133be8fb91301c4d931f57336e344f2fd",
-    "search_line": 14
+    "searchLine": 14
   }
 ]

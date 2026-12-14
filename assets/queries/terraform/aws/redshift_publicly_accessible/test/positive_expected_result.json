@@ -12,7 +12,7 @@
     "actualValue": "aws_redshift_cluster.publicly_accessible is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "5d891e06add3825e102f943d47d2c8dcb0c4d1579228d83b984a0e48c0bb6f5d",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Redshift Publicly Accessible",
@@ -27,6 +27,6 @@
     "actualValue": "aws_redshift_cluster.publicly_accessible is true",
     "issueType": "IncorrectValue",
     "similarityID": "8142d56535d2c3e5fbcd1e1f19eb856870dd3f2ce7bd42e8cd650257360a7a3f",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

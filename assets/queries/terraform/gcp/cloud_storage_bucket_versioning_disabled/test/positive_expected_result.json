@@ -12,7 +12,7 @@
     "actualValue": "'versioning.enabled' is false",
     "issueType": "IncorrectValue",
     "similarityID": "2899ea3ba237818d1a31b2386501e9ab5175f8fe944435c7f569ea338ea4aa44",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Cloud Storage Bucket Versioning Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "'versioning' it undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "dacc501958515d88d26db5715946a688b647aac62882b162baa16a3120117a89",
-    "search_line": 10
+    "searchLine": 10
   }
 ]

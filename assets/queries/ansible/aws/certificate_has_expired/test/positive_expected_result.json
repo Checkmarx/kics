@@ -12,6 +12,6 @@
     "actualValue": "'community.aws.aws_acm.certificate' has expired",
     "issueType": "IncorrectValue",
     "similarityID": "05b27a7539bd47f61d4e8aebd02ddb5189b55c225c5538a19ad2267aaa9aedc1",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

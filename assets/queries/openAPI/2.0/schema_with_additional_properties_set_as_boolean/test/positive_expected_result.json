@@ -12,7 +12,7 @@
     "actualValue": "'additionalProperties' is set as a boolean value",
     "issueType": "IncorrectValue",
     "similarityID": "47d1cb46bdef7f9151959785a21e2486e7c5ec7dcbc3ea9d6a295bfd9b7cc2b7",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Schema with 'additionalProperties' set as Boolean",
@@ -27,7 +27,7 @@
     "actualValue": "'additionalProperties' is set as a boolean value",
     "issueType": "IncorrectValue",
     "similarityID": "79314d17ab6df809b6274a9cdf6987806430c9d8b558bbc03728ad7d5e20679f",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Schema with 'additionalProperties' set as Boolean",
@@ -42,7 +42,7 @@
     "actualValue": "'additionalProperties' is set as a boolean value",
     "issueType": "IncorrectValue",
     "similarityID": "54018ffce30e7cd40d0135f88c55ab611b04aa22b21b5f0e17a5d8f445cd67b0",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Schema with 'additionalProperties' set as Boolean",
@@ -57,7 +57,7 @@
     "actualValue": "'additionalProperties' is set as a boolean value",
     "issueType": "IncorrectValue",
     "similarityID": "e9a7e407ec14743c973a8936ebda6f588b2984ca838112b2d7f09cf850e71340",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Schema with 'additionalProperties' set as Boolean",
@@ -72,7 +72,7 @@
     "actualValue": "'additionalProperties' is set as a boolean value",
     "issueType": "IncorrectValue",
     "similarityID": "41a83e2d5b4cf0dc380f8a4d7d8966fe76887e04e26a8f36d09f35567723ff45",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Schema with 'additionalProperties' set as Boolean",
@@ -87,6 +87,6 @@
     "actualValue": "'additionalProperties' is set as a boolean value",
     "issueType": "IncorrectValue",
     "similarityID": "6056c091b5bdc167fc91749c72bee0c71b71a80f56f7b6f303f716830533bf1c",
-    "search_line": 0
+    "searchLine": 0
   }
 ]

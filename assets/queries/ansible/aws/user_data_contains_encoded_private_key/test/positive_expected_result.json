@@ -12,6 +12,6 @@
     "actualValue": "ec2_lc.user_data contains RSA Private Key",
     "issueType": "IncorrectValue",
     "similarityID": "4a045d704a8fafe3e6f90fb7ab273fdbb4f7c301658063161f7c22c7889c2c79",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

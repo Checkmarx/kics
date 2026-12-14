@@ -12,7 +12,7 @@
     "actualValue": "encrypted is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "6b86c6009de98b44d824d9bdb0a8e6b723c49204d20ea666d8181f230e90578b",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "EFS Not Encrypted",
@@ -27,7 +27,7 @@
     "actualValue": "encrypted is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "6b818d6d8d87a3a55ae5c3ca6ab617b2f5af25c4ab963ef03898482846f7f4e5",
-    "search_line": 35
+    "searchLine": 35
   },
   {
     "queryName": "EFS Not Encrypted",
@@ -42,7 +42,7 @@
     "actualValue": "encrypted is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "0b5d9ba8642129f49b8680d1e9528090414d91dc7ca43675519d72aa995f8959",
-    "search_line": 8
+    "searchLine": 8
   },
   {
     "queryName": "EFS Not Encrypted",
@@ -57,6 +57,6 @@
     "actualValue": "encrypted is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "f41e25cb18f680aa965655d4f86c96636c5989f7ea270ee7878c2a16da97fe67",
-    "search_line": 38
+    "searchLine": 38
   }
 ]

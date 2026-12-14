@@ -12,6 +12,6 @@
     "actualValue": "aws_identitystore_user resource is used",
     "issueType": "IncorrectValue",
     "similarityID": "7a26b16612bcd6c88c2ba37f37a7dd5e2e323deb03ea0b69561f0e94f17a54a6",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

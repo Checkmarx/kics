@@ -12,7 +12,7 @@
     "actualValue": "associated Bucket Policy allows access to any principal",
     "issueType": "IncorrectValue",
     "similarityID": "083b5523b7b89038d62eda8348d9ee383c3e5891c54e8d01890a0ab082c98d6b",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "S3 Bucket Access to Any Principal",
@@ -27,7 +27,7 @@
     "actualValue": "associated Bucket Policy allows access to any principal",
     "issueType": "IncorrectValue",
     "similarityID": "9322b21f294d9fce9407178602b64e0522aa20c7e6cf908d46de67995dc9253b",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "S3 Bucket Access to Any Principal",
@@ -42,7 +42,7 @@
     "actualValue": "associated Bucket Policy allows access to any principal",
     "issueType": "IncorrectValue",
     "similarityID": "a0f13fa2b3313aa6b8536d105b4a9dab2b5820406fc486bc1f22b8dc46d51615",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "S3 Bucket Access to Any Principal",
@@ -57,7 +57,7 @@
     "actualValue": "associated Bucket Policy allows access to any principal",
     "issueType": "IncorrectValue",
     "similarityID": "94b92ee450ecb1ea3a8a780c43ba785d224bceb2ca72c83427712a87862643dc",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "S3 Bucket Access to Any Principal",
@@ -72,6 +72,6 @@
     "actualValue": "associated Bucket Policy allows access to any principal",
     "issueType": "IncorrectValue",
     "similarityID": "c95952a37a1d6748dce58a1e1db33e88cec5941af016a0c70704075f4d294842",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

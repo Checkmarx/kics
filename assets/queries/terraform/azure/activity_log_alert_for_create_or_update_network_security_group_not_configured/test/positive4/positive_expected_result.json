@@ -12,6 +12,6 @@
     "actualValue": "The 'azurerm_monitor_activity_log_alert[positive4_1]' resource monitors 'create or update network security group' events but is missing an 'action.action_group_id' field",
     "issueType": "MissingAttribute",
     "similarityID": "8f94c874d11954d3283c41560affd32088b6cdd45cea89d686c3fdf93fc107fa",
-    "search_line": 9
+    "searchLine": 9
   }
 ]

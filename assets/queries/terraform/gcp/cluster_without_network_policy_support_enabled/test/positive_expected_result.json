@@ -12,7 +12,7 @@
     "actualValue": "'google_container_cluster[positive1].network_policy' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "7ccf20a9aeb869b7c23670e5861465e70ec3d0801b32d48d6610aa9ae615bec7",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "Beta - Cluster Without Network Policy Support Enabled",
@@ -27,6 +27,6 @@
     "actualValue": "'google_container_cluster[positive2].network_policy.enabled' is set to 'false'",
     "issueType": "IncorrectValue",
     "similarityID": "7dfeb1d72f535bc6dc804b6ba278b8ccf2c7ddf10915da1c5b98c4c507520db8",
-    "search_line": 17
+    "searchLine": 17
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "'google.cloud.gcp_compute_network' is using a default firewall rule",
     "issueType": "IncorrectValue",
     "similarityID": "6dca771e3e1f8472ce178d5159384ff120f6d5994820bce99040e444a836c00b",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

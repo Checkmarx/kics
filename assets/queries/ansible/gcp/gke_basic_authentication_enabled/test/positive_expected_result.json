@@ -12,7 +12,7 @@
     "actualValue": "gcp_container_cluster.master_auth is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "3112f4cf64ea73b9877f0128c33755de8e7d147aba954637181bbdf86fa12d85",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "GKE Basic Authentication Enabled",
@@ -27,7 +27,7 @@
     "actualValue": "gcp_container_cluster.master_auth.username is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "f6c42971c9bb60cc8d1a324bc1366537c81ffe481d8ab1656d8c2320b1d0c6f0",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "GKE Basic Authentication Enabled",
@@ -42,7 +42,7 @@
     "actualValue": "gcp_container_cluster.master_auth.password is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "dcd7d2ec81dde712f79beebccfd1cf3e23ff46a92698bdbba290560182719de9",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "GKE Basic Authentication Enabled",
@@ -57,7 +57,7 @@
     "actualValue": "gcp_container_cluster.master_auth.username is not empty",
     "issueType": "IncorrectValue",
     "similarityID": "e735705794d5a6343046e0b1b5fbb3ccf9f1e8332884df7bdbebb8799b3ef466",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "GKE Basic Authentication Enabled",
@@ -72,6 +72,6 @@
     "actualValue": "gcp_container_cluster.master_auth.password is not empty",
     "issueType": "IncorrectValue",
     "similarityID": "abb07d0eb2c833f99c7a2b024ed6841e3b5fc298c8c7d21e3045066ed6849a77",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

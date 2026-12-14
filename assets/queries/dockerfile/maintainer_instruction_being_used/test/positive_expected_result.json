@@ -12,7 +12,7 @@
     "actualValue": "Maintainer instruction not being used in Label 'MAINTAINER \"SvenDowideit@home.org.au\"'",
     "issueType": "IncorrectValue",
     "similarityID": "522317acfdbe52eb9a395e0a279f1db49a68d06829e9be81b43c193b88765bdf",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "MAINTAINER Instruction Being Used",
@@ -27,6 +27,6 @@
     "actualValue": "Maintainer instruction not being used in Label 'MAINTAINER \"SvenDowideit@home.org.au\"'",
     "issueType": "IncorrectValue",
     "similarityID": "64f8440eb670b8809b4178f30b910346d3d0c80878ba902555357fa1ed7dbb08",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

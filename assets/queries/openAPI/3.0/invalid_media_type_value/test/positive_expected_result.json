@@ -12,7 +12,7 @@
     "actualValue": "The Media Type is an invalid value",
     "issueType": "IncorrectValue",
     "similarityID": "c30003e6cbe519f3db99e96974d150f8d7ac996d74b39e604f3189f0add2d54d",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Invalid Media Type Value (v3)",
@@ -27,6 +27,6 @@
     "actualValue": "The Media Type is an invalid value",
     "issueType": "IncorrectValue",
     "similarityID": "9a0a65dca182f3cb9ad4e32d377f55af9d79bb8ffd7b7172446069984011e755",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

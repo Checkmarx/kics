@@ -12,7 +12,7 @@
     "actualValue": "Resources.RedshiftCluster3.Properties.LoggingProperties is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "d24fe38da8f2c4d6e4e0bc73fa311802d9b88cb9fee34b616f964a9b27c9d885",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Redshift Cluster Logging Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "Resources.RedshiftCluster4.Properties.LoggingProperties is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "055d4aa60497f5732a1a1475c15524ab1bda64feb2e37e5fee5b96438c46e909",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

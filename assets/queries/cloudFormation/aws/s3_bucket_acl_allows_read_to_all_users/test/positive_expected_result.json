@@ -12,7 +12,7 @@
     "actualValue": "S3 bucket 'JenkinsArtifacts01' has ACL set to 'PublicRead'",
     "issueType": "IncorrectValue",
     "similarityID": "99d1913b8b5d328c0ac1fc90adbd9bee4c40996fb69b8aa4f5dcdd8e06c03642",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "S3 Bucket ACL Allows Read to All Users",
@@ -27,7 +27,7 @@
     "actualValue": "S3 bucket 'StaticPage01' has ACL set to 'PublicRead'",
     "issueType": "IncorrectValue",
     "similarityID": "6030417a2cda6c5ceebe63867ba2c9f56dfdf365dc1ab60a780a7b48791b4059",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "S3 Bucket ACL Allows Read to All Users",
@@ -42,7 +42,7 @@
     "actualValue": "S3 bucket 'JenkinsArtifacts02' has ACL set to 'PublicRead'",
     "issueType": "IncorrectValue",
     "similarityID": "fdc7b6dc6b7f176a1ecb2bbf13a0c643664478c95d4ea5afba3497da109412c8",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "S3 Bucket ACL Allows Read to All Users",
@@ -57,7 +57,7 @@
     "actualValue": "S3 bucket 'S3BucketForWebsiteContent' has ACL set to 'PublicRead'",
     "issueType": "IncorrectValue",
     "similarityID": "eaca3898ee891f2db5cf5d3c7c4c5429f1eadc19c961bf08f92271120d046682",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "S3 Bucket ACL Allows Read to All Users",
@@ -72,7 +72,7 @@
     "actualValue": "S3 bucket 'JenkinsArtifacts01' has ACL set to 'PublicRead'",
     "issueType": "IncorrectValue",
     "similarityID": "342a0a355a496693077f18f25c48543b77b87e4c302b013971bd3c4c5e1560cb",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "S3 Bucket ACL Allows Read to All Users",
@@ -87,7 +87,7 @@
     "actualValue": "S3 bucket 'StaticPage01' has ACL set to 'PublicRead'",
     "issueType": "IncorrectValue",
     "similarityID": "519b039b91a52b70d319f926e4077925706daeca69891495a3d53bf2dd22dd51",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "S3 Bucket ACL Allows Read to All Users",
@@ -102,7 +102,7 @@
     "actualValue": "S3 bucket 'JenkinsArtifacts02' has ACL set to 'PublicRead'",
     "issueType": "IncorrectValue",
     "similarityID": "b7fdc20c28344171029bcb9f6d4d34ae272d5b37648f603e66617ee89d1f0d67",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "S3 Bucket ACL Allows Read to All Users",
@@ -117,6 +117,6 @@
     "actualValue": "S3 bucket 'S3BucketForWebsiteContent' has ACL set to 'PublicRead'",
     "issueType": "IncorrectValue",
     "similarityID": "333741c4fdf7ca88e469dc295818b05e98970099c44a2134b7dfa6b561cac546",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

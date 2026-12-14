@@ -12,7 +12,7 @@
     "actualValue": "components.responses.ResponseExample.content.{{applicasdsadtion/json}} is an unknown prefix",
     "issueType": "IncorrectValue",
     "similarityID": "e6ea689a473f8daec2bd308466e1c3d47367a96b823ad6f33e0a6131ecb626d0",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Unknown Prefix (v3)",
@@ -27,7 +27,7 @@
     "actualValue": "paths.{{/}}.get.responses.200.content.{{ddddd/json}} is an unknown prefix",
     "issueType": "IncorrectValue",
     "similarityID": "47f5ffc3aab91a19f54440c53f8f700452a92f6d809d8d4a7405c6bbd3837ee6",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Unknown Prefix (v3)",
@@ -42,7 +42,7 @@
     "actualValue": "components.responses.ResponseExample.content.{{sssssss/json}} is an unknown prefix",
     "issueType": "IncorrectValue",
     "similarityID": "3fd04d41b008c34831531643888a07ddeee3a6942f05d8e5075174259c871255",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Unknown Prefix (v3)",
@@ -57,6 +57,6 @@
     "actualValue": "paths.{{/}}.get.responses.200.content.{{applicatisdsdsdon/json}} is an unknown prefix",
     "issueType": "IncorrectValue",
     "similarityID": "98bdb22315704128c66d24e8e8a34bf3f0c9834ee17d988c3f7c8954b7bafcb0",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

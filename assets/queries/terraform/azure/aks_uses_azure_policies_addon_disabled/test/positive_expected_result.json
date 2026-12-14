@@ -12,7 +12,7 @@
     "actualValue": "'azurerm_kubernetes_cluster[positive1].addon_profile.azure_policy.enabled' is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "87fedf234e19d5bc3d3a0f1cbe23d90d633d9f65843b4cdba89f9ba289291c96",
-    "search_line": 11
+    "searchLine": 11
   },
   {
     "queryName": "AKS Uses Azure Policies Add-On Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "'azurerm_kubernetes_cluster[positive2].azure_policy_enabled' is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "c56d0e8026b4f71e9411e50ba2dcd76bb951eea39631693b1c258c6c52fcf0dc",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "AKS Uses Azure Policies Add-On Disabled",
@@ -42,7 +42,7 @@
     "actualValue": "'azurerm_kubernetes_cluster[positive3].addon_profile.azure_policy' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "c3857f77b7ee8bf90ca1fc549b9f38b08f8e782f704a4d117639e0f48d6c09ae",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "AKS Uses Azure Policies Add-On Disabled",
@@ -57,6 +57,6 @@
     "actualValue": "'azurerm_kubernetes_cluster[positive4]' does not use Azure Policies",
     "issueType": "MissingAttribute",
     "similarityID": "4c0bf4e0ed260aa972c2e18e10504e5e79c76996ab6b67bfaff5c80377959cbc",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "'policy.Statement.Principal.AWS' is equal '*'",
     "issueType": "IncorrectValue",
     "similarityID": "43b56f3d679637409e5a920ae2b481cfc8b19a3b4e62ebb5d02b999d0de63737",
-    "search_line": 8
+    "searchLine": 8
   },
   {
     "queryName": "SQS Policy With Public Access",
@@ -27,7 +27,7 @@
     "actualValue": "'policy.Statement.Principal.AWS' is equal '*'",
     "issueType": "IncorrectValue",
     "similarityID": "ae5613e51a60bf36866c59de1a03f0138ea6c31843e3020a553e5786639de33d",
-    "search_line": 39
+    "searchLine": 39
   },
   {
     "queryName": "SQS Policy With Public Access",
@@ -42,6 +42,6 @@
     "actualValue": "'policy.Statement.Principal.AWS' is equal '*'",
     "issueType": "IncorrectValue",
     "similarityID": "c045bde33bcc9aff29ee47c0ff12f348ae79ed7686465efe0fd55a26e00af6f3",
-    "search_line": 64
+    "searchLine": 64
   }
 ]

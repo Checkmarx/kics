@@ -12,7 +12,7 @@
     "actualValue": "'encryption_configuration' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "043326c7e129803c495fbcf6d4d7085dc29f4f8cca29ee1a330fa8fc1651697f",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "ECR Repository Not Encrypted With CMK",
@@ -27,6 +27,6 @@
     "actualValue": "'encryption_configuration.encryption_type' is not set to 'KMS' and/or 'encryption_configuration.kms_key' does not specify a KMS key ARN",
     "issueType": "IncorrectValue",
     "similarityID": "18d519beebc43b9ba66d11802cfd8a1c88c3fa80f87f49e7c6334698294ebc13",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

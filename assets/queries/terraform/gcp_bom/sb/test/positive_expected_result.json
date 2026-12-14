@@ -12,7 +12,7 @@
     "actualValue": "",
     "issueType": "BillOfMaterials",
     "similarityID": "f9d07c3105171a816438a018728b21b1fcc8268a4f9437406e53f5f87bd588b9",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "BOM - GCP SB",
@@ -27,7 +27,7 @@
     "actualValue": "",
     "issueType": "BillOfMaterials",
     "similarityID": "0bbb09d0c555bd9f37813c0a883dcddde289b9cd3f1fbce4de67c082c38a74d7",
-    "search_line": 21
+    "searchLine": 21
   },
   {
     "queryName": "BOM - GCP SB",
@@ -42,6 +42,6 @@
     "actualValue": "",
     "issueType": "BillOfMaterials",
     "similarityID": "49a27120719a9b308c1e21f24d2777e78aa8ae397bdb5e4248ff0e15d92e7de6",
-    "search_line": 35
+    "searchLine": 35
   }
 ]

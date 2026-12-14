@@ -12,7 +12,7 @@
     "actualValue": "sts_assume_role.mfa_token is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "027d0830dc63d3b41d3c0c4b00ed48542e2abfc5bca9961fd7151c9a42940bf0",
-    "search_line": 2
+    "searchLine": 2
   },
   {
     "queryName": "Authentication Without MFA",
@@ -27,7 +27,7 @@
     "actualValue": "sts_assume_role.mfa_serial_number is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "7030d8db76a168ad17cd77312249dfe6c6194548032e908cc9623d505812f7b6",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "Authentication Without MFA",
@@ -42,6 +42,6 @@
     "actualValue": "sts_assume_role.mfa_token is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "2c699f62fc7e56dece58817cd13a3283472ce7b0eefacd398805b622e48ac4e0",
-    "search_line": 9
+    "searchLine": 9
   }
 ]

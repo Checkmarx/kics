@@ -12,6 +12,6 @@
     "actualValue": "'azurerm_security_center_subscription_pricing.positive1.tier' is 'Free'",
     "issueType": "IncorrectValue",
     "similarityID": "973eef75b61a4bc523614d04baa96f3097140fb80494616dc458e6dc113288a2",
-    "search_line": 2
+    "searchLine": 2
   }
 ]

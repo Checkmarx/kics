@@ -12,6 +12,6 @@
     "actualValue": "'address' is set to '0.0.0.0/0'",
     "issueType": "IncorrectValue",
     "similarityID": "0e0f6ed24c0e42d857e490d445a40f7acab617c6dd986cc3df4848b1a1ff30c3",
-    "search_line": 10
+    "searchLine": 10
   }
 ]

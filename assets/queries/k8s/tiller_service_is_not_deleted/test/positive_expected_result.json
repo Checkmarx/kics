@@ -12,7 +12,7 @@
     "actualValue": "metadata.name of Service contains 'tiller'",
     "issueType": "IncorrectValue",
     "similarityID": "11e89a10f2b3615f5fb337a51a138095c52f0ab8b5b6a025e5cad63e336634e4",
-    "search_line": 4
+    "searchLine": 4
   },
   {
     "queryName": "Tiller Service Is Not Deleted",
@@ -27,7 +27,7 @@
     "actualValue": "metadata.labels.Service of name contains 'tiller'",
     "issueType": "IncorrectValue",
     "similarityID": "c6b30f10191a2f28c0839ece7c8a90b346c947c3e216c3d37154b277545f5c97",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "Tiller Service Is Not Deleted",
@@ -42,6 +42,6 @@
     "actualValue": "spec.selector.Service of name contains 'tiller'",
     "issueType": "IncorrectValue",
     "similarityID": "03f9c4ac15ee3b8906b6440a30c2289caf95be38a08e6835962950e6c633c897",
-    "search_line": 12
+    "searchLine": 12
   }
 ]

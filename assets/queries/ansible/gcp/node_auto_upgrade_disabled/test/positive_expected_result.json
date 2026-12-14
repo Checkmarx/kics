@@ -12,7 +12,7 @@
     "actualValue": "gcp_container_node_pool.management is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "30b164e770fd544547d8d21a28e3a0e995e142a59a5124a279c22e520756edd6",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Node Auto Upgrade Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "gcp_container_node_pool.management.auto_upgrade is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "a934dc6142332c81a1f9e1957d7c33fe2d73bffb936f2c05c803ba53962819b6",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Node Auto Upgrade Disabled",
@@ -42,6 +42,6 @@
     "actualValue": "gcp_container_node_pool.management.auto_upgrade is false",
     "issueType": "IncorrectValue",
     "similarityID": "76139c31160692548ca5b1a29edf1813a23bb59623f28d32dc710b74e12f5236",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

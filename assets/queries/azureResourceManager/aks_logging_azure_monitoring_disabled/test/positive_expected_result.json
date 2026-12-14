@@ -12,7 +12,7 @@
     "actualValue": "'addonProfiles.omsagent.enabled' property value is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "1c03325fd27f0f977e7dd9c3612ce8b496d8d4abcdcf9603b79b798cbde3269b",
-    "search_line": 8
+    "searchLine": 8
   },
   {
     "queryName": "AKS Logging To Azure Monitoring Is Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "'addonProfiles.omsagent.enabled' property value is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "f08e7d28df91af26b7b4c53e8526fa1d79981896f4f539129b20794ec1a3f0cd",
-    "search_line": 14
+    "searchLine": 14
   },
   {
     "queryName": "AKS Logging To Azure Monitoring Is Disabled",
@@ -42,7 +42,7 @@
     "actualValue": "'addonProfiles.omsagent.enabled' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "46493acfaa39f3f9a402580b5aade3f14f186dcd9f052954e864eaa0ceac3b51",
-    "search_line": 2
+    "searchLine": 2
   },
   {
     "queryName": "AKS Logging To Azure Monitoring Is Disabled",
@@ -57,7 +57,7 @@
     "actualValue": "'addonProfiles.omsagent.enabled' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "5ad3370134bb008c47dd2d4c657ec1f135f4e3996abcbd03369f71d02249aff6",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "AKS Logging To Azure Monitoring Is Disabled",
@@ -72,7 +72,7 @@
     "actualValue": "'addonProfiles.omsagent.enabled' property value is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "bee460b4f1a3c02e4a1bc0772ec9a287b4d35c72ec274a41a52a9d1cb30babb3",
-    "search_line": 8
+    "searchLine": 8
   },
   {
     "queryName": "AKS Logging To Azure Monitoring Is Disabled",
@@ -87,7 +87,7 @@
     "actualValue": "'addonProfiles.omsagent.enabled' property value is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "c3d9d32d55caf81cf2e655ad2ebde7b31a52bf657019bdff3853367243cbab35",
-    "search_line": 16
+    "searchLine": 16
   },
   {
     "queryName": "AKS Logging To Azure Monitoring Is Disabled",
@@ -102,7 +102,7 @@
     "actualValue": "'addonProfiles.omsagent.enabled' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "370d0d2919e27e744a99f84360e361a50df1d888d864210882b9e67c0ebe348c",
-    "search_line": 2
+    "searchLine": 2
   },
   {
     "queryName": "AKS Logging To Azure Monitoring Is Disabled",
@@ -117,6 +117,6 @@
     "actualValue": "'addonProfiles.omsagent.enabled' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "d88a91531f643d8835877f968981324509af27d332c6bd6d4c5b070b53768f8e",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

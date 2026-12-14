@@ -12,7 +12,7 @@
     "actualValue": "Service 'timeoutSeconds' is not defined in 'template.spec'",
     "issueType": "MissingAttribute",
     "similarityID": "99afa0c4a566a58de26ef7f289b89b3de7f657259d7e11aff30ad40e5bf94e4f",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "Serving Revision Spec Without Timeout Seconds",
@@ -27,6 +27,6 @@
     "actualValue": "Service 'timeoutSeconds' is set to '0'",
     "issueType": "IncorrectValue",
     "similarityID": "8ebbe4dc285b36200f6d09778b365eb15b8cc8c946faf22e47460801c76768b8",
-    "search_line": 42
+    "searchLine": 42
   }
 ]

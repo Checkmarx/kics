@@ -12,7 +12,7 @@
     "actualValue": "Resources[MyDynamoDBTable].Properties.SSESpecification.SSEEnabled is 'false'",
     "issueType": "IncorrectValue",
     "similarityID": "f8107ab6da5aea6a546e91f2c1dfe8816812a8292709c4379559b6cd2c336c40",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "DynamoDB Table Not Encrypted",
@@ -27,7 +27,7 @@
     "actualValue": "Resources[MyDynamoDBTable].Properties.SSESpecification.SSEEnabled is not set",
     "issueType": "MissingAttribute",
     "similarityID": "94c22350b87e85d747228e3c42bff602473661919a7694efea41d07193e40250",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "DynamoDB Table Not Encrypted",
@@ -42,6 +42,6 @@
     "actualValue": "Resources[OrdersTable].Properties.SSESpecification.SSEEnabled is 'false'",
     "issueType": "IncorrectValue",
     "similarityID": "527496487f7e956604665a2ddd08b5cd2cb7819192e48a76185edc4bf0f1fc48",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

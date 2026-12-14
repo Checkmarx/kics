@@ -12,7 +12,7 @@
     "actualValue": "apiGateway does not have 'minimumCompressionSize' defined",
     "issueType": "MissingAttribute",
     "similarityID": "a50232119bb51e908e536fbb201dc429759e43a50a8c7c3d0d186b94ae2ecb2a",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "Serverless API Without Content Encoding",
@@ -27,6 +27,6 @@
     "actualValue": "'minimumCompressionSize' is set a unrecommended value",
     "issueType": "IncorrectValue",
     "similarityID": "9b80dad27a27ade5d3f4fbf69a36799c9fd9829e93f83f26889ca6bb1487dd50",
-    "search_line": 6
+    "searchLine": 6
   }
 ]

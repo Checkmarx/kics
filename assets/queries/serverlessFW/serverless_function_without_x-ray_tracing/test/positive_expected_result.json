@@ -12,7 +12,7 @@
     "actualValue": "'tracing' is not set to Active",
     "issueType": "IncorrectValue",
     "similarityID": "3d030b5b1c11d69497934a223fb12f0681a889dc0d959858beaed46a00c3e9db",
-    "search_line": 14
+    "searchLine": 14
   },
   {
     "queryName": "Serverless Function Without X-Ray Tracing",
@@ -27,6 +27,6 @@
     "actualValue": "'tracing' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "4de1055550da66bec27171b2e2cd020e112c0a37bd3a17a6cd3abb260d204966",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

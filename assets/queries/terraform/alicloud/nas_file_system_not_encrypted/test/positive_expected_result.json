@@ -12,7 +12,7 @@
     "actualValue": "alicloud_nas_file_system[foopos2].encrypt_type' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "d76feea117a5f67397fa1af14796ceca6c86fdbcace61c786bc149149daa328f",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "NAS File System Not Encrypted",
@@ -27,6 +27,6 @@
     "actualValue": "alicloud_nas_file_system[foopos].encrypt_type' is 0",
     "issueType": "IncorrectValue",
     "similarityID": "a16f88e942158bc0b1d436dfda1472948fa8c1d55f87d916a07609deb17efb9d",
-    "search_line": 5
+    "searchLine": 5
   }
 ]

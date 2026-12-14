@@ -12,7 +12,7 @@
     "actualValue": "'service_account' is default",
     "issueType": "IncorrectValue",
     "similarityID": "1267c5923ce0deac64bd5c5de91e2d1785ff8788dbc015a9a22cb6d6078ca64a",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "GKE Using Default Service Account",
@@ -27,6 +27,6 @@
     "actualValue": "'service_account' is default",
     "issueType": "IncorrectValue",
     "similarityID": "39142a73ef818331d0d6404dcbc276c125331ce9c423f3e1018be03c6226001e",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

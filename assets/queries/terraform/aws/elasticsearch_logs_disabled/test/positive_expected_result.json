@@ -12,7 +12,7 @@
     "actualValue": "'log_publishing_options.enabled' is false",
     "issueType": "IncorrectValue",
     "similarityID": "055e9a6e5743c7bc6b1e73cf8462f074d24695ad09012e24fbefc86014b6535b",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "Elasticsearch Log Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "'log_publishing_options' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "c8677cd129c390f99d9f7e6dcec06485c5fa816f7af33e0c2889ea3ecc6029fc",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

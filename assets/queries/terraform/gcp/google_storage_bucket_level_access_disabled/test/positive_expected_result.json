@@ -12,7 +12,7 @@
     "actualValue": "google_storage_bucket[positive1].uniform_bucket_level_access is false",
     "issueType": "IncorrectValue",
     "similarityID": "1d05855e8c12ba6b24568001ce8571aa837f993fd41a992beb113cce53338ee5",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "Google Storage Bucket Level Access Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "google_storage_bucket[positive2].uniform_bucket_level_access is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "c887224f8e46044a8e7c0907d50607bbe28b471b045e888cd9f6d59244bab1cd",
-    "search_line": 20
+    "searchLine": 20
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "'Resources.Function.Properties.KmsKeyArn' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "a583be9e24108ff188498d3dc740138ce5f71f1cc6bdf35cb11f7d171dcbeb03",
-    "search_line": 7
+    "searchLine": 7
   }
 ]

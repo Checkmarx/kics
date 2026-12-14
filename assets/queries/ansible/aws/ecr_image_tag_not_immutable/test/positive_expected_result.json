@@ -12,7 +12,7 @@
     "actualValue": "ecs_ecr.image_tag_mutability is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "6544b14e6dfd0cd7b98f4dea80757d735790ca5d6e804db55ee8516b48ef4af1",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "ECR Image Tag Not Immutable",
@@ -27,6 +27,6 @@
     "actualValue": "ecs_ecr.image_tag_mutability is not set to 'immutable'",
     "issueType": "IncorrectValue",
     "similarityID": "953823f081846137ddad26af4692f1b4b0c4ffd849c1e8aa7ba017ed5744acf9",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "'aws_elb[{{postive1}}].access_logs.enabled' is false",
     "issueType": "IncorrectValue",
     "similarityID": "ddc9ff966762ffe636e707675db9d0127458f683443d96a43097900dceee186b",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "ELB Access Log Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "'aws_elb[{{postive2}}].access_logs' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "32c9fcc00fe5147d0ad5254c24d3d0b994aac836257e44b160a49f380df65137",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "ELB Access Log Disabled",
@@ -42,7 +42,7 @@
     "actualValue": "'access_logs' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "ca683ce6ea2ec2b949e09bf8146009583d6a0fce6934ddc88539d8b80670ab27",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "ELB Access Log Disabled",
@@ -57,6 +57,6 @@
     "actualValue": "'access_logs.enabled' is false",
     "issueType": "IncorrectValue",
     "similarityID": "e8f0a0b412ae7116a96c24c3409e742a0f2947ad44e80f25f6b8a74463b95960",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

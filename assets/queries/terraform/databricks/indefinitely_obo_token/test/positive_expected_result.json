@@ -12,6 +12,6 @@
     "actualValue": "'databricks_obo_token[positive]' have an indefinitely lifetime",
     "issueType": "MissingAttribute",
     "similarityID": "65d5590b11a59afc019ff3543254dcee9347ef905c8cd9711976043bb04ab374",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

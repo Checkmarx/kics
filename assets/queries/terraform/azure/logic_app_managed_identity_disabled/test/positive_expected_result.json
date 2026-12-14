@@ -12,6 +12,6 @@
     "actualValue": "'identity' block is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "25802d6ee6eebfd9c5e012f5634ea38e52e0214b9d98c2ba76960fa64e8ad5cf",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

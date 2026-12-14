@@ -12,7 +12,7 @@
     "actualValue": "--bind-address flag is set to a 127.0.01",
     "issueType": "IncorrectValue",
     "similarityID": "230d2e4a65afd2141e583b01135ffe3cd4a77c5c1bc8265460d91a70026737ee",
-    "search_line": 11
+    "searchLine": 11
   },
   {
     "queryName": "Bind Address Not Properly Set",
@@ -27,7 +27,7 @@
     "actualValue": "--bind-address flag is set to a 127.0.01",
     "issueType": "IncorrectValue",
     "similarityID": "3122f84fcd9a43cabc2b8df9fb3e9f1befd01efea98aa63780974b3f9ca0aad4",
-    "search_line": 11
+    "searchLine": 11
   },
   {
     "queryName": "Bind Address Not Properly Set",
@@ -42,7 +42,7 @@
     "actualValue": "--bind-address flag is set to a 127.0.01",
     "issueType": "IncorrectValue",
     "similarityID": "509e140c22c8fec3ddf8632bee602732a098ad26fa051c16d33ce8b1f4a3b333",
-    "search_line": 20
+    "searchLine": 20
   },
   {
     "queryName": "Bind Address Not Properly Set",
@@ -57,6 +57,6 @@
     "actualValue": "--bind-address flag is set to a 127.0.01",
     "issueType": "IncorrectValue",
     "similarityID": "73fbeab5a42acbd393766b3afe228c2f0031ef38fb5cb05054d0a2c49ea921b1",
-    "search_line": 20
+    "searchLine": 20
   }
 ]

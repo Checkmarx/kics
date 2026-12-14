@@ -12,7 +12,7 @@
     "actualValue": "Script block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "b472d93958d74770d0153959e0d817fc8a861a3011a87d48a499b728519c9fd6",
-    "search_line": 17
+    "searchLine": 17
   },
   {
     "queryName": "Script Block Injection",
@@ -27,7 +27,7 @@
     "actualValue": "Script block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "b87888b344b6cff8edc1d1fc29062354474a4fa1ef6ae47e7db4021e01ba0b03",
-    "search_line": 17
+    "searchLine": 17
   },
   {
     "queryName": "Script Block Injection",
@@ -42,7 +42,7 @@
     "actualValue": "Script block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "aecc0263b1348f0c5f97fab8c7bb59b9474b34db571b382af41b33debb2d6e80",
-    "search_line": 17
+    "searchLine": 17
   },
   {
     "queryName": "Script Block Injection",
@@ -57,7 +57,7 @@
     "actualValue": "Script block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "32628f6f985121ba009cc0dbddaee715b3b11b1c3df65815b40fef456f9dadd8",
-    "search_line": 17
+    "searchLine": 17
   },
   {
     "queryName": "Script Block Injection",
@@ -72,7 +72,7 @@
     "actualValue": "Script block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "c085d838ed90c8903449a94e9b17cac86e3bfa25c7b8f7802cc5b1db5b025556",
-    "search_line": 17
+    "searchLine": 17
   },
   {
     "queryName": "Script Block Injection",
@@ -87,7 +87,7 @@
     "actualValue": "Script block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "7d45b831d545a6ee8fc00e808112fa9038406f7d444a890e0e18bc73ca60663f",
-    "search_line": 17
+    "searchLine": 17
   },
   {
     "queryName": "Script Block Injection",
@@ -102,7 +102,7 @@
     "actualValue": "Script block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "bba30b5a5775bd6c9e989ee710821d145e18cec9b1e03cf2828d44f4c8fd1525",
-    "search_line": 17
+    "searchLine": 17
   },
   {
     "queryName": "Script Block Injection",
@@ -117,7 +117,7 @@
     "actualValue": "Script block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "cd52be8776a0a9d2433bbeae640fda673649aa7670c34944e203638475bdebb7",
-    "search_line": 17
+    "searchLine": 17
   },
   {
     "queryName": "Script Block Injection",
@@ -132,7 +132,7 @@
     "actualValue": "Script block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "062cc11a6e4a4095dba7fac3fe66a5e61ed39c5df33fa911e4bdb6b44928e8ad",
-    "search_line": 17
+    "searchLine": 17
   },
   {
     "queryName": "Script Block Injection",
@@ -147,7 +147,7 @@
     "actualValue": "Script block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "4b0494a564e37ccedc3060ea2863bad6b417c28b0eb6a5716a4081796bd5892f",
-    "search_line": 17
+    "searchLine": 17
   },
   {
     "queryName": "Script Block Injection",
@@ -162,7 +162,7 @@
     "actualValue": "Script block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "531d50104514ec3536a12471935f80d0ebc3dd20f360a05eecd7f1e57f03272c",
-    "search_line": 17
+    "searchLine": 17
   },
   {
     "queryName": "Script Block Injection",
@@ -177,6 +177,6 @@
     "actualValue": "Script block contains dangerous input controlled by user.",
     "issueType": "IncorrectValue",
     "similarityID": "f9c08d280bce32e929110f3e0b440bf3323d0431ef1b07544c0a8739c8b0feab",
-    "search_line": 17
+    "searchLine": 17
   }
 ]

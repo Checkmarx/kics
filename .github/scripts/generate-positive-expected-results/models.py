@@ -6,10 +6,12 @@ from dataclasses import dataclass
 FIELD_ORDER = [
     "queryName", "severity", "line", "fileName",
     "resourceType", "resourceName", "searchKey", "searchValue",
-    "expectedValue", "actualValue", "issueType", "similarityID", "search_line",
+    "expectedValue", "actualValue", "issueType", "similarityID", "searchLine",
 ]
 
-KICS_RESULT_CODES = {0, 1, 20, 30, 40, 50, 60}
+# Exit codes KICS returns when a scan completes: 0 (no results) or 20-60 (highest severity found).
+# Any other code (e.g. 126 for an engine error) means the scan failed.
+KICS_RESULT_CODES = {0, 20, 30, 40, 50, 60}
 
 
 def natural_sort_key(s: str):
@@ -29,7 +31,7 @@ class PositiveTest:
 @dataclass
 class ScanFailure:
     """A scan that failed with an unexpected return code."""
-    
+
     scan_path: str
     payload_path: str
     return_code: int
@@ -38,7 +40,7 @@ class ScanFailure:
 @dataclass
 class ExpectedResultEntry:
     """A single expected vulnerability finding."""
-    
+
     queryName: str = ""
     severity: str = ""
     line: int = 0
@@ -51,7 +53,7 @@ class ExpectedResultEntry:
     actualValue: str = ""
     issueType: str = ""
     similarityID: str = ""
-    search_line: int = -1
+    searchLine: int = -1
 
     @classmethod
     def from_kics_result(cls, query_name: str, severity: str, file_entry: dict) -> "ExpectedResultEntry":
@@ -69,7 +71,7 @@ class ExpectedResultEntry:
             actualValue=file_entry.get("actual_value", ""),
             issueType=file_entry.get("issue_type", ""),
             similarityID=file_entry.get("similarity_id", ""),
-            search_line=file_entry.get("search_line", -1),
+            searchLine=file_entry.get("search_line", -1),
         )
 
     def to_ordered_dict(self) -> dict:
@@ -89,5 +91,5 @@ class ExpectedResultEntry:
             self.actualValue,
             self.issueType,
             self.similarityID,
-            self.search_line,
+            self.searchLine,
         )

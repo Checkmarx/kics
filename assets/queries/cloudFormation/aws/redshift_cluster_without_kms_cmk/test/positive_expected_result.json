@@ -12,7 +12,7 @@
     "actualValue": "Resources.RedshiftCluster.Properties.KmsKeyId is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "a7576a4d3842eb0f59956c59f1998c7dcf4a54b3a1892fd35a99e3f48c46568f",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Redshift Cluster Without KMS CMK",
@@ -27,6 +27,6 @@
     "actualValue": "Resources.RedshiftCluster.Properties.KmsKeyId is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "87dca7688ca262b9e242ff00d7f3aa287b3517496e4c3e4350d9741559c4772a",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

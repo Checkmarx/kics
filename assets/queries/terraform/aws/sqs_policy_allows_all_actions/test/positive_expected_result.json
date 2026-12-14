@@ -12,7 +12,7 @@
     "actualValue": "'policy.Statement.Action' is equal '*'",
     "issueType": "IncorrectValue",
     "similarityID": "c6de685373cc5be93dbd5b1e1e9dd1934a9e549437d780694f71490e4d32818a",
-    "search_line": 8
+    "searchLine": 8
   },
   {
     "queryName": "SQS Policy Allows All Actions",
@@ -27,6 +27,6 @@
     "actualValue": "'policy.Statement.Action' is equal '*'",
     "issueType": "IncorrectValue",
     "similarityID": "43b20bf6fe0b98ee0aaa9ebfcde4e21459fed02b8b5e24fc2345f78047812ad7",
-    "search_line": 12
+    "searchLine": 12
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "RUN instruction is invoking the 'apt' program",
     "issueType": "IncorrectValue",
     "similarityID": "679a316442efb4312fedfc9118696c4243b334bf86530dad2fd947394fe61a9c",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

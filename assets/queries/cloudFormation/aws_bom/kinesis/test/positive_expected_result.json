@@ -12,7 +12,7 @@
     "actualValue": "",
     "issueType": "BillOfMaterials",
     "similarityID": "c25ad46861b57058d59e58d5cb3ffcf38e529dd149bdc4ffccbda61756bc295c",
-    "search_line": 3
+    "searchLine": 3
   },
   {
     "queryName": "BOM - AWS Kinesis",
@@ -27,6 +27,6 @@
     "actualValue": "",
     "issueType": "BillOfMaterials",
     "similarityID": "3982901c4665e84ddd5058875208c874d4b9e266f7f3731855f55e64c717aca4",
-    "search_line": 4
+    "searchLine": 4
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "aws_instance[positive1].security_groups is using at least one default security group",
     "issueType": "IncorrectValue",
     "similarityID": "8bb360e64e5d1fecf62a47aa78395d51ea94f9c8daa0ba216661f2577f0ad3f7",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "EC2 Instance Using Default Security Group",
@@ -27,6 +27,6 @@
     "actualValue": "aws_instance[positive2].vpc_security_group_ids is using at least one default security group",
     "issueType": "IncorrectValue",
     "similarityID": "a3bac31e31503391c514a942b1ff292de6bbd4555e4c151aa13db80594757335",
-    "search_line": 6
+    "searchLine": 6
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "'server' from galaxy group is accessed via the HTTP protocol'",
     "issueType": "IncorrectValue",
     "similarityID": "10281adcd5e0413dfa9e0d9c4feb847ac71860308bc035a02dc42bec79eb749b",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "'schema' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "9bb096e6149699e7c5a5877103187d9b83bd90a3530b26a44548bb088f96f14d",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Body Parameter Without Schema",
@@ -27,7 +27,7 @@
     "actualValue": "'schema' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "3683ddf84d63a6c98a20c54052735cf9f7c88bcf8c4de4a4b8799d181a70a40d",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Body Parameter Without Schema",
@@ -42,7 +42,7 @@
     "actualValue": "'schema' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "e6f1723b6ba60abbc6b17b2021279ce01cf4e0da5b2f64a5685e1fffa38b6c09",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Body Parameter Without Schema",
@@ -57,6 +57,6 @@
     "actualValue": "'schema' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "2ce3db5a56aba01073d322435a76a9af96c9f2d3343841389bb2d7c4dbe7c785",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

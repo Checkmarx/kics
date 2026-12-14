@@ -12,7 +12,7 @@
     "actualValue": "Attribute 'client_certificate_config' in 'master_auth' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "45c2f59762d9f17a08ecc30af8179ed9011c1b5e971bcb4788e01b286d18beab",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Legacy Client Certificate Auth Enabled",
@@ -27,6 +27,6 @@
     "actualValue": "Attribute 'issue_client_certificate' in 'client_certificate_config' is true",
     "issueType": "IncorrectValue",
     "similarityID": "311237ae7532e600d7b82bebdb7717157b5da72396bf26488a8be28cf5b15c44",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "cloudwatchlogs_log_group.retention is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "25d0202a945a82586dbbac08d9d5f64dce476ce27a86bceaad8a035b8c712f98",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "CloudWatch Without Retention Period Specified",
@@ -27,6 +27,6 @@
     "actualValue": "cloudwatchlogs_log_group.retention is set and invalid",
     "issueType": "IncorrectValue",
     "similarityID": "fd81a044c084b8da376b7140c76c585919d9343e18c46986995adeacfc49dc47",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

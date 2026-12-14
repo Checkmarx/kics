@@ -12,7 +12,7 @@
     "actualValue": "session_duration is higher than 1 hour",
     "issueType": "IncorrectValue",
     "similarityID": "526a20b76e655cf18d52f6d95f9a49961db2dceff3cfc682bd4c6bbabfd5c989",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "SSO Permission With Inadequate User Session Duration",
@@ -27,6 +27,6 @@
     "actualValue": "session_duration is higher than 1 hour",
     "issueType": "IncorrectValue",
     "similarityID": "89baf188082f257f261459dafc13a949a15172292a3b50f7616c6a4d70a02959",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

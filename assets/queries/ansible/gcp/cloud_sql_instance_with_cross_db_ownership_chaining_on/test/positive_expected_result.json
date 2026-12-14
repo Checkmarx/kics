@@ -12,6 +12,6 @@
     "actualValue": "{{cloud_gcp_sql_instance}}.settings.database_flags.name is 'cross db ownership chaining' and cloud_gcp_sql_instance.settings.database_flags.value is not 'off'",
     "issueType": "IncorrectValue",
     "similarityID": "4177127b55590660da314a352b9c89a78c054b0afe7a047761f43498dd5b29bd",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

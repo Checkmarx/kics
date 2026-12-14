@@ -12,7 +12,7 @@
     "actualValue": "metadata.name={{frontend}}.spec does not have a security context",
     "issueType": "MissingAttribute",
     "similarityID": "61923990f3ed22f82f7dae18d5237380a9d87702da6e38b9139721d874cf8940",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "Pod or Container Without Security Context",
@@ -27,6 +27,6 @@
     "actualValue": "spec.containers.name=log-aggregator does not have a security context",
     "issueType": "MissingAttribute",
     "similarityID": "aae17741cb99480b6fae71a7d29e5b1383495146939a8358738793d7ba3dd1da",
-    "search_line": 19
+    "searchLine": 19
   }
 ]

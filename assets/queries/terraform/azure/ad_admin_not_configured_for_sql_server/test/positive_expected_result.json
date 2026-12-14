@@ -12,6 +12,6 @@
     "actualValue": "A 'azurerm_sql_active_directory_administrator' is not defined for 'azurerm_sql_server[positive2]'",
     "issueType": "MissingAttribute",
     "similarityID": "ced04c141d2e49976a06455f2a8970b6575da12bd2067cd0e9709b70ac6037bb",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

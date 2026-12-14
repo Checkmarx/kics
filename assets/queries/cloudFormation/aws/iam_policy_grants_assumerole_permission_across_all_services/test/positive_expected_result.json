@@ -12,7 +12,7 @@
     "actualValue": "'Resources.mypolicy.Properties.PolicyDocument.Statement' with AssumeRole action is granting access in all services ('*')",
     "issueType": "IncorrectValue",
     "similarityID": "fd94c430f81ce17bc36e0250cd5e6521b11135f0cded842bc724aca9fd260803",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "IAM Policy Grants 'AssumeRole' Permission Across All Services",
@@ -27,6 +27,6 @@
     "actualValue": "'Resources.mypolicy.Properties.PolicyDocument.Statement' with AssumeRole action is granting access in all services ('*')",
     "issueType": "IncorrectValue",
     "similarityID": "bb88ebfbeecb647d9690f07cb1de7bc48fefcb05387d7434da0519c3845d65ea",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

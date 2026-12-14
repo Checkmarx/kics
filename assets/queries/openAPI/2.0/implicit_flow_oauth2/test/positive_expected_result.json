@@ -12,7 +12,7 @@
     "actualValue": "OAuth2 security definitions flow is using implicit flow",
     "issueType": "IncorrectValue",
     "similarityID": "f2db30baf690bdd021d17a8535083ffbbe580225398823a817b1ca17cc4dcd88",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Implicit Flow in OAuth2 (v2)",
@@ -27,6 +27,6 @@
     "actualValue": "OAuth2 security definitions flow is using implicit flow",
     "issueType": "IncorrectValue",
     "similarityID": "48de4270295a4054f336fd5e04305d0b333b5cfe60fcf83e0645fb153b96af2e",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

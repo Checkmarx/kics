@@ -12,7 +12,7 @@
     "actualValue": "iam.name is '{{ item }}' for an active access key",
     "issueType": "IncorrectValue",
     "similarityID": "b597bc9d5c10503d787e68b78e43a2a4fb78361f25be389f5da765baeb7786c6",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "IAM Access Key Is Exposed",
@@ -27,7 +27,7 @@
     "actualValue": "iam.name is '{{ item }}' for an active access key",
     "issueType": "IncorrectValue",
     "similarityID": "22702f72322eb16654c96461e3d02094233b86699081c60ddb5d96e9c6092f46",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "IAM Access Key Is Exposed",
@@ -42,6 +42,6 @@
     "actualValue": "iam.name is 'jdavila' for an active access key",
     "issueType": "IncorrectValue",
     "similarityID": "908ac85a4deb5e3852efd1ed8dc02a9d5d2e4daf94409c60337cb5409af1b756",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

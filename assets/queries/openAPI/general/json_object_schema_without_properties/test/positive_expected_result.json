@@ -12,7 +12,7 @@
     "actualValue": "Schema of the JSON object does not have 'properties' defined",
     "issueType": "MissingAttribute",
     "similarityID": "0060a4350e08499f9065beb6cfb29f8546ccc80332286e5a6a052cbea868b690",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "JSON Object Schema Without Properties (v3)",
@@ -27,7 +27,7 @@
     "actualValue": "Schema of the JSON object does not have 'properties' defined",
     "issueType": "MissingAttribute",
     "similarityID": "5012552f4cf4572ed153847509f7da0ca2f2ef20c5d1bb213cdfd8d138b09287",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "JSON Object Schema Without Properties (v3)",
@@ -42,7 +42,7 @@
     "actualValue": "Schema of the JSON object does not have 'properties' defined",
     "issueType": "MissingAttribute",
     "similarityID": "ff16df684fecb8d1ec594c7e02f393d03aa8afec299f29d9cc12251aaa5753c0",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "JSON Object Schema Without Properties (v3)",
@@ -57,7 +57,7 @@
     "actualValue": "Schema of the JSON object does not have 'properties' defined",
     "issueType": "MissingAttribute",
     "similarityID": "41dbf1529851e1141ab61dfa04fadb0d909d98198887c0bbd12c9afd7b4275e0",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "JSON Object Schema Without Properties (v2)",
@@ -72,7 +72,7 @@
     "actualValue": "Schema of the JSON object does not have 'properties' defined",
     "issueType": "MissingAttribute",
     "similarityID": "93f7aa201192910e5c609493fb94bf7789bacaed3a916fa24fa9a9a9b04b0ba9",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "JSON Object Schema Without Properties (v2)",
@@ -87,6 +87,6 @@
     "actualValue": "Schema of the JSON object does not have 'properties' defined",
     "issueType": "MissingAttribute",
     "similarityID": "945f885a8a97d0196f53041fbfbed012e3ffaf6941df091dcbb2d6f1c83d7fca",
-    "search_line": 0
+    "searchLine": 0
   }
 ]

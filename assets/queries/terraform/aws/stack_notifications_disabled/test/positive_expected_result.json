@@ -12,6 +12,6 @@
     "actualValue": "Attribute 'notification_arns' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "fee3590430d03c015a86ef0b8c13a4aa2b1b73c857b210ee514f4882afc23089",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "ingress rule contains '0.0.0.0/0'",
     "issueType": "IncorrectValue",
     "similarityID": "d6442b66ba25e6ddd9ccbf9095eed59d6afe4499eabaeb23e536c9498b58eab2",
-    "search_line": 17
+    "searchLine": 17
   },
   {
     "queryName": "DB Security Group Has Public Interface",
@@ -27,6 +27,6 @@
     "actualValue": "ingress rule contains '0.0.0.0/0'",
     "issueType": "IncorrectValue",
     "similarityID": "15821ed74d67709039a59cbbef5e0eec66e130765b7a84e0f701e41a8a344050",
-    "search_line": 55
+    "searchLine": 55
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "'return_connection_password_encrypted' is not set to true",
     "issueType": "IncorrectValue",
     "similarityID": "3a8b27fe319be06dfdd8d90979f53d8d03bf818f609cb11c094ad95178b04fa3",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "Glue Data Catalog Encryption Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "'aws_kms_key_id' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "b329b3df1447a9672749afe9d19c826a73badeb9e69b1e683a858be22be6fe6d",
-    "search_line": 3
+    "searchLine": 3
   },
   {
     "queryName": "Glue Data Catalog Encryption Disabled",
@@ -42,7 +42,7 @@
     "actualValue": "'catalog_encryption_mode' is not set to 'SSE-KMS'",
     "issueType": "IncorrectValue",
     "similarityID": "3fb9ed9df11a4229b56e2654e0acb54b6975464e427745e3f8caad4cdb9a03f9",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "Glue Data Catalog Encryption Disabled",
@@ -57,6 +57,6 @@
     "actualValue": "'sse_aws_kms_key_id' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "08c1d380b1e4ae48bc981d39c6ce514c9e2a257961ca5f437b8d19639d5a0f03",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "aws_s3 has read access for all authenticated users",
     "issueType": "IncorrectValue",
     "similarityID": "83e5f0e8b88af769ac6863d71e15377858985f2f001a1ac303a35d18d99ffd01",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

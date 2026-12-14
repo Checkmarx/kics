@@ -12,6 +12,6 @@
     "actualValue": "alicloud_ram_user_policy_attachment[attach] is defined",
     "issueType": "IncorrectValue",
     "similarityID": "6133204632552094612bfb67cf63448298b6f680f4d6837daf17d300a58e9e72",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

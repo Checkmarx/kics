@@ -12,6 +12,6 @@
     "actualValue": "redshift.port is set to 5439",
     "issueType": "IncorrectValue",
     "similarityID": "c36f9816bbbe79db58b2e5726e90d90dda22995ce065322ee264a18c6dec7158",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "'aws_elasticache_cluster[positive1].subnet_group_name' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "43f0c49dbce33870a775bb490e63fd1f36cd52c8bed775a9786624e7292dca4f",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

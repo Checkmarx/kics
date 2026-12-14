@@ -12,6 +12,6 @@
     "actualValue": "user cosmic is associated with a policy that has Action set to 'glue:CreateDevEndpoint' and 'iam:PassRole' and Resource set to '*'",
     "issueType": "IncorrectValue",
     "similarityID": "f6e2107ad9f9524de5be1167d127b18e8b98ced070ed265ac35570d595a70f80",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

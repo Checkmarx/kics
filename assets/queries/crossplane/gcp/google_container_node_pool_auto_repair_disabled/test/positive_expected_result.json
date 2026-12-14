@@ -12,7 +12,7 @@
     "actualValue": "management is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "f59015a3703008c2ca1139a6f01d5defc2f3699c3cb680227ab9c79137f30cac",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "Google Container Node Pool Auto Repair Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "autoRepair is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "52700d457adc710e6b2b04046e77d2c4989760b82e6aca224808864ba48734c6",
-    "search_line": 27
+    "searchLine": 27
   }
 ]

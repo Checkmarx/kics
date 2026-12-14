@@ -12,6 +12,6 @@
     "actualValue": "resources[%!s(int=0)].properties.domainEndpointOptions.enforceHTTPS is set to 'false'",
     "issueType": "IncorrectValue",
     "similarityID": "405a6a93c9a041ba1b2b1d9a12dabe579884edd8804fd9e225e3689e91279fec",
-    "search_line": 31
+    "searchLine": 31
   }
 ]

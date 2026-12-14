@@ -12,7 +12,7 @@
     "actualValue": "'EXPOSE' contains the port 22 ",
     "issueType": "IncorrectValue",
     "similarityID": "864cf3b1da86ee632c10c47ae4e4a45bb56bb33c667261d99e57ce3ec271d107",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Exposing Port 22 (SSH)",
@@ -27,6 +27,6 @@
     "actualValue": "'EXPOSE' contains the port 22 ",
     "issueType": "IncorrectValue",
     "similarityID": "5a79d673d478abf9ab57f590df2207d6821d2267d48f291802450c7375305da9",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

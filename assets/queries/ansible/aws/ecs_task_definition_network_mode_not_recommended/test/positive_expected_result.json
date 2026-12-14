@@ -12,7 +12,7 @@
     "actualValue": "'ecs_taskdefinition.network_mode' is 'default'",
     "issueType": "IncorrectValue",
     "similarityID": "d385d700dbee98fe645678efabac377fe703f982cdbb2c85407b7c7576cf4118",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "ECS Task Definition Network Mode Not Recommended",
@@ -27,6 +27,6 @@
     "actualValue": "'ecs_taskdefinition.network_mode' is 'none'",
     "issueType": "IncorrectValue",
     "similarityID": "5c96fb397dd9f7b399803bcdeb738071a409a31d90cce4d3b16010a485e054c3",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

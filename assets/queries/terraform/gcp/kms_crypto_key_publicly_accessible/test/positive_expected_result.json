@@ -12,7 +12,7 @@
     "actualValue": "KMS crypto key is publicly accessible",
     "issueType": "IncorrectValue",
     "similarityID": "a27772f80e360d391f3342e6d437c0f7c5754b44c43977fc3ee04ee3c5f5c61a",
-    "search_line": 24
+    "searchLine": 24
   },
   {
     "queryName": "KMS Crypto Key is Publicly Accessible",
@@ -27,6 +27,6 @@
     "actualValue": "KMS crypto key is publicly accessible",
     "issueType": "IncorrectValue",
     "similarityID": "87f9ca3ee58573283400ed3fa7d5bdf61e794a92d19adec4af95bbaa1e3d463a",
-    "search_line": 24
+    "searchLine": 24
   }
 ]

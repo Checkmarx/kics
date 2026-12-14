@@ -12,6 +12,6 @@
     "actualValue": "'service_account.scopes' contains 'cloud-platform'",
     "issueType": "IncorrectValue",
     "similarityID": "4a1fd1326b99fef16793f753ca82f9079e7135a3187148d934322e2a8290a439",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "Attribute 'snapshotRetentionLimit' is set to 0",
     "issueType": "IncorrectValue",
     "similarityID": "933c03265526b346b1a15e70b87071d92b1422590fc8b8135d8dd467f7436b0a",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "ElastiCache Redis Cluster Without Backup",
@@ -27,6 +27,6 @@
     "actualValue": "Attribute 'snapshotRetentionLimit' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "40126329df3de65ce0deff34e99fc706cd87fb868bc8a6b0d6d0e8172473f4df",
-    "search_line": 17
+    "searchLine": 17
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "'policy' allows IAM actions to all principals",
     "issueType": "IncorrectValue",
     "similarityID": "06cbc11a3b5d1680be9710b954a7f0322cb4ab2b45521bd6d2e07a668150e16a",
-    "search_line": 5
+    "searchLine": 5
   }
 ]

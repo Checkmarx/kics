@@ -12,6 +12,6 @@
     "actualValue": "'source_arn' is equal '/*/*'",
     "issueType": "IncorrectValue",
     "similarityID": "b49cb5d9e42ed314d4affd3ff57f70ef331a0340bea2e2ee50a8da4ba8fe2dc5",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

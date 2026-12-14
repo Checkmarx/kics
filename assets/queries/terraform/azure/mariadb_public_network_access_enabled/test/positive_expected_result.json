@@ -12,7 +12,7 @@
     "actualValue": "'azurerm_mariadb_server[positive2].public_network_access_enabled' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "e7c6edad01d5b1e5507ac9aae430063285518b00e3d72a7391697635f028356d",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "MariaDB Server Public Network Access Enabled",
@@ -27,6 +27,6 @@
     "actualValue": "'azurerm_mariadb_server[positive].public_network_access_enabled.enabled' is not set to false",
     "issueType": "IncorrectValue",
     "similarityID": "39240d71abaa9cd635ab3ac5c966f8eccd1cc7a2aad19491bbfd3f6685be5f90",
-    "search_line": 16
+    "searchLine": 16
   }
 ]

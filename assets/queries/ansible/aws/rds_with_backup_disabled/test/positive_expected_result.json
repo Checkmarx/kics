@@ -12,6 +12,6 @@
     "actualValue": "rds_instance has the property 'backup_retention_period' assigned to 0",
     "issueType": "IncorrectValue",
     "similarityID": "cad480246e5375671fa7239872842b9dd5a2214319e27ee1d17d59b23bcb6f8a",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

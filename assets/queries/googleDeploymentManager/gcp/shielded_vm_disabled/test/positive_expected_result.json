@@ -12,7 +12,7 @@
     "actualValue": "'shieldedInstanceConfig' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "bc90144e0e386f2516b2b05823a1326d05b3ec4e1628e9b9f41df0673f5542ea",
-    "search_line": 4
+    "searchLine": 4
   },
   {
     "queryName": "Shielded VM Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "'enableIntegrityMonitoring' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "6a73045530ca430c32488cdba1c0d187b8698d4a9ded3a8a47d7bf50e45d790d",
-    "search_line": 17
+    "searchLine": 17
   },
   {
     "queryName": "Shielded VM Disabled",
@@ -42,7 +42,7 @@
     "actualValue": "'enableVtpm' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "0d02709536f9fbc380fc5e4236f7148c959a4a96f66fc505c48603b2ee657974",
-    "search_line": 17
+    "searchLine": 17
   },
   {
     "queryName": "Shielded VM Disabled",
@@ -57,6 +57,6 @@
     "actualValue": "'enableSecureBoot' is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "f4f30ade6bfa4798705cfec3ada64b6213c1f69d3be50d97fdc8cc4b461229aa",
-    "search_line": 18
+    "searchLine": 18
   }
 ]

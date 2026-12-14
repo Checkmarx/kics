@@ -12,6 +12,6 @@
     "actualValue": "The 'azurerm_monitor_activity_log_alert[positive4_1]' resource monitors 'delete policy assignment' events but is missing an 'action.action_group_id' field",
     "issueType": "MissingAttribute",
     "similarityID": "782c8cb3592fec9f95af2a9ad8640d4afa65226ccd70f8ef61c9c01984c96e7a",
-    "search_line": 9
+    "searchLine": 9
   }
 ]

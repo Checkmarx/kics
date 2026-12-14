@@ -12,7 +12,7 @@
     "actualValue": "'spec.template.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution[0].labelSelector.matchLabels' don't match any label on template metadata",
     "issueType": "IncorrectValue",
     "similarityID": "770ab58c82feceee550bad5ee7af5d936030024e2689551b1fd03a21cf2d998c",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Deployment Has No PodAntiAffinity",
@@ -27,6 +27,6 @@
     "actualValue": "'spec.template.spec.affinity' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "fff45bb7c04ed34d1c2548b780bbea9b286eb5cd250cb7761b3392a865b50005",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

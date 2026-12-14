@@ -12,7 +12,7 @@
     "actualValue": "'diskEncryptionKey' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "ff814dfdb3f42492751002a5c937dcc56080c79d5c44b268e5df6b5d3a87657f",
-    "search_line": 8
+    "searchLine": 8
   },
   {
     "queryName": "Disk Encryption Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "'diskEncryptionKey' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "37e4dd40edf9f1b1d43341277a7f8c1182b7d413221389ba29eab585e7a3e7f0",
-    "search_line": 18
+    "searchLine": 18
   },
   {
     "queryName": "Disk Encryption Disabled",
@@ -42,7 +42,7 @@
     "actualValue": "'disk_encryption_key.rawKey' and 'disk_encryption_key.kmsKeyName' are undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "0ec5ba3b16b1fddffa3555617ee1579b602ead49846d4ce46528d6ca62129330",
-    "search_line": 14
+    "searchLine": 14
   },
   {
     "queryName": "Disk Encryption Disabled",
@@ -57,7 +57,7 @@
     "actualValue": "'disk_encryption_key.rawKey' and 'disk_encryption_key.kmsKeyName' are undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "1875ce085db37c4e2b2e9a9faf147de8adc1b319abe982e4510565eb71421664",
-    "search_line": 23
+    "searchLine": 23
   },
   {
     "queryName": "Disk Encryption Disabled",
@@ -72,7 +72,7 @@
     "actualValue": "'diskEncryptionKey.rawKey' is empty",
     "issueType": "IncorrectValue",
     "similarityID": "ed972ba592060a3f97f779752af6dbb3555a989a1813a33d94703c487bf733d7",
-    "search_line": 16
+    "searchLine": 16
   },
   {
     "queryName": "Disk Encryption Disabled",
@@ -87,6 +87,6 @@
     "actualValue": "'diskEncryptionKey.rawKey' is empty",
     "issueType": "IncorrectValue",
     "similarityID": "436ea9e053a8695915ef100f0e0ad776f6d3ba5cc44e9c33b70a2faf3586b7c5",
-    "search_line": 26
+    "searchLine": 26
   }
 ]

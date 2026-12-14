@@ -12,6 +12,6 @@
     "actualValue": "'container_access_type' is not equal to 'private'",
     "issueType": "IncorrectValue",
     "similarityID": "03487cb7645e763a3ade4a55dfd006ed65c01407758439ee62776208748ade51",
-    "search_line": 4
+    "searchLine": 4
   }
 ]

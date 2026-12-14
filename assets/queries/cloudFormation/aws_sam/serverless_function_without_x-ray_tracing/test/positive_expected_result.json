@@ -12,7 +12,7 @@
     "actualValue": "Property 'TracingConfig' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "0c4886517c99c8b57eba99adb77209df6af7d6de31f36ddfdd2f37b5237110fa",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "Serverless Function Without X-Ray Tracing",
@@ -27,6 +27,6 @@
     "actualValue": "'Tracing' is set to 'PassThrough'",
     "issueType": "IncorrectValue",
     "similarityID": "1b47115dd201c0875f1f7c05f6b2dd89091d8ff9f0dbc95ac72770f366319306",
-    "search_line": 19
+    "searchLine": 19
   }
 ]

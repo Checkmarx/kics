@@ -12,7 +12,7 @@
     "actualValue": "Resources[MyDynamoDBTable].Properties.PointInTimeRecoverySpecification.PointInTimeRecoveryEnabled is set to 'false'",
     "issueType": "IncorrectValue",
     "similarityID": "eea3fd621870e7e3681adceb2da0bed5f8dfaf6ade44ba9d61c7aaee630fd4c2",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "DynamoDB Table Point In Time Recovery Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "Resources[MyDynamoDBTable].Properties.PointInTimeRecoverySpecification is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "73dec88315aae62ef445848c501ae83b7d848e55ac27ad9397990631874368ee",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "DynamoDB Table Point In Time Recovery Disabled",
@@ -42,7 +42,7 @@
     "actualValue": "Resources[DynamoDBOnDemandTable1].Properties.PointInTimeRecoverySpecification.PointInTimeRecoveryEnabled is set to 'false'",
     "issueType": "IncorrectValue",
     "similarityID": "9db15d5a87a0b6d2c1d386111463ab79031f4642f2fc4c38c6c0251880eaaa61",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "DynamoDB Table Point In Time Recovery Disabled",
@@ -57,7 +57,7 @@
     "actualValue": "Resources[DynamoDBOnDemandTable1].Properties.PointInTimeRecoverySpecification is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "a0596acc03be147488b11954139803c6c4497e187f7a98444d956739f6942c1d",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "DynamoDB Table Point In Time Recovery Disabled",
@@ -72,7 +72,7 @@
     "actualValue": "Resources[MyDynamoDBTable].Properties.PointInTimeRecoverySpecification.PointInTimeRecoveryEnabled is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "025a2c5cbb8d2a9d3d35929c6cdd9df73dc0aa3c53f784c9756c38c7a7b3de9c",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "DynamoDB Table Point In Time Recovery Disabled",
@@ -87,7 +87,7 @@
     "actualValue": "Resources[DynamoDBOnDemandTable1].Properties.PointInTimeRecoverySpecification.PointInTimeRecoveryEnabled is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "04d52f9062968e5b7315948acdc626d5f576e744d5b47df8b0fb52401557f093",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "DynamoDB Table Point In Time Recovery Disabled",
@@ -102,6 +102,6 @@
     "actualValue": "Resources[MyDynamoDBTable].Properties.PointInTimeRecoverySpecification.PointInTimeRecoveryEnabled is set to 'false'",
     "issueType": "IncorrectValue",
     "similarityID": "7e10cc23b0d83e1e6ad26e16a6cca89200e0b4d76aae56ae7707bd5f6168118a",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

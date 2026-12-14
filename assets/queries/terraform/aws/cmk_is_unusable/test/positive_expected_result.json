@@ -12,6 +12,6 @@
     "actualValue": "aws_kms_key[a].is_enabled is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "a31ad3862f3b3ab9773eff997553ec606cbae24b670b01197c215cd1702ce7cf",
-    "search_line": 3
+    "searchLine": 3
   }
 ]

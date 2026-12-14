@@ -12,7 +12,7 @@
     "actualValue": "MyWrongObjectBody from #/components/requestBodies/MyWrongObjectBody is not declared on components.requestBodies",
     "issueType": "MissingAttribute",
     "similarityID": "52c0d4dc2625a69b140378799af9295c36850419c66c0b2b3777449c881bdb58",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Request Body JSON Reference Does Not Exist",
@@ -27,6 +27,6 @@
     "actualValue": "MyWrongObjectBody from #/components/requestBodies/MyWrongObjectBody is not declared on components.requestBodies",
     "issueType": "MissingAttribute",
     "similarityID": "ec97632c401b73dfa84ea6b167436511184af11fe64a11da5eff9942ddd6238c",
-    "search_line": 0
+    "searchLine": 0
   }
 ]

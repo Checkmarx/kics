@@ -12,7 +12,7 @@
     "actualValue": "'ignore_public_acls' is equal 'false'",
     "issueType": "IncorrectValue",
     "similarityID": "1edbf8d94b2f8de41206d30074f378887c261ce4ce0c99a0028fa0a6933b963a",
-    "search_line": 10
+    "searchLine": 10
   },
   {
     "queryName": "S3 Bucket Without Ignore Public ACL",
@@ -27,7 +27,7 @@
     "actualValue": "'ignore_public_acls' is equal 'false'",
     "issueType": "IncorrectValue",
     "similarityID": "154eacbc10b1a4f7cf26332a7f2ca325fc829ca5a37afb78ed44e3d3092fb24b",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "S3 Bucket Without Ignore Public ACL",
@@ -42,7 +42,7 @@
     "actualValue": "'ignore_public_acls' is missing",
     "issueType": "MissingAttribute",
     "similarityID": "cf6f2a7cc14ad30e2aea1e8f4b20cc996584e5700da88fc3c7785cf8ff0af346",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "S3 Bucket Without Ignore Public ACL",
@@ -57,6 +57,6 @@
     "actualValue": "'ignore_public_acls' is missing",
     "issueType": "MissingAttribute",
     "similarityID": "e760b446a46b1658375245fd5b7bde7f85b5545e2e4c0d73d5125bc049a601a9",
-    "search_line": 5
+    "searchLine": 5
   }
 ]

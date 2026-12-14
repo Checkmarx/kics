@@ -12,7 +12,7 @@
     "actualValue": "Array schema has 'maxItems' undefined",
     "issueType": "MissingAttribute",
     "similarityID": "5d2c154a3df17c650ba8c8391a73e7303c6af31c91702848fe663faed8e85a70",
-    "search_line": 56
+    "searchLine": 56
   },
   {
     "queryName": "Array Without Maximum Number of Items (v3)",
@@ -27,7 +27,7 @@
     "actualValue": "Array schema has 'maxItems' undefined",
     "issueType": "MissingAttribute",
     "similarityID": "c3822993bde0d0738b2f8a7ec70e792ec7a71f509124cec80ea02add23484f8d",
-    "search_line": 28
+    "searchLine": 28
   },
   {
     "queryName": "Array Without Maximum Number of Items (v3)",
@@ -42,7 +42,7 @@
     "actualValue": "Array schema has 'maxItems' undefined",
     "issueType": "MissingAttribute",
     "similarityID": "77ca1bf7f5acd09cbf35f9b77ae39d5447504247e1561612ee7b83aa2305aed2",
-    "search_line": 32
+    "searchLine": 32
   },
   {
     "queryName": "Array Without Maximum Number of Items (v3)",
@@ -57,7 +57,7 @@
     "actualValue": "Array schema has 'maxItems' undefined",
     "issueType": "MissingAttribute",
     "similarityID": "8b123d5dfd830e485665af2d852e3b51d73a0a694d6fb343aeffa3df83521446",
-    "search_line": 20
+    "searchLine": 20
   },
   {
     "queryName": "Array Without Maximum Number of Items (v2)",
@@ -72,7 +72,7 @@
     "actualValue": "Array schema has 'maxItems' undefined",
     "issueType": "MissingAttribute",
     "similarityID": "285526637344d6b638eb68d6cc7332ef75828b4be5282cb9508d04b27f449771",
-    "search_line": 31
+    "searchLine": 31
   },
   {
     "queryName": "Array Without Maximum Number of Items (v2)",
@@ -87,6 +87,6 @@
     "actualValue": "Array schema has 'maxItems' undefined",
     "issueType": "MissingAttribute",
     "similarityID": "a44f5ad1035f5635dcbb75e203c49ef75bcfc4b5fdcb932351bd035a65dbc455",
-    "search_line": 23
+    "searchLine": 23
   }
 ]

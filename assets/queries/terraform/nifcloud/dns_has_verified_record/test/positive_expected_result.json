@@ -12,6 +12,6 @@
     "actualValue": "'nifcloud_dns_record[positive]' has risk of DNS records being used by others.",
     "issueType": "IncorrectValue",
     "similarityID": "37fd35c3a6c8789141270d3815253c1a7c28a226a4088710b7b3af1a8977e2bc",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

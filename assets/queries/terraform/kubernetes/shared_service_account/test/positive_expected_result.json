@@ -12,6 +12,6 @@
     "actualValue": "kubernetes_pod[with_pod_affinity].spec.service_account_name is shared with other workloads",
     "issueType": "IncorrectValue",
     "similarityID": "f9841607f9deec32310b7d1de4f2b534b19fc3f5f8bb8dcfd318c10f0b367533",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

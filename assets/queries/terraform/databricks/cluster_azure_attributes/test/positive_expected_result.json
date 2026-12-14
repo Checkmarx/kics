@@ -12,7 +12,7 @@
     "actualValue": "'databricks_cluster[positive1].azure_attributes.availability' is equal to 'SPOT'",
     "issueType": "IncorrectValue",
     "similarityID": "b52c56883a3a4393d03fab52d7045f092187c27e5fbef5060b959e3a02762f65",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Check Databricks Cluster Azure Attribute Best Practices",
@@ -27,7 +27,7 @@
     "actualValue": "'databricks_cluster[positive2].azure_attributes.first_on_demand' is equal to '0'",
     "issueType": "IncorrectValue",
     "similarityID": "ae5cad3144cb5354754899e460756d3df75468ba4339f1863e341f3a8ae315b8",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Check Databricks Cluster Azure Attribute Best Practices",
@@ -42,6 +42,6 @@
     "actualValue": "'databricks_cluster[positive3].azure_attributes.first_on_demand' is not present",
     "issueType": "IncorrectValue",
     "similarityID": "167d6b840ae1de416e0b56f65b3e7a161ce2f13e0fe91f43762480206f3f5f8b",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

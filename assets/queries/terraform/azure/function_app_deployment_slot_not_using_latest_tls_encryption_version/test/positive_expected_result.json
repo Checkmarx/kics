@@ -12,7 +12,7 @@
     "actualValue": "'site_config.minimum_tls_version' is defined to '1.1'",
     "issueType": "IncorrectValue",
     "similarityID": "65ca133dce35535e8ca1e640a3db72cad1cd690f98feb3847c67d66de69c7b8d",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "Beta - Function App Deployment Slot Not Using Latest TLS Encryption Version",
@@ -27,6 +27,6 @@
     "actualValue": "'site_config.minimum_tls_version' is defined to '1.1'",
     "issueType": "IncorrectValue",
     "similarityID": "f2b5fafc6dc1166c3351aaa6c80ae988b76975c7c8daa7b082130dc9e3dddb21",
-    "search_line": 7
+    "searchLine": 7
   }
 ]

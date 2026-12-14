@@ -12,7 +12,7 @@
     "actualValue": "'dnssecConfig' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "6fed4f26f08207e4eba9a8217b4649a95fb809e74b2dfcc00490e55a263f7dd4",
-    "search_line": 4
+    "searchLine": 4
   },
   {
     "queryName": "Cloud DNS Without DNSSEC",
@@ -27,7 +27,7 @@
     "actualValue": "'state' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "a56138bcd503ebf478cd51e567dc5cc6ecdce2b727a5f27f9cf262708bbe9345",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "Cloud DNS Without DNSSEC",
@@ -42,6 +42,6 @@
     "actualValue": "'state' is not set to 'on'",
     "issueType": "IncorrectValue",
     "similarityID": "8c9520f22b508c6ce62e2e7bf0a9bb111a4aa87b48ee7cfb01591db4393af6cf",
-    "search_line": 7
+    "searchLine": 7
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "--root-ca-file flag is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "90f3670a86206ed1d65b9a49b03167c1bab797e2aa39e51d50d8427a2e9ba8e7",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

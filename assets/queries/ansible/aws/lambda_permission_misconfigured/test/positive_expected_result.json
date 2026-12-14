@@ -12,6 +12,6 @@
     "actualValue": "name={{Lambda S3 notification positive}}.{{community.aws.lambda_policy}}.action is lambda:CreateFunction",
     "issueType": "IncorrectValue",
     "similarityID": "c8953c8e7863da810706a82801bd21827910ffbcb87d4c6696362efc11efeb46",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

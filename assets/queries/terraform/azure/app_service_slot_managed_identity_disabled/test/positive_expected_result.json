@@ -12,7 +12,7 @@
     "actualValue": "'identity' block is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "be605b9c6ceaf7209be6a5c137ee698693cb929732f6cd0e216123c39ef64cfe",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "Beta - App Service Slot Managed Identity Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "'identity' block is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "4fc1453ad480ecfc4aca7f94bff5f58cfec65e05989f37fb9c71ecb2450aad29",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "Beta - App Service Slot Managed Identity Disabled",
@@ -42,6 +42,6 @@
     "actualValue": "'identity' block is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "c9f62cbb28f0c5b637dcb390268b960179c31372d0143c3f382a96cb2ea8e461",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

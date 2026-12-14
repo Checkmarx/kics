@@ -12,6 +12,6 @@
     "actualValue": "The 'azurerm_monitor_activity_log_alert[positive4_1]' resource monitors 'create policy assignment' events but is missing an 'action.action_group_id' field",
     "issueType": "MissingAttribute",
     "similarityID": "71363a958a88a61266ae8df2dbf867fbd0a637b082acb360aabdc0ce66800221",
-    "search_line": 9
+    "searchLine": 9
   }
 ]

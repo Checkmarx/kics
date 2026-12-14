@@ -12,7 +12,7 @@
     "actualValue": "Attribute 'host_port' is undefined or null",
     "issueType": "IncorrectValue",
     "similarityID": "df9490f10799a7933a1f4c39a8ffd4ae95b09105b1fa93234406e8361dfdddde",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Workload Host Port Not Specified",
@@ -27,6 +27,6 @@
     "actualValue": "Attribute 'host_port' is undefined or null",
     "issueType": "IncorrectValue",
     "similarityID": "896347def544ffa3ae35a41b777b570c912c47ee8a67de73cef171ab993669b1",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "'webACLID' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "ce7877ee3542f0d96c68fc4b11770e7d1d650e3ae891fabefe4a1381ac26898e",
-    "search_line": 8
+    "searchLine": 8
   },
   {
     "queryName": "CloudFront Without WAF",
@@ -27,6 +27,6 @@
     "actualValue": "'webACLID' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "0818d265173bca775ea7990c580ec4024f999a36447bccde4afc09b7beb3785a",
-    "search_line": 48
+    "searchLine": 48
   }
 ]

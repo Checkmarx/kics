@@ -12,7 +12,7 @@
     "actualValue": "[bucket_cmk_encryption2].policy does not kms master key id defined",
     "issueType": "MissingAttribute",
     "similarityID": "e04aece04e5a911b6921885d353600f94f722cde02cf0c31525ee5ae7fd8b2da",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "OSS Bucket Encryption Using CMK Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "[bucket_cmk_encryption3].policy does not have server side encryption rule and kms master key id defined",
     "issueType": "MissingAttribute",
     "similarityID": "f6ef290c1eec9f66e29f63d51f2de15a661303e9d167199801f03c485339932f",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

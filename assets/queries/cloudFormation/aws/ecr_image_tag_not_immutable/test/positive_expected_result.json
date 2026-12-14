@@ -12,7 +12,7 @@
     "actualValue": "Resources.MyRepository3.Properties.ImageTagMutability is 'MUTABLE'",
     "issueType": "IncorrectValue",
     "similarityID": "d9b89376f3398a14b6d554b4e8c0bf5caee530ff4fe5ab777d58c97c0ca2f816",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "ECR Image Tag Not Immutable",
@@ -27,7 +27,7 @@
     "actualValue": "Resources.MyRepository4.Properties.ImageTagMutability is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "9c7bdd213469ef671572202ff13f274e8b474be8f821ff32998ffc9fb5d6d21e",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "ECR Image Tag Not Immutable",
@@ -42,7 +42,7 @@
     "actualValue": "Resources.MyRepository5.Properties.ImageTagMutability is 'MUTABLE'",
     "issueType": "IncorrectValue",
     "similarityID": "f6da41f47473d647e7aa4fb9bd704c38c924a5ab663a3cdca068dd575171768d",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "ECR Image Tag Not Immutable",
@@ -57,6 +57,6 @@
     "actualValue": "Resources.MyRepository6.Properties.ImageTagMutability is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "f3526894af63c8eff164f48eb9aa6efc03c2d0750f2f7b518b504e9a0500c36a",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

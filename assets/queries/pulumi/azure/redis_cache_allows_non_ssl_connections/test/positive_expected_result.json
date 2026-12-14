@@ -12,6 +12,6 @@
     "actualValue": "Redis Cache has attribute 'enableNonSslPort' set to true",
     "issueType": "IncorrectValue",
     "similarityID": "f1796a83b6067f3c99d74ab9cc49d41dc09154414fe2350ffad7b20d5e03c375",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

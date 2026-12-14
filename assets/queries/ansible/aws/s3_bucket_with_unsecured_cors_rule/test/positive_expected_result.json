@@ -12,7 +12,7 @@
     "actualValue": "community.aws.aws_s3_cors[0] allows all methods, all headers or several origins",
     "issueType": "IncorrectValue",
     "similarityID": "309139cc812440e76d83cba2038bac4603368436261f91d3762a80e614f93a43",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "S3 Bucket with Unsecured CORS Rule",
@@ -27,6 +27,6 @@
     "actualValue": "aws_s3_cors[0] allows all methods, all headers or several origins",
     "issueType": "IncorrectValue",
     "similarityID": "04fb490019a65a9e798208988bdbd3e96ca9dad3149d9d23cd67c2bfb3b7e2a3",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

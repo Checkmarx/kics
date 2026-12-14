@@ -12,7 +12,7 @@
     "actualValue": "Resources.NewAmpApp-1.Properties.OauthToken is defined as a plaintext value",
     "issueType": "IncorrectValue",
     "similarityID": "e148c09f060a6bf6c68e3223798394d9a3bd100d24a52d5b0d7ecc8d7e6e81b8",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Amplify App OAuth Token Exposed",
@@ -27,7 +27,7 @@
     "actualValue": "Parameters.ParentPassword.Default is defined",
     "issueType": "IncorrectValue",
     "similarityID": "25a13228940fb3a61514558e3856ece7a7facaa0964050360d4d27b863a97c57",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Amplify App OAuth Token Exposed",
@@ -42,7 +42,7 @@
     "actualValue": "Resources.NewAmpApp-1.Properties.OauthToken is defined as a plaintext value",
     "issueType": "IncorrectValue",
     "similarityID": "142814f0c09ad5e3014b3bc367e6c1c08130ea0f4974a774eb04ec6c76b915d2",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Amplify App OAuth Token Exposed",
@@ -57,6 +57,6 @@
     "actualValue": "Parameters.ParentPassword.Default is defined",
     "issueType": "IncorrectValue",
     "similarityID": "bd2a5ee36b34463bf3ae3056c8b87ae388d3b8782e518a61a456d9f82926123d",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

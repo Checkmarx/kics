@@ -12,7 +12,7 @@
     "actualValue": "gcp_kms_crypto_key.rotation_period exceeds 7776000",
     "issueType": "IncorrectValue",
     "similarityID": "047cbb968614e3e41fb0c92a341b0814f186e1584da8124218effa7dd5b7e5d8",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "High Google KMS Crypto Key Rotation Period",
@@ -27,6 +27,6 @@
     "actualValue": "gcp_kms_crypto_key.rotation_period is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "b6a36cc2d3e30805250ac8689464e0a62a13a3565f295fb9f189e13e72426e9c",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

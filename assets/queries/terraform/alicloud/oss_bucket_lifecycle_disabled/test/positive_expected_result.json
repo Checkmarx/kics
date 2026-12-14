@@ -12,7 +12,7 @@
     "actualValue": "'lifecycle_rule' is set but disabled",
     "issueType": "IncorrectValue",
     "similarityID": "f1c2451eab7bfa0eeb7595294e318602ef98288c64d53f114c37a76771604f2d",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "OSS Bucket Lifecycle Rule Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "'lifecycle_rule' is not set",
     "issueType": "MissingAttribute",
     "similarityID": "7c9e888367724426a7ebe5733bf87d264dec407386f27e668656a4f9a3066f1e",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

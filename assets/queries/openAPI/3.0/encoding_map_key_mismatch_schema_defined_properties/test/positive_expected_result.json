@@ -12,7 +12,7 @@
     "actualValue": "components.responses.{{ResponseExample}}.content.{{application/json}}.encoding.{{profileImage}} is not set in schema defined properties",
     "issueType": "IncorrectValue",
     "similarityID": "f7194441c600073c684d803bc4d0fbd03b96adcdf54da6ae0cbc07c4f3b6fd7a",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Encoding Map Key Mismatch Schema Defined Properties",
@@ -27,7 +27,7 @@
     "actualValue": "paths.{{/}}.{{get}}.responses.{{200}}.content.{{application/json}}.encoding.{{profileImage}} is not set in schema defined properties",
     "issueType": "IncorrectValue",
     "similarityID": "fc837fca414521eeb3957be1cdfe8639c3ad929006bfbbf638d033bbf54e9941",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Encoding Map Key Mismatch Schema Defined Properties",
@@ -42,7 +42,7 @@
     "actualValue": "components.responses.{{ResponseExample}}.content.{{application/json}}.encoding.{{profileImage}} is not set in schema defined properties",
     "issueType": "IncorrectValue",
     "similarityID": "37f1401e48d58fa3e5d893aeb38a7153b2dda6feeb6be9e70bd483ec17d6fb34",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Encoding Map Key Mismatch Schema Defined Properties",
@@ -57,6 +57,6 @@
     "actualValue": "paths.{{/}}.{{get}}.responses.{{200}}.content.{{application/json}}.encoding.{{profileImage}} is not set in schema defined properties",
     "issueType": "IncorrectValue",
     "similarityID": "40979cb51c5ff28d476ca85f5266add97c10f4455b8c897c51f0d4b5cc8528a9",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

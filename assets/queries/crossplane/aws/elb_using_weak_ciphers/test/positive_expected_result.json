@@ -12,7 +12,7 @@
     "actualValue": "sslPolicy is using a weak cipher",
     "issueType": "IncorrectValue",
     "similarityID": "95fbd261b4c3e7ab1af559b8087e3eacd803bc267dda798cd744800b6393fdc0",
-    "search_line": 18
+    "searchLine": 18
   },
   {
     "queryName": "ELB Using Weak Ciphers",
@@ -27,6 +27,6 @@
     "actualValue": "sslPolicy is using a weak cipher",
     "issueType": "IncorrectValue",
     "similarityID": "a1e7ad5d205dab734c4ea5c38a66d2cadfb193b7941170a2666652dc8d53b105",
-    "search_line": 58
+    "searchLine": 58
   }
 ]

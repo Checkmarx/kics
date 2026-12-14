@@ -12,7 +12,7 @@
     "actualValue": "'addonProfiles.kubeDashboard.enabled' property value is false",
     "issueType": "IncorrectValue",
     "similarityID": "9a69fa1621ac02a403f1738c05119db657a3e4dea68f0a965fa0f790140feeb8",
-    "search_line": 8
+    "searchLine": 8
   },
   {
     "queryName": "AKS Dashboard Is Enabled",
@@ -27,7 +27,7 @@
     "actualValue": "'addonProfiles.kubeDashboard.enabled' property value is false",
     "issueType": "IncorrectValue",
     "similarityID": "b49a8c02b3df8a091743209aca0d8afd4176eeea2928ca73f6845c915ed08338",
-    "search_line": 14
+    "searchLine": 14
   },
   {
     "queryName": "AKS Dashboard Is Enabled",
@@ -42,7 +42,7 @@
     "actualValue": "'addonProfiles.kubeDashboard.enabled' property value is false",
     "issueType": "IncorrectValue",
     "similarityID": "737a67133139236a3e5223e1784f0266e12478345400262b710fe6e0992dad34",
-    "search_line": 8
+    "searchLine": 8
   },
   {
     "queryName": "AKS Dashboard Is Enabled",
@@ -57,6 +57,6 @@
     "actualValue": "'addonProfiles.kubeDashboard.enabled' property value is false",
     "issueType": "IncorrectValue",
     "similarityID": "d8aa9b754c205cd0eea952cc3867ef3fca0b7456544ba9b670bfeeb9347383ec",
-    "search_line": 16
+    "searchLine": 16
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "'become' is set to 'false'",
     "issueType": "IncorrectValue",
     "similarityID": "a3c6b0873769845b73faf32f71f82c1caad2212b8308227980dd13c7d80c242a",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Privilege Escalation Using Become Plugin In Defaults",
@@ -27,6 +27,6 @@
     "actualValue": "'become' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "9cb2e114c801c05ed94762d87feb078aa1d757e43494dcc49ff22704e654ee68",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

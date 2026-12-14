@@ -12,6 +12,6 @@
     "actualValue": "iam_policy.iam_type is configured with user",
     "issueType": "IncorrectValue",
     "similarityID": "60f3e48b15650cc25c97711539111452662beca790d3c200a33208abf2ea6039",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

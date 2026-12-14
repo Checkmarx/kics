@@ -12,7 +12,7 @@
     "actualValue": "AWS::DocDB::DBCluster.Properties.EnableCloudwatchLogsExports is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "cbdbc6d3d89c7311d43c3fd230820015094dc28af79e11072375fa0f83cf01fc",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "DocDB Logging Is Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "AWS::DocDB::DBCluster.Properties.EnableCloudwatchLogsExports haven't got the following values: audit, profiler",
     "issueType": "IncorrectValue",
     "similarityID": "40b60bd01ef669dc4af8ca6a4b4da9eb4ef2051fa7b3b9f6445e2a3f8b7a3cd8",
-    "search_line": 15
+    "searchLine": 15
   },
   {
     "queryName": "DocDB Logging Is Disabled",
@@ -42,7 +42,7 @@
     "actualValue": "AWS::DocDB::DBCluster.Properties.EnableCloudwatchLogsExports haven't got the following values: audit",
     "issueType": "IncorrectValue",
     "similarityID": "f0519c977dced925acc1c40490d3ff3360024d34e4fa93397b471c72e6c48bde",
-    "search_line": 15
+    "searchLine": 15
   },
   {
     "queryName": "DocDB Logging Is Disabled",
@@ -57,6 +57,6 @@
     "actualValue": "AWS::DocDB::DBCluster.Properties.EnableCloudwatchLogsExports haven't got the following values: profiler",
     "issueType": "IncorrectValue",
     "similarityID": "1c4c4db8d3086a6eab779f7c58992aa4d1b2253f44246362f519b243c65fe827",
-    "search_line": 14
+    "searchLine": 14
   }
 ]

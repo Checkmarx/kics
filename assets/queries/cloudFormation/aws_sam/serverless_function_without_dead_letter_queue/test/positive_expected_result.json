@@ -12,6 +12,6 @@
     "actualValue": "'Resources.Function.Properties.DeadLetterConfig' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "ed69ed7ca08f29652dd8c22efcb423698a08260ea2ef9b23914e90acd360f3c4",
-    "search_line": 7
+    "searchLine": 7
   }
 ]

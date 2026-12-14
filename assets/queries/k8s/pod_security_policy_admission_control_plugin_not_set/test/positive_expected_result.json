@@ -12,6 +12,6 @@
     "actualValue": "--enable-admission-plugins flag does not contain 'PodSecurityPolicy' plugin",
     "issueType": "MissingAttribute",
     "similarityID": "272a53c0315631bb5c14755bd64c26ab280942e11d23efeadfa4d0b09a6a421f",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "'bypass' does not contain 'AzureServices'",
     "issueType": "IncorrectValue",
     "similarityID": "c13bc1c879b66021487c85a53c167ca1a19994d89598d82c8504e146efd9dee3",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Trusted Microsoft Services Not Enabled",
@@ -27,6 +27,6 @@
     "actualValue": "'network_rules.bypass' does not contain 'AzureServices'",
     "issueType": "IncorrectValue",
     "similarityID": "1d54ac0eb9ead4af59bc8c11559ceadfb2844eb42f689ac256ddd6a5181c5e6f",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

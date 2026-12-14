@@ -12,6 +12,6 @@
     "actualValue": "aws_s3_bucket_object.server_side_encryption is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "2981fbe41c815e5d6d5dbfe1e1d38ade5bed8d88d4335d1b85309c200edb5f13",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "Cassandra OpsCenter (UDP:61621) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "951f65224c0863aaf5a7a873915380ce9dd6f23a6554abe1de238e2ab896d9c6",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -27,7 +27,7 @@
     "actualValue": "Telnet (TCP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "db9b32edf43cc26dd110e0c90f5e426dbf58dd9d92f8d4d467744d2e5ddbb837",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -42,7 +42,7 @@
     "actualValue": "SMTP (TCP:25) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "6026e1694cb740b43caf6406a869a13af3c90b42196977963da0a531e81c93e0",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -57,7 +57,7 @@
     "actualValue": "FTP (TCP:21) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "5807e1365a4cd408ba584510754a5d1defcd3b2b02161a1c9390ac765f092c40",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -72,7 +72,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "38fde39aa7d033d6f653204817d60237a114815facc64b0dd7810cbe4d35648d",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -87,7 +87,7 @@
     "actualValue": "Telnet (TCP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "e87061d83a536d4b373a718fea7833e95a7e1eb8c13a9a55336e49eebd3fb9fc",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -102,7 +102,7 @@
     "actualValue": "FTP (UDP:21) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "c9c7c005ad83bd995f9b83b36c5d77d9bf8b421d723b97708eb952fa31b6ce33",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -117,7 +117,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "4f8ee11bbac1d6ebc21a8c4afddc241d30a8e621c13026525d08d66a1cc3bb26",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -132,7 +132,7 @@
     "actualValue": "Telnet (UDP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "7b08e1d62a3c65c7dfd40f83905df04673b62b0035b35110b9ac50da758e43e9",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -147,7 +147,7 @@
     "actualValue": "Telnet (TCP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "b361d2381083453163a36389f88f651a903d0c57cace374865f3ffa89b592dd6",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -162,7 +162,7 @@
     "actualValue": "Telnet (UDP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "1fe71448c1a191d5f3f63f75d5f2fe1918f3a59599317e8707b3800732260fbf",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -177,7 +177,7 @@
     "actualValue": "Telnet (UDP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "7a429081811bbdcb50986a33e8540dbb5e0a2370aa205deb3cd438ff21a162d5",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -192,7 +192,7 @@
     "actualValue": "Telnet (TCP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "db3682bfcd43dd4af069b5832f0a8984237dc6e28deffc2ca95962dadad2cb3d",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -207,7 +207,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "eb1265737afe469e9a587211e6a40aa55a34e8a3d8602cad5a7326080d153b4c",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -222,7 +222,7 @@
     "actualValue": "Telnet (UDP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "3656b47f837f203c9540f43f8ad3daf554f4848601b6ed102c53aac35c90f1b6",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -237,7 +237,7 @@
     "actualValue": "SMTP (UDP:25) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "11018066c4a3e4aea9ffd69a9894f8d145422a9b27f837a61dd9c10141f02aa8",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -252,7 +252,7 @@
     "actualValue": "DNS (UDP:53) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "74ae02005cf4b1ee3bbe1bc3f8a551a49f530b049609dbdfb94a5ab601ad95bd",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -267,7 +267,7 @@
     "actualValue": "Telnet (TCP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "7f4268589cfb58b8e985adc419003aeb0613cef587272104a586dc3a99294707",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -282,7 +282,7 @@
     "actualValue": "Telnet (TCP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "4ae882e26890a6aa30b25d33f8b0303d1b26b76d9ccadafccd374043ebb9270d",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -297,7 +297,7 @@
     "actualValue": "Telnet (UDP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "13feb5d728609464d44a8825d7b5ce4964204be4e9e84d0c43fc59fe8e1933e4",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -312,7 +312,7 @@
     "actualValue": "POP3 (TCP:110) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "c0182dae01d5e7ef21877100c4c9ed93e4ccd74cdc7c3c4d09b103c0f85a9211",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -327,7 +327,7 @@
     "actualValue": "MSSQL Debugger (TCP:135) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "972d625644cb59619cfaf3aa73f5c142e5e2cbdd292dce13da68090e0fc3ece9",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -342,7 +342,7 @@
     "actualValue": "NetBIOS Name Service (TCP:137) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "8482d99bbf1740858b5db0a04b0f7a5da9c6c963ebc053ec0566ee3d18834edd",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -357,7 +357,7 @@
     "actualValue": "NetBIOS Datagram Service (TCP:138) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "0d3f92fb6986844d82999527bc26ebe7c12d65384ec90f92925c9ec6267f2f15",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -372,7 +372,7 @@
     "actualValue": "NetBIOS Session Service (TCP:139) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "8460c7fbaf2078a45ffd9967cf66807521246c432efd69c306eeb9b8d04b639d",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -387,7 +387,7 @@
     "actualValue": "FTP (TCP:20) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "a4a8fc2b7b25d7335a26a7d0ef64d10533a0077b2df9461bc4001ffe24402f7f",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -402,7 +402,7 @@
     "actualValue": "FTP (TCP:21) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "5d7e672afe8de45459f5e83daf9a138ceba252256ce4657e46a9604989d7fa6a",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -417,7 +417,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "f04b8dba296b45304519994e1373837a5fe0f96b5bbdbb6796050f31313350ba",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -432,7 +432,7 @@
     "actualValue": "Telnet (TCP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "fb2f10db9ce0e1ae76f70acb76844881265c9afac04e1783413d950e8c4cad5c",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -447,7 +447,7 @@
     "actualValue": "SMTP (TCP:25) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "d9417c16430ca14d0ec9f3af710dbfea0236b5edcf7fec9af21998d8773ef89a",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -462,7 +462,7 @@
     "actualValue": "DNS (TCP:53) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "74cb4fd6bb3dd3cc803ce78eff54cc1fb1b6fc3793ea84f196f06febd3eb3d19",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -477,7 +477,7 @@
     "actualValue": "HTTP (TCP:80) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "4a63c773c23dd16435f75dffef1d518c05ea19a732e69e03f789a7588a7840c3",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -492,7 +492,7 @@
     "actualValue": "POP3 (UDP:110) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "9361808357f8e40587438687510b7127b935294e3201c5d5a57024ee13584243",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -507,7 +507,7 @@
     "actualValue": "MSSQL Debugger (UDP:135) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "f53fbb5430422b42621cf2e6a9a6622d34805ed673a0bffc5893fe420ecb9c8a",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -522,7 +522,7 @@
     "actualValue": "NetBIOS Name Service (UDP:137) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "84b41d150074a7773dfe485b153c229efd57d21efb08daf45f4e16b9ca3079f3",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -537,7 +537,7 @@
     "actualValue": "NetBIOS Datagram Service (UDP:138) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "344fabab93dfdb32c776b66e49bcc4a020b2a15652c2a7e9df489de3b28fcf8f",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -552,7 +552,7 @@
     "actualValue": "NetBIOS Session Service (UDP:139) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "c6379b340157f25ad221fc5f9640cbaf88a0b9b4035cd3c4d9a8831c01236a2f",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -567,7 +567,7 @@
     "actualValue": "FTP (UDP:20) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "d850dc45320ecb99070906a96b1312064f79c8a55e7b6cae8b077be0d78a11b1",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -582,7 +582,7 @@
     "actualValue": "FTP (UDP:21) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "748e615b9b92931089442779d977f859b8434fdad7175026730ea568bfab1980",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -597,7 +597,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "42e51eebfa95973bc6d97f535851de5a89f8b464b49d3a9cc1ca6230f4e5a47d",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -612,7 +612,7 @@
     "actualValue": "Telnet (UDP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "aadbd3bccf1f4b27a23b5994a190084dd62e0c0d82429b33e1a1de7149518272",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -627,7 +627,7 @@
     "actualValue": "SMTP (UDP:25) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "c32730feb725edb4b8206804919ee63ff84bed83d49380016bb0781338d2c15f",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -642,7 +642,7 @@
     "actualValue": "DNS (UDP:53) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "1fcb6787f4880dcb2b7979e1bd750e7e1151738709c6eacd3b7b4dac0abca8e8",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Sensitive Port Is Exposed To Entire Network",
@@ -657,6 +657,6 @@
     "actualValue": "HTTP (UDP:80) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "328ce77e1497610fd7c929093227be42e4bd889231583a0866cb440978028394",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

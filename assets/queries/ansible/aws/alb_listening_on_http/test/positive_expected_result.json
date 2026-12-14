@@ -12,7 +12,7 @@
     "actualValue": "'aws_elb_application_lb' Protocol it's not 'HTTP'",
     "issueType": "IncorrectValue",
     "similarityID": "607f2f1c612a246aadce48454d34acfb08c461d2bcf9955e6c83e4c1c623a394",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "ALB Listening on HTTP",
@@ -27,6 +27,6 @@
     "actualValue": "'aws_elb_application_lb' Protocol is missing",
     "issueType": "MissingAttribute",
     "similarityID": "b8bad394a7838d266d3b23cbd20fffa0b9695e9b9ce815983d45b422a420d195",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

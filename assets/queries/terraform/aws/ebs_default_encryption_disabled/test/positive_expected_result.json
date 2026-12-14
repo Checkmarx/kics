@@ -12,6 +12,6 @@
     "actualValue": "'aws_ebs_encryption_by_default.encrypted' is false",
     "issueType": "IncorrectValue",
     "similarityID": "0a82d63ff601670505cdc2c012394a3c93dba19af5bdbc447f646348ddcd37fe",
-    "search_line": 2
+    "searchLine": 2
   }
 ]

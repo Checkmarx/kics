@@ -12,7 +12,7 @@
     "actualValue": "OAuth2 security schema flow tokenUrl has an invalid URL",
     "issueType": "IncorrectValue",
     "similarityID": "f8d43f2bd56e1d6a14c3625b38836e1497e250e416501e29ae413e151ef63470",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Invalid OAuth2 Token URL (v3)",
@@ -27,7 +27,7 @@
     "actualValue": "OAuth2 security schema flow tokenUrl has an invalid URL",
     "issueType": "IncorrectValue",
     "similarityID": "53c8e86e61e04a5b06b2f0d2e29336d06e2f0a7df1423e3aa236f3a206cab3fd",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Invalid OAuth2 Token URL (v3)",
@@ -42,7 +42,7 @@
     "actualValue": "OAuth2 security schema flow tokenUrl has an invalid URL",
     "issueType": "IncorrectValue",
     "similarityID": "7a3bdd85ab3bc110493a460ee92fbbf9e6852393e23352c170733b1bccf8db74",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Invalid OAuth2 Token URL (v3)",
@@ -57,7 +57,7 @@
     "actualValue": "OAuth2 security schema flow tokenUrl has an invalid URL",
     "issueType": "IncorrectValue",
     "similarityID": "3cf060e62bda39582aa7cbdffc97382fe721f9cf5afb8eba2d5475473007cdca",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Invalid OAuth2 Token URL (v3)",
@@ -72,7 +72,7 @@
     "actualValue": "OAuth2 security schema flow tokenUrl has an invalid URL",
     "issueType": "IncorrectValue",
     "similarityID": "01cda8ad5f336dcaa05df495fe31f4b667023174f5655380630b120967e8842c",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Invalid OAuth2 Token URL (v3)",
@@ -87,6 +87,6 @@
     "actualValue": "OAuth2 security schema flow tokenUrl has an invalid URL",
     "issueType": "IncorrectValue",
     "similarityID": "b5728ee67df403a49eb5b92475c1afa9bdd124c027eb05bf7bfee9581fc30c6f",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

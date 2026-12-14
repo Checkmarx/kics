@@ -12,7 +12,7 @@
     "actualValue": "Workload name 'terraform-example1' is mounting a host sensitive OS directory '/var/log' with host_path",
     "issueType": "IncorrectValue",
     "similarityID": "b39e6cc18beaa928225e9f3d34491b71dd605999cf6a6121ded187c1307b385c",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Workload Mounting With Sensitive OS Directory",
@@ -27,6 +27,6 @@
     "actualValue": "Workload name 'terraform-example2' is mounting a host sensitive OS directory '/var/log' with host_path",
     "issueType": "IncorrectValue",
     "similarityID": "e63b92f6410d04c5f67b499e67c24563835211aeaf920fd1b1d1a40ffdbe15f9",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "'monitoringService' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "906dae57414cd1fbdc3258082dc9da7e950f9455a3e2c2516951ecc8ba86ba0e",
-    "search_line": 4
+    "searchLine": 4
   },
   {
     "queryName": "Stackdriver Monitoring Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "'monitoringService' is 'none'",
     "issueType": "IncorrectValue",
     "similarityID": "5d79d5b905b268d3381dcb67f6621aacfc8a5af2cf8c090fe92f7d800040e2a0",
-    "search_line": 6
+    "searchLine": 6
   }
 ]

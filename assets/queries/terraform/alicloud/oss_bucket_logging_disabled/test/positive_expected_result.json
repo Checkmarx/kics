@@ -12,7 +12,7 @@
     "actualValue": "bucket_logging2 does not have logging enabled",
     "issueType": "IncorrectValue",
     "similarityID": "b768fddb2309f2467c47c590ecbc6d034e2dd8bc0827bf54f5873fab096a7215",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "OSS Bucket Logging Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "bucket_logging1 'logging_isenable' argument is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "f778f70d8dab367afdb937ab1d298c8be232cc3224a4a85f31d2290907afb877",
-    "search_line": 3
+    "searchLine": 3
   }
 ]

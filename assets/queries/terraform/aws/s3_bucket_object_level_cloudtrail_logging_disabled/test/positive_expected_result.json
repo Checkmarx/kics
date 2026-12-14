@@ -12,7 +12,7 @@
     "actualValue": "'read_write_type' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "1266c4e335363c9dae4898d18bcf45aecc1f661f84f24b6bf89f4d5482f79a23",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "S3 Bucket Object Level CloudTrail Logging Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "'read_write_type' is not set to 'All'",
     "issueType": "IncorrectValue",
     "similarityID": "e7da09921011fa5271df3e31640139733dc17e148ed85717675566d9fe7332ea",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

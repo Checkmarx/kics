@@ -12,6 +12,6 @@
     "actualValue": "'node_config.image_type' does not start with 'COS'",
     "issueType": "IncorrectValue",
     "similarityID": "6c7e979f9b05c369572d7c72b68918f2c1ca0f8090fcd644691ef23d1c7f7ac8",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

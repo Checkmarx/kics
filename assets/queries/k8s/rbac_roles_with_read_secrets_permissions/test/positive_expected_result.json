@@ -12,7 +12,7 @@
     "actualValue": "metadata.name={{role-secret-reader}}.rules[0] is granted read access (verbs: get, watch, list) to Secrets objects",
     "issueType": "IncorrectValue",
     "similarityID": "3fa094f2335a83c3a2d05dcf694bd1fee71335a0d5acb1b55830b3df68068b44",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "RBAC Roles with Read Secrets Permissions",
@@ -27,6 +27,6 @@
     "actualValue": "metadata.name={{cluster-role-secret-reader}}.rules[0] is granted read access (verbs: get, watch, list) to Secrets objects",
     "issueType": "IncorrectValue",
     "similarityID": "44ee62a16d8b2896109d6427692dcd70f4f2d92479b43a90c5fd9244118bc960",
-    "search_line": 18
+    "searchLine": 18
   }
 ]

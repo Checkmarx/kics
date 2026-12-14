@@ -12,7 +12,7 @@
     "actualValue": "'user_data' contains hardcoded access key",
     "issueType": "IncorrectValue",
     "similarityID": "d7cc008fa4baacae58089b9527be9f49e980fbd7e7ea7cae805d5faf1692922d",
-    "search_line": 13
+    "searchLine": 13
   },
   {
     "queryName": "Hardcoded AWS Access Key",
@@ -27,6 +27,6 @@
     "actualValue": "'user_data' contains hardcoded access key",
     "issueType": "IncorrectValue",
     "similarityID": "16645680508968c8278362b729442b36f1ecfb88476098442f102e7e9e696ff0",
-    "search_line": 5
+    "searchLine": 5
   }
 ]

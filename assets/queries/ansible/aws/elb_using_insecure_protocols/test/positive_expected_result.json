@@ -12,7 +12,7 @@
     "actualValue": "%!&(string=community.aws.elb_application_lb)s.listeners is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "7d3f5ac0041ba8fe79107e747caea47ce5492741d099e1ff13c4e5884869ba93",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "ELB Using Insecure Protocols",
@@ -27,7 +27,7 @@
     "actualValue": "community.aws.elb_application_lb.listeners.SslPolicy is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "35bb360056c6043bbcbb5e85823c0e3a95a55b8d622b4e7651c9ac67a1dae890",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "ELB Using Insecure Protocols",
@@ -42,7 +42,7 @@
     "actualValue": "community.aws.elb_application_lb.listeners.SslPolicy is an insecure protocol",
     "issueType": "IncorrectValue",
     "similarityID": "8d339f02098fc51a0765ce33b2c9d3d14a3edee5663ebed9fbd590471097c068",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "ELB Using Insecure Protocols",
@@ -57,7 +57,7 @@
     "actualValue": "%!&(string=community.aws.elb_network_lb)s.listeners is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "df22c2fb9d55cec458a0fa896087696099272c4b0cb42c4fffe454d31cec2607",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "ELB Using Insecure Protocols",
@@ -72,7 +72,7 @@
     "actualValue": "community.aws.elb_network_lb.listeners.SslPolicy is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "06389fe44c2acf4292888d3b405263872c273c861ff552dfe5dd0a4ecb43b3b7",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "ELB Using Insecure Protocols",
@@ -87,6 +87,6 @@
     "actualValue": "community.aws.elb_network_lb.listeners.SslPolicy is an insecure protocol",
     "issueType": "IncorrectValue",
     "similarityID": "30896c7bb8e7950d3f1f76b6cfbe733c0f32d2004ee21ee78ad37c792c26d1fb",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

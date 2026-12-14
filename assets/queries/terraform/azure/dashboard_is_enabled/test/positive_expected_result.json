@@ -12,6 +12,6 @@
     "actualValue": "'azurerm_kubernetes_cluster[positive1].addon_profile.kube_dashboard.enabled' is true",
     "issueType": "IncorrectValue",
     "similarityID": "c1b004e50f9aa0e87f8a8ae5aed01952f7607a39f24b13f096d24c5fc63ce3db",
-    "search_line": 23
+    "searchLine": 23
   }
 ]

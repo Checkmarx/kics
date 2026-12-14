@@ -12,7 +12,7 @@
     "actualValue": "gcp_container_cluster.monitoring_service is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "501a24ac1ec7c6bad4b6ae88d801594b5a88cdfc2a07d53e6413f304b64ce3bd",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Stackdriver Monitoring Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "gcp_container_cluster.monitoring_service is 'none'",
     "issueType": "IncorrectValue",
     "similarityID": "183c31a1643024abf58818920372a4140878e8df3f5ee1171a2de16ce287d2c0",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

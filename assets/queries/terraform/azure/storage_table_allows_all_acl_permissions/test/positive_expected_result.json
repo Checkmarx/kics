@@ -12,6 +12,6 @@
     "actualValue": "azurerm_storage_table[table_resource].acl.permissions allows all ACL permissions",
     "issueType": "IncorrectValue",
     "similarityID": "18a36012dcaa29fc3379d395c718442da0ea3007aae64b4282f63d65538fed2c",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

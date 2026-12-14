@@ -12,6 +12,6 @@
     "actualValue": "spec.containers.name=app uses CAP_SYS_ADMIN Linux capability",
     "issueType": "IncorrectValue",
     "similarityID": "a2115d4fb54acba517cb35f9893b544b5a0bcfe3a1c65c9fdf449245af138277",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "'networkProfile.networkPolicy' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "d44e89f34fc17b5863f0a4aa738f94be9e59dc7d65a5227d77549370fc3e8ae2",
-    "search_line": 2
+    "searchLine": 2
   },
   {
     "queryName": "AKS Cluster Network Policy Not Configured",
@@ -27,7 +27,7 @@
     "actualValue": "'networkProfile.networkPolicy' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "0201f31af223c848187fd47de847d7a8cccb8e60522f7aa471f153a530df7235",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "AKS Cluster Network Policy Not Configured",
@@ -42,7 +42,7 @@
     "actualValue": "'networkProfile.networkPolicy' is empty",
     "issueType": "IncorrectValue",
     "similarityID": "e2186562c64317aaa15eac8cfb61749037132a68fa9b47a8fb50c5381301dc0d",
-    "search_line": 31
+    "searchLine": 31
   },
   {
     "queryName": "AKS Cluster Network Policy Not Configured",
@@ -57,7 +57,7 @@
     "actualValue": "'networkProfile.networkPolicy' is empty",
     "issueType": "IncorrectValue",
     "similarityID": "40f8f77709cc877143138ae48c95ecd0a61b7ea919fb620eee6d393c47834c30",
-    "search_line": 37
+    "searchLine": 37
   },
   {
     "queryName": "AKS Cluster Network Policy Not Configured",
@@ -72,7 +72,7 @@
     "actualValue": "'networkProfile.networkPolicy' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "979d5ae8dea27ad67cdb5e1583887c13b65f61cf90e8e700db5ddd971d6c896a",
-    "search_line": 2
+    "searchLine": 2
   },
   {
     "queryName": "AKS Cluster Network Policy Not Configured",
@@ -87,7 +87,7 @@
     "actualValue": "'networkProfile.networkPolicy' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "edace701973cd8d35d42453016fe316f86c9dd3a15d8e99ff364a2afd0bd8c70",
-    "search_line": 8
+    "searchLine": 8
   },
   {
     "queryName": "AKS Cluster Network Policy Not Configured",
@@ -102,7 +102,7 @@
     "actualValue": "'networkProfile.networkPolicy' is empty",
     "issueType": "IncorrectValue",
     "similarityID": "d75e83783da12507ea7d52d3cd7b235e3847f7ace12ee1ac0f0731b1ba26de33",
-    "search_line": 31
+    "searchLine": 31
   },
   {
     "queryName": "AKS Cluster Network Policy Not Configured",
@@ -117,6 +117,6 @@
     "actualValue": "'networkProfile.networkPolicy' is empty",
     "issueType": "IncorrectValue",
     "similarityID": "b834759326b4ee9f2abc1ed3b4984bc9877c4b9703be1832fb7363ac6ad9f4a4",
-    "search_line": 39
+    "searchLine": 39
   }
 ]

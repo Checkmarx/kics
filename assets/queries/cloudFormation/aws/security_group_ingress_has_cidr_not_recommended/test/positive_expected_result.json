@@ -12,7 +12,7 @@
     "actualValue": "Resources.InstanceSecurityGroup.Properties.SecurityGroupIngress[0].CidrIp is /32",
     "issueType": "IncorrectValue",
     "similarityID": "12e9c1913f4661617fcbec075a7727467cc86de32ade2c13ceb3852b0976720e",
-    "search_line": 13
+    "searchLine": 13
   },
   {
     "queryName": "Security Group Ingress Has CIDR Not Recommended",
@@ -27,7 +27,7 @@
     "actualValue": "Resources.InboundRule.Properties.CidrIpv6 is /128",
     "issueType": "IncorrectValue",
     "similarityID": "e24f97da936a7b0e8c7b26e579d8f9a02123066a406c533e7017ac712fa3a1b7",
-    "search_line": 43
+    "searchLine": 43
   },
   {
     "queryName": "Security Group Ingress Has CIDR Not Recommended",
@@ -42,7 +42,7 @@
     "actualValue": "Resources.InboundRule.Properties.CidrIpv6 is /128",
     "issueType": "IncorrectValue",
     "similarityID": "712cd58dc821dead349d2d0a44c43c548085d4b0fff028e8fe803af4232940b2",
-    "search_line": 44
+    "searchLine": 44
   },
   {
     "queryName": "Security Group Ingress Has CIDR Not Recommended",
@@ -57,6 +57,6 @@
     "actualValue": "Resources.InstanceSecurityGroup.Properties.SecurityGroupIngress[0].CidrIp is /32",
     "issueType": "IncorrectValue",
     "similarityID": "0481e48eb235c37904900e4214ae61063ffe8589442402a61f7ba221803122ca",
-    "search_line": 69
+    "searchLine": 69
   }
 ]

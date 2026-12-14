@@ -12,7 +12,7 @@
     "actualValue": "Resources.SampleBucketPolicy3.Properties.PolicyDocument.Statement allows a 'Delete' action from all principals",
     "issueType": "IncorrectValue",
     "similarityID": "f577a2dc331724fa5358971e8e7facc15d08283fce5eb30f27e0fa47935c8d4b",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "S3 Bucket Allows Delete Action From All Principals",
@@ -27,7 +27,7 @@
     "actualValue": "Resources.SampleBucketPolicy4.Properties.PolicyDocument.Statement allows a 'Delete' action from all principals",
     "issueType": "IncorrectValue",
     "similarityID": "c846aca457c5d5b96425bf0f0c39a27cf725a279af6e7b01685aeeebbe7547f5",
-    "search_line": 22
+    "searchLine": 22
   },
   {
     "queryName": "S3 Bucket Allows Delete Action From All Principals",
@@ -42,7 +42,7 @@
     "actualValue": "Resources.SampleBucketPolicy5.Properties.PolicyDocument.Statement allows a 'Delete' action from all principals",
     "issueType": "IncorrectValue",
     "similarityID": "0c9c803cc55cca611560816b4385a7d8426af3098b892b33fc136e02756e8051",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "S3 Bucket Allows Delete Action From All Principals",
@@ -57,6 +57,6 @@
     "actualValue": "Resources.SampleBucketPolicy6.Properties.PolicyDocument.Statement allows a 'Delete' action from all principals",
     "issueType": "IncorrectValue",
     "similarityID": "bf7356d3872ed2f0fabeaab497092069c0c5851b185df78a9bce05c93c98c352",
-    "search_line": 35
+    "searchLine": 35
   }
 ]

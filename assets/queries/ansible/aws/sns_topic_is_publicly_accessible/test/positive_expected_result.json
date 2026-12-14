@@ -12,7 +12,7 @@
     "actualValue": "sns_topic.policy.Statement contains '*' in an AWS Principal",
     "issueType": "IncorrectValue",
     "similarityID": "3d10faae7297cc31ee7d8a2cd2734e7dfce28bcd5788e2029232f728f44d416c",
-    "search_line": 23
+    "searchLine": 23
   },
   {
     "queryName": "SNS Topic is Publicly Accessible",
@@ -27,7 +27,7 @@
     "actualValue": "sns_topic.policy.Statement contains '*' in an AWS Principal",
     "issueType": "IncorrectValue",
     "similarityID": "52ced2a4a23c5bcde52c07a08918efafdf704388f59f65f5ef8259f67cedfc78",
-    "search_line": 52
+    "searchLine": 52
   },
   {
     "queryName": "SNS Topic is Publicly Accessible",
@@ -42,7 +42,7 @@
     "actualValue": "sns_topic.policy.Statement contains '*' in an AWS Principal",
     "issueType": "IncorrectValue",
     "similarityID": "adb109ee66a944f84b185e7451525d8a7aedaf544de83c068bf583eac48058f7",
-    "search_line": 23
+    "searchLine": 23
   },
   {
     "queryName": "SNS Topic is Publicly Accessible",
@@ -57,6 +57,6 @@
     "actualValue": "sns_topic.policy.Statement contains '*' in an AWS Principal",
     "issueType": "IncorrectValue",
     "similarityID": "8788de6f64211f20b1270bd67f7242a7d034462059db0f0e3c623f2d4599e930",
-    "search_line": 55
+    "searchLine": 55
   }
 ]

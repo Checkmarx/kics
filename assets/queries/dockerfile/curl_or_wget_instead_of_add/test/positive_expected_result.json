@@ -12,7 +12,7 @@
     "actualValue": "'ADD' https://example.com/big.tar.xz",
     "issueType": "IncorrectValue",
     "similarityID": "942e8f9c80d1cf9db5bb84182e07b35f267e3dba34a3a652eb5895b59c86c6c9",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Curl or Wget Instead of Add",
@@ -27,6 +27,6 @@
     "actualValue": "'ADD' https://example.com/big.tar.xz",
     "issueType": "IncorrectValue",
     "similarityID": "d01440eee7bbf3913057e3fd88d265f983071f2b43d0e9659910e7960608ffc8",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

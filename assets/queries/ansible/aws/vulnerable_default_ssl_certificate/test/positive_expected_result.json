@@ -12,7 +12,7 @@
     "actualValue": "Attribute 'cloudfront_default_certificate' is 'true'",
     "issueType": "IncorrectValue",
     "similarityID": "fd503757d40e9e4249d6558281de613d5cefec1f220375f972475b30465363d1",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "Vulnerable Default SSL Certificate",
@@ -27,7 +27,7 @@
     "actualValue": "Attribute 'minimum_protocol_version' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "10553c10c6246734c3f35b0d2fe095a899867836bb609e0955f864a2d7a0976b",
-    "search_line": 15
+    "searchLine": 15
   },
   {
     "queryName": "Vulnerable Default SSL Certificate",
@@ -42,6 +42,6 @@
     "actualValue": "Attribute 'ssl_support_method' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "33556a98aacc769025b337bcad67b8d14c1e3b0c2720f2ba149ad1881b57e2ba",
-    "search_line": 15
+    "searchLine": 15
   }
 ]

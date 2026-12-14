@@ -12,7 +12,7 @@
     "actualValue": "MyWrongObject from #/components/schemas/MyWrongObject is not declared on components.schemas",
     "issueType": "MissingAttribute",
     "similarityID": "48bec6aabe9e8229c8dbd6f5b3dbd5c80fd479fd7e50c96227dfc7fbed3519af",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Schema JSON Reference Does Not Exist (v3)",
@@ -27,6 +27,6 @@
     "actualValue": "MyWrongObject from #/components/schemas/MyWrongObject is not declared on components.schemas",
     "issueType": "MissingAttribute",
     "similarityID": "364b5e3ee1045f69964a8eaab9623a0fc12ffc9e0fd9970044e4227c7b01c593",
-    "search_line": 0
+    "searchLine": 0
   }
 ]

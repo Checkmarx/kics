@@ -12,7 +12,7 @@
     "actualValue": "'Resources.taskdefinition.Properties.ContainerDefinitions' doesn't contain 'HealthCheck' property",
     "issueType": "MissingAttribute",
     "similarityID": "7ff75d7dd49b59485e4f80970bb0c0ea1859d1c5c938b2eeedd5ec86982ac9ea",
-    "search_line": 48
+    "searchLine": 48
   },
   {
     "queryName": "ECS Task Definition HealthCheck Missing",
@@ -27,6 +27,6 @@
     "actualValue": "'Resources.taskdefinition.Properties.ContainerDefinitions' doesn't contain 'HealthCheck' property",
     "issueType": "MissingAttribute",
     "similarityID": "502b866e2154d9d83e5bcdd346febd3770ec1283a740dc1d10a2da8a440257a2",
-    "search_line": 55
+    "searchLine": 55
   }
 ]

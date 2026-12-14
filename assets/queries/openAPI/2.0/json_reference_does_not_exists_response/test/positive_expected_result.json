@@ -12,7 +12,7 @@
     "actualValue": "Succes from #/responses/Succes is not declared on responses",
     "issueType": "MissingAttribute",
     "similarityID": "d6e29657c7a41446464b7eb4454a35bd01a99fc05b289fb1cd3b39ce34ba62b0",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Responses JSON Reference Does Not Exists (v2)",
@@ -27,6 +27,6 @@
     "actualValue": "Succes from #/responses/Succes is not declared on responses",
     "issueType": "MissingAttribute",
     "similarityID": "915956362427ce50cf46380ecf0145ae4316deba1caec2d5811eadd8dfb0022b",
-    "search_line": 0
+    "searchLine": 0
   }
 ]

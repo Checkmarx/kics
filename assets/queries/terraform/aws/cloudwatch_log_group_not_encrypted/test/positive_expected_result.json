@@ -12,6 +12,6 @@
     "actualValue": "Attribute 'kms_key_id' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "303f3a86d310b35614eca0f5af2679029d07602480e985f8ab0f0207b8b6128c",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "kubernetes_pod[positive1].spec.container[0].security_context.capabilities.add has 'SYS_ADMIN'",
     "issueType": "IncorrectValue",
     "similarityID": "42d383be08d047eb676af5aef775f783df8238c7a589980c5418962b0d81491c",
-    "search_line": 14
+    "searchLine": 14
   },
   {
     "queryName": "Containers With Sys Admin Capabilities",
@@ -27,7 +27,7 @@
     "actualValue": "kubernetes_pod[positive1].spec.container[1].security_context.capabilities.add has 'SYS_ADMIN'",
     "issueType": "IncorrectValue",
     "similarityID": "146894a3c8700d8b11a8284d38a15c208235a768c1a12b2b10d1800edf9c715f",
-    "search_line": 49
+    "searchLine": 49
   },
   {
     "queryName": "Containers With Sys Admin Capabilities",
@@ -42,6 +42,6 @@
     "actualValue": "kubernetes_pod[positive2].spec.container.security_context.capabilities.add has 'SYS_ADMIN'",
     "issueType": "IncorrectValue",
     "similarityID": "be5d24dddd7db4730ea1b09a5b10320b2858b4d9d6038bbfebbdd444724ee91e",
-    "search_line": 110
+    "searchLine": 110
   }
 ]

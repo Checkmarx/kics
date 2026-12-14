@@ -12,6 +12,6 @@
     "actualValue": "'spec.podSelector.matchLabels.app' is not targeting any pod",
     "issueType": "IncorrectValue",
     "similarityID": "5f0f0b7a627e69cce3a8dcea72bb871a78663d682a24ca35f7a4933d9ee516ce",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

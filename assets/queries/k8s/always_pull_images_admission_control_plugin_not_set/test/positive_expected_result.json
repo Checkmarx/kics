@@ -12,6 +12,6 @@
     "actualValue": "--enable-admission-plugins flag does not contain 'AlwaysPullImages' plugin",
     "issueType": "MissingAttribute",
     "similarityID": "cca690e28b9ef8f6320e747822faf97421c2796b1cc5ef1fc68914f490ef53e3",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

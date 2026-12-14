@@ -12,7 +12,7 @@
     "actualValue": "rds_instance.ca_certificate_identifier is not equal to 'rds-ca-2019'",
     "issueType": "IncorrectValue",
     "similarityID": "15fe13134217b56d732b7c47a63dc0d133e1b68578992ce21b351f0f2a6b66f3",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "CA Certificate Identifier Is Outdated",
@@ -27,6 +27,6 @@
     "actualValue": "rds_instance.ca_certificate_identifier is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "7a1e0499e6514b45066f446801b9daa3223a8c5f541e78a8db3c9431c87e6109",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "Resources.cluster has a different name from AWS::EMR::SecurityConfiguration Resource",
     "issueType": "IncorrectValue",
     "similarityID": "cad200ff340daa75e3608ccad3b43be3b917f79daf43f92ad548740af142dcbe",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "EMR Cluster Without Security Configuration",
@@ -27,7 +27,7 @@
     "actualValue": "Resources.cluster1.Properties.SecurityConfiguration is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "79a9bb96f385c29362da4a806781bc58046aa920ffdeaf0f2ec1024c9f283957",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "EMR Cluster Without Security Configuration",
@@ -42,7 +42,7 @@
     "actualValue": "Resources.cluster has a different name from AWS::EMR::SecurityConfiguration Resource",
     "issueType": "IncorrectValue",
     "similarityID": "16dab21585cdd172f6321861d6b16b093b1c481ef37cde3acef74fe0c2a5cb27",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "EMR Cluster Without Security Configuration",
@@ -57,6 +57,6 @@
     "actualValue": "Resources.cluster1.Properties.SecurityConfiguration is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "ccbcf6350e9f03fd20eaf141b47a46996ee99b22b6f7d7472d359f852db3011f",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

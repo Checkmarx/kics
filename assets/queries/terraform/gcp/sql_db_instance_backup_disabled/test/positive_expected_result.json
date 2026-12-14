@@ -12,7 +12,7 @@
     "actualValue": "settings.backup_configuration is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "9a31b93fa8f464debad6484a5cc9123bfcb41f01b6b4ef41a145e65a1f26eed4",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "SQL DB Instance Backup Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "settings.backup_configuration.enabled is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "45b53713c4fbddb532132d27e903a667f760388b0b2187dffd1d992cc1c08839",
-    "search_line": 18
+    "searchLine": 18
   },
   {
     "queryName": "SQL DB Instance Backup Disabled",
@@ -42,6 +42,6 @@
     "actualValue": "settings.backup_configuration.enabled is false",
     "issueType": "IncorrectValue",
     "similarityID": "608c80865122c01611cbaa84432ead0f4523eca86462ac935fdcf5bb6efc1a6c",
-    "search_line": 31
+    "searchLine": 31
   }
 ]

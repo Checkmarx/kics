@@ -12,6 +12,6 @@
     "actualValue": "'Resources.Function.Properties.Tags' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "3d6c1ad3527c52ddc39e2a67195e7d153eadcfcf2d25fc816d63805d39e51ee6",
-    "search_line": 7
+    "searchLine": 7
   }
 ]

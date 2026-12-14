@@ -12,7 +12,7 @@
     "actualValue": "'aws_route53_query_log' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "92742e6566deb2d86b83ce796215196e1b9316363298601a424524b969b8e4ae",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "CloudWatch Logging Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "'aws_route53_query_log' log group does not match with the log name",
     "issueType": "IncorrectValue",
     "similarityID": "9daa6f3dbe2e76a2d74fa869c85f901289cf4043489112a9e74d36c4ea9d9a1e",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

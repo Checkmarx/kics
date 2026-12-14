@@ -12,7 +12,7 @@
     "actualValue": "'minTlsVersion' is not 1.2 or 1.3",
     "issueType": "IncorrectValue",
     "similarityID": "a3e105c89fccc8390f5b570c6d3d45ba548e9868bd724674a8d8417b689628c6",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "Web App Not Using TLS Last Version",
@@ -27,7 +27,7 @@
     "actualValue": "'minTlsVersion' is not 1.2 or 1.3",
     "issueType": "IncorrectValue",
     "similarityID": "a2d5ddea42a75e2c4ff97c99502d7f0c9e6683ab9a9b5846fa3c0f0140f2c620",
-    "search_line": 14
+    "searchLine": 14
   },
   {
     "queryName": "Web App Not Using TLS Last Version",
@@ -42,7 +42,7 @@
     "actualValue": "'siteConfig.minTlsVersion' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "ed4b40fabb9fb60548473ab0d751e771417cf6c42df3a4e2b920e960690813f7",
-    "search_line": 4
+    "searchLine": 4
   },
   {
     "queryName": "Web App Not Using TLS Last Version",
@@ -57,7 +57,7 @@
     "actualValue": "'siteConfig.minTlsVersion' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "80246a568a8495ce02109004898798fa073f14f2820dcae1d5981778b466774c",
-    "search_line": 12
+    "searchLine": 12
   },
   {
     "queryName": "Web App Not Using TLS Last Version",
@@ -72,7 +72,7 @@
     "actualValue": "'minTlsVersion' is not 1.2 or 1.3",
     "issueType": "IncorrectValue",
     "similarityID": "4c2be6e4efb0f12fcc23dbc8ec0f34aef7615888098899b84e1d1668219f16fa",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "Web App Not Using TLS Last Version",
@@ -87,7 +87,7 @@
     "actualValue": "'minTlsVersion' is not 1.2 or 1.3",
     "issueType": "IncorrectValue",
     "similarityID": "976ede44c218293b035cc82f872534220ee1139327238d03a2286ce372498162",
-    "search_line": 14
+    "searchLine": 14
   },
   {
     "queryName": "Web App Not Using TLS Last Version",
@@ -102,7 +102,7 @@
     "actualValue": "'minTlsVersion' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "5a32905cf5f1f7b5ddbc78e27630bf14a8c3b798c45fc0e001019ca88c392cea",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "Web App Not Using TLS Last Version",
@@ -117,7 +117,7 @@
     "actualValue": "'minTlsVersion' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "aa6c835947e5ae50cdad9a825e0e2d7de36144c7d9e59ac594cc03f1e7e73b2f",
-    "search_line": 13
+    "searchLine": 13
   },
   {
     "queryName": "Web App Not Using TLS Last Version",
@@ -132,7 +132,7 @@
     "actualValue": "'minTlsVersion' is defined to '1.1'",
     "issueType": "IncorrectValue",
     "similarityID": "59837726aaebe8dcb70599db53abd3e5f6852ff1e753a104a362424be1dd0858",
-    "search_line": 11
+    "searchLine": 11
   },
   {
     "queryName": "Web App Not Using TLS Last Version",
@@ -147,7 +147,7 @@
     "actualValue": "'minTlsVersion' is defined to '1.1'",
     "issueType": "IncorrectValue",
     "similarityID": "92b75f2969fcfbc370383a8f84d3083b9f7005967ea6a35760b762336218e867",
-    "search_line": 24
+    "searchLine": 24
   },
   {
     "queryName": "Web App Not Using TLS Last Version",
@@ -162,7 +162,7 @@
     "actualValue": "'minTlsVersion' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "5c922aa7ce2e982b55a07e68bedc198fae588d6f77bc6a223932dd18f6124197",
-    "search_line": 10
+    "searchLine": 10
   },
   {
     "queryName": "Web App Not Using TLS Last Version",
@@ -177,7 +177,7 @@
     "actualValue": "'minTlsVersion' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "1062d50512fccd089a47adcc7df7563bed5d44418c03e1c58326c6be3b2dff4d",
-    "search_line": 23
+    "searchLine": 23
   },
   {
     "queryName": "Web App Not Using TLS Last Version",
@@ -192,7 +192,7 @@
     "actualValue": "'minTlsVersion' is not 1.2 or 1.3",
     "issueType": "IncorrectValue",
     "similarityID": "e00ad61637a844b5cf2af55b0645afda67cc0e7eb75890cfe43ee39b900448a6",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "Web App Not Using TLS Last Version",
@@ -207,6 +207,6 @@
     "actualValue": "'minTlsVersion' is not 1.2 or 1.3",
     "issueType": "IncorrectValue",
     "similarityID": "923409b286da6b9e47529c5190ba83c8274a322ed610f59110f5c5ed005bca2c",
-    "search_line": 19
+    "searchLine": 19
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "metadata.name={{security-context-demo}}.spec.automountServiceAccountToken is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "fcf594677d2f01b344ac91688b4c98f4a9c6bd013f6dbe5e60b080592058e5ba",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "Service Account Token Automount Not Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "metadata.name={{security.context.demo}}.spec.automountServiceAccountToken is true",
     "issueType": "IncorrectValue",
     "similarityID": "f39f9cac0acecbefe622a4a86b16dd64d08ea8f8a1da1088c499c8c1364c337e",
-    "search_line": 28
+    "searchLine": 28
   },
   {
     "queryName": "Service Account Token Automount Not Disabled",
@@ -42,7 +42,7 @@
     "actualValue": "metadata.name={{dummy-config}}.spec.template.spec.automountServiceAccountToken is true",
     "issueType": "IncorrectValue",
     "similarityID": "0b61d321b1cb9960cd15113db3813bcf3f67cde3652bf429d815bc76466d4592",
-    "search_line": 54
+    "searchLine": 54
   },
   {
     "queryName": "Service Account Token Automount Not Disabled",
@@ -57,6 +57,6 @@
     "actualValue": "metadata.name={{redistest-sa}}.automountServiceAccountToken is true",
     "issueType": "IncorrectValue",
     "similarityID": "c8d90f3314d596a61c0abe932ae6d3a835501cd07fb1d62904823c35448cc80d",
-    "search_line": 5
+    "searchLine": 5
   }
 ]

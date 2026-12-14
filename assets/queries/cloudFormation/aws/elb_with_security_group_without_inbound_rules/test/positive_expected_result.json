@@ -12,7 +12,7 @@
     "actualValue": "'Resources.sgwithoutingress.Properties.SecurityGroupIngress' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "4fe02a8aec9015a288b783553ee0697fbbda6d7e87bee8c9de14ec549737de63",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "ELB With Security Group Without Inbound Rules",
@@ -27,7 +27,7 @@
     "actualValue": "'Resources.sgwithoutingress.Properties.SecurityGroupIngress' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "91577ad792ea6a8e32cce23ed22858568b6595be7854973edc507df566a58c7c",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "ELB With Security Group Without Inbound Rules",
@@ -42,7 +42,7 @@
     "actualValue": "'Resources.sgwithingress.Properties.SecurityGroupIngress' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "fdfdc860cad1f3ad104d633645d354f9e3608814fefa3691d7a08af3390e4eaf",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "ELB With Security Group Without Inbound Rules",
@@ -57,6 +57,6 @@
     "actualValue": "'Resources.sgwithingress.Properties.SecurityGroupIngress' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "0c882dc9a7fb623b0d92b6a7771ef7b5a0772fcc89158efe5b709da6877022f0",
-    "search_line": 6
+    "searchLine": 6
   }
 ]

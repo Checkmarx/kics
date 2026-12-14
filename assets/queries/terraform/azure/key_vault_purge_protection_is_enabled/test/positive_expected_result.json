@@ -12,7 +12,7 @@
     "actualValue": "'purge_protection_enabled' is not set to true",
     "issueType": "IncorrectValue",
     "similarityID": "1a4e98b9f4b2782770e4cddfa64835f6eecefa04b36f46f1bb6c1284348ee09c",
-    "search_line": 8
+    "searchLine": 8
   },
   {
     "queryName": "Beta - Key Vault Purge Protection Is Enabled",
@@ -27,6 +27,6 @@
     "actualValue": "'purge_protection_enabled' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "85ce52b31b63348c8271301c48ba74871111c1a9482e86df67882d23bb172bbf",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

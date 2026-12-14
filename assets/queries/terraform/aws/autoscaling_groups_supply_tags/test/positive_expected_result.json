@@ -12,7 +12,7 @@
     "actualValue": "'tags' and 'tag' are undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "60803c162c178d43a6b73279e60a36960e0535f90436a57982f3ceba120fcad0",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "Autoscaling Groups Supply Tags",
@@ -27,6 +27,6 @@
     "actualValue": "'tags' is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "25873740cf726cf2a91858f3738390bfa85737436fd853b950db1adc26127045",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

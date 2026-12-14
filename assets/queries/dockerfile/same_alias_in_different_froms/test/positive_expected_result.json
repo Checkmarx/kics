@@ -12,7 +12,7 @@
     "actualValue": "Different FROM commands with the same alias 'build' defined",
     "issueType": "IncorrectValue",
     "similarityID": "2e8f74e8cba792f695444a6b5b617f3696a4947eba2439bbfc395ec63aef661a",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Same Alias In Different Froms",
@@ -27,7 +27,7 @@
     "actualValue": "Different FROM commands with the same alias 'build' defined",
     "issueType": "IncorrectValue",
     "similarityID": "2e8f74e8cba792f695444a6b5b617f3696a4947eba2439bbfc395ec63aef661a",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Same Alias In Different Froms",
@@ -42,7 +42,7 @@
     "actualValue": "Different FROM commands with the same alias 'build' defined",
     "issueType": "IncorrectValue",
     "similarityID": "996efe796ebf7696f2904b9fd6a7320ae0cb097a6435c49c2fcdc43bdfeae207",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Same Alias In Different Froms",
@@ -57,6 +57,6 @@
     "actualValue": "Different FROM commands with the same alias 'build' defined",
     "issueType": "IncorrectValue",
     "similarityID": "996efe796ebf7696f2904b9fd6a7320ae0cb097a6435c49c2fcdc43bdfeae207",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

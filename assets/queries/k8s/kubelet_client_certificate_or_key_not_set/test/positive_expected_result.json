@@ -12,7 +12,7 @@
     "actualValue": "--kubelet-client-certificate flag is not set",
     "issueType": "MissingAttribute",
     "similarityID": "6c57cb5fb7e29cca58ff56304b6772e2e80ed94dc26d962ad7e8a935c0c48837",
-    "search_line": 11
+    "searchLine": 11
   },
   {
     "queryName": "Kubelet Client Certificate Or Key Not Set",
@@ -27,7 +27,7 @@
     "actualValue": "--kubelet-client-key flag is not set",
     "issueType": "MissingAttribute",
     "similarityID": "0118346d3ffab9f99330c65ff9ec627035a47941227d69a30fcc7705558085ff",
-    "search_line": 11
+    "searchLine": 11
   },
   {
     "queryName": "Kubelet Client Certificate Or Key Not Set",
@@ -42,7 +42,7 @@
     "actualValue": "--kubelet-client-key flag is not set",
     "issueType": "MissingAttribute",
     "similarityID": "49a4794f455e65d1dfe73895a7c622d63002c00792b41bd0884c6b14f6e78182",
-    "search_line": 11
+    "searchLine": 11
   },
   {
     "queryName": "Kubelet Client Certificate Or Key Not Set",
@@ -57,7 +57,7 @@
     "actualValue": "--kubelet-client-certificate flag is not set",
     "issueType": "MissingAttribute",
     "similarityID": "1e78d6ffff26b311982286f0fb006f9d81b1e5f1a23939576584354887402573",
-    "search_line": 25
+    "searchLine": 25
   },
   {
     "queryName": "Kubelet Client Certificate Or Key Not Set",
@@ -72,6 +72,6 @@
     "actualValue": "--kubelet-client-certificate flag is not set",
     "issueType": "MissingAttribute",
     "similarityID": "bc20f44c972e95de294e1f72545159c05f2746db10ec86b5cbc5e10d789e08b1",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "inProgress from #/components/callbacks/inProgress is not declared on components.callbacks",
     "issueType": "MissingAttribute",
     "similarityID": "9da57a9c184538b9a3d304283c02096d3fa26b725da919e28fd65af713e96499",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Callback JSON Reference Does Not Exist",
@@ -27,6 +27,6 @@
     "actualValue": "inProgress from #/components/callbacks/inProgress is not declared on components.callbacks",
     "issueType": "MissingAttribute",
     "similarityID": "aa9856a17f40833e30cf5a0e47e46b00cf716ac9a79ba38c3641bf6d41c8fbfa",
-    "search_line": 0
+    "searchLine": 0
   }
 ]

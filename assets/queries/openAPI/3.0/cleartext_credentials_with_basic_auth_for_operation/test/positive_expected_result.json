@@ -12,7 +12,7 @@
     "actualValue": "paths.{{/}}.{{get}} operation allows cleartext credentials over unencrypted channel",
     "issueType": "IncorrectValue",
     "similarityID": "00a21159986ebf70980c42b1192799f5f80722c9d888d30dd2c0fe96109e620b",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Cleartext Credentials With Basic Authentication For Operation",
@@ -27,6 +27,6 @@
     "actualValue": "paths.{{/}}.{{get}} operation allows cleartext credentials over unencrypted channel",
     "issueType": "IncorrectValue",
     "similarityID": "8d099950b9d2bb9e7bcc8f684da59dcb6cc1d69b9ac1752e875677d63c85c32c",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

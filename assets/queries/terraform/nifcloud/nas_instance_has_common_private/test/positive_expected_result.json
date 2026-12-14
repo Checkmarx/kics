@@ -12,6 +12,6 @@
     "actualValue": "'nifcloud_nas_instance[positive]' has common private network",
     "issueType": "IncorrectValue",
     "similarityID": "9f8c2281ea0680589fcc9cc33ae1792a367217ddf4bde4ed8464fab6f7f8d5cc",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

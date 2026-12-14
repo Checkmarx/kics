@@ -12,7 +12,7 @@
     "actualValue": "iam_managed_policy.policy.Statement.Principal.AWS contains ':root'",
     "issueType": "IncorrectValue",
     "similarityID": "f946a6d47c2de72e57acc1ebf25fbdd0e2bc51e6edd1e8bccbd9a0a94a989a11",
-    "search_line": 4
+    "searchLine": 4
   },
   {
     "queryName": "IAM Role Allows All Principals To Assume",
@@ -27,6 +27,6 @@
     "actualValue": "iam_managed_policy.policy.Statement.Principal.AWS contains ':root'",
     "issueType": "IncorrectValue",
     "similarityID": "381c805c7f0d58b86ca4c03283ac7b0fed643c176dde2da66fb7f2b042405d1e",
-    "search_line": 17
+    "searchLine": 17
   }
 ]

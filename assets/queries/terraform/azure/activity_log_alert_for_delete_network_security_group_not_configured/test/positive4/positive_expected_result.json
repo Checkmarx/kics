@@ -12,6 +12,6 @@
     "actualValue": "The 'azurerm_monitor_activity_log_alert[positive4_1]' resource monitors 'delete network security group' events but is missing an 'action.action_group_id' field",
     "issueType": "MissingAttribute",
     "similarityID": "0ae4481b93e9ff568b001c36e598711641778ef7fa5ad365ce09d28229019269",
-    "search_line": 9
+    "searchLine": 9
   }
 ]

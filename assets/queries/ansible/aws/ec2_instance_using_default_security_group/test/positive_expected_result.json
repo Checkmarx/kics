@@ -12,7 +12,7 @@
     "actualValue": "'group' is using default security group",
     "issueType": "IncorrectValue",
     "similarityID": "a8d89a01f009b7e046fd8029b57a068510bad702bd9db795ce84598b3a0ce4b2",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "EC2 Instance Using Default Security Group",
@@ -27,6 +27,6 @@
     "actualValue": "'group' is using default security group",
     "issueType": "IncorrectValue",
     "similarityID": "8e108b1b048373c56762ecdaa7d581a79c5a3fd9de376c93b6ba7adbb861c21a",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

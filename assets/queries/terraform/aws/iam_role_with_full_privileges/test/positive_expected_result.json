@@ -12,7 +12,7 @@
     "actualValue": "assume_role_policy.Statement.Action is equal to or contains '*'",
     "issueType": "IncorrectValue",
     "similarityID": "9cc1af4313a0deb6f32e88f8e09a2f435f413e6408b70d9f47ba0a5142de95ff",
-    "search_line": 4
+    "searchLine": 4
   },
   {
     "queryName": "IAM Role With Full Privileges",
@@ -27,6 +27,6 @@
     "actualValue": "assume_role_policy.Statement.Action is equal to or contains '*'",
     "issueType": "IncorrectValue",
     "similarityID": "0e7d3e367f5fd58867a2b7980bbd55283a8154f86b1d59c08826799a5b68ba06",
-    "search_line": 29
+    "searchLine": 29
   }
 ]

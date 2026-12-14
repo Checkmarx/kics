@@ -12,7 +12,7 @@
     "actualValue": "ec2_group.rules[0] has public port wide",
     "issueType": "IncorrectValue",
     "similarityID": "a4bf9718c154460d25baf0534e33c23c61449f248b08ba3b6d8a1589e44f2e38",
-    "search_line": 8
+    "searchLine": 8
   },
   {
     "queryName": "Public Port Wide",
@@ -27,6 +27,6 @@
     "actualValue": "ec2_group.rules[1] has public port wide",
     "issueType": "IncorrectValue",
     "similarityID": "1b5ce9631e553495096505b314f6717633b8681837d89b1fa201e74d28c9fac9",
-    "search_line": 12
+    "searchLine": 12
   }
 ]

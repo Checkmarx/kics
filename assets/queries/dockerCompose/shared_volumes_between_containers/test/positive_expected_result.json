@@ -12,7 +12,7 @@
     "actualValue": "Volume ./logic:/app shared between containers",
     "issueType": "IncorrectValue",
     "similarityID": "91e8285a01071de29d4734306c423b9a79c6e10a662e8f91fe361988ec5a6378",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "Shared Volumes Between Containers",
@@ -27,7 +27,7 @@
     "actualValue": "Volume ./logic:/app shared between containers",
     "issueType": "IncorrectValue",
     "similarityID": "36093bbddf97e32ae6ee6cfb5db50531cada3ae33d1e4d8f51b9ed8fcb62b6de",
-    "search_line": 16
+    "searchLine": 16
   },
   {
     "queryName": "Shared Volumes Between Containers",
@@ -42,7 +42,7 @@
     "actualValue": "Volume shared-volume created and shared between containers",
     "issueType": "IncorrectValue",
     "similarityID": "08974eb71a788a72794a431cc332f9b64bb4097312fecc52680f0735ba677991",
-    "search_line": 8
+    "searchLine": 8
   },
   {
     "queryName": "Shared Volumes Between Containers",
@@ -57,6 +57,6 @@
     "actualValue": "Volume shared-volume created and shared between containers",
     "issueType": "IncorrectValue",
     "similarityID": "78d2dce36f7145e48b3fe4b26a33b67cfac8ada61d903930c0165b76285ef64a",
-    "search_line": 17
+    "searchLine": 17
   }
 ]

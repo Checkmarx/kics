@@ -12,7 +12,7 @@
     "actualValue": "Resources.myuseeer does not have at least one user",
     "issueType": "IncorrectValue",
     "similarityID": "d17678e9e3b873176112b4d1caccb8ade66aeb4869fa16b38089a3ba189980c6",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "IAM Group Without Users",
@@ -27,6 +27,6 @@
     "actualValue": "Resources.myuseeer2 does not have at least one user",
     "issueType": "IncorrectValue",
     "similarityID": "9ff3aa1766978959f12a90bc72e722a204a7dc90590278db4b796dcf15d1a831",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

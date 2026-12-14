@@ -12,6 +12,6 @@
     "actualValue": "aws_rds_cluster.backup_retention_period is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "2232a05bf2e4ef95e2869948fb9672ebb1912dc17c9378fff13834a79c9ddbb2",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

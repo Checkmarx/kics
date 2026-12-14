@@ -12,7 +12,7 @@
     "actualValue": "azure_rm_postgresqlconfiguration.value is 'OFF' for 'log_duration'",
     "issueType": "IncorrectValue",
     "similarityID": "a8f2ae22d11bcec97e6c70082aff701d8682a4a7d0fe53a8812397a9df495f09",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "PostgreSQL Log Duration Not Set",
@@ -27,7 +27,7 @@
     "actualValue": "azure_rm_postgresqlconfiguration.value is 'OFF' for 'log_duration'",
     "issueType": "IncorrectValue",
     "similarityID": "9b3d3714198d7032a0133a7eeb2f4c3b74bb8e385c4a0fcbb0ef2561e6fa0f8a",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "PostgreSQL Log Duration Not Set",
@@ -42,7 +42,7 @@
     "actualValue": "azure_rm_postgresqlconfiguration.value is 'OFF' for 'log_duration'",
     "issueType": "IncorrectValue",
     "similarityID": "4e454e0aa471e18bd5f199753da5209f23ce06922b62d2eb5d70882311164826",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "PostgreSQL Log Duration Not Set",
@@ -57,7 +57,7 @@
     "actualValue": "azure_rm_postgresqlconfiguration.value is 'OFF' for 'log_duration'",
     "issueType": "IncorrectValue",
     "similarityID": "7dd91beafbfa5fb34dc4e0ddc32b6457ed276d067ec4280e0ddc42df1a23f989",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "PostgreSQL Log Duration Not Set",
@@ -72,7 +72,7 @@
     "actualValue": "azure_rm_postgresqlconfiguration.value is 'OFF' for 'log_duration'",
     "issueType": "IncorrectValue",
     "similarityID": "218904d179627a0d05cd6f53fea3846cbb69b1764a9d9aca71d8ce84160feb09",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "PostgreSQL Log Duration Not Set",
@@ -87,6 +87,6 @@
     "actualValue": "azure_rm_postgresqlconfiguration.value is 'OFF' for 'log_duration'",
     "issueType": "IncorrectValue",
     "similarityID": "ae80675d325876066e1bc4953fb17dc972c11042dbed34325d0e63bc606f39cc",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

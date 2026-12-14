@@ -12,7 +12,7 @@
     "actualValue": "'enabled_cloudwatch_logs_exports' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "6afb50b039516e2199fadd88c51d2b7202ca2350613ffffedd18540f6dfb0b1d",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "RDS Without Logging",
@@ -27,7 +27,7 @@
     "actualValue": "'enabled_cloudwatch_logs_exports' is empty",
     "issueType": "IncorrectValue",
     "similarityID": "486515aca15b2ce6c484502fe118bf3bf7b8e881c8cacb2b9b68fde4a26bc37d",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "RDS Without Logging",
@@ -42,7 +42,7 @@
     "actualValue": "'enabled_cloudwatch_logs_exports' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "68e20a03b605535ea24a346c762894cc68e19840011753208374c95622ee39a2",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "RDS Without Logging",
@@ -57,6 +57,6 @@
     "actualValue": "'enabled_cloudwatch_logs_exports' is empty",
     "issueType": "IncorrectValue",
     "similarityID": "d24956106a485a4a14553d5774dd738704d7caba18adcf35d626b7714c096ea0",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

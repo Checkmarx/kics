@@ -12,7 +12,7 @@
     "actualValue": "aws_eip does not have shield advanced associated",
     "issueType": "MissingAttribute",
     "similarityID": "4ab175a0230164a1d2d3060fac7ede0ea0651ad2075ef47fc3fc1d1f7e0fad37",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "Shield Advanced Not In Use",
@@ -27,6 +27,6 @@
     "actualValue": "aws_route53_zone does not have shield advanced associated",
     "issueType": "MissingAttribute",
     "similarityID": "27cf6d4aff829eef51e68d92ff5e900a96b3b7aec147bfcc7f7083d222afc7be",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "[bucket-policy].policy does not restrict access via ip",
     "issueType": "MissingAttribute",
     "similarityID": "05dac5a3945782a10aacfac5b7fb685b86ced3db1327526d99e3f51823ed7141",
-    "search_line": 5
+    "searchLine": 5
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "aws_route53_record.records is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "d0a37d30adc8f7cd040cbd3b27c8c684447c6e64495f237b59eec9ff9277c39b",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

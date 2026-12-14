@@ -12,6 +12,6 @@
     "actualValue": "user cosmic is associated with a policy that has Action set to 'lambda:UpdateFunctionCode' and Resource set to '*'",
     "issueType": "IncorrectValue",
     "similarityID": "d9a3c0c4f9d573d13ebc50c8a13f2ea65f7d10254f47b3c4ab6204d23ee6496c",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

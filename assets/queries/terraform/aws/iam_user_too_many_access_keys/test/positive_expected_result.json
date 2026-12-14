@@ -12,7 +12,7 @@
     "actualValue": "More than one Access Key associated with the same IAM User",
     "issueType": "IncorrectValue",
     "similarityID": "be2120d0d20ba417ba6ae417dad444578ee4cff2fa70e948b60666a42f1ea7f2",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "IAM User Has Too Many Access Keys",
@@ -27,6 +27,6 @@
     "actualValue": "More than one Access Key associated with the same IAM User",
     "issueType": "IncorrectValue",
     "similarityID": "9b7128dcf939866a878759da16c2b77d8abd809d71268f46d05ff60c20845536",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

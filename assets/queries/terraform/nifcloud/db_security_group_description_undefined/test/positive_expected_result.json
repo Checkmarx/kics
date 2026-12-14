@@ -12,6 +12,6 @@
     "actualValue": "'nifcloud_db_security_group[positive]' does not have a description.",
     "issueType": "MissingAttribute",
     "similarityID": "45d28b4a92701d3780a87bbb9cd4b5bf83a8d5b0bfd6130b3f27f849c8be5564",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

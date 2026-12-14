@@ -12,6 +12,6 @@
     "actualValue": "RDS is running in a public subnet",
     "issueType": "MissingAttribute",
     "similarityID": "d07c151ca753f97cf024c801a050f7c83f4e4fafa289785b8eb02326c75e9856",
-    "search_line": 9
+    "searchLine": 9
   }
 ]

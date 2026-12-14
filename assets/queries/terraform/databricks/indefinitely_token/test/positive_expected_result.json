@@ -12,6 +12,6 @@
     "actualValue": "'databricks_token[positive]' have an indefinitely lifetime",
     "issueType": "MissingAttribute",
     "similarityID": "6a729d320a2b88dd383197d70cc3dc3bdb5b711970ad481bc08ece6d62873ace",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

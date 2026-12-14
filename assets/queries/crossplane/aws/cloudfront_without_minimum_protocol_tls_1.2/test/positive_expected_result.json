@@ -12,7 +12,7 @@
     "actualValue": "'viewerCertificate' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "e430b4bb9138125b7b168b71178a48977fc7de8340024544566beb6f01c39c38",
-    "search_line": 8
+    "searchLine": 8
   },
   {
     "queryName": "CloudFront Without Minimum Protocol TLS 1.2",
@@ -27,7 +27,7 @@
     "actualValue": "'viewerCertificate' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "97fc465da574f3bb9275482b229e0062c781bb528d439030c2bed9b81031350b",
-    "search_line": 44
+    "searchLine": 44
   },
   {
     "queryName": "CloudFront Without Minimum Protocol TLS 1.2",
@@ -42,7 +42,7 @@
     "actualValue": "'minimumProtocolVersion' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "16f9565da4711b67fe14fbd0d997713562c5f8dde9de9f3b6cc4434fcc92acdd",
-    "search_line": 11
+    "searchLine": 11
   },
   {
     "queryName": "CloudFront Without Minimum Protocol TLS 1.2",
@@ -57,7 +57,7 @@
     "actualValue": "'minimumProtocolVersion' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "d213b7f9b40ca72832b848c245373ddd5ac1a4349907cef48445ac2a37982932",
-    "search_line": 50
+    "searchLine": 50
   },
   {
     "queryName": "CloudFront Without Minimum Protocol TLS 1.2",
@@ -72,7 +72,7 @@
     "actualValue": "'viewerCertificate.minimumProtocolVersion' is TLSv1.1_2016",
     "issueType": "IncorrectValue",
     "similarityID": "aff59cc2654afd0780e238f37aa53ebc7c757780e7a4cbd776f95366e40fb1b1",
-    "search_line": 14
+    "searchLine": 14
   },
   {
     "queryName": "CloudFront Without Minimum Protocol TLS 1.2",
@@ -87,6 +87,6 @@
     "actualValue": "'viewerCertificate.minimumProtocolVersion' is TLSv1.1_2016",
     "issueType": "IncorrectValue",
     "similarityID": "28c1c2a2e35f1cbedb358456c68ccce8f24aa55d138236323eb72a2afb1a0fb1",
-    "search_line": 54
+    "searchLine": 54
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "Resources.ReplicationInstance.Properties.PubliclyAccessible is defined to 'true",
     "issueType": "IncorrectValue",
     "similarityID": "c4b8a59faa522b7ec0207d1d5e69aab65c0b0bd6a1d15b0765b7cc703901d7fa",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "Amazon DMS Replication Instance Is Publicly Accessible",
@@ -27,7 +27,7 @@
     "actualValue": "Resources.ReplicationInstance.Properties.PubliclyAccessible is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "5dd95cfa554a0ec0fdf27545b024ddd944a4535be65f4a0202bd87996a4c6c6d",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Amazon DMS Replication Instance Is Publicly Accessible",
@@ -42,6 +42,6 @@
     "actualValue": "Resources.ReplicationInstance.Properties.PubliclyAccessible is defined to 'true",
     "issueType": "IncorrectValue",
     "similarityID": "631f26fcf01c458be8ca5965a19874fd6f5b76f77fba4fb7e071baafbdd23c5b",
-    "search_line": 9
+    "searchLine": 9
   }
 ]

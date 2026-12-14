@@ -12,7 +12,7 @@
     "actualValue": "Parameters ref doesn't point to '#/parameters'",
     "issueType": "IncorrectValue",
     "similarityID": "e797791fca0cb72435d24cfeebbc348dc74c490f9318347cf9d51c492f4a048f",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Parameter Object With Incorrect Ref (v2)",
@@ -27,6 +27,6 @@
     "actualValue": "Parameters ref doesn't point to '#/parameters'",
     "issueType": "IncorrectValue",
     "similarityID": "189e0eceb15d2a09142dc6e373a47fe03a9a6f55b814e1c668dc246d3952a2ee",
-    "search_line": 0
+    "searchLine": 0
   }
 ]

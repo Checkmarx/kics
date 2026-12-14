@@ -12,7 +12,7 @@
     "actualValue": "aws_kms_key[positive1].policy has wildcard in 'Action' or 'Principal'",
     "issueType": "IncorrectValue",
     "similarityID": "b814622c3974c61491b93b15259efa5ce179a23d7b7c741f1801f1fda7643948",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "KMS Key With Vulnerable Policy",
@@ -27,7 +27,7 @@
     "actualValue": "aws_kms_key[positive1].policy has wildcard in 'Action' or 'Principal'",
     "issueType": "IncorrectValue",
     "similarityID": "485e6a3f0c29a8b38fcbeef7fc96bbe91755343a709c2da83149c79e73530e2f",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "KMS Key With Vulnerable Policy",
@@ -42,6 +42,6 @@
     "actualValue": "aws_kms_key[positive3].policy is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "f9ed4491c19505c5b51d839ce4f221a64eeebf19424845e7fcc10a1c4a512b37",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

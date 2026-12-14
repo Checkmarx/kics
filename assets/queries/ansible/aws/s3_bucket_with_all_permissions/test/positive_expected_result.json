@@ -12,6 +12,6 @@
     "actualValue": "'policy.Statement' allows all actions to all principal",
     "issueType": "IncorrectValue",
     "similarityID": "f2c568c77e5c179d39f65daf7f4f5334c72a4de0be8ceeea2f8345c18e7ca065",
-    "search_line": 5
+    "searchLine": 5
   }
 ]

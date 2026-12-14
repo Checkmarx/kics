@@ -12,7 +12,7 @@
     "actualValue": "RDS is running in a public subnet",
     "issueType": "IncorrectValue",
     "similarityID": "a4f2fb29d67f2d86912de970224f63a29655e72d9ba9132a0f44b5b127e9d087",
-    "search_line": 11
+    "searchLine": 11
   },
   {
     "queryName": "RDS Associated with Public Subnet",
@@ -27,6 +27,6 @@
     "actualValue": "RDS is running in a public subnet",
     "issueType": "IncorrectValue",
     "similarityID": "988743d0b20c07a0d0f40a5b674a0926afdd76da7b6b6242f7e020ef8a182001",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

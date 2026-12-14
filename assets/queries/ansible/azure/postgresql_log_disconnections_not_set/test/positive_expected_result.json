@@ -12,7 +12,7 @@
     "actualValue": "azure_rm_postgresqlconfiguration.value is 'OFF'",
     "issueType": "IncorrectValue",
     "similarityID": "b8cf392dd25e80c349cf3089aad2523f861da65d8457b18288880a3b5bf28b20",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "PostgreSQL Log Disconnections Not Set",
@@ -27,7 +27,7 @@
     "actualValue": "azure_rm_postgresqlconfiguration.value is 'OFF'",
     "issueType": "IncorrectValue",
     "similarityID": "d596db8e109939b863cfee6e9041e67edf18cf5f4521cac34c53913f2e59e642",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "PostgreSQL Log Disconnections Not Set",
@@ -42,7 +42,7 @@
     "actualValue": "azure_rm_postgresqlconfiguration.value is 'OFF'",
     "issueType": "IncorrectValue",
     "similarityID": "118c3ef6073e799e8677f36e1cfec714a0c071c6ccfa864387e91a29ee6a40c0",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "PostgreSQL Log Disconnections Not Set",
@@ -57,7 +57,7 @@
     "actualValue": "azure_rm_postgresqlconfiguration.value is 'OFF'",
     "issueType": "IncorrectValue",
     "similarityID": "9330a737bd664a7b09f94728db93160bda41b6fe8b177e294acbfd2be9041710",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "PostgreSQL Log Disconnections Not Set",
@@ -72,7 +72,7 @@
     "actualValue": "azure_rm_postgresqlconfiguration.value is 'OFF'",
     "issueType": "IncorrectValue",
     "similarityID": "c2f2b56c8470e8f172928c08489e8f52e19d4e2bc4228d31799af68b147dc86f",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "PostgreSQL Log Disconnections Not Set",
@@ -87,6 +87,6 @@
     "actualValue": "azure_rm_postgresqlconfiguration.value is 'OFF'",
     "issueType": "IncorrectValue",
     "similarityID": "70f7c94066d629ddb4974e5ee28aa6bb21ec4a1d0cc58e748a6747cca73b438c",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "gcp_container_cluster.ip_allocation_policy is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "9bcfbdc8ad683d19304f3a748608a7633d9a1478601dfc232a0dfb24462d7b7b",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "IP Aliasing Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "gcp_container_cluster.ip_allocation_policy.use_ip_aliases is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "72efaebd492118ef2950c875ae9571ce9e1ffd70e566a670cb10d9b11d9b80a2",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "IP Aliasing Disabled",
@@ -42,6 +42,6 @@
     "actualValue": "gcp_container_cluster.ip_allocation_policy.use_ip_aliases is false",
     "issueType": "IncorrectValue",
     "similarityID": "4fc82a54c62d7fd5f8303bb019222ed5e7d96e656b9b07a420cc8a67430dcd92",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

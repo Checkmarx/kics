@@ -12,7 +12,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "1e947f49fab2b7666e0084b859c0bfd7edeeafbb8419743dc90684747eb7985a",
-    "search_line": 3
+    "searchLine": 3
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -27,7 +27,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "1c11be1f165aa8dbd83991657c0b054614d31c27370b93dacca3820fd2c1f5d7",
-    "search_line": 3
+    "searchLine": 3
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -42,7 +42,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "d90336100511ebd1969b3658903efa16796346c594d7ba9a00f253dc775f45a3",
-    "search_line": 12
+    "searchLine": 12
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -57,7 +57,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "00f817619e396c0a6a9f8a744e61c1080aa1f25bd5b4f10aa398f3a5fdf9e146",
-    "search_line": 21
+    "searchLine": 21
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -72,7 +72,7 @@
     "actualValue": "POP3 (UDP:110) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "617990cc708701ca9bd911ccce50beb758dd4000009a1db087e923d373fc3156",
-    "search_line": 27
+    "searchLine": 27
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -87,7 +87,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "1c1defe9423ec4ef75cf9e6465ba38541b79ab7dc6a980eedfa00b8aca505c60",
-    "search_line": 38
+    "searchLine": 38
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -102,7 +102,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "f3a863b89d90c8b5a35c85067b18ad71b9d470a94d3ff5aeea6b9ac0e3c430e5",
-    "search_line": 38
+    "searchLine": 38
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -117,7 +117,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "765c465d345265e00a51f63e913b6fc1a8d6447163f235f11a27da041fa5711d",
-    "search_line": 47
+    "searchLine": 47
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -132,7 +132,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "7ffecd2f628d1a57831492e88ae83d64f7eec40abf49b52ea15d0f3347332125",
-    "search_line": 56
+    "searchLine": 56
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -147,7 +147,7 @@
     "actualValue": "POP3 (UDP:110) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "c0c818cd8c8817bdf312e2f60cfd22e9b0adb115c41f30aae2db033bdf38501f",
-    "search_line": 63
+    "searchLine": 63
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -162,7 +162,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "1225e4686f21716a73e2152d4711aed12991e552446e0ddefa675dd9c1fe17da",
-    "search_line": 2
+    "searchLine": 2
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -177,7 +177,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "ed37377331573926d769eb7117f6fd5ee23f7ac9914c2f621de7ff4a769dae00",
-    "search_line": 2
+    "searchLine": 2
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -192,7 +192,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "c3fd3fe42ca1940313565ad8026e5d3ed0312cd8c30f928a5a9a4c819d1fe83b",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -207,7 +207,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "2b36586dd198ff01fe0738f8ec45817fe4dbcc0ae435e17b4b5faca580401c61",
-    "search_line": 16
+    "searchLine": 16
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -222,7 +222,7 @@
     "actualValue": "POP3 (UDP:110) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "578b5eac4db7cde0c5035c24f16a37cfd51402003834cd131da3c42aa27c96ac",
-    "search_line": 23
+    "searchLine": 23
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -237,7 +237,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "c323fa087e86cb06fed2dda66c21562028629eacbc21f267742cb51a82bcade0",
-    "search_line": 32
+    "searchLine": 32
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -252,7 +252,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "9a2751d8a6ae76a4d2f5b3cfb70bfce5dd427d8d91ec551c8435065ceb941117",
-    "search_line": 32
+    "searchLine": 32
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -267,7 +267,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "79033ac10475f3b5463934e67fc31d2ebc99afc28a92ce4c2fa4ac96786b568e",
-    "search_line": 39
+    "searchLine": 39
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -282,7 +282,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "d28195ee338cccaa7d63bcf1a6ffc95d078ff2238e6511f45ca5e222e221af6a",
-    "search_line": 46
+    "searchLine": 46
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -297,7 +297,7 @@
     "actualValue": "POP3 (UDP:110) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "94703db66849d14e144fc3d279f0386c1d728ca251adb95e83abd1e2c375ae78",
-    "search_line": 53
+    "searchLine": 53
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -312,7 +312,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "22c7573df5a6af93aa3c998e1f8eabaccbbe17e2b05104c59a0dac6fd136ae8c",
-    "search_line": 2
+    "searchLine": 2
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -327,7 +327,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "9b03a79535a7c47cb7db6922a4f9bf8ae6164bca36027c9e35a095adb87895c5",
-    "search_line": 2
+    "searchLine": 2
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -342,7 +342,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "6fd83369e706788d3029feb436aca2129f1d33aef12f55255d71f895dd58a4ea",
-    "search_line": 10
+    "searchLine": 10
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -357,7 +357,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "d3f9f335fa6a5847d2adc8d93c8119b659a29d570df97470a4c08dbf3ef04c3a",
-    "search_line": 18
+    "searchLine": 18
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -372,7 +372,7 @@
     "actualValue": "POP3 (UDP:110) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "bd3412ec5f90cc00fcbd59dc857817ef06a791672cf2c6a3e3006bf04ca3e08a",
-    "search_line": 26
+    "searchLine": 26
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -387,7 +387,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "31dcbaa2d2a9148a9dc8a178e34596df34f184853c9623fb6cc020a773dcd22b",
-    "search_line": 36
+    "searchLine": 36
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -402,7 +402,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "11e5b5d3a109d36c468070ee558511c9091e17857d581bd53bf77bfa3d221f42",
-    "search_line": 36
+    "searchLine": 36
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -417,7 +417,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "1293f520e13ee65cbdb984b61838f16818284300c30b2accec4ecf21d725b788",
-    "search_line": 44
+    "searchLine": 44
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -432,7 +432,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "3e64e59a7c715d5a63aadcc54937fa135125487f013fae42c13e84254bb7b791",
-    "search_line": 52
+    "searchLine": 52
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -447,7 +447,7 @@
     "actualValue": "POP3 (UDP:110) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "89a438bfc258faf7dfc096efd9ae771132fc470f59173d4ebc19099461b033bf",
-    "search_line": 60
+    "searchLine": 60
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -462,7 +462,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "01ad60d7cdff52fc59a1bf54151400caf7895ca95cb2304c792cf095fa8dc96f",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -477,7 +477,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "d202b577cc55e2d5c2736d8bdeddda9a389e4bb75468d3f3c61c1da51a9fa086",
-    "search_line": 5
+    "searchLine": 5
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -492,7 +492,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "9003f7ef879715138a0fc42d8e5cbc63445bbe68ef504944bcc5cde15143d8e6",
-    "search_line": 11
+    "searchLine": 11
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -507,7 +507,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "60d81446184bb49678f0433dec1850d8755f74d433a192f46b8c5147554f4f1c",
-    "search_line": 17
+    "searchLine": 17
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -522,7 +522,7 @@
     "actualValue": "POP3 (UDP:110) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "104c1263e6862652ca9d1f93b1b8e95120cf0f6d9f7a5d5a82c62c6dcd8baacf",
-    "search_line": 23
+    "searchLine": 23
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -537,7 +537,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "9b064efa7759376eedf6c35d1f6c43e8c25372994973f2320255677501349dfb",
-    "search_line": 35
+    "searchLine": 35
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -552,7 +552,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "0310fe61af1ae5c96443f209c9374965fa9902f4c62a3b512641539994cfb0b5",
-    "search_line": 35
+    "searchLine": 35
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -567,7 +567,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "87dd95bea0b690302701c6411843d59c3cad47de172f6cd584436467d1e38c3c",
-    "search_line": 41
+    "searchLine": 41
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -582,7 +582,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "68d10d106c7c36c90584a69fce07cfa87753c4f3b59a4abd4fc7d7757d8e64ad",
-    "search_line": 47
+    "searchLine": 47
   },
   {
     "queryName": "Sensitive Port Is Exposed To Small Public Network",
@@ -597,6 +597,6 @@
     "actualValue": "POP3 (UDP:110) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "79fbf04ac1f3428ec796fe7b770caaf6df608eb87d8ebc5ca10454d0b87d7824",
-    "search_line": 53
+    "searchLine": 53
   }
 ]

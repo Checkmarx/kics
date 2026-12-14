@@ -12,6 +12,6 @@
     "actualValue": "'canIpForward' is set to true",
     "issueType": "IncorrectValue",
     "similarityID": "1b6d577acbcaaedff8a40500b472e72f6ef38fd1beeba2a8f0cf52788deeb742",
-    "search_line": 16
+    "searchLine": 16
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "Request body ref doesn't point to '#/components/requestBodies'",
     "issueType": "IncorrectValue",
     "similarityID": "7efc929f172743cea2d79ff98116709481c841de03b9a05fbeb084a8a21e5f0d",
-    "search_line": 0
+    "searchLine": 0
   },
   {
     "queryName": "Request Body With Incorrect Ref",
@@ -27,6 +27,6 @@
     "actualValue": "Request body ref doesn't point to '#/components/requestBodies'",
     "issueType": "IncorrectValue",
     "similarityID": "349a7c3ccfd8efcd89f9a728d0ecbe92c36da2c403991ef4fed26eb522eb2ee6",
-    "search_line": 0
+    "searchLine": 0
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "'EXPOSE' contains ports out of range [0, 65535]",
     "issueType": "IncorrectValue",
     "similarityID": "0f4d636217ed00c58486105a11dd2d29fff706ca0bb070d4a821cb100449446c",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "UNIX Ports Out Of Range",
@@ -27,6 +27,6 @@
     "actualValue": "'EXPOSE' contains ports out of range [0, 65535]",
     "issueType": "IncorrectValue",
     "similarityID": "e0b4b8a35ce5b996c195b0c40b05f63e638f1785cca436edd9aa5cbb9680dbc8",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

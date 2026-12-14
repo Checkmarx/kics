@@ -12,6 +12,6 @@
     "actualValue": "metadata.name={{allow-exec}}.rules[0].resources includes the 'pods/exec' resource",
     "issueType": "IncorrectValue",
     "similarityID": "43467c69a58a5e252528d0bc726031ff95dbe2fb9e65fb6dc865968b7ce10ed8",
-    "search_line": 8
+    "searchLine": 8
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "google_iam_policy[positive].binding.role is set",
     "issueType": "IncorrectValue",
     "similarityID": "6acb11d58803f62abb8b7329357c88123c51ff656d6e9c16244c9a25440fd286",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "User with IAM Role",
@@ -27,7 +27,7 @@
     "actualValue": "google_project_iam_binding[positive2].role is set",
     "issueType": "IncorrectValue",
     "similarityID": "4fed7bdda171a2f33efa3fb3282195a54d287f13b02793ee54af7abf586b70b7",
-    "search_line": 3
+    "searchLine": 3
   },
   {
     "queryName": "User with IAM Role",
@@ -42,6 +42,6 @@
     "actualValue": "google_project_iam_member[positive3].role is set",
     "issueType": "IncorrectValue",
     "similarityID": "7c2098121d8e979366376c7e3e04c449fe018ea8bda552efd51ebb3c4551bc3e",
-    "search_line": 18
+    "searchLine": 18
   }
 ]

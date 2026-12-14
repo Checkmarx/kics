@@ -12,7 +12,7 @@
     "actualValue": "ec2 doesn't have ebs_optimized set to true.",
     "issueType": "MissingAttribute",
     "similarityID": "72b0bbe36c98dc9e61088c27744fcd7a57c5b864a3ea33b96206938b9c7ed38d",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "EC2 Not EBS Optimized",
@@ -27,7 +27,7 @@
     "actualValue": "ec2 ebs_optimized is set to false.",
     "issueType": "IncorrectValue",
     "similarityID": "e2f4722aa0a6a6c8a9940b5041e6662d508a3560c208c16a421257b1335b3a80",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "EC2 Not EBS Optimized",
@@ -42,6 +42,6 @@
     "actualValue": "ec2 doesn't have ebs_optimized set to true.",
     "issueType": "MissingAttribute",
     "similarityID": "e94901248730933cff4e3412880721ac15468d82337677d38a3bf71cb95f5157",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

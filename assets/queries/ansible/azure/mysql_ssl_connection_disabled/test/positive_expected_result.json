@@ -12,7 +12,7 @@
     "actualValue": "azure_rm_mysqlserver does not have enforce_ssl (defaults to false)",
     "issueType": "MissingAttribute",
     "similarityID": "7389adb7571fb4430a54e8fede97c5aa6884a072ee7b3be16f0c798911ae152f",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "MySQL SSL Connection Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "azure_rm_mysqlserver does has enforce_ssl set to false",
     "issueType": "IncorrectValue",
     "similarityID": "1c43b6af94bfe3de95fb4a686d5e1fa5798ae575a7fe44e3d2bc02cb2eed8708",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "aws_efs_file_system_policy[not_secure_policy].policy has wildcard in 'Action' or 'Principal'",
     "issueType": "IncorrectValue",
     "similarityID": "ecc214468c6acb515f2a35aa664e39eeb5f1e5397bc63408d02dd2b16f82f9d4",
-    "search_line": 16
+    "searchLine": 16
   }
 ]

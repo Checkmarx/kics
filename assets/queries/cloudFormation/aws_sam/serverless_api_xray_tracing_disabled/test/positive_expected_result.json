@@ -12,7 +12,7 @@
     "actualValue": "Resources.ApiGatewayApi.Properties.TracingEnabled is undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "2de43656bc5fce3b68ce1ff5140aa4da32c80462ec9295afb46624fc1fb520f8",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "Serverless API X-Ray Tracing Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "Resources.ApiGatewayApi2.Properties.TracingEnabled is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "b6f8879f06c199b7c70140216da7cef8e535dcdcda19dc45d44937b02d5c1566",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "Serverless API X-Ray Tracing Disabled",
@@ -42,6 +42,6 @@
     "actualValue": "Resources.ApiGatewayApi2.Properties.TracingEnabled is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "f370d7fea53d7fe20bb9eca75d33e6af7208cb5b68ce406e8af953d57ac7c1bf",
-    "search_line": 9
+    "searchLine": 9
   }
 ]

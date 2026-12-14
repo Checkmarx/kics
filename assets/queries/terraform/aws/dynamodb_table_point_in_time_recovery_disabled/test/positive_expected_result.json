@@ -12,7 +12,7 @@
     "actualValue": "aws_dynamodb_table.point_in_time_recovery.enabled is set to false",
     "issueType": "IncorrectValue",
     "similarityID": "0143bd0c94ba9b4cc921dbb167c0e5c0fe5c5489a0795f2c6d53202a47b4b3cd",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "DynamoDB Table Point In Time Recovery Disabled",
@@ -27,6 +27,6 @@
     "actualValue": "aws_dynamodb_table.point_in_time_recovery is missing",
     "issueType": "MissingAttribute",
     "similarityID": "80e2dccf1dda7942af780cf7615e353de7a515dc1c430bbfa25a15259b85500b",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

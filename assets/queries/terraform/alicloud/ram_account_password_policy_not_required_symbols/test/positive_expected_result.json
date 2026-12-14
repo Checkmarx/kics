@@ -12,6 +12,6 @@
     "actualValue": "resource.alicloud_ram_account_password_policy[corporate2].require_symbols is configured as 'false'",
     "issueType": "IncorrectValue",
     "similarityID": "b95d6ccd10adf6c3e79d8aec9a37a25fbca09226daff90160fcccebf74ab04c6",
-    "search_line": 6
+    "searchLine": 6
   }
 ]

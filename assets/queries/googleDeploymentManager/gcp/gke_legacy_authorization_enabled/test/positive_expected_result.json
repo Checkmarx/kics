@@ -12,6 +12,6 @@
     "actualValue": "'legacyAbac.enabled' is true",
     "issueType": "IncorrectValue",
     "similarityID": "90796cff77b65607e043a5a5e3b41ecc8fef0593bd3d3265364960031418fdd6",
-    "search_line": 7
+    "searchLine": 7
   }
 ]

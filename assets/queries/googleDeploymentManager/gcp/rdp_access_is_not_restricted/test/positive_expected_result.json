@@ -12,7 +12,7 @@
     "actualValue": "'allowed.ports' includes RDP port 3389",
     "issueType": "IncorrectValue",
     "similarityID": "538a345025f7be9d96d739c3ae1c86db743d48bc3151de4a55d9210016b415b9",
-    "search_line": 14
+    "searchLine": 14
   },
   {
     "queryName": "RDP Access Is Not Restricted",
@@ -27,7 +27,7 @@
     "actualValue": "'allowed.ports' includes RDP port 3389",
     "issueType": "IncorrectValue",
     "similarityID": "4488ffcc2584902cabb9705dd42c8b0afe5e0775f545d2c7ff3d1f139321aea5",
-    "search_line": 14
+    "searchLine": 14
   },
   {
     "queryName": "RDP Access Is Not Restricted",
@@ -42,6 +42,6 @@
     "actualValue": "'allowed.ports' includes RDP port 3389",
     "issueType": "IncorrectValue",
     "similarityID": "0d4899412d86415ae3a7c4da41d84e0bed73850165aad817ad7255ad0fd00cec",
-    "search_line": 9
+    "searchLine": 9
   }
 ]

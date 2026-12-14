@@ -12,6 +12,6 @@
     "actualValue": "group cosmic is associated with a policy that has Action set to 'iam:PutGroupPolicy' and Resource set to '*'",
     "issueType": "IncorrectValue",
     "similarityID": "51e2da04f8c3168ef51c29e1f350cc6d35021e34bd385b742369cfe47671ea1f",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "cloud_gcp_sql_instance.settings.database_flags.name is 'local_infile' and cloud_gcp_sql_instance.settings.database_flags.value is not 'off'",
     "issueType": "IncorrectValue",
     "similarityID": "21af406666a8c35abf9b07ab12f1226dd1ba172a32bc5321cf5b99ce90ea4b09",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "kubernetes_pod[test].spec.container.env.value_from.secret_key_ref is set",
     "issueType": "IncorrectValue",
     "similarityID": "5990b242d182ea0fced3b2e79454b17f76a20a7c1148d449bc52034ce10274f3",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Secrets As Environment Variables",
@@ -27,6 +27,6 @@
     "actualValue": "kubernetes_pod[test].spec.container.env_from.secret_ref is set",
     "issueType": "IncorrectValue",
     "similarityID": "6b82d407bfaa84ecdf06a91cad2f56619a4eb168028835a498f770928cbc5fe9",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

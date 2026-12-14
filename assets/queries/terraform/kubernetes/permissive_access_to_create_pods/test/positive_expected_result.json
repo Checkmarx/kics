@@ -12,7 +12,7 @@
     "actualValue": "kubernetes_role[example1].rule.verbs contains the value 'create' and kubernetes_role[example1].rule.resources contains the value 'pods'",
     "issueType": "IncorrectValue",
     "similarityID": "bbe944e1b4e0c1f3fe27fbd973e97e487625d62a21baa9a7849112dd16ee59e7",
-    "search_line": 13
+    "searchLine": 13
   },
   {
     "queryName": "Permissive Access to Create Pods",
@@ -27,7 +27,7 @@
     "actualValue": "kubernetes_role[example2].rule.verbs contains the value 'create' and kubernetes_role[example2].rule.resources contains a wildcard value",
     "issueType": "IncorrectValue",
     "similarityID": "6cf74cd3752a6b91a836f5dd54b5168f2f0d8b0deb7b789e7f13a75b7285a3d7",
-    "search_line": 35
+    "searchLine": 35
   },
   {
     "queryName": "Permissive Access to Create Pods",
@@ -42,7 +42,7 @@
     "actualValue": "kubernetes_role[example3].rule.verbs contains a wildcard value and kubernetes_role[example3].rule.resources contains the value 'pods'",
     "issueType": "IncorrectValue",
     "similarityID": "be60ea8a30836cd3fea08832b6bfea81abee4f7934156bd680048ba23b227594",
-    "search_line": 57
+    "searchLine": 57
   },
   {
     "queryName": "Permissive Access to Create Pods",
@@ -57,7 +57,7 @@
     "actualValue": "kubernetes_role[example4].rule.verbs contains a wildcard value and kubernetes_role[example4].rule.resources contains a wildcard value",
     "issueType": "IncorrectValue",
     "similarityID": "06a58fa51f3429db8475d9a50a6c07c2cc12a71e45f0e2474e773488ba02d9e3",
-    "search_line": 79
+    "searchLine": 79
   },
   {
     "queryName": "Permissive Access to Create Pods",
@@ -72,7 +72,7 @@
     "actualValue": "kubernetes_cluster_role[example1].rule.verbs contains the value 'create' and kubernetes_cluster_role[example1].rule.resources contains the value 'pods'",
     "issueType": "IncorrectValue",
     "similarityID": "d69167234747da32f39c3ee8b835c1c325082d9e99124429564e928f43d3031f",
-    "search_line": 9
+    "searchLine": 9
   },
   {
     "queryName": "Permissive Access to Create Pods",
@@ -87,7 +87,7 @@
     "actualValue": "kubernetes_cluster_role[example2].rule.verbs contains the value 'create' and kubernetes_cluster_role[example2].rule.resources contains a wildcard value",
     "issueType": "IncorrectValue",
     "similarityID": "dc9576dffb8edbfe10c45db741eecf9a251d837a2b96cf65e3229ee462f7c698",
-    "search_line": 21
+    "searchLine": 21
   },
   {
     "queryName": "Permissive Access to Create Pods",
@@ -102,7 +102,7 @@
     "actualValue": "kubernetes_cluster_role[example3].rule.verbs contains a wildcard value and kubernetes_cluster_role[example3].rule.resources contains a wildcard value",
     "issueType": "IncorrectValue",
     "similarityID": "c3e1d5f3ac86a7ac8c95d068344604574ebbb0b940d470fe19e2fecf37423c94",
-    "search_line": 33
+    "searchLine": 33
   },
   {
     "queryName": "Permissive Access to Create Pods",
@@ -117,6 +117,6 @@
     "actualValue": "kubernetes_cluster_role[example4].rule.verb contains a wildcard value and kubernetes_cluster_role[example4].rule.resources contains the value 'pods'",
     "issueType": "IncorrectValue",
     "similarityID": "8ceb51f975e06d6564cbc2b79a1b2907adbfeef8bf50b2abac07c3c228d6c507",
-    "search_line": 45
+    "searchLine": 45
   }
 ]

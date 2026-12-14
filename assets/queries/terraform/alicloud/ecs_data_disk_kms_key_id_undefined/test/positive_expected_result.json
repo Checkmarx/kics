@@ -12,6 +12,6 @@
     "actualValue": "[ecs_disk] does not have kms key id defined",
     "issueType": "MissingAttribute",
     "similarityID": "5ff4dc7b1b6bc72b04ff9b2e5920870846747f4a377f607d969fe4bdd2c4440c",
-    "search_line": 2
+    "searchLine": 2
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "--secure-port flag is set to 0",
     "issueType": "IncorrectValue",
     "similarityID": "e80fd6ae30f84935aeecf0b3420c28dea2b345946a46cbfbf8ccca49e5a29400",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

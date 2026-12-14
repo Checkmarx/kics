@@ -12,7 +12,7 @@
     "actualValue": "Resources.ProdPos3.Properties.TracingEnabled is false",
     "issueType": "IncorrectValue",
     "similarityID": "1d8f6af2d4e6b351b9ed4c34ccfc9e98bdf630009369d71c2605a11b653063e2",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "API Gateway X-Ray Disabled",
@@ -27,7 +27,7 @@
     "actualValue": "Resources.ProdPos4.Properties.TracingEnabled is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "cc82edc6709bd3b49a3077f7a47c86e8ceebde2c10f8d9911ab06edc335e8caa",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "API Gateway X-Ray Disabled",
@@ -42,7 +42,7 @@
     "actualValue": "Resources.ProdPos1.Properties.TracingEnabled is false",
     "issueType": "IncorrectValue",
     "similarityID": "00b03350ff58c06882f864988bb4be39014019cbcfab64aae7cb545f853a6a9e",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "API Gateway X-Ray Disabled",
@@ -57,6 +57,6 @@
     "actualValue": "Resources.ProdPos2.Properties.TracingEnabled is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "b6f2b464acf02473142ea2134ee45c8161a8b0258763b0de49f0e90092020290",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

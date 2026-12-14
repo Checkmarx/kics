@@ -12,7 +12,7 @@
     "actualValue": "Cassandra OpsCenter (UDP:61621) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "9c9bab0381c224cd7a5a668da601bc01b01f911ff8a04b3b19ac0e3574194fc6",
-    "search_line": 8
+    "searchLine": 8
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -27,7 +27,7 @@
     "actualValue": "Telnet (TCP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "a246a43634d7135c8a66c8383af6901bd1fb395765cc4961cb76bfbbb9889bd1",
-    "search_line": 22
+    "searchLine": 22
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -42,7 +42,7 @@
     "actualValue": "SMTP (TCP:25) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "0676ec9f80d1f238ed861a86c820397c0dfa438343248c070c69a1beff044a4d",
-    "search_line": 22
+    "searchLine": 22
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -57,7 +57,7 @@
     "actualValue": "FTP (TCP:21) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "f5c71548c103741e66771b4f0e6bebe4968fc4cf2cfdf9cd8bc154930a7fd2c5",
-    "search_line": 36
+    "searchLine": 36
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -72,7 +72,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "b925e337d3906ca1d00e68531809df683b1b4facd9b303f3b5041983d9885a49",
-    "search_line": 36
+    "searchLine": 36
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -87,7 +87,7 @@
     "actualValue": "Telnet (TCP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "f4a151e49c0bca3fe4fc14b16ea65520271e939680049e95fc98b50449f4e682",
-    "search_line": 36
+    "searchLine": 36
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -102,7 +102,7 @@
     "actualValue": "FTP (UDP:21) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "d8c42862de36cea6240376178a5016878fcf2a59157572927c929e3e9cf09506",
-    "search_line": 36
+    "searchLine": 36
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -117,7 +117,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "8f21aadc7c62e3c035be8f7359f60dd51a1114bfd7accc60e9eab5fbbf0d7798",
-    "search_line": 36
+    "searchLine": 36
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -132,7 +132,7 @@
     "actualValue": "Telnet (UDP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "1df61e707eb862b1ede155841cd7fbd16eadbee261cbce51cda388641c15d002",
-    "search_line": 36
+    "searchLine": 36
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -147,7 +147,7 @@
     "actualValue": "Telnet (TCP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "486f6404c9821b9e61e566e67bf48a2d918c5c416b9bd31db0994d26430c8e17",
-    "search_line": 50
+    "searchLine": 50
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -162,7 +162,7 @@
     "actualValue": "Telnet (UDP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "ff735a631d960c4afe36b0a33e2b34142a5dbe9be6dbbf5183d23b5cd754830e",
-    "search_line": 50
+    "searchLine": 50
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -177,7 +177,7 @@
     "actualValue": "Telnet (UDP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "c42866a6074eba5aa51a6d5ebc6e46146878d4b5033a576771fb00088b7f3b9e",
-    "search_line": 64
+    "searchLine": 64
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -192,7 +192,7 @@
     "actualValue": "Telnet (TCP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "df7d49e40128c39af38702908e939ed9be08624484e662aedc42d8a2718db9f6",
-    "search_line": 78
+    "searchLine": 78
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -207,7 +207,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "70ca60bcc2e3720e2d49537b160148700f78e2c4fa8962241e3b41e22602185c",
-    "search_line": 92
+    "searchLine": 92
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -222,7 +222,7 @@
     "actualValue": "Telnet (UDP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "722f1eead439be17d6d3844f82fd2466143435b667955116bb13c31e901e1e0f",
-    "search_line": 92
+    "searchLine": 92
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -237,7 +237,7 @@
     "actualValue": "SMTP (UDP:25) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "acd0d14fbdc254a69cb8922af8e21eac1cd5ebc08848996ba076e10f87213fd7",
-    "search_line": 92
+    "searchLine": 92
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -252,7 +252,7 @@
     "actualValue": "DNS (UDP:53) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "efb08e0e6f993b134168995e9af37875d5e1579816b29ce55b2ae2f012be2662",
-    "search_line": 92
+    "searchLine": 92
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -267,7 +267,7 @@
     "actualValue": "Telnet (TCP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "cdd3f7d27ca71682543344c692a9a2ae140c1f20458d0fce536b47d840f75eae",
-    "search_line": 106
+    "searchLine": 106
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -282,7 +282,7 @@
     "actualValue": "Telnet (TCP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "e651922a9816dc488455a541840120a93b2a153501b0bde8ce31a0741a411017",
-    "search_line": 120
+    "searchLine": 120
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -297,7 +297,7 @@
     "actualValue": "Telnet (UDP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "46162a34db985b3c2c1417eeb44c89677e4a1b446b3b6428cc4635a41c0fd8d7",
-    "search_line": 120
+    "searchLine": 120
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -312,7 +312,7 @@
     "actualValue": "POP3 (TCP:110) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "0363f8bac175897a649acc0910acbbe95af4562755efd75012f86f40f3be9b5c",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -327,7 +327,7 @@
     "actualValue": "MSSQL Debugger (TCP:135) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "6340bcae67c14834f0b061c65b9eb616d9d3fb5aba14d6b972a516d0c42bdb33",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -342,7 +342,7 @@
     "actualValue": "NetBIOS Name Service (TCP:137) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "8a1eb2f5616f62e5e9215bedaebf2fdd8d57eaf1de7f6ab7fdc2a1d5f674d81b",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -357,7 +357,7 @@
     "actualValue": "NetBIOS Datagram Service (TCP:138) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "a3d80ace3f68b344bd7de9c60e44e76a8d23d50f7a206477c3104a9deab952da",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -372,7 +372,7 @@
     "actualValue": "NetBIOS Session Service (TCP:139) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "9da2ecde61a9b0486c6c0983f69e23b27bd89381bf04d3659337cf7ecf6de867",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -387,7 +387,7 @@
     "actualValue": "FTP (TCP:20) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "0b11e6a3c3fd9df91316b8247e83085df93bfc34849640088d4644cf9cd4b193",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -402,7 +402,7 @@
     "actualValue": "FTP (TCP:21) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "65fc00f4d9f49e552c9b8fc099d7070828f56670db5cba59c51b72800ea509fe",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -417,7 +417,7 @@
     "actualValue": "SSH (TCP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "00c53c15da98c255c001c5d4081e5e1ad58d9fab047f57f0243e574cfd1ccfc5",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -432,7 +432,7 @@
     "actualValue": "Telnet (TCP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "479f9ace1658138d1b1de970e7b709f2c02b8c67a2829282cce42f0adab48c28",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -447,7 +447,7 @@
     "actualValue": "SMTP (TCP:25) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "92b011737feb776876516316f1dd5d947eb34aeaeadf44cf49d2fc17ff8bd69e",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -462,7 +462,7 @@
     "actualValue": "DNS (TCP:53) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "4a73afd2e079a1bf58565f685c45b1fa300213a7ab050e1d813c0b50f7a9a63b",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -477,7 +477,7 @@
     "actualValue": "HTTP (TCP:80) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "004a8f4c8b084dd601c9173dac3e946ac226e9324ce3d51b2dd53bfc72c7ac30",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -492,7 +492,7 @@
     "actualValue": "POP3 (UDP:110) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "dbf4b0f819b1e6779991e5787b9271c9b32dd4a94e7e9c579abd70fe845d1a96",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -507,7 +507,7 @@
     "actualValue": "MSSQL Debugger (UDP:135) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "90ea6b00325bb1cf140103e8916aeab9e73e1a2e010afb533e985fad1d44723b",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -522,7 +522,7 @@
     "actualValue": "NetBIOS Name Service (UDP:137) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "78f27356a9ed4975029c8a20975a696a9c58b76e3d8fb004e2db99f0ae579f22",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -537,7 +537,7 @@
     "actualValue": "NetBIOS Datagram Service (UDP:138) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "2e96a2a24ce9d948c50a9712dcc02d2408099ed5e3a2f64376478d7a32385ff9",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -552,7 +552,7 @@
     "actualValue": "NetBIOS Session Service (UDP:139) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "6ae883cdb0aa50ea00c7968d73b343639f55420f4dc86615167e7fdea5251b79",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -567,7 +567,7 @@
     "actualValue": "FTP (UDP:20) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "293f729df683a581d151c78d4455d4d9ef417af3ca1657bfb90709d618d8f969",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -582,7 +582,7 @@
     "actualValue": "FTP (UDP:21) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "df5bed7aa4e90d2f92969debebb62bd1d48e27bee68eb8e9fef9c4ba6a2ebe22",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -597,7 +597,7 @@
     "actualValue": "SSH (UDP:22) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "02c98edefc416a6211a5648e80713bb4a0fb46b6767aa91242d576802d89927c",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -612,7 +612,7 @@
     "actualValue": "Telnet (UDP:23) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "d573e92dbadf1237d60f1c13edca7c1f6f1160238bc3134743ccd4d689737647",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -627,7 +627,7 @@
     "actualValue": "SMTP (UDP:25) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "766d1a9f989da0de1c25bba0161905b7249239c55a49009e56943afc2c135ed3",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -642,7 +642,7 @@
     "actualValue": "DNS (UDP:53) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "0ff7b94622aa5d28edd588ccd8d5669414ec34d6238929f64d0411d3db198ac5",
-    "search_line": 134
+    "searchLine": 134
   },
   {
     "queryName": "Sensitive Port Is Exposed To Wide Private Network",
@@ -657,6 +657,6 @@
     "actualValue": "HTTP (UDP:80) is allowed",
     "issueType": "IncorrectValue",
     "similarityID": "809503eaf3b3ad973e6fe4f50b6b2e3b135e7aa175a017641730ec76615f0166",
-    "search_line": 134
+    "searchLine": 134
   }
 ]

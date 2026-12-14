@@ -12,7 +12,7 @@
     "actualValue": "azure_rm_roledefinition.permissions[0].actions allows custom role creation",
     "issueType": "IncorrectValue",
     "similarityID": "338ea66701ace2c1ebeefb0ede9198e16e5b7f4abe0b8d5bd3fd5b2f44ce15d4",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "Role Definition Allows Custom Role Creation",
@@ -27,6 +27,6 @@
     "actualValue": "azure_rm_roledefinition.permissions[0].actions allows custom role creation",
     "issueType": "IncorrectValue",
     "similarityID": "869de3f3c1ef8d8a7bd0e1fe34fa61812d8376a514456c65f86d16591ce2e714",
-    "search_line": 7
+    "searchLine": 7
   }
 ]

@@ -12,6 +12,6 @@
     "actualValue": "alicloud_oss_bucket[bucket-policy1].policy accepts delete action from all principals",
     "issueType": "IncorrectValue",
     "similarityID": "cb6787063c3a41f67d7afbc606ce6032c9dfe3ac3e35f8fff0e0832418c31ff0",
-    "search_line": 5
+    "searchLine": 5
   }
 ]

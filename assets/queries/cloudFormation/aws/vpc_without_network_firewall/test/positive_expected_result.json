@@ -12,7 +12,7 @@
     "actualValue": "'Resources.myVPC11' is not associated with a AWS Network Firewall",
     "issueType": "MissingAttribute",
     "similarityID": "6757fb66334fb46667b68781952e35321337427859143d96315e170f3b14030f",
-    "search_line": 3
+    "searchLine": 3
   },
   {
     "queryName": "VPC Without Network Firewall",
@@ -27,6 +27,6 @@
     "actualValue": "'Resources.myVPC11' is not associated with a AWS Network Firewall",
     "issueType": "MissingAttribute",
     "similarityID": "66d7e1e9b3b1d4d558eb705e13ace2fd1a655b287e85cc058d79b5e7aa3261a3",
-    "search_line": 21
+    "searchLine": 21
   }
 ]

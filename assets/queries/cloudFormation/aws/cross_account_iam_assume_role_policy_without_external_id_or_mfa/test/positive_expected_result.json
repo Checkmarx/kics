@@ -12,7 +12,7 @@
     "actualValue": "Resources.RootRole.Properties.AssumeRolePolicyDocument does not require external ID or MFA",
     "issueType": "IncorrectValue",
     "similarityID": "3c9d2b161e434ee7d16c1a2ac3df892c71052fcd2dfd4c2b8bf369910f420fe0",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "Cross-Account IAM Assume Role Policy Without ExternalId or MFA",
@@ -27,7 +27,7 @@
     "actualValue": "Resources.RootRole.Properties.AssumeRolePolicyDocument does not require external ID or MFA",
     "issueType": "IncorrectValue",
     "similarityID": "2fc30a8683375ea30483bba974ac892e748c65d11e9149958e2ddc104ef656dd",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "Cross-Account IAM Assume Role Policy Without ExternalId or MFA",
@@ -42,7 +42,7 @@
     "actualValue": "Resources.RootRole.Properties.AssumeRolePolicyDocument does not require external ID or MFA",
     "issueType": "IncorrectValue",
     "similarityID": "b3dc04613ba893e99107d46507828a3ff8ef0095bbfd3e9200d3c2a1affa9a00",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "Cross-Account IAM Assume Role Policy Without ExternalId or MFA",
@@ -57,7 +57,7 @@
     "actualValue": "Resources.RootRole.Properties.AssumeRolePolicyDocument does not require external ID or MFA",
     "issueType": "IncorrectValue",
     "similarityID": "eefa97bd3ef7bce9f0707d77d3b4638df51b075c5fcc5e39860d3119ea0ca126",
-    "search_line": 7
+    "searchLine": 7
   },
   {
     "queryName": "Cross-Account IAM Assume Role Policy Without ExternalId or MFA",
@@ -72,7 +72,7 @@
     "actualValue": "Resources.RootRole.Properties.AssumeRolePolicyDocument does not require external ID or MFA",
     "issueType": "IncorrectValue",
     "similarityID": "b4da666e992a90832eb6774f1d4dca1be6ff95018f7decb3df68f7603fa4e031",
-    "search_line": 6
+    "searchLine": 6
   },
   {
     "queryName": "Cross-Account IAM Assume Role Policy Without ExternalId or MFA",
@@ -87,6 +87,6 @@
     "actualValue": "Resources.RootRole.Properties.AssumeRolePolicyDocument does not require external ID or MFA",
     "issueType": "IncorrectValue",
     "similarityID": "5b88327a9e371265986920664140607227ab54d408d973a66d9a1cb2044a37c1",
-    "search_line": 7
+    "searchLine": 7
   }
 ]

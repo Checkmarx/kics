@@ -12,6 +12,6 @@
     "actualValue": "'aws_db_security_group.ingress.cidr' <= 24",
     "issueType": "IncorrectValue",
     "similarityID": "4ce3380e1525dabddbca152201bbb283345f1fcfb2cd177136add5a9a3070e55",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

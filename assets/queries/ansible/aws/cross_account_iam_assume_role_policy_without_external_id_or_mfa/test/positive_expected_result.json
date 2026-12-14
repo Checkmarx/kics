@@ -12,7 +12,7 @@
     "actualValue": "assume_role_policy_document contains ':root'",
     "issueType": "IncorrectValue",
     "similarityID": "ba0e1edfdbb6fc80f92057030345c5783db939f7adba9f97a722f6e1cf244ff4",
-    "search_line": 4
+    "searchLine": 4
   },
   {
     "queryName": "Cross-Account IAM Assume Role Policy Without ExternalId or MFA",
@@ -27,7 +27,7 @@
     "actualValue": "assume_role_policy_document contains ':root'",
     "issueType": "IncorrectValue",
     "similarityID": "66e05e182dc9994b6ccd0d31bb9afe40a157334e3a59dff8907167208a2884a9",
-    "search_line": 4
+    "searchLine": 4
   },
   {
     "queryName": "Cross-Account IAM Assume Role Policy Without ExternalId or MFA",
@@ -42,6 +42,6 @@
     "actualValue": "assume_role_policy_document contains ':root'",
     "issueType": "IncorrectValue",
     "similarityID": "80ae83319a958da5a911cd58c81b9798d81e97cb7970b2ccbbe82104ff681f9c",
-    "search_line": 4
+    "searchLine": 4
   }
 ]

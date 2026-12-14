@@ -12,6 +12,6 @@
     "actualValue": "spec.type is 'NodePort'",
     "issueType": "IncorrectValue",
     "similarityID": "ade0510a432989225b047f93e85e39a0c34da0af7609ef7c4431839b2c24b928",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

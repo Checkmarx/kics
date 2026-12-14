@@ -12,6 +12,6 @@
     "actualValue": "'azurerm_container_registry[acr] scope' does not contain azurerm_management_lock'",
     "issueType": "MissingAttribute",
     "similarityID": "a52e0d7e98b20e45e49634ffa1a016ee106d600849ae950a23d5f8535f4973d5",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

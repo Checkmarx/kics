@@ -12,7 +12,7 @@
     "actualValue": "--terminated-pod-gc-threshold flag is set to a incorrect value",
     "issueType": "IncorrectValue",
     "similarityID": "0b942395a930d45e478d770927d3d4d948fe46cc3087de828bf6b8bbfe972e3f",
-    "search_line": 11
+    "searchLine": 11
   },
   {
     "queryName": "Terminated Pod Garbage Collector Threshold Not Properly Set",
@@ -27,6 +27,6 @@
     "actualValue": "--terminated-pod-gc-threshold flag is set to a incorrect value",
     "issueType": "IncorrectValue",
     "similarityID": "94d78e3858ed42790cf3cfb89d72da8cebfb2be373c37d1573a279aca1b33ba6",
-    "search_line": 11
+    "searchLine": 11
   }
 ]

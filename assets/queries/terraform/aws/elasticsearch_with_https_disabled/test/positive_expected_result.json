@@ -12,6 +12,6 @@
     "actualValue": "The attribute 'enforce_https' is set to 'false'",
     "issueType": "IncorrectValue",
     "similarityID": "e72f636310cd2554346795fb3a8715c43ffebf1884a05d9829500e13cff2117c",
-    "search_line": 27
+    "searchLine": 27
   }
 ]

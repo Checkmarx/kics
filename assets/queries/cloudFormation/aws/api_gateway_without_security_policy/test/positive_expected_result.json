@@ -9,10 +9,10 @@
     "searchKey": "Resources.myDomainName.Properties.SecurityPolicy",
     "searchValue": "",
     "expectedValue": "Resources.myDomainName.Properties.SecurityPolicy should be TLS_1_2",
-    "actualValue": "Resources.myDomainName.Properties.SecurityPolicy should be TLS_1_2",
+    "actualValue": "Resources.myDomainName.Properties.SecurityPolicy is TLS_1_0",
     "issueType": "IncorrectValue",
     "similarityID": "f7977889d37e3c6f01124372148560a2d8e22a73b6b585a1793639c312622faf",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "API Gateway Without Security Policy",
@@ -23,11 +23,11 @@
     "resourceName": "cfnDomainName",
     "searchKey": "Resources.myDomainName1.Properties.SecurityPolicy",
     "searchValue": "",
-    "expectedValue": "Resources.myDomainName1.Properties.SecurityPolicy should not be defined",
-    "actualValue": "Resources.myDomainName1.Properties.SecurityPolicy is defined",
+    "expectedValue": "Resources.myDomainName1.Properties.SecurityPolicy should be defined as TLS_1_2",
+    "actualValue": "Resources.myDomainName1.Properties.SecurityPolicy is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "48dcf475a74ebb982a0efb07dc4dc1365eaac7c1c93df0bb5898ed6025ef4d1f",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "API Gateway Without Security Policy",
@@ -39,10 +39,10 @@
     "searchKey": "Resources.myDomainName.Properties.SecurityPolicy",
     "searchValue": "",
     "expectedValue": "Resources.myDomainName.Properties.SecurityPolicy should be TLS_1_2",
-    "actualValue": "Resources.myDomainName.Properties.SecurityPolicy should be TLS_1_2",
+    "actualValue": "Resources.myDomainName.Properties.SecurityPolicy is TLS_1_0",
     "issueType": "IncorrectValue",
     "similarityID": "3e756abeeb85580d7b85ca77a0eb1806168b3ef8f5df44214541f6fe9447d0c1",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "API Gateway Without Security Policy",
@@ -53,10 +53,10 @@
     "resourceName": "cfnDomainName",
     "searchKey": "Resources.myDomainName1.Properties.SecurityPolicy",
     "searchValue": "",
-    "expectedValue": "Resources.myDomainName1.Properties.SecurityPolicy should not be defined",
-    "actualValue": "Resources.myDomainName1.Properties.SecurityPolicy is defined",
+    "expectedValue": "Resources.myDomainName1.Properties.SecurityPolicy should be defined as TLS_1_2",
+    "actualValue": "Resources.myDomainName1.Properties.SecurityPolicy is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "7e299efff7353ebeca7bac3db1af9385552a0467ae2c78d162ea6894ff06aff0",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

@@ -12,7 +12,7 @@
     "actualValue": "aws_cloudwatch_log_metric_filter not filtering pattern { $.eventName = ConsoleLogin && $.errorMessage = \"Failed authentication\" } or not associated with any aws_cloudwatch_metric_alarm",
     "issueType": "MissingAttribute",
     "similarityID": "d2a316abf1db85687df6aed3c3b596f2528ebc4764d11486bba6ecc8df4c90d9",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "CloudWatch Management Console Auth Failed Alarm Missing",
@@ -27,7 +27,7 @@
     "actualValue": "aws_cloudwatch_log_metric_filter not filtering pattern { $.eventName = ConsoleLogin && $.errorMessage = \"Failed authentication\" } or not associated with any aws_cloudwatch_metric_alarm",
     "issueType": "MissingAttribute",
     "similarityID": "8ef10a7f74147e435a8fa92f1be7fde8e712a58274972b11dc967fb312b897dc",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "CloudWatch Management Console Auth Failed Alarm Missing",
@@ -42,7 +42,7 @@
     "actualValue": "aws_cloudwatch_log_metric_filter not filtering pattern { $.eventName = ConsoleLogin && $.errorMessage = \"Failed authentication\" } or not associated with any aws_cloudwatch_metric_alarm",
     "issueType": "MissingAttribute",
     "similarityID": "5873fc678490cffb6ce13f687fd50f37da9d897a4c75245f0ad75d0d3e008354",
-    "search_line": 1
+    "searchLine": 1
   },
   {
     "queryName": "CloudWatch Management Console Auth Failed Alarm Missing",
@@ -57,6 +57,6 @@
     "actualValue": "aws_cloudwatch_log_metric_filter not filtering pattern { $.eventName = ConsoleLogin && $.errorMessage = \"Failed authentication\" } or not associated with any aws_cloudwatch_metric_alarm",
     "issueType": "MissingAttribute",
     "similarityID": "042c8db9ba4435584331e20c0269eb86650c850e4479316f66deb4e91f75f763",
-    "search_line": 1
+    "searchLine": 1
   }
 ]

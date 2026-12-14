@@ -12,6 +12,6 @@
     "actualValue": "kubernetes_pod_security_policy[example].spec.privileged is not set to false",
     "issueType": "IncorrectValue",
     "similarityID": "441d726467f553fe3a43cc4043f7c2bf128df5f624492cfa728e632e45592ed0",
-    "search_line": 6
+    "searchLine": 6
   }
 ]

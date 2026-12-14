@@ -12,6 +12,6 @@
     "actualValue": "spec.metrics[0] is an invalid object ",
     "issueType": "IncorrectValue",
     "similarityID": "bbf3ac26a64f78f4c3936253af3074f8823d43fc7ed653b31cd1c31b9645d674",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

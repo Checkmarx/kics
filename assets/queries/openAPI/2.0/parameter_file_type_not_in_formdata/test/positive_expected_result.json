@@ -12,7 +12,7 @@
     "actualValue": "'schema' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "ae8c4296a939c3f594372431ce700e7f5720e173c26ae697a29d4ecb4ce56a75",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameter File Type Not In 'formData'",
@@ -27,7 +27,7 @@
     "actualValue": "'schema' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "53620cfe0540ece2241321bb84547e323d8ea092d5999cd81eb2db998fe3f494",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameter File Type Not In 'formData'",
@@ -42,7 +42,7 @@
     "actualValue": "'schema' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "f3ddfe3e18baf362da99ebf28eb22ad7726cc001a520b832971c21fc67e89540",
-    "search_line": -1
+    "searchLine": -1
   },
   {
     "queryName": "Parameter File Type Not In 'formData'",
@@ -57,6 +57,6 @@
     "actualValue": "'schema' is undefined",
     "issueType": "MissingAttribute",
     "similarityID": "fef16b52361a3990fe473b4ff35a3266f51d984ba251f7955998644edf52ce5e",
-    "search_line": -1
+    "searchLine": -1
   }
 ]

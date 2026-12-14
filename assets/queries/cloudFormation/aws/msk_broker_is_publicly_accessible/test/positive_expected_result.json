@@ -12,7 +12,7 @@
     "actualValue": "Resources.TestCluster.Properties.BrokerNodeGroupInfo.ConnectivityInfo.PublicAccess.Type is set to 'SERVICE_PROVIDED_EIPS'",
     "issueType": "IncorrectValue",
     "similarityID": "5cdd79b4f7b74ade4c3639241ebf501e22c2bb090d2e9af5d15a024848ca6a60",
-    "search_line": 18
+    "searchLine": 18
   },
   {
     "queryName": "MSK Broker Is Publicly Accessible",
@@ -27,6 +27,6 @@
     "actualValue": "Resources.TestCluster.Properties.BrokerNodeGroupInfo.ConnectivityInfo.PublicAccess.Type is set to 'SERVICE_PROVIDED_EIPS'",
     "issueType": "IncorrectValue",
     "similarityID": "9e10f6da05758474e65811c1b6edcad19a8b03a2556dc19e1b37fe64b291877b",
-    "search_line": 15
+    "searchLine": 15
   }
 ]
