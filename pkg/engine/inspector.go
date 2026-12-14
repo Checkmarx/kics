@@ -92,6 +92,7 @@ type Inspector struct {
 	numWorkers                int
 	kicsComputeNewSimID       bool
 	similarityIDTransitionMap map[string]TransitionQueryInfo
+	keepDocuments             bool
 }
 
 // QueryContext contains the context where the query is executed, which scan it belongs, basic information of query,
@@ -334,13 +335,14 @@ func (c *Inspector) Inspect(
 	if err != nil {
 		return vulnerabilities, err
 	}
-	// The scan documents are not read again once serialized: the queries run on astPayload.
-	// Clear them so their memory can be reclaimed before the OPA input is built.
-	// PROTOTYPE: --payload-path output reads these documents and would come out empty.
-	for i := range files {
-		clear(files[i].Document)
+	// The queries run on astPayload, so the scan documents are not read again once serialized, unless the
+	// caller asked to keep them (the --payload-path output reads them after the scan). Otherwise, clear them
+	// so their memory can be reclaimed before the OPA input is built.
+	if !c.keepDocuments {
+		for i := range files {
+			clear(files[i].Document)
+		}
 	}
-	combinedFiles = model.Documents{}
 
 	err = util.UnmarshalJSON(payload, &p)
 	if err != nil {
@@ -429,6 +431,12 @@ func (c *Inspector) getQueriesByPlat(platforms []string) []model.QueryMetadata {
 // EnableCoverageReport enables the flag to create a coverage report
 func (c *Inspector) EnableCoverageReport() {
 	c.enableCoverageReport = true
+}
+
+// KeepDocuments keeps the scan documents after Inspect has serialized them, for callers that read them
+// after the scan (the --payload-path output). By default Inspect clears them to save memory.
+func (c *Inspector) KeepDocuments() {
+	c.keepDocuments = true
 }
 
 // GetCoverageReport returns the scan coverage report

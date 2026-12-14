@@ -281,7 +281,7 @@ func (m FileMetadatas) Combine(lineInfo bool) Documents {
 		}
 		if lineInfo {
 			if m[i].LineInfoDocument == nil {
-				// PROTOTYPE: the map was released after parsing; --payload-lines output is not supported here yet.
+				// The map is released after parsing unless the scan keeps it for the --payload-lines output.
 				log.Debug().Msgf("Line information map released for %s", m[i].FilePath)
 				continue
 			}
