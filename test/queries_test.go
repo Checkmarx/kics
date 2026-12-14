@@ -284,46 +284,34 @@ func testQuery(tb testing.TB, entry queryEntry, filesPath []string, expectedVuln
 	}
 }
 
+// vulnerabilityCompare sorts results so that expected and actual vulnerabilities can be compared one by one.
 func vulnerabilityCompare(vulnerabilitySlice []model.Vulnerability, i, j int) bool {
 	a := vulnerabilitySlice[i]
 	b := vulnerabilitySlice[j]
 
+	// Expected entries may omit the file name; only compare it when it is set.
 	if a.FileName != "" {
-		compareFile := strings.Compare(filepath.Base(a.FileName), filepath.Base(b.FileName))
-		if compareFile != 0 {
-			return compareFile < 0
+		if result := strings.Compare(filepath.Base(a.FileName), filepath.Base(b.FileName)); result != 0 {
+			return result < 0
 		}
 	}
 	if a.Line != b.Line {
 		return a.Line < b.Line
 	}
-	if cmp := strings.Compare(a.SearchKey, b.SearchKey); cmp != 0 {
-		return cmp < 0
+
+	var keys [2][]string
+	for idx, v := range []model.Vulnerability{a, b} {
+		keys[idx] = []string{
+			v.SearchKey, v.SearchValue, v.ResourceType, v.ResourceName, v.QueryName,
+			v.KeyExpectedValue, v.KeyActualValue, string(v.IssueType), v.SimilarityID,
+		}
 	}
-	if cmp := strings.Compare(a.SearchValue, b.SearchValue); cmp != 0 {
-		return cmp < 0
+	for k := range keys[0] {
+		if result := strings.Compare(keys[0][k], keys[1][k]); result != 0 {
+			return result < 0
+		}
 	}
-	if cmp := strings.Compare(a.ResourceType, b.ResourceType); cmp != 0 {
-		return cmp < 0
-	}
-	if cmp := strings.Compare(a.ResourceName, b.ResourceName); cmp != 0 {
-		return cmp < 0
-	}
-	if cmp := strings.Compare(a.QueryName, b.QueryName); cmp != 0 {
-		return cmp < 0
-	}
-	if cmp := strings.Compare(a.KeyExpectedValue, b.KeyExpectedValue); cmp != 0 {
-		return cmp < 0
-	}
-	if cmp := strings.Compare(a.KeyActualValue, b.KeyActualValue); cmp != 0 {
-		return cmp < 0
-	}
-	if cmp := strings.Compare(string(a.IssueType), string(b.IssueType)); cmp != 0 {
-		return cmp < 0
-	}
-	if cmp := strings.Compare(a.SimilarityID, b.SimilarityID); cmp != 0 {
-		return cmp < 0
-	}
+
 	return a.SearchLine < b.SearchLine
 }
 
