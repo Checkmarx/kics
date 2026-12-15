@@ -9,9 +9,11 @@ import (
 	"sync"
 
 	"github.com/hashicorp/hcl/v2"
+	"github.com/hashicorp/hcl/v2/ext/typeexpr"
 	"github.com/hashicorp/hcl/v2/hclsyntax"
 	"github.com/rs/zerolog/log"
 	"github.com/zclconf/go-cty/cty"
+	"github.com/zclconf/go-cty/cty/convert"
 
 	"github.com/Checkmarx/kics/v2/pkg/parser/terraform/converter"
 	"github.com/Checkmarx/kics/v2/pkg/parser/utils"
@@ -31,10 +33,16 @@ func mergeMaps(baseMap, newItems converter.VariableMap) {
 	}
 }
 
-func setInputVariablesDefaultValues(filename string) (converter.VariableMap, error) {
+type optionalVariableConstraint struct {
+	typ         cty.Type
+	defaults    *typeexpr.Defaults
+	nullDefault cty.Value
+}
+
+func readInputVariableDeclarations(filename string) (converter.VariableMap, map[string]optionalVariableConstraint, error) {
 	parsedFile, err := parseFile(filename, false)
 	if err != nil || parsedFile == nil {
-		return nil, err
+		return nil, nil, err
 	}
 	content, _, _ := parsedFile.Body.PartialContent(&hcl.BodySchema{
 		Blocks: []hcl.BlockHeaderSchema{
@@ -46,20 +54,79 @@ func setInputVariablesDefaultValues(filename string) (converter.VariableMap, err
 	})
 
 	defaultValuesMap := make(converter.VariableMap)
+	constraints := make(map[string]optionalVariableConstraint)
 	for _, block := range content.Blocks {
 		if len(block.Labels) == 0 || block.Labels[0] == "" {
 			continue
 		}
+		name := block.Labels[0]
 		attr, _ := block.Body.JustAttributes()
-		if len(attr) == 0 {
-			continue
-		}
 		if defaultValue, exists := attr["default"]; exists {
 			defaultVar, _ := defaultValue.Expr.Value(nil)
-			defaultValuesMap[block.Labels[0]] = defaultVar
+			defaultValuesMap[name] = defaultVar
+		}
+		if typeAttribute, exists := attr["type"]; exists {
+			typ, defaults, diagnostics := typeexpr.TypeConstraintWithDefaults(typeAttribute.Expr)
+			if !diagnostics.HasErrors() && hasOptionalAttributes(typ) {
+				constraint := optionalVariableConstraint{typ: typ, defaults: defaults}
+				if attribute, exists := attr["nullable"]; exists {
+					value, diagnostics := attribute.Expr.Value(nil)
+					nullable, err := convert.Convert(value, cty.Bool)
+					if !diagnostics.HasErrors() && err == nil && nullable.RawEquals(cty.False) {
+						constraint.nullDefault = defaultValuesMap[name]
+					}
+				}
+				constraints[name] = constraint
+			}
 		}
 	}
-	return defaultValuesMap, nil
+	return defaultValuesMap, constraints, nil
+}
+
+func hasOptionalAttributes(typ cty.Type) bool {
+	switch {
+	case typ.IsObjectType():
+		if len(typ.OptionalAttributes()) > 0 {
+			return true
+		}
+		for _, child := range typ.AttributeTypes() {
+			if hasOptionalAttributes(child) {
+				return true
+			}
+		}
+	case typ.IsTupleType():
+		for _, child := range typ.TupleElementTypes() {
+			if hasOptionalAttributes(child) {
+				return true
+			}
+		}
+	case typ.IsCollectionType():
+		return hasOptionalAttributes(typ.ElementType())
+	}
+	return false
+}
+
+func applyOptionalVariableDefaults(values converter.VariableMap, constraints map[string]optionalVariableConstraint) {
+	for name, constraint := range constraints {
+		value, found := values[name]
+		if !found || value == cty.NilVal {
+			continue
+		}
+		if value.IsNull() && constraint.nullDefault != cty.NilVal {
+			value = constraint.nullDefault
+		}
+		if !value.IsKnown() || value.IsNull() {
+			continue
+		}
+		withDefaults := value
+		if constraint.defaults != nil {
+			withDefaults = constraint.defaults.Apply(value)
+		}
+		// Do not assign inferred defaults when the complete input is invalid.
+		if converted, err := convert.Convert(withDefaults, constraint.typ); err == nil {
+			values[name] = converted
+		}
+	}
 }
 
 func checkTfvarsValid(f *hcl.File, filename string) error {
@@ -99,6 +166,7 @@ func getInputVariablesFromFile(filename string) (converter.VariableMap, error) {
 // buildVariablesForDirectory scans a directory once and builds the complete variable map
 func buildVariablesForDirectory(currentPath, terraformVarsPath string) (converter.VariableMap, error) {
 	variablesMap := make(converter.VariableMap)
+	constraints := make(map[string]optionalVariableConstraint)
 
 	// Get all .tf files
 	tfFiles, err := filepath.Glob(filepath.Join(currentPath, "*.tf"))
@@ -109,13 +177,16 @@ func buildVariablesForDirectory(currentPath, terraformVarsPath string) (converte
 
 	// Process all .tf files for default values
 	for _, tfFile := range tfFiles {
-		variables, errDefaultValues := setInputVariablesDefaultValues(tfFile)
+		variables, fileConstraints, errDefaultValues := readInputVariableDeclarations(tfFile)
 		if errDefaultValues != nil {
 			log.Error().Msgf("Error getting default values from %s", tfFile)
 			log.Err(errDefaultValues)
 			continue
 		}
 		mergeMaps(variablesMap, variables)
+		for name, constraint := range fileConstraints {
+			constraints[name] = constraint
+		}
 	}
 	tfVarsFiles, err := filepath.Glob(filepath.Join(currentPath, "*.auto.tfvars"))
 	if err != nil {
@@ -155,6 +226,7 @@ func buildVariablesForDirectory(currentPath, terraformVarsPath string) (converte
 		}
 	}
 
+	applyOptionalVariableDefaults(variablesMap, constraints)
 	return variablesMap, nil
 }
 
