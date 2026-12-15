@@ -1,9 +1,10 @@
 package Cx
 
+import data.generic.common as common_lib
 import data.generic.dockerfile as dockerLib
 
 CxPolicy[result] {
-	resource := input.document[i].command[name][_]
+	resource := input.document[i].command[name][cmd]
 	resource.Cmd == "run"
 
 	count(resource.Value) == 1
@@ -28,11 +29,12 @@ CxPolicy[result] {
 		"issueType": "MissingAttribute",
 		"keyExpectedValue": sprintf("Package '%s' has version defined", [packageName]),
 		"keyActualValue": sprintf("Package '%s' does not have version defined", [packageName]),
+		"searchLine": common_lib.build_search_line(["command", name, cmd], []),
 	}
 }
 
 CxPolicy[result] {
-	resource := input.document[i].command[name][_]
+	resource := input.document[i].command[name][cmd]
 	resource.Cmd == "run"
 
 	count(resource.Value) > 1
@@ -56,6 +58,7 @@ CxPolicy[result] {
 		"issueType": "IncorrectValue",
 		"keyExpectedValue": sprintf("Package '%s' has version defined", [packageName]),
 		"keyActualValue": sprintf("Package '%s' does not have version defined", [packageName]),
+		"searchLine": common_lib.build_search_line(["command", name, cmd], []),
 	}
 }
 

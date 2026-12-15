@@ -52,5 +52,47 @@
 		"severity": "INFO",
 		"line": 12,
 		"fileName": "positive3.dockerfile"
+	},
+	{
+		"queryName": "Apt Get Install Lists Were Not Deleted",
+		"severity": "INFO",
+		"line": 4,
+		"fileName": "positive4.dockerfile"
+	},
+	{
+		"queryName": "Apt Get Install Lists Were Not Deleted",
+		"severity": "INFO",
+		"line": 5,
+		"fileName": "positive4.dockerfile"
+	},
+	{
+		"queryName": "Apt Get Install Lists Were Not Deleted",
+		"severity": "INFO",
+		"line": 8,
+		"fileName": "positive4.dockerfile"
+	},
+	{
+		"queryName": "Apt Get Install Lists Were Not Deleted",
+		"severity": "INFO",
+		"line": 9,
+		"fileName": "positive4.dockerfile"
+	},
+	{
+		"queryName": "Apt Get Install Lists Were Not Deleted",
+		"severity": "INFO",
+		"line": 10,
+		"fileName": "positive4.dockerfile"
+	},
+	{
+		"queryName": "Apt Get Install Lists Were Not Deleted",
+		"severity": "INFO",
+		"line": 11,
+		"fileName": "positive4.dockerfile"
+	},
+	{
+		"queryName": "Apt Get Install Lists Were Not Deleted",
+		"severity": "INFO",
+		"line": 13,
+		"fileName": "positive4.dockerfile"
 	}
 ]

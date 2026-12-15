@@ -10,5 +10,17 @@
 		"severity": "LOW",
 		"line": 4,
 		"fileName": "positive2.dockerfile"
+	},
+	{
+		"queryName": "MAINTAINER Instruction Being Used",
+		"severity": "LOW",
+		"line": 2,
+		"fileName": "positive3.dockerfile"
+	},
+	{
+		"queryName": "MAINTAINER Instruction Being Used",
+		"severity": "LOW",
+		"line": 3,
+		"fileName": "positive3.dockerfile"
 	}
 ]

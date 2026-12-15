@@ -1,9 +1,10 @@
 package Cx
 
+import data.generic.common as common_lib
 import data.generic.dockerfile as dockerLib
 
 CxPolicy[result] {
-	resource := input.document[i].command[name][_]
+	resource := input.document[i].command[name][cmd]
 	dockerLib.check_multi_stage(name, input.document[i].command)
 
 	resource.Cmd == "run"
@@ -19,9 +20,11 @@ CxPolicy[result] {
 	result := {
 		"documentId": input.document[i].id,
 		"searchKey": dockerLib.add_line_hint(sprintf("%s={{%s}}.%s={{%s}}", [from_command.Value, name, run_command, resource.Value[0]]), from_command.LineHint),
+		"searchValue": command,
 		"issueType": "IncorrectValue",
 		"keyExpectedValue": "After installing a package with dnf, command 'dnf clean all' should run.",
 		"keyActualValue": "Command `dnf clean all` is not being run after installing packages.",
+		"searchLine": common_lib.build_search_line(["command", name, cmd], []),
 	}
 }
 
