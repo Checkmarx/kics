@@ -139,50 +139,46 @@ func (d *searchLineDetector) getResult() (oldResult, newResult int) {
 	}
 	oldResolvedArrayPath := d.resolvedArrayPaths[oldResolvedArrayPathInd]
 
-	pathObjects := []string{
-		d.resolvedPath + "._kics_lines._kics_" + d.targetObj + "._kics_line",
-		d.resolvedPath + "." + d.targetObj + "._kics_lines._kics__default._kics_line",
-		oldResolvedArrayPath + "." + d.targetObj + "._kics__default._kics_line",
-		oldResolvedArrayPath + "._kics_" + d.targetObj + "._kics_line",
+	oldResult = d.lineFromPaths(
+		d.resolvedPath+"._kics_lines._kics_"+d.targetObj+"._kics_line",
+		d.resolvedPath+"."+d.targetObj+"._kics_lines._kics__default._kics_line",
+		oldResolvedArrayPath+"."+d.targetObj+"._kics__default._kics_line",
+		oldResolvedArrayPath+"._kics_"+d.targetObj+"._kics_line",
+	)
+	if oldResult > 0 {
+		return oldResult, oldResult
 	}
 
-	oldResult = -1
-	// run gjson pkg
-	for _, pathItem := range pathObjects {
-		if tmpResult := gjson.GetBytes(d.content, pathItem); int(tmpResult.Int()) > 0 {
-			oldResult = int(tmpResult.Int())
-			return oldResult, oldResult // return the normal result if found giving precedence to the old methods
-		}
-	}
-
-	newResult = -1
-	if d.usingNewComputeSimilarityID {
-		// new abilities to use searchLine
-		pathObjectsNew := []string{}
-		// for cases where key/object is in the root && usingNewComputeSimilarityID is true
-		if d.resolvedPath == d.targetObj {
-			pathObjectsNew = append(pathObjectsNew,
-				d.resolvedPath+"._kics_lines._kics__default._kics_line", // for cases where the object is in the root
-				"_kics_lines._kics_"+d.targetObj+"._kics_line",          // for cases where key is in the root
+	if d.resolvedPath == d.targetObj {
+		if d.usingNewComputeSimilarityID {
+			return oldResult, d.lineFromPaths(
+				d.resolvedPath+"._kics_lines._kics__default._kics_line",
+				"_kics_lines._kics_"+d.targetObj+"._kics_line",
 				d.resolvedPath+"."+d.targetObj+"._kics_line",
 			)
-		} else {
-			for _, resolvedArrayPath := range d.resolvedArrayPaths[0:oldResolvedArrayPathInd] {
-				pathObjectsNew = append(pathObjectsNew,
-					resolvedArrayPath+"."+d.targetObj+"._kics__default._kics_line",
-					resolvedArrayPath+"._kics_"+d.targetObj+"._kics_line",
-				)
-			}
 		}
+		return oldResult, -1
+	}
 
-		if len(pathObjectsNew) > 0 {
-			for _, pathItem := range pathObjectsNew {
-				if tmpResult := gjson.GetBytes(d.content, pathItem); int(tmpResult.Int()) > 0 {
-					newResult = int(tmpResult.Int())
-					break // found using the new methods, break the loop
-				}
-			}
+	// An outer array can carry the line metadata for the requested item.
+	// Keep oldResult unchanged for legacy similarity ID computation.
+	for _, arrayPath := range d.resolvedArrayPaths[:oldResolvedArrayPathInd] {
+		line := d.lineFromPaths(
+			arrayPath+"."+d.targetObj+"._kics__default._kics_line",
+			arrayPath+"._kics_"+d.targetObj+"._kics_line",
+		)
+		if line > 0 {
+			return oldResult, line
 		}
 	}
-	return oldResult, newResult // only return the new result if found with old methods
+	return oldResult, -1
+}
+
+func (d *searchLineDetector) lineFromPaths(paths ...string) int {
+	for _, pathItem := range paths {
+		if line := int(gjson.GetBytes(d.content, pathItem).Int()); line > 0 {
+			return line
+		}
+	}
+	return -1
 }
