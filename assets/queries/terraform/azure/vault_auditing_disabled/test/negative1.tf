@@ -15,7 +15,7 @@ resource "azurerm_resource_group" "example" {
 
 resource "azurerm_monitor_diagnostic_setting" "example" {
   name               = "example"
-  target_resource_id = data.azurerm_key_vault.example.id
+  target_resource_id = azurerm_key_vault.example.id
   storage_account_id = data.azurerm_storage_account.example.id
 
   log {
