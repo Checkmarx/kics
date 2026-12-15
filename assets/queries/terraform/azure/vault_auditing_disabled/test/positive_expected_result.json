@@ -3,48 +3,120 @@
     "queryName": "Vault Auditing Disabled",
     "severity": "MEDIUM",
     "line": 16,
-    "fileName": "positive1.tf"
+    "fileName": "positive1.tf",
+    "resourceType": "azurerm_key_vault",
+    "resourceName": "testvault",
+    "searchKey": "azurerm_key_vault[example1]",
+    "searchValue": "",
+    "expectedValue": "'azurerm_key_vault' should be associated with 'azurerm_monitor_diagnostic_setting'",
+    "actualValue": "'azurerm_key_vault' is not associated with 'azurerm_monitor_diagnostic_setting'",
+    "issueType": "MissingAttribute",
+    "similarityID": "c82028c42b7a924ea0d0391e8a4b43657aa04e849438047d26d6ef45f1a4b831",
+    "searchLine": 16
   },
   {
     "queryName": "Vault Auditing Disabled",
     "severity": "MEDIUM",
     "line": 10,
-    "fileName": "positive2.tf"
+    "fileName": "positive2.tf",
+    "resourceType": "azurerm_key_vault",
+    "resourceName": "kv-${each.key}",
+    "searchKey": "azurerm_key_vault[main]",
+    "searchValue": "",
+    "expectedValue": "'azurerm_key_vault' should be associated with 'azurerm_monitor_diagnostic_setting'",
+    "actualValue": "'azurerm_key_vault' is not associated with 'azurerm_monitor_diagnostic_setting'",
+    "issueType": "MissingAttribute",
+    "similarityID": "3762699cc3e28e1d88a6526e545e36a4c0df3218590ad1feb600a351938fdd2d",
+    "searchLine": 10
   },
   {
     "queryName": "Vault Auditing Disabled",
     "severity": "MEDIUM",
     "line": 8,
-    "fileName": "positive3.tf"
+    "fileName": "positive3.tf",
+    "resourceType": "azurerm_key_vault",
+    "resourceName": "testvault",
+    "searchKey": "azurerm_key_vault[example]",
+    "searchValue": "",
+    "expectedValue": "'azurerm_key_vault' should be associated with 'azurerm_monitor_diagnostic_setting'",
+    "actualValue": "'azurerm_key_vault' is not associated with 'azurerm_monitor_diagnostic_setting'",
+    "issueType": "MissingAttribute",
+    "similarityID": "dfcc9b824689fe7dd3281e67d599b1bd15f92784911cfe6fc45dc48e723aa6f4",
+    "searchLine": 8
   },
   {
     "queryName": "Vault Auditing Disabled",
     "severity": "MEDIUM",
     "line": 3,
-    "fileName": "positive4.tf"
+    "fileName": "positive4.tf",
+    "resourceType": "azurerm_key_vault",
+    "resourceName": "testvault",
+    "searchKey": "azurerm_key_vault[example]",
+    "searchValue": "",
+    "expectedValue": "'azurerm_key_vault' should be associated with 'azurerm_monitor_diagnostic_setting'",
+    "actualValue": "'azurerm_key_vault' is not associated with 'azurerm_monitor_diagnostic_setting'",
+    "issueType": "MissingAttribute",
+    "similarityID": "64ecfb50e71975bfa301eb48f56d9badc1d46fc39666a377015e4961d2174b17",
+    "searchLine": 3
   },
   {
     "queryName": "Vault Auditing Disabled",
     "severity": "MEDIUM",
     "line": 11,
-    "fileName": "positive4.tf"
+    "fileName": "positive4.tf",
+    "resourceType": "azurerm_key_vault",
+    "resourceName": "testvault-other",
+    "searchKey": "azurerm_key_vault[example_other]",
+    "searchValue": "",
+    "expectedValue": "'azurerm_key_vault' should be associated with 'azurerm_monitor_diagnostic_setting'",
+    "actualValue": "'azurerm_key_vault' is not associated with 'azurerm_monitor_diagnostic_setting'",
+    "issueType": "MissingAttribute",
+    "similarityID": "0e68a9a9d8c8cc6e723e13fedd2fdd2cba7a1a683c8ca26b368748be54d62840",
+    "searchLine": 11
   },
   {
     "queryName": "Vault Auditing Disabled",
     "severity": "MEDIUM",
     "line": 3,
-    "fileName": "positive5.tf"
+    "fileName": "positive5.tf",
+    "resourceType": "azurerm_key_vault",
+    "resourceName": "testvault",
+    "searchKey": "azurerm_key_vault[primary]",
+    "searchValue": "",
+    "expectedValue": "'azurerm_key_vault' should be associated with 'azurerm_monitor_diagnostic_setting'",
+    "actualValue": "'azurerm_key_vault' is not associated with 'azurerm_monitor_diagnostic_setting'",
+    "issueType": "MissingAttribute",
+    "similarityID": "de2a664dcd6794d8fc9e4dabe3aa71615f9f6c6b354bf326288ed95b67399b18",
+    "searchLine": 3
   },
   {
     "queryName": "Vault Auditing Disabled",
     "severity": "MEDIUM",
     "line": 10,
-    "fileName": "positive6.tf"
+    "fileName": "positive6.tf",
+    "resourceType": "azurerm_key_vault",
+    "resourceName": "kv-${each.key}",
+    "searchKey": "azurerm_key_vault[main]",
+    "searchValue": "",
+    "expectedValue": "'azurerm_key_vault' should be associated with 'azurerm_monitor_diagnostic_setting'",
+    "actualValue": "'azurerm_key_vault' is not associated with 'azurerm_monitor_diagnostic_setting'",
+    "issueType": "MissingAttribute",
+    "similarityID": "89f17a43d82c9d208adc1394c3d8bedd9ca9c0a59892c1f05e0420c999426288",
+    "searchLine": 10
   },
   {
     "queryName": "Vault Auditing Disabled",
     "severity": "MEDIUM",
     "line": 19,
-    "fileName": "positive6.tf"
+    "fileName": "positive6.tf",
+    "resourceType": "azurerm_key_vault",
+    "resourceName": "kv-other-${each.key}",
+    "searchKey": "azurerm_key_vault[main_other]",
+    "searchValue": "",
+    "expectedValue": "'azurerm_key_vault' should be associated with 'azurerm_monitor_diagnostic_setting'",
+    "actualValue": "'azurerm_key_vault' is not associated with 'azurerm_monitor_diagnostic_setting'",
+    "issueType": "MissingAttribute",
+    "similarityID": "4af7b9a8623317f599e177929e78142e9caafbcb98bb02c4508951816480b523",
+    "searchLine": 19
   }
 ]
