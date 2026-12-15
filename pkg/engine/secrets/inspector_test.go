@@ -875,6 +875,88 @@ var testInspectTimeoutInput = []struct {
 	},
 }
 
+func TestInspectTerraformAWSSecretDefault(t *testing.T) {
+	const exampleSecret = "wJalrXUtnFEMI/K7MDENG/bPxFfiCYEXAMPLEKEY"
+	const provider = `provider "aws" {
+  secret_key = var.provider_credential
+}
+`
+	defaults := `variable "provider_credential" {
+  sensitive = true
+  default   = "` + exampleSecret + `" # default = "example comment"
+}
+`
+	fixture := func(directory, name, content string) model.FileMetadata {
+		path := filepath.Join("modules", directory, name+".tf")
+		return model.FileMetadata{
+			FilePath: path, ID: path, Kind: model.KindTerraform,
+			OriginalData: content, LinesOriginalData: utils.SplitLines(content),
+		}
+	}
+	sourceFile := fixture("aws", "variables", defaults)
+	ignored := fixture("ignored-file", "variables", defaults)
+	ignored.Commands = model.CommentsCommands{"ignore": ""}
+	files := model.FileMetadatas{
+		fixture("aws", "providers", provider+`
+provider "aws" {
+  alias      = "other"
+  secret_key = var.provider_credential
+}
+`),
+		sourceFile,
+		fixture("different-module", "variables", defaults),
+		fixture("references-only", "providers", provider+`
+variable "provider_credential" {
+  sensitive = true
+}
+`),
+		fixture("unrelated", "providers", `provider "example" {
+  secret_key = var.provider_credential
+}
+`+defaults),
+		fixture("ignored-file", "providers", provider),
+		ignored,
+	}
+
+	for _, tt := range []struct {
+		name        string
+		include     []string
+		exclude     []string
+		customOnly  bool
+		wantFinding bool
+	}{
+		{name: "default scan", wantFinding: true},
+		{name: "included secret rule", include: []string{genericQueryID}, wantFinding: true},
+		{name: "excluded secret rule", exclude: []string{genericQueryID}},
+		{name: "custom secrets only", customOnly: true},
+	} {
+		t.Run(tt.name, func(t *testing.T) {
+			ctx := context.Background()
+			inspector, err := NewInspector(ctx, nil, &tracker.CITracker{}, &source.QueryInspectorParameters{
+				IncludeQueries: source.IncludeQueries{ByIDs: tt.include},
+				ExcludeQueries: source.ExcludeQueries{ByIDs: tt.exclude},
+			}, false, 60, assets.SecretsQueryRegexRulesJSON, tt.customOnly)
+			require.NoError(t, err)
+			progress := make(chan int64, inspector.GetQueriesLength())
+			findings, err := inspector.Inspect(ctx, []string{"modules"}, files, progress)
+			require.NoError(t, err)
+			if !tt.wantFinding {
+				require.Empty(t, findings)
+				return
+			}
+			require.Len(t, findings, 1)
+			require.Equal(t, genericQueryID, findings[0].QueryID)
+			require.Equal(t, sourceFile.FilePath, findings[0].FileName)
+			require.Equal(t, 3, findings[0].Line)
+			require.Len(t, inspector.SecretTracker, 1)
+			require.Equal(t, 3, inspector.SecretTracker[0].Line)
+			require.Contains(t, inspector.SecretTracker[0].MaskedContent, SecretMask)
+			require.NotContains(t, inspector.SecretTracker[0].MaskedContent, exampleSecret)
+			require.Contains(t, inspector.SecretTracker[0].MaskedContent, "# default = \"example comment\"")
+		})
+	}
+}
+
 func TestInspectQueryTimeout(t *testing.T) {
 	files := model.FileMetadatas{
 		{

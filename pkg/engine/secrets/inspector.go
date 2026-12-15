@@ -49,6 +49,7 @@ type Inspector struct {
 	detector              *detector.DetectLine
 	excludeResults        map[string]bool
 	regexQueries          []RegexQuery
+	terraformSecretQuery  *RegexQuery
 	allowRules            []AllowRule
 	vulnerabilities       []model.Vulnerability
 	queryExecutionTimeout time.Duration
@@ -166,12 +167,15 @@ func NewInspector(
 		return nil, err
 	}
 
+	includesBuiltInSecrets := !isCustomSecretsRegexes || isValueInArray(passwordsAndSecretsQueryID, queryFilter.IncludeQueries.ByIDs)
+
 	return &Inspector{
 		ctx:                   ctx,
 		detector:              lineDetector,
 		excludeResults:        excludeResults,
 		tracker:               tracker,
 		regexQueries:          regexQueries,
+		terraformSecretQuery:  terraformDefaultQuery(regexQueries, includesBuiltInSecrets),
 		allowRules:            allowRules,
 		vulnerabilities:       make([]model.Vulnerability, 0),
 		queryExecutionTimeout: queryExecutionTimeout,
@@ -219,6 +223,18 @@ func (c *Inspector) Inspect(ctx context.Context, basePaths []string,
 				c.failedQueries[queryName] = err
 			}
 			continue
+		}
+	}
+
+	if c.terraformSecretQuery != nil {
+		timeoutCtx, cancel := context.WithTimeout(ctx, c.queryExecutionTimeout)
+		defer cancel()
+		if err := c.inspectTerraformSecretDefaults(timeoutCtx, basePaths, cleanFiles(files)); err != nil {
+			name := c.terraformSecretQuery.Name
+			log.Warn().Msgf("Secrets query '%s' Terraform default check executed with error: %v", name, err)
+			if _, ok := c.failedQueries[name]; !ok {
+				c.failedQueries[name] = err
+			}
 		}
 	}
 	return c.vulnerabilities, nil
