@@ -139,6 +139,9 @@ type FileMetadata struct {
 
 // QueryMetadata is a representation of general information about a query
 type QueryMetadata struct {
+	// QueryDirectory is the directory containing the query and its metadata.
+	QueryDirectory string `json:"-"`
+
 	InputData string
 	Query     string
 	Content   string
