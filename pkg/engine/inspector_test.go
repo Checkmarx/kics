@@ -709,7 +709,7 @@ func TestInspector_DecodeQueryResults(t *testing.T) {
 	c := newInspectorInstance(t, []string{}, true)
 
 	type args struct {
-		queryContext QueryContext
+		queryContext *QueryContext
 		regoResult   rego.ResultSet
 		timeDuration string
 	}
@@ -735,7 +735,7 @@ func TestInspector_DecodeQueryResults(t *testing.T) {
 			timeoutDuration, _ := time.ParseDuration(tt.args.timeDuration)
 			myCtxTimeOut, cancel := context.WithTimeout(contextToUSe, timeoutDuration)
 			defer cancel()
-			result, err := c.DecodeQueryResults(&tt.args.queryContext, myCtxTimeOut, tt.args.regoResult)
+			result, err := c.DecodeQueryResults(tt.args.queryContext, myCtxTimeOut, tt.args.regoResult)
 			assert.Nil(t, err, "Error not as expected")
 			assert.Equal(t, 0, len(result), "Array size is not as expected")
 		})
@@ -762,18 +762,17 @@ func newResultset() rego.ResultSet {
 	return myResultSet
 }
 
-func newQueryContext(ctx context.Context) QueryContext {
+func newQueryContext(ctx context.Context) *QueryContext {
 	queryMetadata := model.QueryMetadata{
 		Platform: "myPlatform",
 		Query:    "myQuery"}
 	myQuery := PreparedQuery{
 		Metadata: queryMetadata,
 	}
-	queryContext := QueryContext{
+	return &QueryContext{
 		Ctx:   ctx,
 		Query: &myQuery,
 	}
-	return queryContext
 }
 
 func newInspectorInstance(t *testing.T, queryPath []string, kicsComputeNewSimID bool) *Inspector {
