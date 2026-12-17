@@ -3,54 +3,135 @@
     "queryName": "Network ACL With Unrestricted Access To RDP",
     "severity": "HIGH",
     "line": 30,
-    "fileName": "positive1.tf"
+    "fileName": "positive1.tf",
+    "resourceType": "aws_network_acl",
+    "resourceName": "main",
+    "searchKey": "aws_network_acl[positive1].ingress",
+    "searchValue": "",
+    "expectedValue": "aws_network_acl[positive1].ingress[0] 'RDP' (TCP:3389) should not be public",
+    "actualValue": "aws_network_acl[positive1].ingress[0] 'RDP' (TCP:3389) is public",
+    "issueType": "IncorrectValue",
+    "similarityID": "b52a2c5fadfa12605890034025c7a84c7cdea20a73237e30d77ad6faacf42d48",
+    "searchLine": 30
   },
   {
     "queryName": "Network ACL With Unrestricted Access To RDP",
     "severity": "HIGH",
     "line": 22,
-    "fileName": "positive2.tf"
+    "fileName": "positive2.tf",
+    "resourceType": "aws_network_acl_rule",
+    "resourceName": "postive2",
+    "searchKey": "aws_network_acl_rule[postive2]",
+    "searchValue": "",
+    "expectedValue": "aws_network_acl[postive2] 'RDP' (TCP:3389) should not be public",
+    "actualValue": "aws_network_acl[postive2] 'RDP' (TCP:3389) is public",
+    "issueType": "IncorrectValue",
+    "similarityID": "f9b5fe0666cba080777fa8cf45d9c28d7e0012ab20ed5f27b8c206d0cdfbeb49",
+    "searchLine": 22
   },
   {
     "queryName": "Network ACL With Unrestricted Access To RDP",
     "severity": "HIGH",
     "line": 26,
-    "fileName": "positive3.tf"
+    "fileName": "positive3.tf",
+    "resourceType": "aws_network_acl",
+    "resourceName": "main",
+    "searchKey": "aws_network_acl[positive3].ingress",
+    "searchValue": "",
+    "expectedValue": "aws_network_acl[positive3].ingress 'RDP' (TCP:3389) should not be public",
+    "actualValue": "aws_network_acl[positive3].ingress 'RDP' (TCP:3389) is public",
+    "issueType": "IncorrectValue",
+    "similarityID": "ac1d510655b1330ed3530b9441e94f13f0ab6603b7a0cb8f1d125ffd38587bbb",
+    "searchLine": 26
   },
   {
     "queryName": "Network ACL With Unrestricted Access To RDP",
     "severity": "HIGH",
     "line": 3,
-    "fileName": "positive4.tf"
+    "fileName": "positive4.tf",
+    "resourceType": "aws_network_acl",
+    "resourceName": "acl",
+    "searchKey": "aws_network_acl[acl].ingress",
+    "searchValue": "",
+    "expectedValue": "aws_network_acl[acl].ingress 'RDP' (TCP:3389) should not be public",
+    "actualValue": "aws_network_acl[acl].ingress 'RDP' (TCP:3389) is public",
+    "issueType": "IncorrectValue",
+    "similarityID": "6095da53bf11c23203d495e0b115c10d14ac2fb35decd3b54705633d73d28628",
+    "searchLine": 3
   },
   {
     "queryName": "Network ACL With Unrestricted Access To RDP",
     "severity": "HIGH",
     "line": 3,
-    "fileName": "positive5.tf"
+    "fileName": "positive5.tf",
+    "resourceType": "aws_network_acl",
+    "resourceName": "acl",
+    "searchKey": "aws_network_acl[acl].ingress",
+    "searchValue": "",
+    "expectedValue": "aws_network_acl[acl].ingress 'RDP' (TCP:3389) should not be public",
+    "actualValue": "aws_network_acl[acl].ingress 'RDP' (TCP:3389) is public",
+    "issueType": "IncorrectValue",
+    "similarityID": "0b2a4cd9135bf73ed13c44c843131c993884dda84cd836f810a56b0cd0be7042",
+    "searchLine": 3
   },
   {
     "queryName": "Network ACL With Unrestricted Access To RDP",
     "severity": "HIGH",
     "line": 9,
-    "fileName": "positive6.tf"
+    "fileName": "positive6.tf",
+    "resourceType": "aws_network_acl_rule",
+    "resourceName": "allow_rdp_ingress",
+    "searchKey": "aws_network_acl_rule[allow_rdp_ingress]",
+    "searchValue": "",
+    "expectedValue": "aws_network_acl[allow_rdp_ingress] 'RDP' (TCP:3389) should not be public",
+    "actualValue": "aws_network_acl[allow_rdp_ingress] 'RDP' (TCP:3389) is public",
+    "issueType": "IncorrectValue",
+    "similarityID": "ee820896cecb66058022cb3703155b4e1323dae5a8e9dfc2e8b4b264080937e0",
+    "searchLine": 9
   },
   {
     "queryName": "Network ACL With Unrestricted Access To RDP",
     "severity": "HIGH",
     "line": 9,
-    "fileName": "positive7.tf"
+    "fileName": "positive7.tf",
+    "resourceType": "aws_network_acl_rule",
+    "resourceName": "allow_rdp_ipv6_ingress",
+    "searchKey": "aws_network_acl_rule[allow_rdp_ipv6_ingress]",
+    "searchValue": "",
+    "expectedValue": "aws_network_acl[allow_rdp_ipv6_ingress] 'RDP' (TCP:3389) should not be public",
+    "actualValue": "aws_network_acl[allow_rdp_ipv6_ingress] 'RDP' (TCP:3389) is public",
+    "issueType": "IncorrectValue",
+    "similarityID": "1469558a7f2cdd0560d588499e18cb6188f22b0219439b94f498bc740e7c4b05",
+    "searchLine": 9
   },
   {
     "queryName": "Network ACL With Unrestricted Access To RDP",
     "severity": "HIGH",
     "line": 6,
-    "fileName": "positive8.tf"
+    "fileName": "positive8.tf",
+    "resourceType": "n/a",
+    "resourceName": "n/a",
+    "searchKey": "module[vpc].default_network_acl_ingress",
+    "searchValue": "",
+    "expectedValue": "module[vpc].default_network_acl_ingress[0] 'RDP' (TCP:3389) should not be public",
+    "actualValue": "module[vpc].default_network_acl_ingress[0] 'RDP' (TCP:3389) is public",
+    "issueType": "IncorrectValue",
+    "similarityID": "ea471ddf76a2d17aaa9cbf0a7da9007a5348fe0cf5e8d337cfea4933f3c78016",
+    "searchLine": 6
   },
   {
     "queryName": "Network ACL With Unrestricted Access To RDP",
     "severity": "HIGH",
     "line": 6,
-    "fileName": "positive9.tf"
+    "fileName": "positive9.tf",
+    "resourceType": "n/a",
+    "resourceName": "n/a",
+    "searchKey": "module[vpc].default_network_acl_ingress",
+    "searchValue": "",
+    "expectedValue": "module[vpc].default_network_acl_ingress[0] 'RDP' (TCP:3389) should not be public",
+    "actualValue": "module[vpc].default_network_acl_ingress[0] 'RDP' (TCP:3389) is public",
+    "issueType": "IncorrectValue",
+    "similarityID": "10d6fe379376c7fb2fb169d925f3c678610fde48109446539377ad42700327ee",
+    "searchLine": 6
   }
 ]
