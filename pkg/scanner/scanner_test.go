@@ -14,6 +14,7 @@ import (
 	"github.com/Checkmarx/kics/v2/pkg/engine/secrets"
 	"github.com/Checkmarx/kics/v2/pkg/engine/source"
 	"github.com/Checkmarx/kics/v2/pkg/kics"
+	"github.com/Checkmarx/kics/v2/pkg/model"
 	"github.com/Checkmarx/kics/v2/pkg/parser"
 	"github.com/Checkmarx/kics/v2/pkg/progress"
 	"github.com/Checkmarx/kics/v2/pkg/resolver"
@@ -161,4 +162,19 @@ func createContext(ctx context.Context, timeout time.Duration) testContext {
 		ctx,
 		cancel,
 	}
+}
+
+func TestQueryCountWithAndWithoutHelmContexts(t *testing.T) {
+	services, _, err := createServices([]string{""}, []string{""})
+	require.NoError(t, err)
+	service := services[0]
+	single := serviceSlice{service}
+	expected := service.Inspector.LenQueriesByPlat(service.Parser.Platform) + service.SecretsInspector.GetQueriesLength()
+	require.Positive(t, expected)
+	require.Equal(t, expected, single.GetQueriesLength())
+	service.FilesByContext = map[string]model.FileMetadatas{}
+	require.Zero(t, single.GetQueriesLength())
+	service.FilesByContext["default"] = nil
+	service.FilesByContext["prod.yaml"] = nil
+	require.Equal(t, 2*expected, single.GetQueriesLength())
 }

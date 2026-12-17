@@ -70,9 +70,10 @@ var ErrNotSupportedFile = errors.New("unsupported file to parse")
 
 // Parser is a struct that associates a parser to its supported extensions
 type Parser struct {
-	parsers    kindParser
-	extensions model.Extensions
-	Platform   []string
+	AllowVirtualPaths bool
+	parsers           kindParser
+	extensions        model.Extensions
+	Platform          []string
 }
 
 // ParsedDocument is a struct containing data retrieved from parsing
@@ -185,7 +186,11 @@ func contains(types []string, supportedTypes map[string]bool) bool {
 }
 
 func (c *Parser) isValidExtension(filePath string) bool {
-	ext, _ := utils.GetExtension(filePath)
+	extension := utils.GetExtension
+	if c.AllowVirtualPaths {
+		extension = utils.GetVirtualExtension
+	}
+	ext, _ := extension(filePath)
 	_, ok := c.extensions[ext]
 	return ok
 }

@@ -22,9 +22,10 @@ import (
 // FileSystemSourceProvider provides a path to be scanned
 // and a list of files which will not be scanned
 type FileSystemSourceProvider struct {
-	paths    []string
-	excludes map[string][]os.FileInfo
-	mu       sync.RWMutex
+	ResolveSiblingCharts bool
+	paths                []string
+	excludes             map[string][]os.FileInfo
+	mu                   sync.RWMutex
 }
 
 var (
@@ -142,7 +143,7 @@ func (s *FileSystemSourceProvider) GetSources(ctx context.Context,
 			continue
 		}
 
-		err = s.walkDir(ctx, scanPath, false, sink, resolverSink, extensions)
+		err = s.walkDir(ctx, scanPath, sink, resolverSink, extensions)
 		if err != nil {
 			return errors.Wrap(err, "failed to walk directory")
 		}
@@ -151,13 +152,19 @@ func (s *FileSystemSourceProvider) GetSources(ctx context.Context,
 	return nil
 }
 
-func (s *FileSystemSourceProvider) walkDir(ctx context.Context, scanPath string, resolved bool,
+func (s *FileSystemSourceProvider) walkDir(ctx context.Context, scanPath string,
 	sink Sink, resolverSink ResolverSink, extensions model.Extensions) error {
+	resolved := false
+	resolvedPrefix := ""
 	return filepath.Walk(scanPath, func(path string, info os.FileInfo, err error) error {
 		if err != nil {
 			return err
 		}
 
+		// A resolved chart covers its descendants, but not sibling charts.
+		if s.ResolveSiblingCharts {
+			resolved = resolvedPrefix != "" && strings.HasPrefix(path, resolvedPrefix)
+		}
 		if shouldSkip, skipFolder := s.checkConditions(info, extensions, path, resolved); shouldSkip {
 			return skipFolder
 		}
@@ -178,6 +185,9 @@ func (s *FileSystemSourceProvider) walkDir(ctx context.Context, scanPath string,
 				log.Err(errAdd).Msgf("Filesystem files provider couldn't exclude rendered Chart files, Chart=%s", info.Name())
 			}
 			resolved = true
+			if s.ResolveSiblingCharts {
+				resolvedPrefix = strings.TrimSuffix(path, string(filepath.Separator)) + string(filepath.Separator)
+			}
 			return nil
 		}
 		// -----------------------------------------------------------------

@@ -32,8 +32,20 @@ var falsePositiveFROMPatterns = []*regexp.Regexp{
 
 // GetExtension gets the extension of a file path
 func GetExtension(path string) (string, error) {
+	return getExtension(path, false)
+}
+
+func GetVirtualExtension(path string) (string, error) { return getExtension(path, true) }
+
+func getExtension(path string, virtual bool) (string, error) {
 	fileInfo, err := os.Stat(path)
 	if err != nil {
+		// Rendered Helm manifests can have virtual paths. Only fall back for
+		// missing files so existing files still use Dockerfile detection and
+		// directories and other filesystem errors are not treated as files.
+		if ext := filepath.Ext(path); virtual && os.IsNotExist(err) && ext != "" {
+			return ext, nil
+		}
 		return "", fmt.Errorf("file %s not found", path)
 	}
 
