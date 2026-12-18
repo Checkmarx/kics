@@ -1,6 +1,7 @@
 package comment
 
 import (
+	"sort"
 	"strings"
 
 	"github.com/Checkmarx/kics/v2/pkg/model"
@@ -30,6 +31,38 @@ func (c *comment) value() (value model.CommentCommand) {
 	return model.CommentCommand(comment)
 }
 
+// queryIgnore returns a query-scoped ignore directive and its query IDs.
+func (c *comment) queryIgnore() (model.CommentCommand, []string, bool) {
+	parts := strings.SplitN(string(c.value()), "=", 2)
+	if len(parts) != 2 {
+		return "", nil, false
+	}
+
+	directive := model.CommentCommand(parts[0])
+	if directive != model.DisableBlock && directive != model.DisableLine {
+		return "", nil, false
+	}
+
+	queryIDs := make([]string, 0)
+	seen := make(map[string]struct{})
+	for _, queryID := range strings.Split(parts[1], ",") {
+		queryID = strings.ToLower(strings.TrimSpace(queryID))
+		if queryID == "" {
+			continue
+		}
+		if _, ok := seen[queryID]; ok {
+			continue
+		}
+		seen[queryID] = struct{}{}
+		queryIDs = append(queryIDs, queryID)
+	}
+	if len(queryIDs) == 0 {
+		return "", nil, false
+	}
+
+	return directive, queryIDs, true
+}
+
 // Ignore is a map of commands to ignore
 type Ignore map[model.CommentCommand][]hcl.Pos
 
@@ -57,6 +90,47 @@ func GetIgnoreLines(ignore Ignore, body *hclsyntax.Body) (lines []int) {
 	lines = append(lines, getLinesFromPos(ignore[model.IgnoreLine])...)
 	lines = append(lines, getLinesFromPos(ignore[model.IgnoreComment])...)
 	return
+}
+
+// GetQueryIgnoreLines returns the lines to ignore per query ID from disable-block
+// and disable-line comments.
+func GetQueryIgnoreLines(ignore Ignore, body *hclsyntax.Body) map[string][]int {
+	queryLines := make(map[string][]int)
+	blockPrefix := string(model.DisableBlock) + "="
+	linePrefix := string(model.DisableLine) + "="
+
+	for command, positions := range ignore {
+		directive := string(command)
+		var (
+			queryID string
+			lines   []int
+		)
+		switch {
+		case strings.HasPrefix(directive, blockPrefix):
+			queryID = strings.TrimPrefix(directive, blockPrefix)
+			for _, position := range positions {
+				lines = append(lines, checkBlock(body, position)...)
+			}
+		case strings.HasPrefix(directive, linePrefix):
+			queryID = strings.TrimPrefix(directive, linePrefix)
+			lines = getLinesFromPos(positions)
+		default:
+			continue
+		}
+
+		queryID = strings.ToLower(strings.TrimSpace(queryID))
+		if queryID == "" || len(lines) == 0 {
+			continue
+		}
+		queryLines[queryID] = append(queryLines[queryID], lines...)
+	}
+
+	for queryID, lines := range queryLines {
+		lines = model.RemoveDuplicates(lines)
+		sort.Ints(lines)
+		queryLines[queryID] = lines
+	}
+	return queryLines
 }
 
 // getLinesFromPos will return a list of lines from a list of positions
@@ -130,13 +204,28 @@ func processTokens(tokens hclsyntax.Tokens) (ig Ignore) {
 	ignoreLines := make([]hcl.Pos, 0)
 	ignoreBlocks := make([]hcl.Pos, 0)
 	ignoreComments := make([]hcl.Pos, 0)
+	queryIgnores := make(map[model.CommentCommand][]hcl.Pos)
 	for i := range tokens {
 		// token is not a comment
-		if tokens[i].Type != hclsyntax.TokenComment || i+1 > len(tokens) {
+		if tokens[i].Type != hclsyntax.TokenComment || i+1 >= len(tokens) {
 			continue
 		}
 		// case: CONFIGURATION = X # comment
 		if i > 0 && tokens[i-1].Range.Start.Line == tokens[i].Range.Start.Line {
+			continue
+		}
+		if directive, queryIDs, ok := ((*comment)(&tokens[i])).queryIgnore(); ok {
+			nextIndex := nextMeaningfulToken(tokens, i)
+			if nextIndex == -1 {
+				continue
+			}
+			commentPosition := (*comment)(&tokens[i]).position()
+			targetPosition := (*comment)(&tokens[nextIndex]).position()
+			for _, queryID := range queryIDs {
+				key := model.CommentCommand(string(directive) + "=" + queryID)
+				queryIgnores[key] = append(queryIgnores[key],
+					hcl.Pos{Line: commentPosition.Line - 1}, targetPosition)
+			}
 			continue
 		}
 		ignoreLines, ignoreBlocks, ignoreComments = processComment((*comment)(&tokens[i]),
@@ -144,7 +233,24 @@ func processTokens(tokens hclsyntax.Tokens) (ig Ignore) {
 	}
 	ig = make(map[model.CommentCommand][]hcl.Pos)
 	ig.build(ignoreLines, ignoreBlocks, ignoreComments)
+	for command, positions := range queryIgnores {
+		ig[command] = positions
+	}
 	return ig
+}
+
+// nextMeaningfulToken returns the index of the first token after i that can
+// start a block or attribute, skipping comments and newlines.
+func nextMeaningfulToken(tokens hclsyntax.Tokens, i int) int {
+	for j := i + 1; j < len(tokens); j++ {
+		switch tokens[j].Type {
+		case hclsyntax.TokenComment, hclsyntax.TokenNewline, hclsyntax.TokenEOF:
+			continue
+		default:
+			return j
+		}
+	}
+	return -1
 }
 
 // processComment analyzes the comment to determine which type of kics command the comment is
