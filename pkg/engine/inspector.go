@@ -605,7 +605,8 @@ func getVulnerabilitiesFromQuery(ctx *QueryContext, c *Inspector, queryResultIte
 		log.Debug().
 			Msgf("Excluding result SimilarityID: %s", vulnerability.SimilarityID)
 		return nil, false
-	} else if checkComment(vulnerability.Line, file.LinesIgnore) {
+	} else if checkComment(vulnerability.Line, file.LinesIgnore) ||
+		ShouldSkipVulnerabilityLine(file.QueryIgnoreLines, vulnerability.QueryID, vulnerability.Line) {
 		log.Debug().
 			Msgf("Excluding result Comment: %s", vulnerability.SimilarityID)
 		return nil, false
@@ -622,6 +623,15 @@ func checkComment(line int, ignoreLines []int) bool {
 		}
 	}
 	return false
+}
+
+// ShouldSkipVulnerabilityLine verifies if a result line is ignored for a specific query
+// through a block-level or line-level comment command.
+func ShouldSkipVulnerabilityLine(queryIgnoreLines map[string][]int, queryID string, line int) bool {
+	if len(queryIgnoreLines) == 0 {
+		return false
+	}
+	return checkComment(line, queryIgnoreLines[strings.ToLower(queryID)])
 }
 
 // contains is a simple method to check if a slice

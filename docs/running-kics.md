@@ -180,15 +180,18 @@ resource "google_storage_bucket" "example" {
 # kics-scan ignore
 ```
 
-KICS currently supports five commands:
+KICS currently supports the following commands:
 
 -   Must be in file's start:
     -   `ignore`: Will ignore file when running a scan;
     -   `enable=<query_id>,<query_id>`: Will get results on this file **only** for listed queries;
     -   `disable=<query_id>,<query_id>`: Will ignore results on this file for listed queries;
--   Can be used in all file extension:
+-   Can be used in all file extensions:
     -   `ignore-line`: Will ignore the line beneath the comment on the results
     -   `ignore-block`: Will ignore the block and all its key-value pairs on the results
+-   Can be used in Terraform files:
+    -   `disable-line=<query_id>,<query_id>`: Will ignore results for the listed queries on the line beneath the comment
+    -   `disable-block=<query_id>,<query_id>`: Will ignore results for the listed queries on the block and all its key-value pairs beneath the comment
 
 The order of prescendence in above commands are:
 
@@ -232,6 +235,30 @@ Results that point to lines 2 and 3 will be ignored.
 ```
 
 Results that point from line 1 to 6 will be ignored.
+
+`kics-scan disable-block` example:
+
+```hcl
+1: # kics-scan disable-block=dfa20ffa-f476-428f-a490-424b41e91c7f
+2: resource "azurerm_key_vault_secret" "secret_without_expiry" {
+3:   key_vault_id = azurerm_key_vault.key_vault.id
+4:   name         = "secret-that-doesnt-expire"
+5:   value        = var.secret_value
+6: }
+```
+
+Results for query `dfa20ffa-f476-428f-a490-424b41e91c7f` in the highlighted block will be ignored. Results for other queries and for other blocks in the same file are still reported.
+
+`kics-scan disable-line` example:
+
+```hcl
+1: resource "azurerm_key_vault_secret" "secret_without_expiry" {
+2:   # kics-scan disable-line=dfa20ffa-f476-428f-a490-424b41e91c7f
+3:   name = "secret-that-doesnt-expire"
+4: }
+```
+
+Results for query `dfa20ffa-f476-428f-a490-424b41e91c7f` on lines 2 and 3 will be ignored.
 
 For Dockerfile `ignore-block` is only usable when the whole `FROM` block should be ignored.
 

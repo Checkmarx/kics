@@ -537,7 +537,8 @@ func (c *Inspector) addVulnerability(basePaths []string, file *model.FileMetadat
 	c.mu.Lock()
 	if _, ok := c.excludeResults[engine.PtrStringToString(simID)]; !ok {
 		linesVuln := c.detector.GetAdjacent(file, lineNumber+1)
-		if !ignoreLine(linesVuln.Line, file.LinesIgnore) {
+		if !ignoreLine(linesVuln.Line, file.LinesIgnore) &&
+			!engine.ShouldSkipVulnerabilityLine(file.QueryIgnoreLines, query.ID, linesVuln.Line) {
 			vuln := model.Vulnerability{
 				QueryID:          query.ID,
 				QueryName:        SecretsQueryMetadata["queryName"] + " - " + query.Name,
