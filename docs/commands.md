@@ -19,6 +19,11 @@ KICS has the following commands available:
 Usage:
   kics [command]
 
+Use two hyphens for a long flag and one for a shorthand. To write scan reports
+to `./reports`, use `--output-path ./reports` or `-o ./reports`. KICS reads
+`-output-path` as `-o` with the value `utput-path`, so the report goes into
+that folder.
+
 | Flag                    | Description                                                                                                       |
 |-------------------------|-------------------------------------------------------------------------------------------------------------------|
 | --ci                    | Display only log messages to CLI output (mutually exclusive with silent).                                          |
