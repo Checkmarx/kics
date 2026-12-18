@@ -199,6 +199,7 @@ type sarifReport struct {
 	Schema       string     `json:"$schema"`
 	SarifVersion string     `json:"version"`
 	Runs         []SarifRun `json:"runs"`
+	cweGUIDs     map[string]string
 }
 
 func initSarifTool() sarifTool {
@@ -340,6 +341,7 @@ func NewSarifReport() SarifReport {
 		Schema:       "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
 		SarifVersion: "2.1.0",
 		Runs:         initSarifRun(),
+		cweGUIDs:     make(map[string]string),
 	}
 }
 
@@ -485,9 +487,15 @@ func (sr *sarifReport) buildCweCategory(cweID string) sarifDescriptorReference {
 		return sarifDescriptorReference{}
 	}
 
+	guid, exists := sr.cweGUIDs[matchingCweEntry.CweID]
+	if !exists {
+		guid = generateGUID()
+		sr.cweGUIDs[matchingCweEntry.CweID] = guid
+	}
+
 	cwe := sarifDescriptorReference{
 		ReferenceID:   matchingCweEntry.CweID,
-		ReferenceGUID: generateGUID(),
+		ReferenceGUID: guid,
 		ToolComponent: sarifComponentReference{
 			ComponentReferenceGUID: "1489b0c4-d7ce-4d31-af66-6382a01202e3",
 			ComponentReferenceName: "CWE",
