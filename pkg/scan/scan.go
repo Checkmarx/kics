@@ -82,6 +82,10 @@ func (c *Client) initScan(ctx context.Context) (*executeScanParameters, error) {
 	if err != nil {
 		return nil, err
 	}
+	// The --payload-path output is written from the scan documents after the scan.
+	if c.ScanParams.PayloadPath != "" {
+		inspector.KeepDocuments()
+	}
 
 	secretsRegexRulesContent, err := getSecretsRegexRules(c.ScanParams.SecretsRegexesPath)
 	if err != nil {
@@ -271,6 +275,8 @@ func (c *Client) createService(
 				Tracker:          t,
 				Resolver:         combinedResolver,
 				MaxFileSize:      c.ScanParams.MaxFileSizeFlag,
+				// --payload-lines writes the line-info maps to the --payload-path output.
+				KeepLineInfoDocuments: c.ScanParams.PayloadPath != "" && c.ScanParams.LineInfoPayload,
 			},
 		)
 	}

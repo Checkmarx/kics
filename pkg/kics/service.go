@@ -58,8 +58,10 @@ type Service struct {
 	SecretsInspector *secrets.Inspector
 	Tracker          Tracker
 	Resolver         *resolver.Resolver
-	files            model.FileMetadatas
-	MaxFileSize      int
+	// KeepLineInfoDocuments keeps each file's line-info map after parsing, for the --payload-lines output.
+	KeepLineInfoDocuments bool
+	files                 model.FileMetadatas
+	MaxFileSize           int
 }
 
 // PrepareSources will prepare the sources to be scanned
@@ -192,6 +194,22 @@ func (s *Service) saveToFile(ctx context.Context, file *model.FileMetadata) {
 	if err == nil {
 		s.files = append(s.files, *file)
 	}
+}
+
+// compactLineInfo serializes the line-info document once. The map is returned only when the service must keep
+// it (KeepLineInfoDocuments) or the document holds resolved references (RefMetadata), the one case where the
+// vulnerability builder walks the map; otherwise it is dropped, because the map takes several times the memory
+// of its JSON form.
+func (s *Service) compactLineInfo(document map[string]interface{}) (lineInfoDoc map[string]interface{},
+	lineInfoJSON []byte) {
+	lineInfoJSON, err := json.Marshal(document)
+	if err != nil {
+		return document, nil
+	}
+	if s.KeepLineInfoDocuments || bytes.Contains(lineInfoJSON, []byte(`"RefMetadata"`)) {
+		return document, lineInfoJSON
+	}
+	return nil, lineInfoJSON
 }
 
 // PrepareScanDocument removes _kics_lines from payload and parses json filters

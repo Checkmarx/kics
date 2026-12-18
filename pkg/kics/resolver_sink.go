@@ -78,12 +78,14 @@ func (s *Service) resolverSink(
 				sort.Ints(documents.IgnoreLines)
 			}
 
+			lineInfoDoc, lineInfoJSON := s.compactLineInfo(document)
 			file := model.FileMetadata{
 				ID:                uuid.New().String(),
 				ScanID:            scanID,
 				Document:          PrepareScanDocument(document, kind),
 				OriginalData:      string(rfile.OriginalData),
-				LineInfoDocument:  document,
+				LineInfoDocument:  lineInfoDoc,
+				LineInfoJSON:      lineInfoJSON,
 				Kind:              kind,
 				FilePath:          rfile.FileName,
 				Content:           string(rfile.Content),

@@ -82,11 +82,13 @@ func (s *Service) sink(ctx context.Context, filename, scanID string,
 			sort.Ints(documents.IgnoreLines)
 		}
 
+		lineInfoDoc, lineInfoJSON := s.compactLineInfo(document)
 		file := model.FileMetadata{
 			ID:                uuid.New().String(),
 			ScanID:            scanID,
 			Document:          PrepareScanDocument(document, documents.Kind),
-			LineInfoDocument:  document,
+			LineInfoDocument:  lineInfoDoc,
+			LineInfoJSON:      lineInfoJSON,
 			OriginalData:      documents.Content,
 			Kind:              documents.Kind,
 			FilePath:          filename,

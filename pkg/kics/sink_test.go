@@ -144,6 +144,48 @@ func TestKics_resolveCRLFFile(t *testing.T) {
 	}
 }
 
+func TestKics_compactLineInfo(t *testing.T) {
+	tests := []struct {
+		name     string
+		keep     bool
+		document map[string]interface{}
+		wantMap  bool
+	}{
+		{
+			name:     "map is dropped when it holds no resolved references",
+			document: map[string]interface{}{"openapi": "3.0.0", "_kics_lines": map[string]interface{}{"_kics__default": 1}},
+			wantMap:  false,
+		},
+		{
+			name:     "map is kept when it holds resolved references",
+			document: map[string]interface{}{"openapi": "3.0.0", "RefMetadata": map[string]interface{}{"$ref": "a.yaml"}},
+			wantMap:  true,
+		},
+		{
+			name:     "map is kept when the service must keep line information",
+			keep:     true,
+			document: map[string]interface{}{"openapi": "3.0.0"},
+			wantMap:  true,
+		},
+	}
+
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			s := &Service{KeepLineInfoDocuments: tt.keep}
+			lineInfoDoc, lineInfoJSON := s.compactLineInfo(tt.document)
+
+			want, err := json.Marshal(tt.document)
+			require.NoError(t, err)
+			require.JSONEq(t, string(want), string(lineInfoJSON))
+			if tt.wantMap {
+				require.Equal(t, tt.document, lineInfoDoc)
+			} else {
+				require.Nil(t, lineInfoDoc)
+			}
+		})
+	}
+}
+
 func compareJSONLine(t *testing.T, test1 interface{}, test2 string) {
 	stringefiedJSON, err := json.Marshal(&test1)
 	require.NoError(t, err)
