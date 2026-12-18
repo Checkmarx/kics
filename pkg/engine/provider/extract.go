@@ -4,9 +4,11 @@ import (
 	"context"
 	"errors"
 	"io/fs"
+	"net/url"
 	"os"
 	"os/signal"
 	"path/filepath"
+	"strings"
 	"sync"
 
 	"github.com/alexmullins/zip"
@@ -144,7 +146,7 @@ func getPaths(g *getterStruct) (string, error) {
 	// Build the client
 	client := &getter.Client{
 		Ctx:     g.ctx,
-		Src:     g.source,
+		Src:     getterSource(g.source, g.pwd),
 		Dst:     g.destination,
 		Pwd:     g.pwd,
 		Mode:    g.mode,
@@ -178,6 +180,30 @@ func getPaths(g *getterStruct) (string, error) {
 	}
 
 	return g.destination, nil
+}
+
+// Encode literal hashes before go-getter can read them as URL fragments.
+func getterSource(source, pwd string) string {
+	if !strings.Contains(source, "#") || strings.Contains(source, "://") {
+		return source
+	}
+
+	path := source
+	if !filepath.IsAbs(path) {
+		if u, err := url.Parse(source); err == nil && u.Scheme != "" {
+			return source
+		}
+		path = filepath.Join(pwd, path)
+	}
+	if _, err := os.Stat(path); err != nil {
+		return source
+	}
+
+	path = filepath.ToSlash(path)
+	if !strings.HasPrefix(path, "/") {
+		path = "/" + path // Put a Windows drive letter in the URL path.
+	}
+	return (&url.URL{Scheme: "file", Path: path}).String()
 }
 
 // check if the dst is a symbolic link
