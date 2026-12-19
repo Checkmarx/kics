@@ -3,8 +3,10 @@ package model
 import (
 	"encoding/json"
 	"errors"
+	"math"
 	"path/filepath"
 	"strconv"
+	"strings"
 
 	"github.com/rs/zerolog/log"
 	"gopkg.in/yaml.v3"
@@ -255,6 +257,23 @@ func scalarNodeResolver(val *yaml.Node) interface{} {
 			return val.Value
 		}
 		transformed = v
+	case "!!float":
+		var value float64
+		var err error
+		if val.Style&yaml.TaggedStyle != 0 {
+			err = val.Decode(&value)
+		} else {
+			// Keep the existing text fallback when an integer-shaped scalar
+			// fell outside the YAML resolver's integer range.
+			if !strings.ContainsAny(val.Value, ".eE") {
+				return val.Value
+			}
+			value, err = strconv.ParseFloat(strings.ReplaceAll(val.Value, "_", ""), 64)
+		}
+		// JSON cannot encode YAML's non-finite floating-point values.
+		if err == nil && !math.IsNaN(value) && !math.IsInf(value, 0) {
+			transformed = value
+		}
 	case "!!null":
 		transformed = nil
 	default:
