@@ -1,0 +1,32 @@
+service: shared-concurrency
+provider:
+  name: aws
+functions:
+  uncapped:
+    handler: handler.uncapped
+  provisioned:
+    handler: handler.provisioned
+    provisionedConcurrency: 3
+  emptyReservation:
+    handler: handler.emptyReservation
+    reservedConcurrency: null
+  removed_by-extension:
+    handler: handler.removed
+    reservedConcurrency: 8
+  removedByRef:
+    handler: handler.removedByRef
+    reservedConcurrency:
+      Ref: AWS::NoValue
+  removedByShortRef:
+    handler: handler.removedByShortRef
+    reservedConcurrency: !Ref AWS::NoValue
+resources:
+  Resources:
+    RemovedUnderscorebyDashextensionLambdaFunction:
+      Type: AWS::Lambda::Function
+      Properties:
+        ReservedConcurrentExecutions: 5
+  extensions:
+    RemovedUnderscorebyDashextensionLambdaFunction:
+      Properties:
+        ReservedConcurrentExecutions: null

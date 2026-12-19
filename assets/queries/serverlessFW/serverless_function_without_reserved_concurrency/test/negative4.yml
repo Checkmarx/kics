@@ -1,0 +1,7 @@
+service: imported-functions
+provider:
+  name: aws
+functions:
+  - worker:
+      handler: handler.worker
+  - ${file(./functions.yml)}

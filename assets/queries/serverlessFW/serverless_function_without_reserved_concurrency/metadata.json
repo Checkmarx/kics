@@ -1,0 +1,13 @@
+{
+  "id": "407f63ef-0543-4f31-bb2a-2dfb5872e945",
+  "queryName": "Serverless Function Without Reserved Concurrency",
+  "severity": "MEDIUM",
+  "category": "Availability",
+  "descriptionText": "An AWS Lambda function without reserved concurrency uses the shared regional concurrency pool. Set reservedConcurrency when the function needs its own execution limit.",
+  "descriptionUrl": "https://www.serverless.com/framework/docs/providers/aws/guide/functions#reserved-concurrency",
+  "platform": "ServerlessFW",
+  "descriptionID": "e0237cc4",
+  "cloudProvider": "aws",
+  "cwe": "400",
+  "riskScore": "3.0"
+}

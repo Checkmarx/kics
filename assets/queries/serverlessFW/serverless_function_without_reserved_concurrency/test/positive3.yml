@@ -1,0 +1,18 @@
+service: composed-concurrency
+provider: aws
+functions:
+  - stillUncapped:
+      handler: handler.stillUncapped
+    reservationRemoved:
+      handler: handler.reservationRemoved
+  - reservationRemoved:
+      reservedConcurrency: 5
+resources:
+  - extensions:
+      ReservationRemovedLambdaFunction:
+        Properties:
+          ReservedConcurrentExecutions: 2
+  - extensions:
+      ReservationRemovedLambdaFunction:
+        Properties:
+          ReservedConcurrentExecutions: null

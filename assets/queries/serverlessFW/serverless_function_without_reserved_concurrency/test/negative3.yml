@@ -1,0 +1,18 @@
+service: composed-reserved-concurrency
+provider: aws
+functions:
+  - setLater:
+      handler: handler.setLater
+    fromResources:
+      handler: handler.fromResources
+  - setLater:
+      reservedConcurrency: 0
+resources:
+  - extensions:
+      FromResourcesLambdaFunction:
+        Properties:
+          ReservedConcurrentExecutions: 2
+  - extensions:
+      FromResourcesLambdaFunction:
+        Properties:
+          ReservedConcurrentExecutions: 0

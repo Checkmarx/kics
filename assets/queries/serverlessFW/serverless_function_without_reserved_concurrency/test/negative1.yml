@@ -1,0 +1,48 @@
+service: reserved-concurrency
+provider:
+  name: aws
+  vpc:
+    subnetIds: [subnet-0123456789abcdef0]
+    securityGroupIds: [sg-0123456789abcdef0]
+functions:
+  configured:
+    handler: handler.configured
+    reservedConcurrency: 5
+  paused:
+    handler: handler.paused
+    reservedConcurrency: 0
+  lookup:
+    handler: handler.lookup
+    reservedConcurrency: ${param:lambdaConcurrency}
+  withIntrinsic:
+    handler: handler.withIntrinsic
+    reservedConcurrency: !Ref LambdaConcurrency
+  conditional:
+    handler: handler.conditional
+    reservedConcurrency:
+      Fn::If: [UseReservedConcurrency, 5, { Ref: 'AWS::NoValue' }]
+  extended_limit-v2:
+    handler: handler.extended
+  merged:
+    handler: handler.merged
+  managed:
+    handler: handler.managed
+    capacityProvider: default
+  imported: ${file(functions.yml):imported}
+resources:
+  Conditions:
+    UseReservedConcurrency:
+      Fn::Equals: [!Ref 'AWS::Region', 'us-east-1']
+  Parameters:
+    LambdaConcurrency:
+      Type: Number
+      Default: 4
+  Resources:
+    MergedLambdaFunction:
+      Type: AWS::Lambda::Function
+      Properties:
+        ReservedConcurrentExecutions: 4
+  extensions:
+    ExtendedUnderscorelimitDashv2LambdaFunction:
+      Properties:
+        ReservedConcurrentExecutions: 0

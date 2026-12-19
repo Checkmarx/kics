@@ -1,0 +1,9 @@
+service: imported-resources
+provider:
+  name: aws
+functions:
+  worker:
+    handler: handler.worker
+resources:
+  - Resources: {}
+  - ${file(./resources.yml)}

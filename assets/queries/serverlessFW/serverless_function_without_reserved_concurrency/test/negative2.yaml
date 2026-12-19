@@ -1,0 +1,6 @@
+service: non-aws-functions
+provider:
+  name: azure
+functions:
+  hello:
+    handler: handler.hello

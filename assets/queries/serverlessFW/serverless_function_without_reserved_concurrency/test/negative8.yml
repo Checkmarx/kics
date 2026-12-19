@@ -1,0 +1,13 @@
+service: merged-imported-resources
+provider:
+  name: aws
+functions:
+  worker:
+    handler: handler.worker
+resources:
+  - Resources: ${file(./resources.yml):Resources}
+  - Resources:
+      WorkerLambdaFunction:
+        Type: AWS::Lambda::Function
+        Properties:
+          Description: Sample worker

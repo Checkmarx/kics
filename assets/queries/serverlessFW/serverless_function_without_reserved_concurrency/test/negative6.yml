@@ -1,0 +1,10 @@
+service: imported-properties
+provider:
+  name: aws
+functions:
+  worker:
+    handler: handler.worker
+resources:
+  extensions:
+    WorkerLambdaFunction:
+      Properties: ${file(./properties.yml)}
