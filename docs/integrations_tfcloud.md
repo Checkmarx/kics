@@ -1,51 +1,48 @@
 ## Integrate KICS with Terraform Cloud
 
-You can integrate KICS into Terraform Cloud as a Task Event Hook.
+Configure the KICS run task in HCP Terraform (Terraform Cloud) to scan a completed plan during **Pre-apply**.
 
-This provides you the ability to run a KICS scan on the plan in the pre-apply stage.
+**Pre-plan** runs before Terraform creates the plan. Its run task payload omits the `plan_json_api_url` field that a plan scan needs. [HCP Terraform run task payload](https://developer.hashicorp.com/terraform/cloud-docs/api-docs/tasks/run-tasks-integration#post-plan-pre-apply-and-post-apply-properties)
 
 ### Configuring KICS as a Task Event Hook
 
-To Configure Task Event Hook go to:
-
-Organization Settings -> Integrations -> Task Event Hook -> Create Event Hook
-
-<img src="https://raw.githubusercontent.com/Checkmarx/kics/master/docs/img/create_event_hook_tfcloud.png" width="850">
-
-Set the name you wish for the Task Event Hook
-
-In the Hook endpoint URL place:
+In your organization's **Settings**, open **Run Tasks** and select **Create run task**. Give the task a name and use the following **Endpoint URL**.
 
 ```
 https://kics.io/tfc/event?failOn=low
 ```
 
-And Create event hook.
+Select **Create** to save the run task.
 
-Note: You can choose which kind of severity you wish for KICS to fail on by passing `failOn` as query parameter in the URL. KICS will fail on any result found with that severity and above.
+Set `failOn` in the endpoint URL to the minimum severity that should fail the task.
 
-Available Severities are:
+The task accepts these severity values.
 
- - critical
- - high
- - medium
- - low
- - info
+- `critical`
+- `high`
+- `medium`
+- `low`
+- `info`
 
-Query parameter `failOn` is required and cannot be empty.
-
+The `failOn` query parameter requires a value.
 
 ### Adding KICS Event Hook to Workspace
 
-To add KICS Event Hook as a Task to your Workspace go to:
+1. In the workspace's **Settings**, open **Run Tasks**.
+2. Next to **Pre-apply**, select **Add run task** and choose the KICS task.
+3. Choose the enforcement level and select **Save**.
 
-Workspace Settings -> Tasks -> Available Event Hooks and Choose KICS Event Hook you just created
+If the KICS task is already attached at **Pre-plan**, replace that assignment with **Pre-apply** and keep the intended enforcement level. [HCP Terraform workspace run tasks](https://developer.hashicorp.com/terraform/cloud-docs/workspaces/settings/run-tasks#associate-run-tasks-with-a-workspace)
 
-<img src="https://raw.githubusercontent.com/Checkmarx/kics/master/docs/img/create_workspace_task.png" width="850">
+Only confirmed runs reach **Pre-apply**. A plan-only run finishes without triggering this task. [HCP Terraform run stages](https://developer.hashicorp.com/terraform/cloud-docs/workspaces/run/states#the-pre-apply-stage)
 
-Choose the Enforcement Level and press Create
+If you already have a plan JSON file, you can scan it locally. This command writes the JSON report to `results/results.json`.
 
-And now every time a new plan is started KICS will scan this plan for Vulnerabilities and missconfigurations
+```sh
+kics scan -p plan.json --report-formats json -o results
+```
+
+KICS writes the report even when findings cause a nonzero exit status.
 
 ### Example Results
 
