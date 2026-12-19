@@ -31,6 +31,7 @@ CxPolicy[result] {
     resource := input.document[i].resource.azurerm_redis_cache[name]
 
     not common_lib.valid_key(resource, "minimum_tls_version")
+    not provider_tls_default_is_secure(input.document[i], resource)
 
 	result := {
 		"documentId": input.document[i].id,
@@ -44,4 +45,31 @@ CxPolicy[result] {
 		"remediation": "minimum_tls_version = \"1.2\"",
 		"remediationType": "addition",
 	}
+}
+
+# AzureRM 3.0 changed this default to TLS 1.2. Only use a provider
+# requirement from the same Terraform module.
+provider_tls_default_is_secure(doc, resource) {
+	reference := object.get(resource, "provider", "azurerm")
+	provider_name := split(trim_suffix(trim_prefix(reference, "${"), "}"), ".")[0]
+	provider_name == "azurerm"
+	module_dir := tf_lib.source_module_directory(doc.file)
+	config := input.document[_]
+	tf_lib.source_module_directory(config.file) == module_dir
+	constraint := azurerm_constraint(config)
+	bound := trim_space(split(constraint, ",")[_])
+	groups := regex.find_all_string_submatch_n(`^(?:~>|>=|>|=)?\s*([0-9]+)(?:\.[0-9]+){0,2}$`, bound, 1)
+	to_number(groups[0][1]) >= 3
+}
+
+azurerm_constraint(config) = constraint {
+	provider := config.terraform.required_providers.azurerm
+	is_string(provider)
+	constraint := provider
+} else = constraint {
+	provider := config.terraform.required_providers.azurerm
+	source := object.get(provider, "source", "hashicorp/azurerm")
+	source == {"hashicorp/azurerm", "registry.terraform.io/hashicorp/azurerm"}[_]
+	constraint := provider.version
+	is_string(constraint)
 }
