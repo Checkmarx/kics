@@ -33,6 +33,45 @@ When your pipeline executes, it will run this job. If KICS finds any issues, it 
 <img src="https://raw.githubusercontent.com/Checkmarx/kics/master/docs/img/kics_azure_pipelines_success.png" width="850">
 
 
+## Scan files changed in Git
+
+Some integrations, such as
+[MegaLinter 9.2's KICS runner in project mode](https://megalinter.io/9.2.0/descriptors/repository_kics/),
+pass the whole checkout to KICS. To scan only selected files, replace the
+project-mode KICS scan with a separate step that passes the changed paths
+explicitly.
+
+Run this example from the repository root with Git, Python 3, and KICS
+available. Fetch the target branch and the history needed to find its merge
+base with the current commit. Replace `origin/main` with that target branch.
+
+```sh
+python3 - origin/main <<'PYTHON'
+import csv
+import io
+import os
+import subprocess
+import sys
+
+base = sys.argv[1]
+diff = subprocess.check_output(
+    ["git", "diff", "--name-only", "--diff-filter=ACMR", "-z", f"{base}...HEAD", "--"]
+)
+paths = ["./" + os.fsdecode(name) for name in diff.split(b"\0") if name]
+if not paths:
+    print("No changed files to scan.")
+    sys.exit(0)
+
+value = io.StringIO()
+csv.writer(value, quoting=csv.QUOTE_ALL).writerow(paths)
+result = subprocess.run(["kics", "scan", "--path", value.getvalue().rstrip("\r\n")])
+sys.exit(result.returncode)
+PYTHON
+```
+
+Deleted files are omitted and renamed files use their new paths. A full-project
+scan can still report findings that depend on files outside this selection.
+
 ## View SARIF report in Azure DevOps pipelines
 
 It's also possible to view KICS results by publishing the SARIF report as a build artifact and installing the [SARIF Azure DevOps Extension](https://github.com/Microsoft/sarif-azuredevops-extension)
