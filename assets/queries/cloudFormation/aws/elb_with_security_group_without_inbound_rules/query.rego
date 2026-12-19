@@ -4,13 +4,14 @@ import data.generic.cloudformation as cf_lib
 import data.generic.common as common_lib
 
 CxPolicy[result] {
-	resource := input.document[i].Resources[name]
+	resources := input.document[i].Resources
+	resource := resources[name]
 
 	cf_lib.isLoadBalancer(resource)
 	securityGroup_name := cf_lib.get_name(resource.Properties.SecurityGroups[_])
 
-	not has_standalone_ingress(securityGroup_name)
-	value := withoutInboundRules(input.document[i].Resources[securityGroup_name], securityGroup_name)
+	not has_standalone_ingress(resources, securityGroup_name)
+	value := withoutInboundRules(resources[securityGroup_name], securityGroup_name)
 
 	result := {
 		"documentId": input.document[i].id,
@@ -24,8 +25,8 @@ CxPolicy[result] {
 	}
 }
 
-has_standalone_ingress(securityGroup_name) {
-	resource := input.document[_].Resources[j]
+has_standalone_ingress(resources, securityGroup_name) {
+	resource := resources[_]
 	resource.Type == "AWS::EC2::SecurityGroupIngress"
 	cf_lib.get_name(resource.Properties.GroupId) == securityGroup_name
 }
