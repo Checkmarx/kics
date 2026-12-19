@@ -13,6 +13,51 @@ import (
 	"github.com/stretchr/testify/require"
 )
 
+func TestAnalyzeAnsibleYAMLSelection(t *testing.T) {
+	dir := t.TempDir()
+	task := []byte("- ansible.builtin.debug:\n    msg: hello\n")
+	require.NoError(t, os.WriteFile(filepath.Join(dir, "task.yaml"), task, 0o600))
+	require.NoError(t, os.WriteFile(filepath.Join(dir, "task.yml"), task, 0o600))
+	require.NoError(t, os.WriteFile(filepath.Join(dir, "vars.yml"), []byte("message: hello\n"), 0o600))
+	require.NoError(t, os.WriteFile(filepath.Join(dir, "empty.yml"), []byte("# placeholder\n"), 0o600))
+	require.NoError(t, os.WriteFile(filepath.Join(dir, "configmap.yaml"),
+		[]byte("apiVersion: v1\nkind: ConfigMap\nmetadata:\n  name: example\n"), 0o600))
+	require.NoError(t, os.WriteFile(filepath.Join(dir, "script.sh"), []byte("#!/bin/sh\n"), 0o600))
+
+	for _, tt := range []struct {
+		name     string
+		selected []string
+		types    []string
+		excluded []string
+	}{
+		{
+			name: "Ansible alone", selected: []string{"AnSiBlE"}, types: []string{"ansible"},
+			excluded: []string{"configmap.yaml", "empty.yml", "script.sh"},
+		},
+		{
+			name: "automatic detection", selected: []string{""}, types: []string{"kubernetes"},
+			excluded: []string{"empty.yml", "script.sh", "task.yaml", "task.yml", "vars.yml"},
+		},
+		{
+			name: "multiple selected types", selected: []string{"ansible", "kubernetes"}, types: []string{"kubernetes"},
+			excluded: []string{"empty.yml", "script.sh", "task.yaml", "task.yml", "vars.yml"},
+		},
+	} {
+		t.Run(tt.name, func(t *testing.T) {
+			got, err := Analyze(&Analyzer{
+				Paths: []string{dir}, Types: tt.selected, ExcludeTypes: []string{""}, MaxFileSize: -1,
+			})
+			require.NoError(t, err)
+			require.ElementsMatch(t, tt.types, got.Types)
+			excluded := make([]string, 0, len(got.Exc))
+			for _, path := range got.Exc {
+				excluded = append(excluded, filepath.Base(path))
+			}
+			require.ElementsMatch(t, tt.excluded, excluded)
+		})
+	}
+}
+
 func TestAnalyzer_Analyze(t *testing.T) {
 	tests := []struct {
 		name                 string

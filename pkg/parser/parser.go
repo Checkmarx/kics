@@ -4,6 +4,7 @@ import (
 	"bytes"
 	"errors"
 	"os"
+	"path/filepath"
 	"strings"
 
 	"github.com/rs/zerolog/log"
@@ -92,13 +93,15 @@ func (c *Parser) CommentsCommands(filePath string, fileContent []byte) model.Com
 		commentsCommands := make(model.CommentsCommands)
 		commentToken := c.parsers.GetCommentToken()
 		if commentToken != "" {
+			extension := filepath.Ext(filePath)
+			isYAML := extension == ".yaml" || extension == ".yml"
 			lines := strings.Split(string(fileContent), "\n")
 			for _, line := range lines {
 				line = strings.TrimSpace(line)
 				if line == "" {
 					continue
 				}
-				if strings.HasSuffix(filePath, ".yaml") && strings.HasPrefix(line, "---") {
+				if isYAML && strings.HasPrefix(line, "---") {
 					continue
 				}
 

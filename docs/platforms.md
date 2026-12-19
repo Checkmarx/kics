@@ -4,7 +4,14 @@ KICS support scanning multiple technologies, in the next sections you will find 
 
 ## Ansible
 
-KICS supports scanning Ansible files with `.yaml` extension.
+KICS recognizes Ansible playbooks in both `.yaml` and `.yml` files.
+
+Use `kics scan --path ./playbooks --type Ansible` to include standalone task
+and variable files in an Ansible project. When you select only Ansible,
+KICS includes YAML documents in `.yaml` and `.yml` files that it does not
+recognize as another platform. When KICS detects platforms automatically or
+you select multiple platforms, it uses its usual Ansible content and path
+checks.
 
 KICS can decrypt Ansible Vault files on the fly. For that, you need to define the environment variable `ANSIBLE_VAULT_PASSWORD_FILE`.
 
