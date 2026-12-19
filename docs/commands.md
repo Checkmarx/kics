@@ -9,6 +9,7 @@ KICS has the following commands available:
 
 | Available Commands | Description                  |
 |--------------------|------------------------------|
+| analyze            | Determines the detected platforms of a certain project |
 | generate-id        | Generates uuid for query     |
 | help               | Help about any command       |
 | list-platforms     | List supported platforms     |
@@ -101,7 +102,7 @@ Usage:
 Usage:
   kics remediate [flags]
 
-The other commands have no further options.
+Use `kics analyze` to identify the platforms in a project. Specify the files or directories with the required `--analyze-path` flag. Use `--analyze-results` to choose where to save the JSON report. The default filename is `platforms.json`.
 
 ## Exclude Paths
 
