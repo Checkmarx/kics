@@ -1,0 +1,13 @@
+{
+  "id": "407920c9-bbbb-4c25-96b2-5f2b78c885b8",
+  "queryName": "Logic App Callback URL Exposed",
+  "severity": "HIGH",
+  "category": "Secret Management",
+  "descriptionText": "A Logic App trigger callback URL can contain a signature. Keep the callback value in a secure output or parameter. This query checks outputs and inline deployment inputs in ARM JSON templates, including templates compiled from Bicep.",
+  "descriptionUrl": "https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-securing-a-logic-app",
+  "platform": "AzureResourceManager",
+  "descriptionID": "407920c9",
+  "cloudProvider": "azure",
+  "cwe": "200",
+  "riskScore": "7.5"
+}
