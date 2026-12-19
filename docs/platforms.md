@@ -16,6 +16,14 @@ KICS supports scanning Ansible Configuration files with `.cfg` or `.conf` extens
 
 KICS supports scanning Ansible Inventory files with `.ini`, `.json` or `.yaml` extension.
 
+## Ansible variables and templates
+
+KICS scans playbooks without running the tasks. It reads Ansible template
+expressions as text. It does not evaluate variables assigned by a preceding
+`set_fact` task or expressions such as `{{ retention | default(14) }}`.
+A query that expects a number can report that text as invalid even when Ansible
+would resolve the expression to a valid number during execution.
+
 ## Azure Resource Manager
 
 KICS supports scanning Azure Resource Manager (ARM) templates with `.json` extension or Bicep files with `.bicep` extension.
