@@ -298,17 +298,35 @@ func testQuery(tb testing.TB, entry queryEntry, filesPath []string, expectedVuln
 	}
 }
 
+// vulnerabilityCompare sorts results so that expected and actual vulnerabilities can be compared one by one.
 func vulnerabilityCompare(vulnerabilitySlice []model.Vulnerability, i, j int) bool {
-	if vulnerabilitySlice[i].FileName != "" {
-		compareFile := strings.Compare(filepath.Base(vulnerabilitySlice[i].FileName), filepath.Base(vulnerabilitySlice[j].FileName))
-		if compareFile == 0 {
-			return vulnerabilitySlice[i].Line < vulnerabilitySlice[j].Line
-		} else if compareFile < 0 {
-			return true
+	a := vulnerabilitySlice[i]
+	b := vulnerabilitySlice[j]
+
+	// Expected entries may omit the file name; only compare it when it is set.
+	if a.FileName != "" {
+		if result := strings.Compare(filepath.Base(a.FileName), filepath.Base(b.FileName)); result != 0 {
+			return result < 0
 		}
-		return false
 	}
-	return vulnerabilitySlice[i].Line < vulnerabilitySlice[j].Line
+	if a.Line != b.Line {
+		return a.Line < b.Line
+	}
+
+	var keys [2][]string
+	for idx, v := range []model.Vulnerability{a, b} {
+		keys[idx] = []string{
+			v.SearchKey, v.SearchValue, v.ResourceType, v.ResourceName, v.QueryName,
+			v.KeyExpectedValue, v.KeyActualValue, string(v.IssueType), v.SimilarityID,
+		}
+	}
+	for k := range keys[0] {
+		if result := strings.Compare(keys[0][k], keys[1][k]); result != 0 {
+			return result < 0
+		}
+	}
+
+	return a.SearchLine < b.SearchLine
 }
 
 func validateQueryResultFields(tb testing.TB, vulnerabilities []model.Vulnerability) {
@@ -393,11 +411,20 @@ func requireEqualVulnerabilities(tb testing.TB, expected, actual []model.Vulnera
 		require.Equal(tb, expectedItem.Line, actualItem.Line, "Incorrect detected line for query %s \n%v\n---\n%v",
 			dir, filterFileNameAndLine(expected), filterFileNameAndLine(actual))
 		require.Equal(tb, expectedItem.Severity, actualItem.Severity, "Invalid severity for query %s", dir)
-		require.Equal(tb, expectedItem.QueryName, actualItem.QueryName, "Invalid query name for query %s :: %s", dir, actualItem.FileName)
+		require.Equal(tb, expectedItem.QueryName, actualItem.QueryName, "Invalid query name for query %s\n Expected: %s\n Actual: %s", dir, expectedItem.QueryName, actualItem.QueryName)
 		if expectedItem.Value != nil {
 			require.NotNil(tb, actualItem.Value)
 			require.Equal(tb, *expectedItem.Value, *actualItem.Value)
 		}
+		require.Equal(tb, expectedItem.ResourceType, actualItem.ResourceType, "Invalid resource type for query %s\n	Expected: %s\n	Actual: %s", dir, expectedItem.ResourceType, actualItem.ResourceType)
+		require.Equal(tb, expectedItem.ResourceName, actualItem.ResourceName, "Invalid resource name for query %s\n	Expected: %s\n	Actual: %s", dir, expectedItem.ResourceName, actualItem.ResourceName)
+		require.Equal(tb, expectedItem.SearchKey, actualItem.SearchKey, "Invalid searchKey for query %s\n Expected: %s\n Actual: %s", dir, expectedItem.SearchKey, actualItem.SearchKey)
+		require.Equal(tb, expectedItem.SearchValue, actualItem.SearchValue, "Invalid searchValue for query %s\n Expected: %s\n Actual: %s", dir, expectedItem.SearchValue, actualItem.SearchValue)
+		require.Equal(tb, expectedItem.KeyExpectedValue, actualItem.KeyExpectedValue, "Invalid expected value for query: %s\n Expected: %s\n Actual: %s", dir, expectedItem.KeyExpectedValue, actualItem.KeyExpectedValue)
+		require.Equal(tb, expectedItem.KeyActualValue, actualItem.KeyActualValue, "Invalid actual value for query: %s\n Expected: %s\n Actual: %s", dir, expectedItem.KeyActualValue, actualItem.KeyActualValue)
+		require.Equal(tb, expectedItem.IssueType, actualItem.IssueType, "Invalid issue type for query %s\n Expected[%s]: %s\n Actual[%s]: %s", dir, expectedItem.FileName, expectedItem.IssueType, actualItem.FileName, actualItem.IssueType)
+		require.Equal(tb, expectedItem.SimilarityID, actualItem.SimilarityID, "Invalid similarity id for query %s\n Expected: %s\n Actual: %s", dir, expectedItem.SimilarityID, actualItem.SimilarityID)
+		require.Equal(tb, expectedItem.SearchLine, actualItem.SearchLine, "Invalid search line for query %s\n Expected: %d\n Actual: %d", dir, expectedItem.SearchLine, actualItem.SearchLine)
 	}
 }
 

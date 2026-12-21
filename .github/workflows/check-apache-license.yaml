@@ -1,9 +1,6 @@
 name: check-apache-license
 on:
-  # zizmor: ignore[dangerous-triggers] needs secrets/write access to label & comment on PRs from forks;
-  # checkout never overrides ref, so it always checks out the trusted base branch, never the PR head,
-  # and no PR-supplied content is ever executed as code (only compared/sent as plain data)
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, edited, reopened]
     branches:
       - master
@@ -20,54 +17,31 @@ jobs:
     name: Check Apache License
     runs-on: cx-public-ubuntu-x64
     timeout-minutes: 1
-    permissions:
-      contents: read # for actions/checkout to fetch code
-      pull-requests: write # to read/write comments on the PR via GITHUB_TOKEN
     env:
       BODY: ${{ github.event.pull_request.body }}
       USERNAME: ${{ github.event.pull_request.user.login }}
-      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      REPOSITORY: ${{ github.repository }}
       PR_NUMBER: ${{ github.event.pull_request.number }}
     steps:
-    - name: Checkout code
-      uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
-      with:
-        persist-credentials: false
-        sparse-checkout: |
-          .github/scripts/pr-issue-info/apache-check.md
     - name: Check for Apache License
-      if: env.USERNAME != 'kicsbot' && env.USERNAME != 'dependabot[bot]'
       run: |
-        echo "$BODY" | grep -iPq "^I submit this contribution under the Apache-2.0 license.$" || echo "CHECK_FAILED=true" >> $GITHUB_ENV
-    - name: Check for comment tag
-      if: env.CHECK_FAILED != 'true'
-      run: |
-        comments=$(curl -s -H "Authorization: token "${GITHUB_TOKEN}"" \
-            -X GET "https://api.github.com/repos/"${REPOSITORY}"/issues/"${PR_NUMBER}"/comments")
-        if echo "$comments" | grep -q "apache_license"; then
-          echo "TAG_EXISTS=true" >> $GITHUB_ENV
-        else
-          echo "TAG_EXISTS=false" >> $GITHUB_ENV
+        result="pass"
+        if [[ "$USERNAME" != "kicsbot" && "$USERNAME" != "dependabot[bot]" ]]; then
+          echo "$BODY" | grep -iPq "^I submit this contribution under the Apache-2.0 license.$" || result="fail"
         fi
-    - name: Delete comment if license is fixed
-      if: env.TAG_EXISTS == 'true'
-      uses: step-security/actions-comment-pull-request@60cd38988a354b2d22b47612fb02a20e822d6048 # v3.0.2
+        echo "Result: $result"
+        INFO_DIR="$RUNNER_TEMP/pr-info"
+        mkdir -p "$INFO_DIR"
+        echo "$PR_NUMBER" > "$INFO_DIR/pr_number"
+        echo "$result" > "$INFO_DIR/result"
+        echo "CHECK_RESULT=$result" >> "$GITHUB_ENV"
+    - name: Save result for the comment workflow
+      uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
       with:
-        message: |
-          Deleting comment...
-        comment-tag: apache_license
-        mode: delete
-        github-token: ${{ secrets.GITHUB_TOKEN }}
-    - name: Add comment if no license
-      if: env.CHECK_FAILED == 'true'
-      uses: step-security/actions-comment-pull-request@60cd38988a354b2d22b47612fb02a20e822d6048 # v3.0.2
-      with:
-        file-path: .github/scripts/pr-issue-info/apache-check.md
-        comment-tag: apache_license
-        mode: recreate
-        create-if-not-exists: true
-        github-token: ${{ secrets.GITHUB_TOKEN }}
+        name: apache-license-result
+        path: ${{ runner.temp }}/pr-info/
+        retention-days: 1
     - name: Workflow failed
-      if: env.CHECK_FAILED == 'true'
-      run: exit 1
+      if: env.CHECK_RESULT == 'fail'
+      run: |
+        echo "::error::The PR description is missing the Apache license statement. Add this as the last line of the description, on its own line: I submit this contribution under the Apache-2.0 license."
+        exit 1

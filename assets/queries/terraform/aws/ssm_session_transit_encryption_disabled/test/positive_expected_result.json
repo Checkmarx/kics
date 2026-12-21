@@ -3,36 +3,90 @@
     "queryName": "SSM Session Transit Encryption Disabled",
     "severity": "MEDIUM",
     "line": 5,
-    "fileName": "positive1.tf"
+    "fileName": "positive1.tf",
+    "resourceType": "aws_ssm_document",
+    "resourceName": "test_document",
+    "searchKey": "aws_ssm_document[positive1].content",
+    "searchValue": "",
+    "expectedValue": "'inputs' should be defined and not null",
+    "actualValue": "'inputs' is undefined or null",
+    "issueType": "MissingAttribute",
+    "similarityID": "dd5aeb15543d03b5ba5233acd3787b7fde01e36168a02b8960f5b3b30791d5cd",
+    "searchLine": 5
   },
   {
     "queryName": "SSM Session Transit Encryption Disabled",
     "severity": "MEDIUM",
     "line": 5,
-    "fileName": "positive2.tf"
+    "fileName": "positive2.tf",
+    "resourceType": "aws_ssm_document",
+    "resourceName": "test_document",
+    "searchKey": "aws_ssm_document[positive2].content",
+    "searchValue": "",
+    "expectedValue": "'inputs.kmsKeyId' should be defined and not null",
+    "actualValue": "'inputs.kmsKeyId' is undefined or null",
+    "issueType": "MissingAttribute",
+    "similarityID": "942235e4ff9395317b7aae600d5b433b5363b4650f38bd5473cd3fc1095cd4a1",
+    "searchLine": 5
   },
   {
     "queryName": "SSM Session Transit Encryption Disabled",
     "severity": "MEDIUM",
     "line": 9,
-    "fileName": "positive3.tf"
+    "fileName": "positive3.tf",
+    "resourceType": "aws_ssm_document",
+    "resourceName": "test_document",
+    "searchKey": "aws_ssm_document[positive3].content",
+    "searchValue": "",
+    "expectedValue": "'inputs.kmsKeyId' should be defined and not null",
+    "actualValue": "'inputs.kmsKeyId' is undefined or null",
+    "issueType": "MissingAttribute",
+    "similarityID": "b99df4778fd28778e5cb7ea8f7c23cedd812669bd6058669a72f3dcc0cfaeb6c",
+    "searchLine": 9
   },
   {
     "queryName": "SSM Session Transit Encryption Disabled",
     "severity": "MEDIUM",
     "line": 10,
-    "fileName": "positive4.tf"
+    "fileName": "positive4.tf",
+    "resourceType": "aws_ssm_document",
+    "resourceName": "test_document",
+    "searchKey": "aws_ssm_document[positive4].content",
+    "searchValue": "",
+    "expectedValue": "'inputs.kmsKeyId' should be defined and not null",
+    "actualValue": "'inputs.kmsKeyId' is undefined or null",
+    "issueType": "MissingAttribute",
+    "similarityID": "abd1a4e64e50af8f8ce273c2f99ecf3af8b02788b5a35cfe083e7c039fb30769",
+    "searchLine": 10
   },
   {
     "queryName": "SSM Session Transit Encryption Disabled",
     "severity": "MEDIUM",
     "line": 10,
-    "fileName": "positive5.tf"
+    "fileName": "positive5.tf",
+    "resourceType": "aws_ssm_document",
+    "resourceName": "test_document",
+    "searchKey": "aws_ssm_document[positive5].content",
+    "searchValue": "",
+    "expectedValue": "'inputs.kmsKeyId' should be defined and not null",
+    "actualValue": "'inputs.kmsKeyId' is undefined or null",
+    "issueType": "MissingAttribute",
+    "similarityID": "82eed351638d94939c59860a01a1cb0e5caa5258fea9eaee1a330d84e00ea9ac",
+    "searchLine": 10
   },
   {
     "queryName": "SSM Session Transit Encryption Disabled",
     "severity": "MEDIUM",
     "line": 10,
-    "fileName": "positive6.tf"
+    "fileName": "positive6.tf",
+    "resourceType": "aws_ssm_document",
+    "resourceName": "test_document",
+    "searchKey": "aws_ssm_document[positive6].content",
+    "searchValue": "",
+    "expectedValue": "'inputs.kmsKeyId' should be defined and not null",
+    "actualValue": "'inputs.kmsKeyId' is undefined or null",
+    "issueType": "MissingAttribute",
+    "similarityID": "a81cd28a5508dee91cdb19b2af5d9797561eb75bf02ea962b8ce32abbf5884ad",
+    "searchLine": 10
   }
 ]
