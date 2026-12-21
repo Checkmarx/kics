@@ -183,7 +183,41 @@ When the flag `--include-queries` is not used, the Password and Secrets query is
 ##### New Rules Addition
 If you want to use your own rules, you can point the path through the flag `--secrets-regexes-path`. KICS is prepared for two cases:
 - only the use of the user's rule (through the flag `--secrets-regexes-path`)
-- the use of the user's rules plus all KICS rules (through the flag `--secrets-regexes-path` and `--include-queries`, which should point to the Passwords and Secrets query ID)
+- the use of the user's rules plus the built-in detection rules (through `--secrets-regexes-path` and `--include-queries` with the Passwords and Secrets query ID)
+
+##### Excluding Azure App Service Key Vault references
+
+A custom file containing only `allowRules` supplies zero detection rules on
+its own. To keep the full scan, built-in detection rules, and built-in global
+exceptions, add the following entry to `allowRules` in a copy of the shipped
+`regex_rules.json`. Pass the resulting file to `--secrets-regexes-path`.
+
+The pattern targets an unversioned named Key Vault reference on its own
+Terraform assignment line. Put each app setting on a separate line.
+[Azure App Service Key Vault reference formats](https://learn.microsoft.com/en-us/azure/app-service/app-service-key-vault-references#reference-syntax)
+
+```json
+{
+  "allowRules": [
+    {
+      "description": "Allow Azure App Service named Key Vault references on a dedicated line",
+      "regex": "^[ \\t]*(\"[A-Za-z0-9_-]+\"|[A-Za-z_][A-Za-z0-9_-]*)[ \\t]*=[ \\t]*\"@Microsoft\\.KeyVault\\(VaultName=[A-Za-z0-9-]+;SecretName=[A-Za-z0-9-]+\\)\"[ \\t]*,?[ \\t\\r]*$"
+    }
+  ]
+}
+```
+
+For a secrets-only scan, save the example as `key-vault-allow-rules.json` and
+include the aggregate Passwords and Secrets query.
+
+```bash
+kics scan --path ./terraform \
+  --secrets-regexes-path ./key-vault-allow-rules.json \
+  --include-queries a88baa34-e2ad-44ea-ad6f-8cac87bc7c71
+```
+
+This command loads the built-in detection rules and their per-rule
+exceptions. Its global exceptions come from the supplied configuration.
 
 #### Entropies
 
