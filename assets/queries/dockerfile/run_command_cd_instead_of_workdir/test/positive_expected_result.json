@@ -1,80 +1,197 @@
 [
-	{
-		"queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
-		"severity": "LOW",
-		"line": 3,
-		"fileName": "positive1.dockerfile"
-	},
-	{
-		"queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
-		"severity": "LOW",
-		"line": 9,
-		"fileName": "positive1.dockerfile"
-	},
-	{
-		"queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
-		"severity": "LOW",
-		"line": 15,
-		"fileName": "positive1.dockerfile"
-	},
-	{
-		"queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
-		"severity": "LOW",
-		"line": 3,
-		"fileName": "positive2.dockerfile"
-	},
-	{
-		"queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
-		"severity": "LOW",
-		"line": 9,
-		"fileName": "positive2.dockerfile"
-	},
-	{
-		"queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
-		"severity": "LOW",
-		"line": 15,
-		"fileName": "positive2.dockerfile"
-	},
-	{
-		"queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
-		"severity": "LOW",
-		"line": 4,
-		"fileName": "positive3.dockerfile"
-	},
-	{
-		"queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
-		"severity": "LOW",
-		"line": 5,
-		"fileName": "positive3.dockerfile"
-	},
-	{
-		"queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
-		"severity": "LOW",
-		"line": 8,
-		"fileName": "positive3.dockerfile"
-	},
-	{
-		"queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
-		"severity": "LOW",
-		"line": 9,
-		"fileName": "positive3.dockerfile"
-	},
-	{
-		"queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
-		"severity": "LOW",
-		"line": 10,
-		"fileName": "positive3.dockerfile"
-	},
-	{
-		"queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
-		"severity": "LOW",
-		"line": 11,
-		"fileName": "positive3.dockerfile"
-	},
-	{
-		"queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
-		"severity": "LOW",
-		"line": 13,
-		"fileName": "positive3.dockerfile"
-	}
+  {
+    "queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
+    "severity": "LOW",
+    "line": 3,
+    "fileName": "positive1.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{nginx}}.RUN={{cd /../share/nginx/html}}",
+    "searchValue": "/../share/nginx/html",
+    "expectedValue": "Using WORKDIR to change directory",
+    "actualValue": "RUN cd /../share/nginx/html'",
+    "issueType": "IncorrectValue",
+    "similarityID": "832bac485f2db4cc5115e88a3ad641bb5a8e95c7f0c07543a648fc4aa4dfc1ef",
+    "searchLine": 3
+  },
+  {
+    "queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
+    "severity": "LOW",
+    "line": 9,
+    "fileName": "positive1.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{nginx(1)}}.RUN={{cd ../share/nginx/html}}",
+    "searchValue": "../share/nginx/html",
+    "expectedValue": "Using WORKDIR to change directory",
+    "actualValue": "RUN cd ../share/nginx/html'",
+    "issueType": "IncorrectValue",
+    "similarityID": "a71d7a5c27490c74ad5caca5915c89b296e19f3b7229c64f11cd3414ca53ff0c",
+    "searchLine": 9
+  },
+  {
+    "queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
+    "severity": "LOW",
+    "line": 15,
+    "fileName": "positive1.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{nginx(2)}}.RUN={{cd /usr/../share/nginx/html}}",
+    "searchValue": "/usr/../share/nginx/html",
+    "expectedValue": "Using WORKDIR to change directory",
+    "actualValue": "RUN cd /usr/../share/nginx/html'",
+    "issueType": "IncorrectValue",
+    "similarityID": "1b55d58b9044e66eab38441692d0d0ff403e3149f7c6ea02e90c47bdd16ab373",
+    "searchLine": 15
+  },
+  {
+    "queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
+    "severity": "LOW",
+    "line": 3,
+    "fileName": "positive2.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "from={{nginx}}.run={{cd /../share/nginx/html}}",
+    "searchValue": "/../share/nginx/html",
+    "expectedValue": "Using WORKDIR to change directory",
+    "actualValue": "RUN cd /../share/nginx/html'",
+    "issueType": "IncorrectValue",
+    "similarityID": "2b97102d7524fe4e969a5493b84451660d59fc57fae98b6ff17d57f8d8e1e32c",
+    "searchLine": 3
+  },
+  {
+    "queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
+    "severity": "LOW",
+    "line": 9,
+    "fileName": "positive2.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "from={{nginx(1)}}.run={{cd ../share/nginx/html}}",
+    "searchValue": "../share/nginx/html",
+    "expectedValue": "Using WORKDIR to change directory",
+    "actualValue": "RUN cd ../share/nginx/html'",
+    "issueType": "IncorrectValue",
+    "similarityID": "97045c8be781ed464ce2ae802a1313ec7dfb3edf9050d3cb84f33036b835d35c",
+    "searchLine": 9
+  },
+  {
+    "queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
+    "severity": "LOW",
+    "line": 15,
+    "fileName": "positive2.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "from={{nginx(2)}}.run={{cd /usr/../share/nginx/html}}",
+    "searchValue": "/usr/../share/nginx/html",
+    "expectedValue": "Using WORKDIR to change directory",
+    "actualValue": "RUN cd /usr/../share/nginx/html'",
+    "issueType": "IncorrectValue",
+    "similarityID": "c0e091bd7647ad83d6fff713bbd7a600b72901c593ca26aa82c0361e0897f95e",
+    "searchLine": 15
+  },
+  {
+    "queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
+    "severity": "LOW",
+    "line": 4,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{alpine:3.19}}.RUN={{cd src}}",
+    "searchValue": "src",
+    "expectedValue": "Using WORKDIR to change directory",
+    "actualValue": "RUN cd src'",
+    "issueType": "IncorrectValue",
+    "similarityID": "257d366b3b581df716af6e53a07439d199c931b334f2fc5d1d1eef2a17e036d2",
+    "searchLine": 4
+  },
+  {
+    "queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
+    "severity": "LOW",
+    "line": 5,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{alpine:3.19}}.RUN={{cd src}}",
+    "searchValue": "src",
+    "expectedValue": "Using WORKDIR to change directory",
+    "actualValue": "RUN cd src'",
+    "issueType": "IncorrectValue",
+    "similarityID": "0aaeaed76d80532c48c00d529f7135f154b41e9290ac2ca5494d1820bb3def88",
+    "searchLine": 5
+  },
+  {
+    "queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
+    "severity": "LOW",
+    "line": 8,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{alpine:3.19}}.RUN={{cd lib}}",
+    "searchValue": "lib",
+    "expectedValue": "Using WORKDIR to change directory",
+    "actualValue": "RUN cd lib'",
+    "issueType": "IncorrectValue",
+    "similarityID": "fcebe1f035535a9792bb5e437c4a080fe5266c328d4d611819b8d9b381fa5534",
+    "searchLine": 8
+  },
+  {
+    "queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
+    "severity": "LOW",
+    "line": 9,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{alpine:3.19}}.RUN={{cd lib}}",
+    "searchValue": "lib",
+    "expectedValue": "Using WORKDIR to change directory",
+    "actualValue": "RUN cd lib'",
+    "issueType": "IncorrectValue",
+    "similarityID": "af965f509afcc69834b010d4c01da83238f782da82fcb0965e773b58835842b4",
+    "searchLine": 9
+  },
+  {
+    "queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
+    "severity": "LOW",
+    "line": 10,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{alpine:3.19}}.RUN={{cd bin}}",
+    "searchValue": "bin",
+    "expectedValue": "Using WORKDIR to change directory",
+    "actualValue": "RUN cd bin'",
+    "issueType": "IncorrectValue",
+    "similarityID": "809ebd54e2733626a4429864eecd4b108bf455ccc5705e60d8901c96c814ec99",
+    "searchLine": 10
+  },
+  {
+    "queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
+    "severity": "LOW",
+    "line": 11,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{alpine:3.19}}.RUN={{cd bin}}",
+    "searchValue": "bin",
+    "expectedValue": "Using WORKDIR to change directory",
+    "actualValue": "RUN cd bin'",
+    "issueType": "IncorrectValue",
+    "similarityID": "fb8e53ba1f7d5c2e2b0c5931d8d4897fee97172da4382be17d9a8f45f2e8af87",
+    "searchLine": 11
+  },
+  {
+    "queryName": "RUN Instruction Using 'cd' Instead of WORKDIR",
+    "severity": "LOW",
+    "line": 13,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{alpine:3.19}}.RUN={{cd bin}}",
+    "searchValue": "bin",
+    "expectedValue": "Using WORKDIR to change directory",
+    "actualValue": "RUN cd bin'",
+    "issueType": "IncorrectValue",
+    "similarityID": "e0cbe37dc1e28aa9d3eaeddbdea3c981d4c36f5308bccbdb4053f32f5e827b6d",
+    "searchLine": 13
+  }
 ]

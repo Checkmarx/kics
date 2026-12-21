@@ -1,26 +1,62 @@
 [
-	{
-		"queryName": "MAINTAINER Instruction Being Used",
-		"severity": "LOW",
-		"line": 4,
-		"fileName": "positive1.dockerfile"
-	},
-	{
-		"queryName": "MAINTAINER Instruction Being Used",
-		"severity": "LOW",
-		"line": 4,
-		"fileName": "positive2.dockerfile"
-	},
-	{
-		"queryName": "MAINTAINER Instruction Being Used",
-		"severity": "LOW",
-		"line": 2,
-		"fileName": "positive3.dockerfile"
-	},
-	{
-		"queryName": "MAINTAINER Instruction Being Used",
-		"severity": "LOW",
-		"line": 3,
-		"fileName": "positive3.dockerfile"
-	}
+  {
+    "queryName": "MAINTAINER Instruction Being Used",
+    "severity": "LOW",
+    "line": 4,
+    "fileName": "positive1.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{alpine:3.5}}.MAINTAINER={{\"SvenDowideit@home.org.au\"}}",
+    "searchValue": "\"SvenDowideit@home.org.au\"",
+    "expectedValue": "Maintainer instruction being used in Label 'LABEL maintainer=\"SvenDowideit@home.org.au\"'",
+    "actualValue": "Maintainer instruction not being used in Label 'MAINTAINER \"SvenDowideit@home.org.au\"'",
+    "issueType": "IncorrectValue",
+    "similarityID": "85c026506127823f4f86cca6c022566d3c25715f91c4b6014e6f3789f48c372f",
+    "searchLine": 4
+  },
+  {
+    "queryName": "MAINTAINER Instruction Being Used",
+    "severity": "LOW",
+    "line": 4,
+    "fileName": "positive2.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "from={{alpine:3.5}}.maintainer={{\"SvenDowideit@home.org.au\"}}",
+    "searchValue": "\"SvenDowideit@home.org.au\"",
+    "expectedValue": "Maintainer instruction being used in Label 'LABEL maintainer=\"SvenDowideit@home.org.au\"'",
+    "actualValue": "Maintainer instruction not being used in Label 'MAINTAINER \"SvenDowideit@home.org.au\"'",
+    "issueType": "IncorrectValue",
+    "similarityID": "bc8b8071117b4c4072407e91ea4611c8808b92be3e567260cb1aa9f67d1a62b2",
+    "searchLine": 4
+  },
+  {
+    "queryName": "MAINTAINER Instruction Being Used",
+    "severity": "LOW",
+    "line": 2,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{alpine:3.19}}.MAINTAINER={{admin}}",
+    "searchValue": "admin",
+    "expectedValue": "Maintainer instruction being used in Label 'LABEL maintainer=admin'",
+    "actualValue": "Maintainer instruction not being used in Label 'MAINTAINER admin'",
+    "issueType": "IncorrectValue",
+    "similarityID": "63a0747f61c86f5ff39b158842eb41c01f36dfbeeab1b6e1a65b5f2b7a7b13cc",
+    "searchLine": 2
+  },
+  {
+    "queryName": "MAINTAINER Instruction Being Used",
+    "severity": "LOW",
+    "line": 3,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{alpine:3.19}}.MAINTAINER={{admin}}",
+    "searchValue": "admin",
+    "expectedValue": "Maintainer instruction being used in Label 'LABEL maintainer=admin'",
+    "actualValue": "Maintainer instruction not being used in Label 'MAINTAINER admin'",
+    "issueType": "IncorrectValue",
+    "similarityID": "9c189f194a677616f674d5abf86b4b4e549414ae6bc4a404c1debfbcffbc1b51",
+    "searchLine": 3
+  }
 ]

@@ -1,0 +1,109 @@
+name: check-apache-license-comment
+on:
+  # zizmor: ignore[dangerous-triggers] privileged half of check-apache-license: it needs write access to comment on PRs from forks.
+  # workflow_run always runs this file from the default branch, the checkout never overrides ref (base branch only),
+  # and nothing from the PR is executed: the artifact is read as plain data (a PR number and a literal pass/fail),
+  # both values are validated, and the PR number is only trusted if that PR's head commit is the commit the check ran on.
+  workflow_run:
+    workflows: [check-apache-license]
+    types: [completed]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-apache-license-comment-${{ github.event.workflow_run.head_sha }}
+  cancel-in-progress: true
+
+jobs:
+  comment:
+    name: Comment Apache License Result
+    # Skip cancelled runs (a newer run replaced them) and runs that failed before saving a result.
+    if: >-
+      github.event.workflow_run.event == 'pull_request' &&
+      (github.event.workflow_run.conclusion == 'success' || github.event.workflow_run.conclusion == 'failure')
+    runs-on: cx-public-ubuntu-x64
+    timeout-minutes: 2
+    permissions:
+      contents: read # for actions/checkout to fetch the comment text from the default branch
+      actions: read # to download the artifact of the triggering run
+      pull-requests: write # to read/write comments on the PR via GITHUB_TOKEN
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      REPOSITORY: ${{ github.repository }}
+      HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      with:
+        persist-credentials: false
+        sparse-checkout: |
+          .github/scripts/pr-issue-info/apache-check.md
+    - name: Download check result
+      uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c #v8.0.1
+      with:
+        name: apache-license-result
+        path: ${{ runner.temp }}/pr-info
+        run-id: ${{ github.event.workflow_run.id }}
+        github-token: ${{ secrets.GITHUB_TOKEN }}
+    - name: Install JQ
+      run: sudo apt-get install -y jq
+    - name: Read and verify check result
+      id: pr
+      run: | # zizmor: ignore[github-env] only validated values are written to GITHUB_OUTPUT: a number and a literal "pass"/"fail"
+        INFO_DIR="$RUNNER_TEMP/pr-info"
+        pr_number=$(head -n 1 "$INFO_DIR/pr_number")
+        result=$(head -n 1 "$INFO_DIR/result")
+        if [[ ! "$pr_number" =~ ^[0-9]+$ ]]; then
+          echo "::error::Invalid PR number in the artifact."
+          exit 1
+        fi
+        if [[ "$result" != "pass" && "$result" != "fail" ]]; then
+          echo "::error::Invalid check result in the artifact."
+          exit 1
+        fi
+        pr_head_sha=$(curl -sf -H "Authorization: token ${GITHUB_TOKEN}" -H "Accept: application/vnd.github.v3+json" \
+            "https://api.github.com/repos/${REPOSITORY}/pulls/${pr_number}" | jq -r '.head.sha')
+        if [[ "$pr_head_sha" != "$HEAD_SHA" ]]; then
+          echo "::notice::PR #${pr_number} head is ${pr_head_sha}, not ${HEAD_SHA}: a newer push will update the comment, skipping."
+          echo "proceed=false" >> "$GITHUB_OUTPUT"
+          exit 0
+        fi
+        echo "PR #${pr_number}: ${result}"
+        {
+          echo "proceed=true"
+          echo "number=${pr_number}"
+          echo "result=${result}"
+        } >> "$GITHUB_OUTPUT"
+    - name: Check for comment tag
+      if: steps.pr.outputs.proceed == 'true' && steps.pr.outputs.result == 'pass'
+      env:
+        PR_NUMBER: ${{ steps.pr.outputs.number }}
+      run: |
+        comments=$(curl -s -H "Authorization: token ${GITHUB_TOKEN}" \
+            -X GET "https://api.github.com/repos/${REPOSITORY}/issues/${PR_NUMBER}/comments")
+        if echo "$comments" | grep -q "apache_license"; then
+          echo "TAG_EXISTS=true" >> "$GITHUB_ENV"
+        else
+          echo "TAG_EXISTS=false" >> "$GITHUB_ENV"
+        fi
+    - name: Delete comment if license is fixed
+      if: steps.pr.outputs.proceed == 'true' && env.TAG_EXISTS == 'true'
+      uses: step-security/actions-comment-pull-request@60cd38988a354b2d22b47612fb02a20e822d6048 # v3.0.2
+      with:
+        message: |
+          Deleting comment...
+        comment-tag: apache_license
+        mode: delete
+        pr-number: ${{ steps.pr.outputs.number }}
+        github-token: ${{ secrets.GITHUB_TOKEN }}
+    - name: Add comment if no license
+      if: steps.pr.outputs.proceed == 'true' && steps.pr.outputs.result == 'fail'
+      uses: step-security/actions-comment-pull-request@60cd38988a354b2d22b47612fb02a20e822d6048 # v3.0.2
+      with:
+        file-path: .github/scripts/pr-issue-info/apache-check.md
+        comment-tag: apache_license
+        mode: recreate
+        create-if-not-exists: true
+        pr-number: ${{ steps.pr.outputs.number }}
+        github-token: ${{ secrets.GITHUB_TOKEN }}

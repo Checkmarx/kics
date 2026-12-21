@@ -1,92 +1,227 @@
 [
-	{
-		"queryName": "Update Instruction Alone",
-		"severity": "LOW",
-		"line": 3,
-		"fileName": "positive1.dockerfile"
-	},
-	{
-		"queryName": "Update Instruction Alone",
-		"severity": "LOW",
-		"line": 3,
-		"fileName": "positive2.dockerfile"
-	},
-	{
-		"queryName": "Update Instruction Alone",
-		"severity": "LOW",
-		"line": 3,
-		"fileName": "positive3.dockerfile"
-	},
-	{
-		"queryName": "Update Instruction Alone",
-		"severity": "LOW",
-		"line": 3,
-		"fileName": "positive4.dockerfile"
-	},
-	{
-		"queryName": "Update Instruction Alone",
-		"severity": "LOW",
-		"line": 3,
-		"fileName": "positive5.dockerfile"
-	},
-	{
-		"queryName": "Update Instruction Alone",
-		"severity": "LOW",
-		"line": 3,
-		"fileName": "positive6.dockerfile"
-	},
-	{
-		"queryName": "Update Instruction Alone",
-		"severity": "LOW",
-		"line": 3,
-		"fileName": "positive7.dockerfile"
-	},
-	{
-		"queryName": "Update Instruction Alone",
-		"severity": "LOW",
-		"line": 3,
-		"fileName": "positive8.dockerfile"
-	},
-	{
-		"queryName": "Update Instruction Alone",
-		"severity": "LOW",
-		"line": 5,
-		"fileName": "positive9.dockerfile"
-	},
-	{
-		"queryName": "Update Instruction Alone",
-		"severity": "LOW",
-		"line": 6,
-		"fileName": "positive9.dockerfile"
-	},
-	{
-		"queryName": "Update Instruction Alone",
-		"severity": "LOW",
-		"line": 12,
-		"fileName": "positive9.dockerfile"
-	},
-	{
-		"queryName": "Update Instruction Alone",
-		"severity": "LOW",
-		"line": 13,
-		"fileName": "positive9.dockerfile"
-	},
-	{
-		"queryName": "Update Instruction Alone",
-		"severity": "LOW",
-		"line": 17,
-		"fileName": "positive9.dockerfile"
-	},
-	{
-		"queryName": "Update Instruction Alone",
-		"severity": "LOW",
-		"line": 18,
-		"fileName": "positive9.dockerfile"
-	},
-	{
-		"queryName": "Update Instruction Alone",
-		"severity": "LOW",
-		"line": 20,
-		"fileName": "positive9.dockerfile"
-	}
+  {
+    "queryName": "Update Instruction Alone",
+    "severity": "LOW",
+    "line": 3,
+    "fileName": "positive1.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{alpine:latest}}.RUN={{apk add nginx}}",
+    "searchValue": "apk add nginx",
+    "expectedValue": "Instruction 'RUN apk [\"add\"]' should be combined with 'RUN apk [\"update\"]' in the same 'RUN' statement",
+    "actualValue": "Instruction 'RUN apk [\"add\"]' isn't combined with 'RUN apk [\"update\"] in the same 'RUN' statement",
+    "issueType": "IncorrectValue",
+    "similarityID": "4dc78cfa05668069b3ce392c1630edebdedb5e5ff2e19447e1e671f9018b9e03",
+    "searchLine": 3
+  },
+  {
+    "queryName": "Update Instruction Alone",
+    "severity": "LOW",
+    "line": 3,
+    "fileName": "positive2.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{opensuse:latest}}.RUN={{zypper install nginx}}",
+    "searchValue": "zypper install nginx",
+    "expectedValue": "Instruction 'RUN zypper [\"install\"]' should be combined with 'RUN zypper [\"refresh\"]' in the same 'RUN' statement",
+    "actualValue": "Instruction 'RUN zypper [\"install\"]' isn't combined with 'RUN zypper [\"refresh\"] in the same 'RUN' statement",
+    "issueType": "IncorrectValue",
+    "similarityID": "c23b716f10f49adf048ed145dbd70f86d18ec3382ca13fa38dbcc63f2a3794f8",
+    "searchLine": 3
+  },
+  {
+    "queryName": "Update Instruction Alone",
+    "severity": "LOW",
+    "line": 3,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{debian:latest}}.RUN={{apt install nginx}}",
+    "searchValue": "apt install nginx",
+    "expectedValue": "Instruction 'RUN apt [\"install\"]' should be combined with 'RUN apt [\"update\"]' in the same 'RUN' statement",
+    "actualValue": "Instruction 'RUN apt [\"install\"]' isn't combined with 'RUN apt [\"update\"] in the same 'RUN' statement",
+    "issueType": "IncorrectValue",
+    "similarityID": "027c9d59e14c40596f1abc2855fa44342558a10405cbf474831990200cd31cfe",
+    "searchLine": 3
+  },
+  {
+    "queryName": "Update Instruction Alone",
+    "severity": "LOW",
+    "line": 3,
+    "fileName": "positive4.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{centos:latest}}.RUN={{yum install nginx}}",
+    "searchValue": "yum install nginx",
+    "expectedValue": "Instruction 'RUN yum [\"install\"]' should be combined with 'RUN yum [\"update\"]' in the same 'RUN' statement",
+    "actualValue": "Instruction 'RUN yum [\"install\"]' isn't combined with 'RUN yum [\"update\"] in the same 'RUN' statement",
+    "issueType": "IncorrectValue",
+    "similarityID": "4b4ccbbc416873353d1808ae50b0abd617b99396bdf88ed2fe2f88ec06367aef",
+    "searchLine": 3
+  },
+  {
+    "queryName": "Update Instruction Alone",
+    "severity": "LOW",
+    "line": 3,
+    "fileName": "positive5.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{fedora:latest}}.RUN={{dnf install nginx}}",
+    "searchValue": "dnf install nginx",
+    "expectedValue": "Instruction 'RUN dnf [\"install\"]' should be combined with 'RUN dnf [\"update\"]' in the same 'RUN' statement",
+    "actualValue": "Instruction 'RUN dnf [\"install\"]' isn't combined with 'RUN dnf [\"update\"] in the same 'RUN' statement",
+    "issueType": "IncorrectValue",
+    "similarityID": "419df48aabd352c1a3044e204ece4098c3664bba09ef843800b38003aad7a5ef",
+    "searchLine": 3
+  },
+  {
+    "queryName": "Update Instruction Alone",
+    "severity": "LOW",
+    "line": 3,
+    "fileName": "positive6.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{archlinux:latest}}.RUN={{pacman -S nginx}}",
+    "searchValue": "pacman -S nginx",
+    "expectedValue": "Instruction 'RUN pacman [\"-S\"]' should be combined with 'RUN pacman [\"-Syu\"]' in the same 'RUN' statement",
+    "actualValue": "Instruction 'RUN pacman [\"-S\"]' isn't combined with 'RUN pacman [\"-Syu\"] in the same 'RUN' statement",
+    "issueType": "IncorrectValue",
+    "similarityID": "7ee75e7b342f80cf6f41a97ef7290a2dae8032303fc13b746fc5987dbd29ac92",
+    "searchLine": 3
+  },
+  {
+    "queryName": "Update Instruction Alone",
+    "severity": "LOW",
+    "line": 3,
+    "fileName": "positive7.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{ubuntu:18.04}}.RUN={{apt-get install -y --no-install-recommends mysql-client     && rm -rf /var/lib/apt/lists/*}}",
+    "searchValue": "apt-get install -y --no-install-recommends mysql-client     && rm -rf /var/lib/apt/lists/*",
+    "expectedValue": "Instruction 'RUN apt-get [\"install\", \"source-install\", \"reinstall\"]' should be combined with 'RUN apt-get [\"update\"]' in the same 'RUN' statement",
+    "actualValue": "Instruction 'RUN apt-get [\"install\", \"source-install\", \"reinstall\"]' isn't combined with 'RUN apt-get [\"update\"] in the same 'RUN' statement",
+    "issueType": "IncorrectValue",
+    "similarityID": "4e53e44dc4f5c20b9bf19d70853d32db7bdffd1afd0127b7260ca12dfed5d14e",
+    "searchLine": 3
+  },
+  {
+    "queryName": "Update Instruction Alone",
+    "severity": "LOW",
+    "line": 3,
+    "fileName": "positive8.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "from={{alpine:latest}}.run={{apk add nginx}}",
+    "searchValue": "apk add nginx",
+    "expectedValue": "Instruction 'RUN apk [\"add\"]' should be combined with 'RUN apk [\"update\"]' in the same 'RUN' statement",
+    "actualValue": "Instruction 'RUN apk [\"add\"]' isn't combined with 'RUN apk [\"update\"] in the same 'RUN' statement",
+    "issueType": "IncorrectValue",
+    "similarityID": "6d333f62c1b342d8294a1c83de88d29169973a17b338f8ee8e854512ce859be5",
+    "searchLine": 3
+  },
+  {
+    "queryName": "Update Instruction Alone",
+    "severity": "LOW",
+    "line": 5,
+    "fileName": "positive9.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{ubuntu:22.04}}.RUN={{apt-get install -y curl}}",
+    "searchValue": "apt-get install -y curl",
+    "expectedValue": "Instruction 'RUN apt-get [\"install\", \"source-install\", \"reinstall\"]' should be combined with 'RUN apt-get [\"update\"]' in the same 'RUN' statement",
+    "actualValue": "Instruction 'RUN apt-get [\"install\", \"source-install\", \"reinstall\"]' isn't combined with 'RUN apt-get [\"update\"] in the same 'RUN' statement",
+    "issueType": "IncorrectValue",
+    "similarityID": "a8d579f661e086ea4be821e5637d5a05f10596b4cb6894f467e857847d60c602",
+    "searchLine": 5
+  },
+  {
+    "queryName": "Update Instruction Alone",
+    "severity": "LOW",
+    "line": 6,
+    "fileName": "positive9.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{ubuntu:22.04}}.RUN={{apt-get install -y curl}}",
+    "searchValue": "apt-get install -y curl",
+    "expectedValue": "Instruction 'RUN apt-get [\"install\", \"source-install\", \"reinstall\"]' should be combined with 'RUN apt-get [\"update\"]' in the same 'RUN' statement",
+    "actualValue": "Instruction 'RUN apt-get [\"install\", \"source-install\", \"reinstall\"]' isn't combined with 'RUN apt-get [\"update\"] in the same 'RUN' statement",
+    "issueType": "IncorrectValue",
+    "similarityID": "6905606a97097c9032c74c737de8e28ff9c87c57c525ac7f3655070a60b1ffbe",
+    "searchLine": 6
+  },
+  {
+    "queryName": "Update Instruction Alone",
+    "severity": "LOW",
+    "line": 12,
+    "fileName": "positive9.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{ubuntu:20.04}}.RUN={{apt-get install -y wget}}",
+    "searchValue": "apt-get install -y wget",
+    "expectedValue": "Instruction 'RUN apt-get [\"install\", \"source-install\", \"reinstall\"]' should be combined with 'RUN apt-get [\"update\"]' in the same 'RUN' statement",
+    "actualValue": "Instruction 'RUN apt-get [\"install\", \"source-install\", \"reinstall\"]' isn't combined with 'RUN apt-get [\"update\"] in the same 'RUN' statement",
+    "issueType": "IncorrectValue",
+    "similarityID": "97dd6b124bdae1b51801afe76ac96e8150015cdd0a85e9cdbe3262a628f51d38",
+    "searchLine": 12
+  },
+  {
+    "queryName": "Update Instruction Alone",
+    "severity": "LOW",
+    "line": 13,
+    "fileName": "positive9.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{ubuntu:20.04}}.RUN={{apt-get install -y wget}}",
+    "searchValue": "apt-get install -y wget",
+    "expectedValue": "Instruction 'RUN apt-get [\"install\", \"source-install\", \"reinstall\"]' should be combined with 'RUN apt-get [\"update\"]' in the same 'RUN' statement",
+    "actualValue": "Instruction 'RUN apt-get [\"install\", \"source-install\", \"reinstall\"]' isn't combined with 'RUN apt-get [\"update\"] in the same 'RUN' statement",
+    "issueType": "IncorrectValue",
+    "similarityID": "ccb8b33bbda2f4716081fdc5aa442fc95cf133195722a28a35035fcc9d336782",
+    "searchLine": 13
+  },
+  {
+    "queryName": "Update Instruction Alone",
+    "severity": "LOW",
+    "line": 17,
+    "fileName": "positive9.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{ubuntu:18.04}}.RUN={{apt-get install -y git}}",
+    "searchValue": "apt-get install -y git",
+    "expectedValue": "Instruction 'RUN apt-get [\"install\", \"source-install\", \"reinstall\"]' should be combined with 'RUN apt-get [\"update\"]' in the same 'RUN' statement",
+    "actualValue": "Instruction 'RUN apt-get [\"install\", \"source-install\", \"reinstall\"]' isn't combined with 'RUN apt-get [\"update\"] in the same 'RUN' statement",
+    "issueType": "IncorrectValue",
+    "similarityID": "267d8c78044225d46de255207f7fe1632ef24b72ff619228c50a832d96fec684",
+    "searchLine": 17
+  },
+  {
+    "queryName": "Update Instruction Alone",
+    "severity": "LOW",
+    "line": 18,
+    "fileName": "positive9.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{ubuntu:18.04}}.RUN={{apt-get install -y git}}",
+    "searchValue": "apt-get install -y git",
+    "expectedValue": "Instruction 'RUN apt-get [\"install\", \"source-install\", \"reinstall\"]' should be combined with 'RUN apt-get [\"update\"]' in the same 'RUN' statement",
+    "actualValue": "Instruction 'RUN apt-get [\"install\", \"source-install\", \"reinstall\"]' isn't combined with 'RUN apt-get [\"update\"] in the same 'RUN' statement",
+    "issueType": "IncorrectValue",
+    "similarityID": "d82bc143e21bb734b94853e69b6a5c9bf344746e756ac47102c813fd628f4fb2",
+    "searchLine": 18
+  },
+  {
+    "queryName": "Update Instruction Alone",
+    "severity": "LOW",
+    "line": 20,
+    "fileName": "positive9.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{ubuntu:18.04}}.RUN={{apt-get install -y git}}",
+    "searchValue": "apt-get install -y git",
+    "expectedValue": "Instruction 'RUN apt-get [\"install\", \"source-install\", \"reinstall\"]' should be combined with 'RUN apt-get [\"update\"]' in the same 'RUN' statement",
+    "actualValue": "Instruction 'RUN apt-get [\"install\", \"source-install\", \"reinstall\"]' isn't combined with 'RUN apt-get [\"update\"] in the same 'RUN' statement",
+    "issueType": "IncorrectValue",
+    "similarityID": "fc9ad7e0090c07aad275b1501a369104ef2a57ae3291b3d3e86220e6a559ed56",
+    "searchLine": 20
+  }
 ]

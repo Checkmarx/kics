@@ -3,54 +3,135 @@
     "queryName": "Network ACL With Unrestricted Access To SSH",
     "severity": "MEDIUM",
     "line": 30,
-    "fileName": "positive1.tf"
+    "fileName": "positive1.tf",
+    "resourceType": "aws_network_acl",
+    "resourceName": "main",
+    "searchKey": "aws_network_acl[positive1].ingress",
+    "searchValue": "",
+    "expectedValue": "aws_network_acl[positive1].ingress[0] 'SSH' (Port:22) should not be public",
+    "actualValue": "aws_network_acl[positive1].ingress[0] 'SSH' (Port:22) is public",
+    "issueType": "IncorrectValue",
+    "similarityID": "b164b0ae57fb72acd9ff3dc5aeb03f9cbca8edf3971ee691afd32c923f1f37ff",
+    "searchLine": 30
   },
   {
     "queryName": "Network ACL With Unrestricted Access To SSH",
     "severity": "MEDIUM",
     "line": 22,
-    "fileName": "positive2.tf"
+    "fileName": "positive2.tf",
+    "resourceType": "aaws_network_acl_rule",
+    "resourceName": "postive2",
+    "searchKey": "aws_network_acl_rule[postive2]",
+    "searchValue": "",
+    "expectedValue": "aws_network_acl[postive2] 'SSH' (TCP:22) should not be public",
+    "actualValue": "aws_network_acl[postive2] 'SSH' (TCP:22) is public",
+    "issueType": "IncorrectValue",
+    "similarityID": "92ff56c8d27129a18e96e9a32b0c1bf55f8aae728f08ad854f1c489c2e9f2e5e",
+    "searchLine": 22
   },
   {
     "queryName": "Network ACL With Unrestricted Access To SSH",
     "severity": "MEDIUM",
     "line": 26,
-    "fileName": "positive3.tf"
+    "fileName": "positive3.tf",
+    "resourceType": "aws_network_acl",
+    "resourceName": "main",
+    "searchKey": "aws_network_acl[positive3].ingress",
+    "searchValue": "",
+    "expectedValue": "aws_network_acl[positive3].ingress 'SSH' (TCP:22) should not be public",
+    "actualValue": "aws_network_acl[positive3].ingress 'SSH' (TCP:22) is public",
+    "issueType": "IncorrectValue",
+    "similarityID": "a664f46d53fa538763ba12ba76c5088451eeda72479db0fa79e849870213d625",
+    "searchLine": 26
   },
   {
     "queryName": "Network ACL With Unrestricted Access To SSH",
     "severity": "MEDIUM",
     "line": 3,
-    "fileName": "positive4.tf"
+    "fileName": "positive4.tf",
+    "resourceType": "aws_network_acl",
+    "resourceName": "acl",
+    "searchKey": "aws_network_acl[acl].ingress",
+    "searchValue": "",
+    "expectedValue": "aws_network_acl[acl].ingress 'SSH' (TCP:22) should not be public",
+    "actualValue": "aws_network_acl[acl].ingress 'SSH' (TCP:22) is public",
+    "issueType": "IncorrectValue",
+    "similarityID": "cd9ad830904d2c0eb0aa47ebcefb8f7e365c79b5b30c4aca259d8514ff41b6b1",
+    "searchLine": 3
   },
   {
     "queryName": "Network ACL With Unrestricted Access To SSH",
     "severity": "MEDIUM",
     "line": 3,
-    "fileName": "positive5.tf"
+    "fileName": "positive5.tf",
+    "resourceType": "aws_network_acl",
+    "resourceName": "acl",
+    "searchKey": "aws_network_acl[acl].ingress",
+    "searchValue": "",
+    "expectedValue": "aws_network_acl[acl].ingress 'SSH' (TCP:22) should not be public",
+    "actualValue": "aws_network_acl[acl].ingress 'SSH' (TCP:22) is public",
+    "issueType": "IncorrectValue",
+    "similarityID": "a7b7f622746a0250d972caa1f8b890deaa303edc2089ad241ae6c28ac614a19b",
+    "searchLine": 3
   },
   {
     "queryName": "Network ACL With Unrestricted Access To SSH",
     "severity": "MEDIUM",
     "line": 9,
-    "fileName": "positive6.tf"
+    "fileName": "positive6.tf",
+    "resourceType": "aaws_network_acl_rule",
+    "resourceName": "allow_rdp_ingress",
+    "searchKey": "aws_network_acl_rule[allow_rdp_ingress]",
+    "searchValue": "",
+    "expectedValue": "aws_network_acl[allow_rdp_ingress] 'SSH' (TCP:22) should not be public",
+    "actualValue": "aws_network_acl[allow_rdp_ingress] 'SSH' (TCP:22) is public",
+    "issueType": "IncorrectValue",
+    "similarityID": "a8d64d4116e8f696f9fe27a72d383f762041bfe70db91512d137c6e6b9f77f19",
+    "searchLine": 9
   },
   {
     "queryName": "Network ACL With Unrestricted Access To SSH",
     "severity": "MEDIUM",
     "line": 9,
-    "fileName": "positive7.tf"
+    "fileName": "positive7.tf",
+    "resourceType": "aaws_network_acl_rule",
+    "resourceName": "allow_rdp_ipv6_ingress",
+    "searchKey": "aws_network_acl_rule[allow_rdp_ipv6_ingress]",
+    "searchValue": "",
+    "expectedValue": "aws_network_acl[allow_rdp_ipv6_ingress] 'SSH' (TCP:22) should not be public",
+    "actualValue": "aws_network_acl[allow_rdp_ipv6_ingress] 'SSH' (TCP:22) is public",
+    "issueType": "IncorrectValue",
+    "similarityID": "6bc06cbc16ee0b44ccd1665e940fd4ff94a52474c03f7c86d31864b23e259c02",
+    "searchLine": 9
   },
   {
     "queryName": "Network ACL With Unrestricted Access To SSH",
     "severity": "MEDIUM",
     "line": 6,
-    "fileName": "positive8.tf"
+    "fileName": "positive8.tf",
+    "resourceType": "n/a",
+    "resourceName": "n/a",
+    "searchKey": "module[vpc].default_network_acl_ingress",
+    "searchValue": "",
+    "expectedValue": "aws_network_acl[vpc].ingress[0] 'SSH' (Port:22) should not be public",
+    "actualValue": "aws_network_acl[vpc].ingress[0] 'SSH' (Port:22) is public",
+    "issueType": "IncorrectValue",
+    "similarityID": "0c0d99036238c2816bc08a79555cff5c00d8d8d53f357d09fd6ec2598d39ff07",
+    "searchLine": 6
   },
   {
     "queryName": "Network ACL With Unrestricted Access To SSH",
     "severity": "MEDIUM",
     "line": 6,
-    "fileName": "positive9.tf"
+    "fileName": "positive9.tf",
+    "resourceType": "n/a",
+    "resourceName": "n/a",
+    "searchKey": "module[vpc].default_network_acl_ingress",
+    "searchValue": "",
+    "expectedValue": "aws_network_acl[vpc].ingress[0] 'SSH' (Port:22) should not be public",
+    "actualValue": "aws_network_acl[vpc].ingress[0] 'SSH' (Port:22) is public",
+    "issueType": "IncorrectValue",
+    "similarityID": "2cdb95c287b575a8284addaf551a290806c3be08b0ed78ef945232f0b9da6e36",
+    "searchLine": 6
   }
 ]

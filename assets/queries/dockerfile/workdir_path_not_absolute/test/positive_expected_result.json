@@ -1,56 +1,137 @@
 [
-	{
-		"queryName": "WORKDIR Path Not Absolute",
-		"severity": "LOW",
-		"line": 5,
-		"fileName": "positive1.dockerfile"
-	},
-	{
-		"queryName": "WORKDIR Path Not Absolute",
-		"severity": "LOW",
-		"line": 5,
-		"fileName": "positive2.dockerfile"
-	},
-	{
-		"queryName": "WORKDIR Path Not Absolute",
-		"severity": "LOW",
-		"line": 4,
-		"fileName": "positive3.dockerfile"
-	},
-	{
-		"queryName": "WORKDIR Path Not Absolute",
-		"severity": "LOW",
-		"line": 5,
-		"fileName": "positive3.dockerfile"
-	},
-	{
-		"queryName": "WORKDIR Path Not Absolute",
-		"severity": "LOW",
-		"line": 8,
-		"fileName": "positive3.dockerfile"
-	},
-	{
-		"queryName": "WORKDIR Path Not Absolute",
-		"severity": "LOW",
-		"line": 9,
-		"fileName": "positive3.dockerfile"
-	},
-	{
-		"queryName": "WORKDIR Path Not Absolute",
-		"severity": "LOW",
-		"line": 10,
-		"fileName": "positive3.dockerfile"
-	},
-	{
-		"queryName": "WORKDIR Path Not Absolute",
-		"severity": "LOW",
-		"line": 11,
-		"fileName": "positive3.dockerfile"
-	},
-	{
-		"queryName": "WORKDIR Path Not Absolute",
-		"severity": "LOW",
-		"line": 13,
-		"fileName": "positive3.dockerfile"
-	}
+  {
+    "queryName": "WORKDIR Path Not Absolute",
+    "severity": "LOW",
+    "line": 5,
+    "fileName": "positive1.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{alpine:3.5}}.WORKDIR={{workdir}}",
+    "searchValue": "workdir",
+    "expectedValue": "'WORKDIR' Command has absolute path",
+    "actualValue": "'WORKDIR' Command doesn't have absolute path",
+    "issueType": "IncorrectValue",
+    "similarityID": "dd452ba6b4f0899f2be9c19ae58ddd95993c74ead6db28f66868c03b922fae35",
+    "searchLine": 5
+  },
+  {
+    "queryName": "WORKDIR Path Not Absolute",
+    "severity": "LOW",
+    "line": 5,
+    "fileName": "positive2.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "from={{alpine:3.5}}.workdir={{workdir}}",
+    "searchValue": "workdir",
+    "expectedValue": "'WORKDIR' Command has absolute path",
+    "actualValue": "'WORKDIR' Command doesn't have absolute path",
+    "issueType": "IncorrectValue",
+    "similarityID": "4c01fc25947c33f5065c43fee80b93be2b7cd24f0457b6481e206ac25372fadb",
+    "searchLine": 5
+  },
+  {
+    "queryName": "WORKDIR Path Not Absolute",
+    "severity": "LOW",
+    "line": 4,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{alpine:3.19}}.WORKDIR={{src}}",
+    "searchValue": "src",
+    "expectedValue": "'WORKDIR' Command has absolute path",
+    "actualValue": "'WORKDIR' Command doesn't have absolute path",
+    "issueType": "IncorrectValue",
+    "similarityID": "ded98d78e2afef76f2a53c07970af99f02d224228aaf73369333d0fa9bf69a49",
+    "searchLine": 4
+  },
+  {
+    "queryName": "WORKDIR Path Not Absolute",
+    "severity": "LOW",
+    "line": 5,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{alpine:3.19}}.WORKDIR={{src}}",
+    "searchValue": "src",
+    "expectedValue": "'WORKDIR' Command has absolute path",
+    "actualValue": "'WORKDIR' Command doesn't have absolute path",
+    "issueType": "IncorrectValue",
+    "similarityID": "0e605f1aab9daee42b03fc92d24b82096c4d866932e062978f05e8fcb00a9072",
+    "searchLine": 5
+  },
+  {
+    "queryName": "WORKDIR Path Not Absolute",
+    "severity": "LOW",
+    "line": 8,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{alpine:3.19}}.WORKDIR={{lib}}",
+    "searchValue": "lib",
+    "expectedValue": "'WORKDIR' Command has absolute path",
+    "actualValue": "'WORKDIR' Command doesn't have absolute path",
+    "issueType": "IncorrectValue",
+    "similarityID": "16c0ab325287bc0757eecb628fa3fdcc50f88208b28b84cd382ccfe971664041",
+    "searchLine": 8
+  },
+  {
+    "queryName": "WORKDIR Path Not Absolute",
+    "severity": "LOW",
+    "line": 9,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{alpine:3.19}}.WORKDIR={{lib}}",
+    "searchValue": "lib",
+    "expectedValue": "'WORKDIR' Command has absolute path",
+    "actualValue": "'WORKDIR' Command doesn't have absolute path",
+    "issueType": "IncorrectValue",
+    "similarityID": "d9685356ec0d2b97d9e81718775b4cc51cc433876df48f9a4ef6c05ea0dd7432",
+    "searchLine": 9
+  },
+  {
+    "queryName": "WORKDIR Path Not Absolute",
+    "severity": "LOW",
+    "line": 10,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{alpine:3.19}}.WORKDIR={{bin}}",
+    "searchValue": "bin",
+    "expectedValue": "'WORKDIR' Command has absolute path",
+    "actualValue": "'WORKDIR' Command doesn't have absolute path",
+    "issueType": "IncorrectValue",
+    "similarityID": "458500d76685e36ee7a72553ba71dbc6bb703058c86fc5a129a3fba566809021",
+    "searchLine": 10
+  },
+  {
+    "queryName": "WORKDIR Path Not Absolute",
+    "severity": "LOW",
+    "line": 11,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{alpine:3.19}}.WORKDIR={{bin}}",
+    "searchValue": "bin",
+    "expectedValue": "'WORKDIR' Command has absolute path",
+    "actualValue": "'WORKDIR' Command doesn't have absolute path",
+    "issueType": "IncorrectValue",
+    "similarityID": "f96a3bb8c5d3d8b7af9c73161d30396d5e0e8c1cdce5ebff734641688242e7fc",
+    "searchLine": 11
+  },
+  {
+    "queryName": "WORKDIR Path Not Absolute",
+    "severity": "LOW",
+    "line": 13,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{alpine:3.19}}.WORKDIR={{bin}}",
+    "searchValue": "bin",
+    "expectedValue": "'WORKDIR' Command has absolute path",
+    "actualValue": "'WORKDIR' Command doesn't have absolute path",
+    "issueType": "IncorrectValue",
+    "similarityID": "f892cbce4198ba80731c367d5dced7778312ad766e85a5af4eef503ee5e2b014",
+    "searchLine": 13
+  }
 ]

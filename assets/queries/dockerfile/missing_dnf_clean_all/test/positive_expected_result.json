@@ -1,56 +1,137 @@
 [
-	{
-		"queryName": "Missing Dnf Clean All",
-		"severity": "LOW",
-		"line": 2,
-		"fileName": "positive1.dockerfile"
-	},
-	{
-		"queryName": "Missing Dnf Clean All",
-		"severity": "LOW",
-		"line": 2,
-		"fileName": "positive2.dockerfile"
-	},
-	{
-		"queryName": "Missing Dnf Clean All",
-		"severity": "LOW",
-		"line": 4,
-		"fileName": "positive3.dockerfile"
-	},
-	{
-		"queryName": "Missing Dnf Clean All",
-		"severity": "LOW",
-		"line": 5,
-		"fileName": "positive3.dockerfile"
-	},
-	{
-		"queryName": "Missing Dnf Clean All",
-		"severity": "LOW",
-		"line": 8,
-		"fileName": "positive3.dockerfile"
-	},
-	{
-		"queryName": "Missing Dnf Clean All",
-		"severity": "LOW",
-		"line": 9,
-		"fileName": "positive3.dockerfile"
-	},
-	{
-		"queryName": "Missing Dnf Clean All",
-		"severity": "LOW",
-		"line": 10,
-		"fileName": "positive3.dockerfile"
-	},
-	{
-		"queryName": "Missing Dnf Clean All",
-		"severity": "LOW",
-		"line": 11,
-		"fileName": "positive3.dockerfile"
-	},
-	{
-		"queryName": "Missing Dnf Clean All",
-		"severity": "LOW",
-		"line": 13,
-		"fileName": "positive3.dockerfile"
-	}
+  {
+    "queryName": "Missing Dnf Clean All",
+    "severity": "LOW",
+    "line": 2,
+    "fileName": "positive1.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{fedora:27}}.RUN={{set -uex &&     dnf config-manager --add-repo https://download.docker.com/linux/fedora/docker-ce.repo &&     sed -i 's/\\$releasever/26/g' /etc/yum.repos.d/docker-ce.repo &&     dnf install -vy docker-ce}}",
+    "searchValue": "set -uex &&     dnf config-manager --add-repo https://download.docker.com/linux/fedora/docker-ce.repo &&     sed -i 's/\\$releasever/26/g' /etc/yum.repos.d/docker-ce.repo &&     dnf install -vy docker-ce",
+    "expectedValue": "After installing a package with dnf, command 'dnf clean all' should run.",
+    "actualValue": "Command `dnf clean all` is not being run after installing packages.",
+    "issueType": "IncorrectValue",
+    "similarityID": "9f589b09dc33344a0d6f7ee7f64611ff11195310c5be058828f08d1d4553838a",
+    "searchLine": 2
+  },
+  {
+    "queryName": "Missing Dnf Clean All",
+    "severity": "LOW",
+    "line": 2,
+    "fileName": "positive2.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "from={{fedora:27}}.run={{set -uex &&     dnf config-manager --add-repo https://download.docker.com/linux/fedora/docker-ce.repo &&     sed -i 's/\\$releasever/26/g' /etc/yum.repos.d/docker-ce.repo &&     dnf install -vy docker-ce}}",
+    "searchValue": "set -uex &&     dnf config-manager --add-repo https://download.docker.com/linux/fedora/docker-ce.repo &&     sed -i 's/\\$releasever/26/g' /etc/yum.repos.d/docker-ce.repo &&     dnf install -vy docker-ce",
+    "expectedValue": "After installing a package with dnf, command 'dnf clean all' should run.",
+    "actualValue": "Command `dnf clean all` is not being run after installing packages.",
+    "issueType": "IncorrectValue",
+    "similarityID": "18f2d778434661caf3bcd6bf97e480bafd5ffd98f025c9976b37a6f69493d3d1",
+    "searchLine": 2
+  },
+  {
+    "queryName": "Missing Dnf Clean All",
+    "severity": "LOW",
+    "line": 4,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{fedora:39}}.RUN={{dnf install -y httpd}}",
+    "searchValue": "dnf install -y httpd",
+    "expectedValue": "After installing a package with dnf, command 'dnf clean all' should run.",
+    "actualValue": "Command `dnf clean all` is not being run after installing packages.",
+    "issueType": "IncorrectValue",
+    "similarityID": "682f17915a88ec489d8484a4897797eb575370571133c8ccea35520149a1c5d5",
+    "searchLine": 4
+  },
+  {
+    "queryName": "Missing Dnf Clean All",
+    "severity": "LOW",
+    "line": 5,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{fedora:39}}.RUN={{dnf install -y httpd}}",
+    "searchValue": "dnf install -y httpd",
+    "expectedValue": "After installing a package with dnf, command 'dnf clean all' should run.",
+    "actualValue": "Command `dnf clean all` is not being run after installing packages.",
+    "issueType": "IncorrectValue",
+    "similarityID": "614631a0296a160d6986aee735845a3dfa5dc17277a8889e795a1d8697687be9",
+    "searchLine": 5
+  },
+  {
+    "queryName": "Missing Dnf Clean All",
+    "severity": "LOW",
+    "line": 8,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{fedora:39}}.RUN={{dnf install -y nginx}}",
+    "searchValue": "dnf install -y nginx",
+    "expectedValue": "After installing a package with dnf, command 'dnf clean all' should run.",
+    "actualValue": "Command `dnf clean all` is not being run after installing packages.",
+    "issueType": "IncorrectValue",
+    "similarityID": "5dd35bf1e5bcbedda2339efbc7b571a37a8fab634a637162d1e39e30b44984bf",
+    "searchLine": 8
+  },
+  {
+    "queryName": "Missing Dnf Clean All",
+    "severity": "LOW",
+    "line": 9,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{fedora:39}}.RUN={{dnf install -y nginx}}",
+    "searchValue": "dnf install -y nginx",
+    "expectedValue": "After installing a package with dnf, command 'dnf clean all' should run.",
+    "actualValue": "Command `dnf clean all` is not being run after installing packages.",
+    "issueType": "IncorrectValue",
+    "similarityID": "53f64d6d935c51afa07418338dde954e1681e252284cb89081726eb732b41c76",
+    "searchLine": 9
+  },
+  {
+    "queryName": "Missing Dnf Clean All",
+    "severity": "LOW",
+    "line": 10,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{fedora:39}}.RUN={{dnf install -y git}}",
+    "searchValue": "dnf install -y git",
+    "expectedValue": "After installing a package with dnf, command 'dnf clean all' should run.",
+    "actualValue": "Command `dnf clean all` is not being run after installing packages.",
+    "issueType": "IncorrectValue",
+    "similarityID": "ab44181b777922d4b2b70e8156f3d1441d89601ea089d546003504b15a5c73e6",
+    "searchLine": 10
+  },
+  {
+    "queryName": "Missing Dnf Clean All",
+    "severity": "LOW",
+    "line": 11,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{fedora:39}}.RUN={{dnf install -y git}}",
+    "searchValue": "dnf install -y git",
+    "expectedValue": "After installing a package with dnf, command 'dnf clean all' should run.",
+    "actualValue": "Command `dnf clean all` is not being run after installing packages.",
+    "issueType": "IncorrectValue",
+    "similarityID": "124a92d91456dbb4793ce4eaab932f7a6ef7f6ed3e6d504092ee5d0de12d239d",
+    "searchLine": 11
+  },
+  {
+    "queryName": "Missing Dnf Clean All",
+    "severity": "LOW",
+    "line": 13,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{fedora:39}}.RUN={{dnf install -y git}}",
+    "searchValue": "dnf install -y git",
+    "expectedValue": "After installing a package with dnf, command 'dnf clean all' should run.",
+    "actualValue": "Command `dnf clean all` is not being run after installing packages.",
+    "issueType": "IncorrectValue",
+    "similarityID": "92fa9cb6b345e0c310923edb7af577e2be89aa949b04b1a808c9030a3d3d9ee6",
+    "searchLine": 13
+  }
 ]
