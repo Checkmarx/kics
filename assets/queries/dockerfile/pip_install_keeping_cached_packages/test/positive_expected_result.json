@@ -7,12 +7,12 @@
     "resourceType": "",
     "resourceName": "",
     "searchKey": "FROM={{python:3}}.{{pip install --upgrade pip &&     pip install nibabel pydicom matplotlib pillow &&     pip install med2image}}",
-    "searchValue": "",
+    "searchValue": "pip install --upgrade pip &&     pip install nibabel pydicom matplotlib pillow &&     pip install med2image",
     "expectedValue": "The '--no-cache-dir' flag should be set when running 'pip/pip3 install'",
     "actualValue": "The '--no-cache-dir' flag isn't set when running 'pip/pip3 install'",
     "issueType": "IncorrectValue",
-    "similarityID": "5b89597ea5aaf265600a4e0f0dc23f4d82e90c2853d88c3362fa88d60daad148",
-    "searchLine": -1
+    "similarityID": "df06d77031502bc303bf286b0dd6f286f9c7aced95028e6ba788cd7626c68c22",
+    "searchLine": 2
   },
   {
     "queryName": "Pip install Keeping Cached Packages",
@@ -22,12 +22,12 @@
     "resourceType": "",
     "resourceName": "",
     "searchKey": "FROM={{python:3.1}}.{{pip install --upgrade pip}}",
-    "searchValue": "",
+    "searchValue": "pip install --upgrade pip",
     "expectedValue": "The '--no-cache-dir' flag should be set when running 'pip/pip3 install'",
     "actualValue": "The '--no-cache-dir' flag isn't set when running 'pip/pip3 install'",
     "issueType": "IncorrectValue",
-    "similarityID": "46e5fb4405463f60ecfccf121d0870fdea90912a7ce481db14f4958af8672612",
-    "searchLine": -1
+    "similarityID": "ed62c62be43ed6a5385fd80a354c51975d4e75495df55def687a95d49236e482",
+    "searchLine": 8
   },
   {
     "queryName": "Pip install Keeping Cached Packages",
@@ -37,12 +37,12 @@
     "resourceType": "",
     "resourceName": "",
     "searchKey": "FROM={{python:3.1}}.{{python -m pip install nibabel pydicom matplotlib pillow}}",
-    "searchValue": "",
+    "searchValue": "python -m pip install nibabel pydicom matplotlib pillow",
     "expectedValue": "The '--no-cache-dir' flag should be set when running 'pip/pip3 install'",
     "actualValue": "The '--no-cache-dir' flag isn't set when running 'pip/pip3 install'",
     "issueType": "IncorrectValue",
-    "similarityID": "ecdedca3eea4b0ab9efefa3d67819c523727e29779bd04dbd23e89a46c7c9466",
-    "searchLine": -1
+    "similarityID": "84b01c70e70b42ae42c322caefd8b594525c09d54e6a83aeb9fcb6157147b331",
+    "searchLine": 9
   },
   {
     "queryName": "Pip install Keeping Cached Packages",
@@ -52,12 +52,12 @@
     "resourceType": "",
     "resourceName": "",
     "searchKey": "FROM={{python:3.1}}.{{pip3 install requests=2.7.0}}",
-    "searchValue": "",
+    "searchValue": "pip3 install requests=2.7.0",
     "expectedValue": "The '--no-cache-dir' flag should be set when running 'pip/pip3 install'",
     "actualValue": "The '--no-cache-dir' flag isn't set when running 'pip/pip3 install'",
     "issueType": "IncorrectValue",
-    "similarityID": "d192e543c8c371906ee935f202aee780f78e3e055f6175be5205056ec52208be",
-    "searchLine": -1
+    "similarityID": "f646639c396b655f8b3371bd7d48698e94183b53fc6cb9d77fe27b86d498c139",
+    "searchLine": 10
   },
   {
     "queryName": "Pip install Keeping Cached Packages",
@@ -67,12 +67,12 @@
     "resourceType": "",
     "resourceName": "",
     "searchKey": "FROM={{python:3.1}}.{{RUN [\"pip3\", \"install\", \"requests=2.7.0\"]}}",
-    "searchValue": "",
+    "searchValue": "pip3 install requests=2.7.0",
     "expectedValue": "The '--no-cache-dir' flag should be set when running 'pip/pip3 install'",
     "actualValue": "The '--no-cache-dir' flag isn't set when running 'pip/pip3 install'",
     "issueType": "IncorrectValue",
-    "similarityID": "8bb5b83d699ae5f99725296562bc14a0362f0dbddd1eb8904b1acec6b2452d2f",
-    "searchLine": -1
+    "similarityID": "4264ae6e941faa303c8864b89848d7dee0de3a5483ef0f3152db23d1ffa27964",
+    "searchLine": 11
   },
   {
     "queryName": "Pip install Keeping Cached Packages",
@@ -82,12 +82,12 @@
     "resourceType": "",
     "resourceName": "",
     "searchKey": "from={{python:3}}.{{pip install --upgrade pip &&     pip install nibabel pydicom matplotlib pillow &&     pip install med2image}}",
-    "searchValue": "",
+    "searchValue": "pip install --upgrade pip &&     pip install nibabel pydicom matplotlib pillow &&     pip install med2image",
     "expectedValue": "The '--no-cache-dir' flag should be set when running 'pip/pip3 install'",
     "actualValue": "The '--no-cache-dir' flag isn't set when running 'pip/pip3 install'",
     "issueType": "IncorrectValue",
-    "similarityID": "ff12994cf6a70fb3593851cc95efd488bc3ddfde2bf9a9f7f718334650c865af",
-    "searchLine": -1
+    "similarityID": "b99d2452fdcd3c844bea907c9892dd50c6665c2d0cbee3ec4a3c9e249054b954",
+    "searchLine": 2
   },
   {
     "queryName": "Pip install Keeping Cached Packages",
@@ -97,12 +97,12 @@
     "resourceType": "",
     "resourceName": "",
     "searchKey": "from={{python:3.1}}.{{pip install --upgrade pip}}",
-    "searchValue": "",
+    "searchValue": "pip install --upgrade pip",
     "expectedValue": "The '--no-cache-dir' flag should be set when running 'pip/pip3 install'",
     "actualValue": "The '--no-cache-dir' flag isn't set when running 'pip/pip3 install'",
     "issueType": "IncorrectValue",
-    "similarityID": "a57e2a62735fe2cb0722ce31e06af9d3b5340517a02580d08deae79ed49c29ed",
-    "searchLine": -1
+    "similarityID": "1c5b52927b57bbfe47c7efcbd154274a1e7c9e2042824149b6a71242560b1242",
+    "searchLine": 8
   },
   {
     "queryName": "Pip install Keeping Cached Packages",
@@ -112,12 +112,12 @@
     "resourceType": "",
     "resourceName": "",
     "searchKey": "from={{python:3.1}}.{{python -m pip install nibabel pydicom matplotlib pillow}}",
-    "searchValue": "",
+    "searchValue": "python -m pip install nibabel pydicom matplotlib pillow",
     "expectedValue": "The '--no-cache-dir' flag should be set when running 'pip/pip3 install'",
     "actualValue": "The '--no-cache-dir' flag isn't set when running 'pip/pip3 install'",
     "issueType": "IncorrectValue",
-    "similarityID": "a1998e8ef24240fd17c570c739e3e0088c7b13337cb6fc3eb6d07b30784bfa87",
-    "searchLine": -1
+    "similarityID": "cc725c40f7f733ea9e859562e2a51395a19e9ab50c5da7a9b8d88756de758b9e",
+    "searchLine": 9
   },
   {
     "queryName": "Pip install Keeping Cached Packages",
@@ -127,12 +127,12 @@
     "resourceType": "",
     "resourceName": "",
     "searchKey": "from={{python:3.1}}.{{pip3 install requests=2.7.0}}",
-    "searchValue": "",
+    "searchValue": "pip3 install requests=2.7.0",
     "expectedValue": "The '--no-cache-dir' flag should be set when running 'pip/pip3 install'",
     "actualValue": "The '--no-cache-dir' flag isn't set when running 'pip/pip3 install'",
     "issueType": "IncorrectValue",
-    "similarityID": "91da4b6ba3b310cc739b238a24a512b67bdeaa4053dde4f997a8deb58a4e924b",
-    "searchLine": -1
+    "similarityID": "a88cd10c2553f85bdd08adc6eb325733e6fcbc45348704013c40b08229c3b025",
+    "searchLine": 10
   },
   {
     "queryName": "Pip install Keeping Cached Packages",
@@ -142,11 +142,116 @@
     "resourceType": "",
     "resourceName": "",
     "searchKey": "from={{python:3.1}}.{{run [\"pip3\", \"install\", \"requests=2.7.0\"]}}",
-    "searchValue": "",
+    "searchValue": "pip3 install requests=2.7.0",
     "expectedValue": "The '--no-cache-dir' flag should be set when running 'pip/pip3 install'",
     "actualValue": "The '--no-cache-dir' flag isn't set when running 'pip/pip3 install'",
     "issueType": "IncorrectValue",
-    "similarityID": "e94a95f800c89214bf047e5a72a43b77906c5a128b7a6105bd3602dfaeea13cd",
-    "searchLine": -1
+    "similarityID": "02dd536d47569d03e1abc6898ca5b0251c86f843f0106f03b5849a1389b49767",
+    "searchLine": 11
+  },
+  {
+    "queryName": "Pip install Keeping Cached Packages",
+    "severity": "LOW",
+    "line": 4,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{python:3.12}}.{{pip install requests}}",
+    "searchValue": "pip install requests",
+    "expectedValue": "The '--no-cache-dir' flag should be set when running 'pip/pip3 install'",
+    "actualValue": "The '--no-cache-dir' flag isn't set when running 'pip/pip3 install'",
+    "issueType": "IncorrectValue",
+    "similarityID": "230c6bc1030c2185572dd5d952f3c676e0d4ef07d49cfcd8b21e1025013924fb",
+    "searchLine": 4
+  },
+  {
+    "queryName": "Pip install Keeping Cached Packages",
+    "severity": "LOW",
+    "line": 5,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{python:3.12}}.{{pip install requests}}",
+    "searchValue": "pip install requests",
+    "expectedValue": "The '--no-cache-dir' flag should be set when running 'pip/pip3 install'",
+    "actualValue": "The '--no-cache-dir' flag isn't set when running 'pip/pip3 install'",
+    "issueType": "IncorrectValue",
+    "similarityID": "d4cd80b735ca7d661a2e3fd0ebbb996f166ef87db08e4bfaef93b8830249e2e9",
+    "searchLine": 5
+  },
+  {
+    "queryName": "Pip install Keeping Cached Packages",
+    "severity": "LOW",
+    "line": 8,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{python:3.12}}.{{pip install flask}}",
+    "searchValue": "pip install flask",
+    "expectedValue": "The '--no-cache-dir' flag should be set when running 'pip/pip3 install'",
+    "actualValue": "The '--no-cache-dir' flag isn't set when running 'pip/pip3 install'",
+    "issueType": "IncorrectValue",
+    "similarityID": "9e8569cd5b14a16f0b9c898586cf9a71d5c4f5505e8d2e97f77dc5e57020474b",
+    "searchLine": 8
+  },
+  {
+    "queryName": "Pip install Keeping Cached Packages",
+    "severity": "LOW",
+    "line": 9,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{python:3.12}}.{{pip install flask}}",
+    "searchValue": "pip install flask",
+    "expectedValue": "The '--no-cache-dir' flag should be set when running 'pip/pip3 install'",
+    "actualValue": "The '--no-cache-dir' flag isn't set when running 'pip/pip3 install'",
+    "issueType": "IncorrectValue",
+    "similarityID": "c4429469ab98b7eb51a3c6ce1d218c96c33031dddebcf79a0d1ea7ad117a8ba6",
+    "searchLine": 9
+  },
+  {
+    "queryName": "Pip install Keeping Cached Packages",
+    "severity": "LOW",
+    "line": 10,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{python:3.12}}.{{pip install django}}",
+    "searchValue": "pip install django",
+    "expectedValue": "The '--no-cache-dir' flag should be set when running 'pip/pip3 install'",
+    "actualValue": "The '--no-cache-dir' flag isn't set when running 'pip/pip3 install'",
+    "issueType": "IncorrectValue",
+    "similarityID": "537ccae37cb6070237daa27a484f8019b0a542cff610c6c9c9f20d1910caf6fc",
+    "searchLine": 10
+  },
+  {
+    "queryName": "Pip install Keeping Cached Packages",
+    "severity": "LOW",
+    "line": 11,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{python:3.12}}.{{pip install django}}",
+    "searchValue": "pip install django",
+    "expectedValue": "The '--no-cache-dir' flag should be set when running 'pip/pip3 install'",
+    "actualValue": "The '--no-cache-dir' flag isn't set when running 'pip/pip3 install'",
+    "issueType": "IncorrectValue",
+    "similarityID": "520228b83b9862b3101d4efe8d9788e73a1e4b433229248aea19f84305341743",
+    "searchLine": 11
+  },
+  {
+    "queryName": "Pip install Keeping Cached Packages",
+    "severity": "LOW",
+    "line": 13,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{python:3.12}}.{{pip install django}}",
+    "searchValue": "pip install django",
+    "expectedValue": "The '--no-cache-dir' flag should be set when running 'pip/pip3 install'",
+    "actualValue": "The '--no-cache-dir' flag isn't set when running 'pip/pip3 install'",
+    "issueType": "IncorrectValue",
+    "similarityID": "c6af3ba9b1f98e28ac39e9e75922a182bc966cc42a1013b753290bcb533accee",
+    "searchLine": 13
   }
 ]

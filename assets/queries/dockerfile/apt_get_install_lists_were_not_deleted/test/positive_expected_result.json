@@ -7,12 +7,12 @@
     "resourceType": "",
     "resourceName": "",
     "searchKey": "FROM={{busybox1}}.RUN={{apt-get update && apt-get install --no-install-recommends -y python}}",
-    "searchValue": "",
+    "searchValue": "apt-get update && apt-get install --no-install-recommends -y python",
     "expectedValue": "After using apt-get install, the apt-get lists should be deleted",
     "actualValue": "After using apt-get install, the apt-get lists were not deleted",
     "issueType": "IncorrectValue",
-    "similarityID": "0dafd3ec0d0e17528399352e8855eb4da461bb93447a4ae68b83fb70432da117",
-    "searchLine": -1
+    "similarityID": "f5a664b00c96097eaeadccf1699a5b4705515cda91b20c40c3ae361c8433ea6c",
+    "searchLine": 2
   },
   {
     "queryName": "Apt Get Install Lists Were Not Deleted",
@@ -22,12 +22,12 @@
     "resourceType": "",
     "resourceName": "",
     "searchKey": "FROM={{busybox2}}.RUN={{apt-get install python}}",
-    "searchValue": "",
+    "searchValue": "apt-get install python",
     "expectedValue": "After using apt-get install, the apt-get lists should be deleted",
     "actualValue": "After using apt-get install, the apt-get lists were not deleted",
     "issueType": "IncorrectValue",
-    "similarityID": "ae087a2465831688b3767b661f54104cb0e40fa84813d2510afe0ab31e37ebdf",
-    "searchLine": -1
+    "similarityID": "c270d300a5ff3e941c2543f006222b86ccf5755226b2ee1eba0e74e7f4c6f42a",
+    "searchLine": 5
   },
   {
     "queryName": "Apt Get Install Lists Were Not Deleted",
@@ -37,12 +37,12 @@
     "resourceType": "",
     "resourceName": "",
     "searchKey": "FROM={{busybox3}}.RUN={{apt-get update && apt-get install --no-install-recommends -y python}}",
-    "searchValue": "",
+    "searchValue": "apt-get update && apt-get install --no-install-recommends -y python",
     "expectedValue": "After using apt-get install, the apt-get lists should be deleted",
     "actualValue": "After using apt-get install, the apt-get lists were not deleted",
     "issueType": "IncorrectValue",
-    "similarityID": "48999a295e411b743df86bdbb3611183d81fe9422fc596016eddf161bf30a699",
-    "searchLine": -1
+    "similarityID": "f0244c1b48327cd30a5a63cafe04676cf25928185af937cbf7bec38d01042e0f",
+    "searchLine": 8
   },
   {
     "queryName": "Apt Get Install Lists Were Not Deleted",
@@ -52,12 +52,12 @@
     "resourceType": "",
     "resourceName": "",
     "searchKey": "FROM={{busybox4}}.RUN={{apt-get update && apt-get install --no-install-recommends -y python}}",
-    "searchValue": "",
+    "searchValue": "apt-get update && apt-get install --no-install-recommends -y python",
     "expectedValue": "After using apt-get install, the apt-get lists should be deleted",
     "actualValue": "After using apt-get install, the apt-get lists were not deleted",
     "issueType": "IncorrectValue",
-    "similarityID": "22d2d76e3bda01bf666d0374a3e68f2dcbdcdadd93f52ea79fee8d9fb60d1b45",
-    "searchLine": -1
+    "similarityID": "4eb3144a245a2b331ef647272a8260465f280df1fc32088a24178b33ffad82bf",
+    "searchLine": 12
   },
   {
     "queryName": "Apt Get Install Lists Were Not Deleted",
@@ -67,12 +67,12 @@
     "resourceType": "",
     "resourceName": "",
     "searchKey": "FROM={{busybox5}}.RUN={{set -eux; \tapt-get update; \tapt-get install -y --no-install-recommends package=0.0.0}}",
-    "searchValue": "",
+    "searchValue": "set -eux; \tapt-get update; \tapt-get install -y --no-install-recommends package=0.0.0",
     "expectedValue": "After using apt-get install, the apt-get lists should be deleted",
     "actualValue": "After using apt-get install, the apt-get lists were not deleted",
     "issueType": "IncorrectValue",
-    "similarityID": "56b1a1a6fa4cfd2f8bdd13611e394e9eff045d29fc2de0bb556b1a717cb8cb99",
-    "searchLine": -1
+    "similarityID": "7b96574615be627bb2b07e0ec5d3cdcb415a69fc46a946c760fe29d2deb392a8",
+    "searchLine": 2
   },
   {
     "queryName": "Apt Get Install Lists Were Not Deleted",
@@ -82,12 +82,12 @@
     "resourceType": "",
     "resourceName": "",
     "searchKey": "from={{busybox1}}.run={{apt-get update && apt-get install --no-install-recommends -y python}}",
-    "searchValue": "",
+    "searchValue": "apt-get update && apt-get install --no-install-recommends -y python",
     "expectedValue": "After using apt-get install, the apt-get lists should be deleted",
     "actualValue": "After using apt-get install, the apt-get lists were not deleted",
     "issueType": "IncorrectValue",
-    "similarityID": "e40ed51e9664c1eaa30839abaf626ac7f0038d8dc60b74408683de231e28bd20",
-    "searchLine": -1
+    "similarityID": "dd64402841131bdcdc20aaa34942e5292ef9cc9ea6cf561716cbccf15776659b",
+    "searchLine": 2
   },
   {
     "queryName": "Apt Get Install Lists Were Not Deleted",
@@ -97,12 +97,12 @@
     "resourceType": "",
     "resourceName": "",
     "searchKey": "from={{busybox2}}.run={{apt-get install python}}",
-    "searchValue": "",
+    "searchValue": "apt-get install python",
     "expectedValue": "After using apt-get install, the apt-get lists should be deleted",
     "actualValue": "After using apt-get install, the apt-get lists were not deleted",
     "issueType": "IncorrectValue",
-    "similarityID": "d7bc36a35df088dfe4e5358367705aed1a64241609e5ee06cbc5fb9768ad78b7",
-    "searchLine": -1
+    "similarityID": "ef4e19aa21dfdebf435833010f05e7850501850bffc6149ff48b742500851a5e",
+    "searchLine": 5
   },
   {
     "queryName": "Apt Get Install Lists Were Not Deleted",
@@ -112,12 +112,12 @@
     "resourceType": "",
     "resourceName": "",
     "searchKey": "from={{busybox3}}.run={{apt-get update && apt-get install --no-install-recommends -y python}}",
-    "searchValue": "",
+    "searchValue": "apt-get update && apt-get install --no-install-recommends -y python",
     "expectedValue": "After using apt-get install, the apt-get lists should be deleted",
     "actualValue": "After using apt-get install, the apt-get lists were not deleted",
     "issueType": "IncorrectValue",
-    "similarityID": "9adc03ac52034799d790ffdcade562ab3ec8ea07071c6b354cbbb1f68c3cb2f7",
-    "searchLine": -1
+    "similarityID": "ad3317522484a2a8b9d95ad4a78f3540f3e52b80174dfac8b112617481260d32",
+    "searchLine": 8
   },
   {
     "queryName": "Apt Get Install Lists Were Not Deleted",
@@ -127,11 +127,116 @@
     "resourceType": "",
     "resourceName": "",
     "searchKey": "from={{busybox4}}.run={{apt-get update && apt-get install --no-install-recommends -y python}}",
-    "searchValue": "",
+    "searchValue": "apt-get update && apt-get install --no-install-recommends -y python",
     "expectedValue": "After using apt-get install, the apt-get lists should be deleted",
     "actualValue": "After using apt-get install, the apt-get lists were not deleted",
     "issueType": "IncorrectValue",
-    "similarityID": "98a4ad8aa47e339b863c2f48944f053f6b2835f603e546b9739433eee7ce2c3f",
-    "searchLine": -1
+    "similarityID": "18710199f6e98c76ed110c12f5358a0b9a6e6cb2513f209c333451450ea7f55a",
+    "searchLine": 12
+  },
+  {
+    "queryName": "Apt Get Install Lists Were Not Deleted",
+    "severity": "INFO",
+    "line": 4,
+    "fileName": "positive4.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{ubuntu:22.04}}.RUN={{apt-get install -y curl=7.81.0}}",
+    "searchValue": "apt-get install -y curl=7.81.0",
+    "expectedValue": "After using apt-get install, the apt-get lists should be deleted",
+    "actualValue": "After using apt-get install, the apt-get lists were not deleted",
+    "issueType": "IncorrectValue",
+    "similarityID": "bbbf0197310eb305b6ffb2fbb1d59d7842ad1a159b2866b51edfe705131a84b1",
+    "searchLine": 4
+  },
+  {
+    "queryName": "Apt Get Install Lists Were Not Deleted",
+    "severity": "INFO",
+    "line": 5,
+    "fileName": "positive4.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{ubuntu:22.04}}.RUN={{apt-get install -y curl=7.81.0}}",
+    "searchValue": "apt-get install -y curl=7.81.0",
+    "expectedValue": "After using apt-get install, the apt-get lists should be deleted",
+    "actualValue": "After using apt-get install, the apt-get lists were not deleted",
+    "issueType": "IncorrectValue",
+    "similarityID": "59f550dc6f6d7139525eb42c81c204a1968620ff651fed7b79a8ea53105a19af",
+    "searchLine": 5
+  },
+  {
+    "queryName": "Apt Get Install Lists Were Not Deleted",
+    "severity": "INFO",
+    "line": 8,
+    "fileName": "positive4.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{ubuntu:22.04}}.RUN={{apt-get install -y wget=1.21.2}}",
+    "searchValue": "apt-get install -y wget=1.21.2",
+    "expectedValue": "After using apt-get install, the apt-get lists should be deleted",
+    "actualValue": "After using apt-get install, the apt-get lists were not deleted",
+    "issueType": "IncorrectValue",
+    "similarityID": "a020a8e95decf4427cd51a883b2cadd8af8590716ef4639fdb377d083a6d0e17",
+    "searchLine": 8
+  },
+  {
+    "queryName": "Apt Get Install Lists Were Not Deleted",
+    "severity": "INFO",
+    "line": 9,
+    "fileName": "positive4.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{ubuntu:22.04}}.RUN={{apt-get install -y wget=1.21.2}}",
+    "searchValue": "apt-get install -y wget=1.21.2",
+    "expectedValue": "After using apt-get install, the apt-get lists should be deleted",
+    "actualValue": "After using apt-get install, the apt-get lists were not deleted",
+    "issueType": "IncorrectValue",
+    "similarityID": "bb7e0e8b11cad6f342fcd9203704c706083bc62f7b367fda5c0cc8509f9e3616",
+    "searchLine": 9
+  },
+  {
+    "queryName": "Apt Get Install Lists Were Not Deleted",
+    "severity": "INFO",
+    "line": 10,
+    "fileName": "positive4.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{ubuntu:22.04}}.RUN={{apt-get install -y git=1.2.3}}",
+    "searchValue": "apt-get install -y git=1.2.3",
+    "expectedValue": "After using apt-get install, the apt-get lists should be deleted",
+    "actualValue": "After using apt-get install, the apt-get lists were not deleted",
+    "issueType": "IncorrectValue",
+    "similarityID": "f803a62d46f404d3b46ef9606cab5d5b3cedd0d428ac984d4524990cc5a2ecfd",
+    "searchLine": 10
+  },
+  {
+    "queryName": "Apt Get Install Lists Were Not Deleted",
+    "severity": "INFO",
+    "line": 11,
+    "fileName": "positive4.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{ubuntu:22.04}}.RUN={{apt-get install -y git=1.2.3}}",
+    "searchValue": "apt-get install -y git=1.2.3",
+    "expectedValue": "After using apt-get install, the apt-get lists should be deleted",
+    "actualValue": "After using apt-get install, the apt-get lists were not deleted",
+    "issueType": "IncorrectValue",
+    "similarityID": "9364d920c7c30adee2fd0437d164235d85c81f71c9361ce5b459903407bd07d5",
+    "searchLine": 11
+  },
+  {
+    "queryName": "Apt Get Install Lists Were Not Deleted",
+    "severity": "INFO",
+    "line": 13,
+    "fileName": "positive4.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{ubuntu:22.04}}.RUN={{apt-get install -y git=1.2.3}}",
+    "searchValue": "apt-get install -y git=1.2.3",
+    "expectedValue": "After using apt-get install, the apt-get lists should be deleted",
+    "actualValue": "After using apt-get install, the apt-get lists were not deleted",
+    "issueType": "IncorrectValue",
+    "similarityID": "eea17cbcf4d336013be9618ddc7f629bb5c7a947402ac016dff6a52fe15e7188",
+    "searchLine": 13
   }
 ]

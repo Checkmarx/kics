@@ -12,7 +12,7 @@
     "actualValue": "Command `RUN={{dnf install docker-ce}}` doesn't have the `-y` or `--assumeyes` switch set",
     "issueType": "IncorrectValue",
     "similarityID": "4e271412510296911941d7676230cc89ed6ea990b1579ba54e488a272f932e4c",
-    "searchLine": -1
+    "searchLine": 2
   },
   {
     "queryName": "Missing Flag From Dnf Install",
@@ -27,7 +27,7 @@
     "actualValue": "Command `RUN={{dnf in docker-ce}}` doesn't have the `-y` or `--assumeyes` switch set",
     "issueType": "IncorrectValue",
     "similarityID": "94ddcdbb5a41c9f1a6b1ca30edc2e681e14024d82bc172edc0e3ef6ce359b30b",
-    "searchLine": -1
+    "searchLine": 10
   },
   {
     "queryName": "Missing Flag From Dnf Install",
@@ -42,7 +42,7 @@
     "actualValue": "Command `RUN={{set -uex;     dnf config-manager --set-enabled docker-ce-test;     dnf install docker-ce;     dnf clean all}}` doesn't have the `-y` or `--assumeyes` switch set",
     "issueType": "IncorrectValue",
     "similarityID": "3dd41b9220750db3ce0f7df11623b4cdd48befe364b263b9f12d31d4b766e9da",
-    "searchLine": -1
+    "searchLine": 2
   },
   {
     "queryName": "Missing Flag From Dnf Install",
@@ -57,7 +57,7 @@
     "actualValue": "Command `RUN={{dnf in docker-ce}}` doesn't have the `-y` or `--assumeyes` switch set",
     "issueType": "IncorrectValue",
     "similarityID": "37f64721dc2e1c2cb82224c4bf8c931e5d4f097a53382d8e0c33f2365add5dc9",
-    "searchLine": -1
+    "searchLine": 10
   },
   {
     "queryName": "Missing Flag From Dnf Install",
@@ -72,7 +72,7 @@
     "actualValue": "Command `RUN={{microdnf install     openssl-libs-1:1.1.1k-6.el8_5.x86_64     zlib-1.2.11-18.el8_5.x86_64}}` doesn't have the `-y` or `--assumeyes` switch set",
     "issueType": "IncorrectValue",
     "similarityID": "3f2e03a384c80be2594886f7086500fa27988950701852f88539296fa91fa11c",
-    "searchLine": -1
+    "searchLine": 2
   },
   {
     "queryName": "Missing Flag From Dnf Install",
@@ -87,7 +87,7 @@
     "actualValue": "Command `RUN={{tdnf install     jq     tar     libicu     python3-requests     python3-yaml}}` doesn't have the `-y` or `--assumeyes` switch set",
     "issueType": "IncorrectValue",
     "similarityID": "652382f89222a2a65122962464f3a4935f9611fba783e1b7b5bf3d4ac3cc383c",
-    "searchLine": -1
+    "searchLine": 21
   },
   {
     "queryName": "Missing Flag From Dnf Install",
@@ -102,7 +102,7 @@
     "actualValue": "Command `RUN={{dnf install docker-ce}}` doesn't have the `-y` or `--assumeyes` switch set",
     "issueType": "IncorrectValue",
     "similarityID": "a77eae77e0364844e141e152a8266398384bb41330ad8208d6181daee2a3aeef",
-    "searchLine": -1
+    "searchLine": 2
   },
   {
     "queryName": "Missing Flag From Dnf Install",
@@ -117,6 +117,6 @@
     "actualValue": "Command `RUN={{dnf in docker-ce}}` doesn't have the `-y` or `--assumeyes` switch set",
     "issueType": "IncorrectValue",
     "similarityID": "6ffe7a97147f25219fa6b90aa41b92d1223384529a4568d94451e5bcc285a0c0",
-    "searchLine": -1
+    "searchLine": 10
   }
 ]

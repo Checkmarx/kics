@@ -12,7 +12,7 @@
     "actualValue": "No version is specified in package 'httpd'",
     "issueType": "IncorrectValue",
     "similarityID": "ee5a80d38bae5ea08e19d0c18485cf7b2a3fec1efd46adf8e9b9b1afd9382461",
-    "searchLine": -1
+    "searchLine": 2
   },
   {
     "queryName": "Yum install Without Version",
@@ -27,7 +27,7 @@
     "actualValue": "No version is specified in package 'httpd'",
     "issueType": "IncorrectValue",
     "similarityID": "cedf7578aceb0c4f916a27198ba4f5e2441290569353a377d3f002db70fe0ed3",
-    "searchLine": -1
+    "searchLine": 3
   },
   {
     "queryName": "Yum install Without Version",
@@ -42,7 +42,7 @@
     "actualValue": "No version is specified in package 'httpd'",
     "issueType": "IncorrectValue",
     "similarityID": "5ce878bb8ce729a58e97072adac3d7a13ec60dc93dea325f754d81283a428808",
-    "searchLine": -1
+    "searchLine": 2
   },
   {
     "queryName": "Yum install Without Version",
@@ -57,6 +57,6 @@
     "actualValue": "No version is specified in package 'httpd'",
     "issueType": "IncorrectValue",
     "similarityID": "ba4853598329f210bcc34e1fd9c5b7db7ff91e73c701d72ae2fe1c815d42e046",
-    "searchLine": -1
+    "searchLine": 3
   }
 ]
