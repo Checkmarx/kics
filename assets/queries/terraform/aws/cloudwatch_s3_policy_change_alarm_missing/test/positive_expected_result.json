@@ -88,5 +88,20 @@
     "issueType": "MissingAttribute",
     "similarityID": "13b7000750e81ed22f133f96c95584681a1f4afad3159b56295e70f5ced72da9",
     "searchLine": 4
+  },
+  {
+    "queryName": "CloudWatch S3 policy Change Alarm Missing",
+    "severity": "MEDIUM",
+    "line": 13,
+    "fileName": "positive6.tf",
+    "resourceType": "aws_cloudwatch_log_metric_filter",
+    "resourceName": "cis_s3_bucket_policy_change_metric_filter",
+    "searchKey": "aws_cloudwatch_log_metric_filter[cis_s3_bucket_policy_change_metric_filter]",
+    "searchValue": "",
+    "expectedValue": "aws_cloudwatch_log_metric_filter should be associated an aws_cloudwatch_metric_alarm",
+    "actualValue": "aws_cloudwatch_log_metric_filter not associated with any aws_cloudwatch_metric_alarm",
+    "issueType": "MissingAttribute",
+    "similarityID": "3131f08fc38d89c92039e14b04d75e6dd092e9b623d1604844673c663cdf2c7c",
+    "searchLine": 13
   }
 ]
