@@ -95,7 +95,7 @@ func TestSetInputVariablesDefaultValues(t *testing.T) {
 
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
-			defaultValues, err := setInputVariablesDefaultValues(tt.filename)
+			defaultValues, _, err := readInputVariableDeclarations(tt.filename)
 			if tt.wantErr {
 				require.NotNil(t, err)
 			} else {
