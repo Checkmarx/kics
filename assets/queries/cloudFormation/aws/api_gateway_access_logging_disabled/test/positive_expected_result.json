@@ -17,21 +17,6 @@
   {
     "queryName": "API Gateway V2 Stage Access Logging Settings Not Defined",
     "severity": "MEDIUM",
-    "line": 7,
-    "fileName": "positive2.json",
-    "resourceType": "AWS::ApiGatewayV2::Stage",
-    "resourceName": "Prod",
-    "searchKey": "Resources.MyStage.Properties",
-    "searchValue": "DefaultRouteSettings",
-    "expectedValue": "Resources.MyStage.Properties.DefaultRouteSettings should be defined and not null",
-    "actualValue": "Resources.MyStage.Properties.DefaultRouteSettings are undefined or null",
-    "issueType": "MissingAttribute",
-    "similarityID": "104faa63e3c1ed7c9bf08a286341d315b287e2c2a4fd584ae6eac55bd1ff5a9a",
-    "searchLine": 7
-  },
-  {
-    "queryName": "API Gateway V2 Stage Access Logging Settings Not Defined",
-    "severity": "MEDIUM",
     "line": 21,
     "fileName": "positive3.json",
     "resourceType": "AWS::ApiGatewayV2::Stage",
@@ -43,21 +28,6 @@
     "issueType": "IncorrectValue",
     "similarityID": "725a459dd9eeba545e7f138a83e734da78061a1ab770f58c1d77cbe5e96878d8",
     "searchLine": 21
-  },
-  {
-    "queryName": "API Gateway V2 Stage Access Logging Settings Not Defined",
-    "severity": "MEDIUM",
-    "line": 19,
-    "fileName": "positive4.json",
-    "resourceType": "AWS::ApiGatewayV2::Stage",
-    "resourceName": "Prod",
-    "searchKey": "Resources.MyStage.Properties.DefaultRouteSettings",
-    "searchValue": "",
-    "expectedValue": "Resources.MyStage.Properties.DefaultRouteSettings.LoggingLevel should be defined and not null",
-    "actualValue": "Resources.MyStage.Properties.DefaultRouteSettings.LoggingLevel are undefined or null",
-    "issueType": "MissingAttribute",
-    "similarityID": "4ea8d1d0eb707677174107380218d9a47b6e77c9e6404ee261347a02aaf6042d",
-    "searchLine": 19
   },
   {
     "queryName": "API Gateway V2 Stage Access Logging Settings Not Defined",
@@ -117,21 +87,6 @@
     "actualValue": "Resources.Prod.Properties.MethodSettings are undefined or null",
     "issueType": "MissingAttribute",
     "similarityID": "e62e620ed8af5315e28921b390588428ba1ea0988893b419936197542bcadc3f",
-    "searchLine": 4
-  },
-  {
-    "queryName": "API Gateway V2 Stage Access Logging Settings Not Defined",
-    "severity": "MEDIUM",
-    "line": 4,
-    "fileName": "positive9.yaml",
-    "resourceType": "AWS::ApiGatewayV2::Stage",
-    "resourceName": "Prod",
-    "searchKey": "Resources.Prod.Properties",
-    "searchValue": "DefaultRouteSettings",
-    "expectedValue": "Resources.Prod.Properties.DefaultRouteSettings should be defined and not null",
-    "actualValue": "Resources.Prod.Properties.DefaultRouteSettings are undefined or null",
-    "issueType": "MissingAttribute",
-    "similarityID": "c404a6d75ee7b545dec20045a174ffce59c25c26dc526a21ad0edbf8ab2163c3",
     "searchLine": 4
   },
   {
@@ -197,36 +152,6 @@
   {
     "queryName": "API Gateway V2 Stage Access Logging Settings Not Defined",
     "severity": "MEDIUM",
-    "line": 4,
-    "fileName": "positive13.yaml",
-    "resourceType": "AWS::ApiGatewayV2::Stage",
-    "resourceName": "Prod",
-    "searchKey": "Resources.Prod.Properties",
-    "searchValue": "DefaultRouteSettings",
-    "expectedValue": "Resources.Prod.Properties.DefaultRouteSettings should be defined and not null",
-    "actualValue": "Resources.Prod.Properties.DefaultRouteSettings are undefined or null",
-    "issueType": "MissingAttribute",
-    "similarityID": "2c7e65a8345c2dc09b36d51e9efb5db26ef89c89b90dd97e9d43a6d24cfc6b0a",
-    "searchLine": 4
-  },
-  {
-    "queryName": "API Gateway V2 Stage Access Logging Settings Not Defined",
-    "severity": "MEDIUM",
-    "line": 14,
-    "fileName": "positive13.yaml",
-    "resourceType": "AWS::ApiGatewayV2::Stage",
-    "resourceName": "Prod",
-    "searchKey": "Resources.Prod.Properties.DefaultRouteSettings",
-    "searchValue": "",
-    "expectedValue": "Resources.Prod.Properties.DefaultRouteSettings.LoggingLevel should be defined and not null",
-    "actualValue": "Resources.Prod.Properties.DefaultRouteSettings.LoggingLevel are undefined or null",
-    "issueType": "MissingAttribute",
-    "similarityID": "34c71df402a8014158e1ac5dfa0ba24509968a9b8e199c8ffaf357552ae34c1c",
-    "searchLine": 14
-  },
-  {
-    "queryName": "API Gateway V2 Stage Access Logging Settings Not Defined",
-    "severity": "MEDIUM",
     "line": 14,
     "fileName": "positive14.yaml",
     "resourceType": "AWS::ApiGateway::Stage",
@@ -282,6 +207,21 @@
     "actualValue": "'AccessLogSettings' is not defined",
     "issueType": "MissingAttribute",
     "similarityID": "f14880f02968a21e7152f2c1f11a739f80384960cdc31143b1eced531f96199d",
+    "searchLine": 4
+  },
+  {
+    "queryName": "API Gateway V2 Stage Access Logging Settings Not Defined",
+    "severity": "MEDIUM",
+    "line": 4,
+    "fileName": "positive18.yaml",
+    "resourceType": "AWS::ApiGatewayV2::Stage",
+    "resourceName": "Prod",
+    "searchKey": "Resources.Prod.Properties",
+    "searchValue": "DefaultRouteSettings",
+    "expectedValue": "Resources.Prod.Properties.DefaultRouteSettings should be defined and not null",
+    "actualValue": "Resources.Prod.Properties.DefaultRouteSettings are undefined or null",
+    "issueType": "MissingAttribute",
+    "similarityID": "01e1f53680e97f21b8e19c8a0a0c1c523b7f13ec3f477e417e2977641117640a",
     "searchLine": 4
   }
 ]
