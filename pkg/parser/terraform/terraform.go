@@ -200,6 +200,26 @@ func (p *Parser) Parse(path string, content []byte) ([]model.Document, []int, er
 	return json, linesToIgnore, errors.Wrap(parseErr, "failed terraform parse")
 }
 
+// ParseQueryIgnoreLines returns the lines to ignore per query ID from Terraform
+// disable-block and disable-line comments.
+func (p *Parser) ParseQueryIgnoreLines(path string, content []byte) (map[string][]int, error) {
+	file, diagnostics := hclsyntax.ParseConfig(content, filepath.Base(path), hcl.Pos{Byte: 0, Line: 1, Column: 1})
+	if diagnostics != nil && diagnostics.HasErrors() && len(diagnostics.Errs()) > 0 {
+		return nil, diagnostics.Errs()[0]
+	}
+
+	ignore, err := comment.ParseComments(content, path)
+	if err != nil {
+		return nil, err
+	}
+
+	body, ok := file.Body.(*hclsyntax.Body)
+	if !ok {
+		return map[string][]int{}, nil
+	}
+	return comment.GetQueryIgnoreLines(ignore, body), nil
+}
+
 // SupportedExtensions returns Terraform extensions
 func (p *Parser) SupportedExtensions() []string {
 	return []string{".tf", ".tfvars"}
