@@ -616,7 +616,7 @@
 					"line": 2,
 					"issue_type": "MissingAttribute",
 					"search_key": "FROM={{--platform=linux/amd64 ubuntu:latest AS builder}}.RUN={{apt-get update \u0026\u0026 apt-get install -y gcc}}",
-					"search_line": -1,
+					"search_line": 2,
 					"search_value": "gcc",
 					"expected_value": "Package 'gcc' has version defined",
 					"actual_value": "Package 'gcc' does not have version defined"
@@ -1043,8 +1043,8 @@
 					"line": 2,
 					"issue_type": "IncorrectValue",
 					"search_key": "FROM={{--platform=linux/amd64 ubuntu:latest AS builder}}.RUN={{apt-get update \u0026\u0026 apt-get install -y gcc}}",
-					"search_line": -1,
-					"search_value": "",
+					"search_line": 2,
+					"search_value": "apt-get update \u0026\u0026 apt-get install -y gcc",
 					"expected_value": "After using apt-get install, the apt-get lists should be deleted",
 					"actual_value": "After using apt-get install, the apt-get lists were not deleted"
 				}
