@@ -352,6 +352,53 @@ func TestInspect(t *testing.T) { //nolint
 	wg.Wait()
 }
 
+// TestInspect_KeepDocuments tests that Inspect clears the scan documents unless KeepDocuments was called
+func TestInspect_KeepDocuments(t *testing.T) {
+	tests := []struct {
+		name          string
+		keepDocuments bool
+		wantDocument  bool
+	}{
+		{name: "documents are cleared by default", keepDocuments: false, wantDocument: false},
+		{name: "documents are kept when requested", keepDocuments: true, wantDocument: true},
+	}
+
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			c := &Inspector{
+				QueryLoader:      &QueryLoader{},
+				vb:               DefaultVulnerabilityBuilder,
+				tracker:          &tracker.CITracker{},
+				failedQueries:    map[string]error{},
+				queryExecTimeout: time.Minute,
+				numWorkers:       1,
+			}
+			if tt.keepDocuments {
+				c.KeepDocuments()
+			}
+			files := model.FileMetadatas{
+				{
+					ID:       "3a3be8f7-896e-4ef8-9db3-d6c19e60510b",
+					ScanID:   "scanID",
+					Document: model.Document{"openapi": "3.0.0"},
+					Kind:     model.KindYAML,
+					FilePath: "openapi.yaml",
+				},
+			}
+
+			_, err := c.Inspect(context.Background(), "scanID", files, []string{}, []string{"OpenAPI"}, make(chan int64, 1))
+			require.NoError(t, err)
+
+			if tt.wantDocument {
+				require.Equal(t, "3.0.0", files[0].Document["openapi"])
+				require.Len(t, files.Combine(false).Documents, 1)
+			} else {
+				require.Empty(t, files[0].Document)
+			}
+		})
+	}
+}
+
 // TestNewInspector tests the functions [NewInspector()] and all the methods called by them
 func TestNewInspector(t *testing.T) { //nolint
 	if err := test.ChangeCurrentDir("kics"); err != nil {

@@ -119,10 +119,13 @@ type CommentsCommands map[string]string
 
 // FileMetadata is a representation of basic information and content of a file
 type FileMetadata struct {
-	ID                string `db:"id"`
-	ScanID            string `db:"scan_id"`
-	Document          Document
-	LineInfoDocument  map[string]interface{}
+	ID               string `db:"id"`
+	ScanID           string `db:"scan_id"`
+	Document         Document
+	LineInfoDocument map[string]interface{}
+	// LineInfoJSON is LineInfoDocument serialized to JSON. When it is set, LineInfoDocument may be nil:
+	// the map form is several times larger in memory and is only needed to follow resolved references.
+	LineInfoJSON      []byte
 	OriginalData      string   `db:"orig_data"`
 	Kind              FileKind `db:"kind"`
 	FilePath          string   `db:"file_path"`
@@ -277,6 +280,11 @@ func (m FileMetadatas) Combine(lineInfo bool) Documents {
 			continue
 		}
 		if lineInfo {
+			if m[i].LineInfoDocument == nil {
+				// The map is released after parsing unless the scan keeps it for the --payload-lines output.
+				log.Debug().Msgf("Line information map released for %s", m[i].FilePath)
+				continue
+			}
 			m[i].LineInfoDocument["id"] = m[i].ID
 			m[i].LineInfoDocument["file"] = m[i].FilePath
 			documents.Documents = append(documents.Documents, m[i].LineInfoDocument)
