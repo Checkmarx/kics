@@ -1,6 +1,7 @@
 package source
 
 import (
+	"encoding/json"
 	"os"
 	"path/filepath"
 	"reflect"
@@ -97,9 +98,10 @@ func TestFilesystemSource_GetQueriesWithExclude(t *testing.T) { //nolint
 			excludeIDs:        []string{"57b9893d-33b1-4419-bcea-a717ea87e4449"},
 			want: []model.QueryMetadata{
 				{
-					Query:     "all_auth_users_get_read_access",
-					Content:   string(contentByte),
-					InputData: "{}",
+					QueryDirectory: filepath.Clean(source_get_queries),
+					Query:          "all_auth_users_get_read_access",
+					Content:        string(contentByte),
+					InputData:      "{}",
 					Metadata: map[string]interface{}{
 						"category":        "Access Control",
 						"descriptionText": "Misconfigured S3 buckets can leak private information to the entire internet or allow unauthorized data tampering / deletion", //nolint
@@ -218,9 +220,10 @@ func TestFilesystemSource_GetQueriesWithInclude(t *testing.T) {
 			includeIDs: []string{"57b9893d-33b1-4419-bcea-b828fb87e318"},
 			want: []model.QueryMetadata{
 				{
-					Query:     "all_auth_users_get_read_access",
-					Content:   string(contentByte),
-					InputData: "{}",
+					QueryDirectory: filepath.Clean(source_get_queries),
+					Query:          "all_auth_users_get_read_access",
+					Content:        string(contentByte),
+					InputData:      "{}",
 					Metadata: map[string]interface{}{
 						"category":        "Access Control",
 						"descriptionText": "Misconfigured S3 buckets can leak private information to the entire internet or allow unauthorized data tampering / deletion", //nolint
@@ -459,9 +462,10 @@ func TestFilesystemSource_GetQueries(t *testing.T) {
 			},
 			want: []model.QueryMetadata{
 				{
-					Query:     "all_auth_users_get_read_access",
-					Content:   string(contentByte),
-					InputData: "{}",
+					QueryDirectory: filepath.Clean(source_get_queries),
+					Query:          "all_auth_users_get_read_access",
+					Content:        string(contentByte),
+					InputData:      "{}",
 					Metadata: map[string]interface{}{
 						"category":        "Access Control",
 						"descriptionText": "Misconfigured S3 buckets can leak private information to the entire internet or allow unauthorized data tampering / deletion", //nolint
@@ -476,9 +480,10 @@ func TestFilesystemSource_GetQueries(t *testing.T) {
 					Experimental: false,
 				},
 				{
-					Query:     "all_auth_users_get_read_access",
-					Content:   string(contentByte),
-					InputData: "{}",
+					QueryDirectory: filepath.Clean(source_get_queries),
+					Query:          "all_auth_users_get_read_access",
+					Content:        string(contentByte),
+					InputData:      "{}",
 					Metadata: map[string]interface{}{
 						"category":        "Access Control",
 						"descriptionText": "Misconfigured S3 buckets can leak private information to the entire internet or allow unauthorized data tampering / deletion", //nolint
@@ -513,9 +518,10 @@ func TestFilesystemSource_GetQueries(t *testing.T) {
 			},
 			want: []model.QueryMetadata{
 				{
-					Query:     "test",
-					Content:   string(contentByteExperimental),
-					InputData: "{}",
+					QueryDirectory: filepath.Join(source_get_queries_experimental, "experimental", "test"),
+					Query:          "test",
+					Content:        string(contentByteExperimental),
+					InputData:      "{}",
 					Metadata: map[string]interface{}{
 						"category":        "Insecure Configurations",
 						"descriptionText": "SSL Client Certificate should be enabled",
@@ -533,9 +539,10 @@ func TestFilesystemSource_GetQueries(t *testing.T) {
 					Experimental: true,
 				},
 				{
-					Query:     "tested_query",
-					Content:   string(contentByteExperimental),
-					InputData: "{}",
+					QueryDirectory: filepath.Join(source_get_queries_experimental, "tested", "tested_query"),
+					Query:          "tested_query",
+					Content:        string(contentByteExperimental),
+					InputData:      "{}",
 					Metadata: map[string]interface{}{
 						"category":        "Insecure Configurations",
 						"descriptionText": "SSL Client Certificate should be enabled",
@@ -865,6 +872,38 @@ func TestSource_getLibraryInDir(t *testing.T) {
 		t.Run(tt.name, func(t *testing.T) {
 			got := getLibraryInDir(tt.args.platform, tt.args.libraryDirPath)
 			require.Equal(t, tt.want, got)
+		})
+	}
+}
+
+// TestReadQuery_PreservesQueryDirectory keeps distinct source paths for identically named queries.
+func TestReadQuery_PreservesQueryDirectory(t *testing.T) {
+	root := t.TempDir()
+	metadata := map[string]interface{}{
+		"id":       "shared-query-id",
+		"platform": "Terraform",
+	}
+	metadataJSON, err := json.Marshal(metadata)
+	require.NoError(t, err)
+
+	for _, parent := range []string{"first", "second"} {
+		t.Run(parent, func(t *testing.T) {
+			queryDir := filepath.Join(root, parent, "same_query")
+			require.NoError(t, os.MkdirAll(queryDir, 0700))
+			require.NoError(t, os.WriteFile(filepath.Join(queryDir, QueryFileName), []byte("package Cx\n"), 0600))
+			require.NoError(t, os.WriteFile(filepath.Join(queryDir, MetadataFileName), metadataJSON, 0600))
+
+			query, err := ReadQuery(queryDir + string(filepath.Separator))
+			require.NoError(t, err)
+			require.Equal(t, queryDir, query.QueryDirectory)
+			require.Equal(t, "same_query", query.Query)
+			require.Equal(t, metadata, query.Metadata)
+
+			serialized, err := json.Marshal(query)
+			require.NoError(t, err)
+			var fields map[string]json.RawMessage
+			require.NoError(t, json.Unmarshal(serialized, &fields))
+			require.NotContains(t, fields, "QueryDirectory")
 		})
 	}
 }

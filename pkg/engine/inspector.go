@@ -85,6 +85,9 @@ type Inspector struct {
 	excludeResults map[string]bool
 	detector       *detector.DetectLine
 
+	// Shared across the concurrent parser services that use this inspector.
+	descriptionIDWarnings sync.Map
+
 	enableCoverageReport      bool
 	coverageReport            cover.Report
 	queryExecTimeout          time.Duration
@@ -103,6 +106,15 @@ type QueryContext struct {
 	Query         *PreparedQuery
 	payload       *ast.Value
 	BaseScanPaths []string
+
+	descriptionIDWarnings    *sync.Map
+	descriptionIDWarningOnce sync.Once
+}
+
+type descriptionIDWarningKey struct {
+	scanID         string
+	queryDirectory string
+	queryName      string
 }
 
 var (
@@ -299,12 +311,13 @@ func (c *Inspector) performInspection(ctx context.Context, scanID string, files 
 		}
 
 		queryContext := &QueryContext{
-			Ctx:           ctx,
-			scanID:        scanID,
-			Files:         files.ToMap(),
-			Query:         query,
-			payload:       &astPayload,
-			BaseScanPaths: baseScanPaths,
+			Ctx:                   ctx,
+			scanID:                scanID,
+			Files:                 files.ToMap(),
+			Query:                 query,
+			payload:               &astPayload,
+			BaseScanPaths:         baseScanPaths,
+			descriptionIDWarnings: &c.descriptionIDWarnings,
 		}
 
 		vuls, err := c.doRun(queryContext)

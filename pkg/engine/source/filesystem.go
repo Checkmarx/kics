@@ -412,6 +412,8 @@ func ReadQuery(queryDir string) (model.QueryMetadata, error) {
 	}
 
 	return model.QueryMetadata{
+		QueryDirectory: filepath.Clean(queryDir),
+
 		Query:        path.Base(filepath.ToSlash(queryDir)),
 		Content:      string(queryContent),
 		Metadata:     metadata,
