@@ -86,29 +86,40 @@ For example, if we want to verify if the AWS CloudTrail has MultiRegion disabled
 ```
 package Cx
 
+import data.generic.common as common_lib
+import data.generic.terraform as tf_lib
+
 CxPolicy[result] {
-	cloudtrail := input.document[i].resource.aws_cloudtrail[name]
-	object.get(cloudtrail, "is_multi_region_trail", "undefined") == "undefined"
+	doc := input.document[i]
+	cloudtrail := doc.resource.aws_cloudtrail[name]
+	not common_lib.valid_key(cloudtrail, "is_multi_region_trail")
 
 	result := {
-		"documentId": input.document[i].id,
+		"documentId": doc.id,
+		"resourceType": "aws_cloudtrail",
+		"resourceName": tf_lib.get_resource_name(cloudtrail, name),
 		"searchKey": sprintf("aws_cloudtrail[%s]", [name]),
+		"searchLine": common_lib.build_search_line(["resource", "aws_cloudtrail", name], []),
 		"issueType": "MissingAttribute",
-		"keyExpectedValue": "CloudTrail Multi Region should be defined",
-		"keyActualValue": "CloudTrail Multi Region is undefined",
+		"keyExpectedValue": sprintf("aws_cloudtrail[%s].is_multi_region_trail should be defined and not null", [name]),
+		"keyActualValue": sprintf("aws_cloudtrail[%s].is_multi_region_trail is undefined or null", [name]),
 	}
 }
 
 CxPolicy[result] {
-	cloudtrail := input.document[i].resource.aws_cloudtrail[name]
+	doc := input.document[i]
+	cloudtrail := doc.resource.aws_cloudtrail[name]
 	cloudtrail.is_multi_region_trail == false
 
 	result := {
-		"documentId": input.document[i].id,
+		"documentId": doc.id,
+		"resourceType": "aws_cloudtrail",
+		"resourceName": tf_lib.get_resource_name(cloudtrail, name),
 		"searchKey": sprintf("aws_cloudtrail[%s].is_multi_region_trail", [name]),
+		"searchLine": common_lib.build_search_line(["resource", "aws_cloudtrail", name, "is_multi_region_trail"], []),
 		"issueType": "IncorrectValue",
-		"keyExpectedValue": "CloudTrail Multi Region should be set to true",
-		"keyActualValue": "CloudTrail Multi Region is set to false",
+		"keyExpectedValue": sprintf("aws_cloudtrail[%s].is_multi_region_trail should be set to true", [name]),
+		"keyActualValue": sprintf("aws_cloudtrail[%s].is_multi_region_trail is set to false", [name]),
 	}
 }
 ```
@@ -131,7 +142,7 @@ Observe the following metadata.json example and check the Guidelines below for m
 {
   "id": "8173d5eb-96b5-4aa6-a71b-ecfa153c123d",
   "queryName": "CloudTrail Multi Region Disabled",
-  "severity": "MEDIUM",
+  "severity": "LOW",
   "category": "Observability",
   "descriptionText": "CloudTrail should have 'is_multi_region_trail' and 'include_global_service_events' enabled",
   "descriptionUrl": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/cloudtrail#is_multi_region_trail",
@@ -157,6 +168,7 @@ Each positive case should present a breaking point of the vulnerability. Continu
 *positive1.tf*
 
 ```
+#this is a problematic code where the query should report a result(s)
 resource "aws_cloudtrail" "positive1" {
   name                          = "npositive_1"
   s3_bucket_name                = "bucketlog_1"
@@ -185,21 +197,40 @@ resource "aws_cloudtrail" "negative1" {
 }
 ```
 
-The positive expected result should present where the positive(s) file(s) break(s) the vulnerability (in line 2 (positive1.tf) and line 4 (positive2.tf)).
+The positive expected result should present every finding the positive file(s) produce: where each one breaks the vulnerability (line 2 in positive1.tf and line 4 in positive2.tf), together with the result fields KICS reports for it.
+See [Filling positive_expected_result.json](#guidelines) below for the meaning of each field, and use the helper script described there to generate this file instead of writing it by hand.
 
 ```json
 [
   {
     "queryName": "CloudTrail Multi Region Disabled",
-    "severity": "MEDIUM",
+    "severity": "LOW",
     "line": 2,
-    "fileName": "positive1.tf"
+    "fileName": "positive1.tf",
+    "resourceType": "aws_cloudtrail",
+    "resourceName": "npositive_1",
+    "searchKey": "aws_cloudtrail[positive1]",
+    "searchValue": "",
+    "expectedValue": "aws_cloudtrail[positive1].is_multi_region_trail should be defined and not null",
+    "actualValue": "aws_cloudtrail[positive1].is_multi_region_trail is undefined or null",
+    "issueType": "MissingAttribute",
+    "similarityID": "7703291eadb50d88e0d6da6b06825388fd3e1ec72cf4c1008ef8aa17a1da1551",
+    "searchLine": 2
   },
   {
     "queryName": "CloudTrail Multi Region Disabled",
-    "severity": "MEDIUM",
+    "severity": "LOW",
     "line": 4,
-    "fileName": "positive2.tf"
+    "fileName": "positive2.tf",
+    "resourceType": "aws_cloudtrail",
+    "resourceName": "npositive_2",
+    "searchKey": "aws_cloudtrail[positive2].is_multi_region_trail",
+    "searchValue": "",
+    "expectedValue": "aws_cloudtrail[positive2].is_multi_region_trail should be set to true",
+    "actualValue": "aws_cloudtrail[positive2].is_multi_region_trail is set to false",
+    "issueType": "IncorrectValue",
+    "similarityID": "39f8f2219eb718457e887e5536b0880436df7d01042a25aa808c16bb73e2155f",
+    "searchLine": 4
   }
 ]
 ```
@@ -301,6 +332,119 @@ If the **query.rego** file implements more than one query, the **metadata.json**
     "riskScore": "0.0"
 }
 ```
+
+Filling positive_expected_result.json:
+
+The `positive_expected_result.json` file is a JSON array where each entry represents a single expected finding from a positive test file.
+The query unit tests compare every one of the following fields against the actual result, so all of them are required in each entry:
+
+- `queryName` the name of the query as defined in `metadata.json`
+- `severity` the severity level of the finding (`CRITICAL`, `HIGH`, `MEDIUM`, `LOW`, or `INFO`)
+- `line` the line number in the positive test file where the vulnerability is detected
+- `fileName` the name of the positive test file (e.g., `positive1.tf`, `positive.yaml`)
+- `resourceType` the type of the resource flagged by the finding (e.g., `aws_cloudtrail`, `community.aws.elb_application_lb`)
+- `resourceName` the name or label of the specific resource instance
+- `searchKey` the search key path used by KICS to locate the vulnerability in the original document
+- `searchValue` an additional value used to distinguish findings when multiple results point to the same line
+- `expectedValue` a description of the expected (secure) value
+- `actualValue` a description of the actual (insecure) value detected
+- `issueType` the type of issue: `IncorrectValue`, `MissingAttribute`, or `RedundantAttribute`
+- `similarityID` a hash that uniquely identifies the finding, used for deduplication and tracking
+- `searchLine` the line number KICS resolved from the query's `searchLine` path (see [Search Line](#search-line)); set to `-1` when the query does not define a `searchLine`
+
+Apart from `fileName`, a missing field is not skipped by the test: an omitted string field is compared as `""` and an omitted `searchLine` as `0`, which fails against the real `-1` or line number.
+
+Example:
+
+```json
+[
+  {
+    "queryName": "Authentication Without MFA",
+    "severity": "LOW",
+    "line": 2,
+    "fileName": "positive.yaml",
+    "resourceType": "community.aws.sts_assume_role",
+    "resourceName": "Assume an existing role",
+    "searchKey": "name={{Assume an existing role}}.{{community.aws.sts_assume_role}}",
+    "searchValue": "mfa_token",
+    "expectedValue": "sts_assume_role.mfa_token should be set",
+    "actualValue": "sts_assume_role.mfa_token is undefined",
+    "issueType": "MissingAttribute",
+    "similarityID": "0863129177e5f7d0f0fc55d63426f810f58f35c1270b64f4b57fbd1d8a3639cc",
+    "searchLine": 2
+  },
+  {
+    "queryName": "Authentication Without MFA",
+    "severity": "LOW",
+    "line": 9,
+    "fileName": "positive.yaml",
+    "resourceType": "sts_assume_role",
+    "resourceName": "Hello",
+    "searchKey": "name={{Hello}}.{{sts_assume_role}}",
+    "searchValue": "mfa_serial_number",
+    "expectedValue": "sts_assume_role.mfa_serial_number should be set",
+    "actualValue": "sts_assume_role.mfa_serial_number is undefined",
+    "issueType": "MissingAttribute",
+    "similarityID": "89628f77eee62d856d5523656cdcbc1be1bfca9a1aaed79ffa9871979c947202",
+    "searchLine": 9
+  }
+]
+```
+
+Instead of filling this file manually, you can use the helper script provided at `.github/scripts/generate-positive-expected-results/generate_positive_expected_result.py`.
+The script builds KICS from the repository source, scans the query's positive test files, collects the findings, and writes them to `positive_expected_result.json` in the format above.
+
+**Important:** always review the generated file before committing it.
+The script uses the KICS CLI, while the unit tests run the engine directly, and the two can differ in some cases (for example, files the CLI does not detect as belonging to the query's platform, or helper files next to the samples that the CLI also scans).
+If the unit test fails on a generated file, investigate the difference instead of editing the file to match.
+
+Requirements:
+
+- **Python 3.9** or later
+- **Go** installed and available in your `PATH` (the script runs `go build` once at startup)
+
+The script can be run from any directory: it finds the repository root from its own location.
+`--queryPath` is always resolved relative to the repository root, not to the current directory.
+
+The script supports two modes of operation:
+
+**Single query mode** - requires both `--queryID` and `--queryPath`:
+
+```bash
+python3 .github/scripts/generate-positive-expected-results/generate_positive_expected_result.py \
+  --queryID <query-uuid> \
+  --queryPath <path-to-query-relative-to-repo-root>
+```
+
+For example:
+
+```bash
+python3 .github/scripts/generate-positive-expected-results/generate_positive_expected_result.py \
+  --queryID "8173d5eb-96b5-4aa6-a71b-ecfa153c123d" \
+  --queryPath "assets/queries/terraform/aws/cloudtrail_multi_region_disabled"
+```
+
+**All queries mode** - scans every query under `assets/queries/`:
+
+```bash
+python3 .github/scripts/generate-positive-expected-results/generate_positive_expected_result.py --run-all
+```
+
+| Flag | Required | Description |
+|---|---|---|
+| `--queryID` | Yes (unless `--run-all`) | The UUID of the query to scan, found in the query's `metadata.json` under the `id` field. |
+| `--queryPath` | Yes (unless `--run-all`) | The relative path (from the repository root) to the query directory containing `query.rego` and `metadata.json`. |
+| `--run-all` | No | Iterates over all queries under `assets/queries/`, reading each `metadata.json` to obtain the query ID automatically. Mutually exclusive with `--queryID`. |
+
+How the script works:
+
+- It discovers the positive test files in the query's `test/` directory, both loose files (`test/positive1.tf`) and files inside positive subdirectories (`test/positive2/positive2_1.tf`).
+- Scans run inside a temporary directory that mirrors the `assets/queries/` layout, so the similarity IDs match the ones the unit tests compute.
+- Loose files are scanned all together in one scan and also one file at a time (the per-file scans are skipped for `passwords_and_secrets`).
+- Each positive subdirectory is scanned as a whole, all its files together.
+- Findings are merged, exact duplicates are removed, and the entries are sorted by file name, line, search key, search value, resource type, resource name, query name, expected value, actual value, issue type, similarity ID and search line.
+- Results from loose files are written to `test/positive_expected_result.json`, and results from each subdirectory to `test/<subdirectory>/positive_expected_result.json`.
+- The script exits with a non-zero code if KICS fails to build or any scan ends with an exit code other than a KICS results code (`0`, `20`, `30`, `40`, `50`, `60`).
 
 Filling query.rego:
 
