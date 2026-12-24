@@ -29,9 +29,16 @@ CxPolicy[result] {
 
 # kms:* on the account root enables IAM delegation. It does not grant other principals.
 account_root_only(statement) {
+	not has_non_aws_principal(statement)
 	principals := aws_principals(statement)
 	count(principals) > 0
 	count({p | p := principals[_]; not root_arn(p)}) == 0
+}
+
+# Federated, Service or CanonicalUser next to AWS is another principal.
+has_non_aws_principal(statement) {
+	statement.Principal[type]
+	type != "AWS"
 }
 
 aws_principals(statement) = out {
