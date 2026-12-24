@@ -54,7 +54,7 @@ hasCacheFlag(values) {
 	some i
 	instruction := commands[i]
 	regex.match("pip(3)? (-(-)?[a-zA-Z]+ *)*install", instruction) == true
-	not contains(instruction, "--no-cache-dir")
+	not hasNoCacheFlag(instruction)
 }
 
 isPip(commands) {
@@ -63,5 +63,9 @@ isPip(commands) {
 }
 
 hasCacheFlagInList(commands) {
-	contains(commands[j], "--no-cache-dir")
+	hasNoCacheFlag(commands[_])
+}
+
+hasNoCacheFlag(instruction) {
+	regex.match(`(^|\s)--no-cache(-dir)?(\s|;|$)`, instruction)
 }
