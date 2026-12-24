@@ -41,10 +41,11 @@ hasClean(resourceValue, aptGet) {
 }
 
 # An env assignment such as DEBIAN_FRONTEND=noninteractive may precede apt-get.
+# The value can hold quoted parts with spaces, such as NOTE="two words".
 starts_with_apt(command, aptGet) {
 	startswith(trim_space(command), aptGet)
 } else {
-	stripped := regex.replace(trim_space(command), `^([A-Za-z_][A-Za-z0-9_]*=\S+\s+)+`, "")
+	stripped := regex.replace(trim_space(command), `^([A-Za-z_][A-Za-z0-9_]*=([^\s"'\\]|\\.|"([^"\\]|\\.)*"|'[^']*')*\s+)+`, "")
 	stripped != trim_space(command)
 	startswith(stripped, aptGet)
 }
