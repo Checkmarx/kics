@@ -19,7 +19,7 @@ KICS supports JSON, TOML, YAML, and HCL formats for the configuration files, and
   "queries-path": "assets/queries",
   "exclude-paths": [
      "foo/",
-     "bar/",
+     "bar/"
   ],
   "output-path": "results"
 }
