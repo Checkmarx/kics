@@ -47,6 +47,10 @@ func GetExtension(path string) (string, error) {
 
 	ext := filepath.Ext(path)
 	switch ext {
+	case ".lock":
+		if filepath.Base(path) == "actions.lock" {
+			return ".yaml", nil
+		}
 	case ".ubi8", ".debian":
 		if readPossibleDockerFile(path) {
 			return extDockerfile, nil

@@ -1,0 +1,32 @@
+[
+  {
+    "queryName": "Unpinned Actions Full Length Commit SHA",
+    "severity": "LOW",
+    "line": 9,
+    "fileName": "positive2.yaml",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "uses={{docker/build-push-action@v6}}",
+    "searchValue": "",
+    "expectedValue": "Action pinned to a full length commit SHA.",
+    "actualValue": "Action is not pinned to a full length commit SHA.",
+    "issueType": "IncorrectValue",
+    "similarityID": "e6a95023b5c7861d7b7bb58134eea6e8d3607f54ba034338965b81dad0077687",
+    "searchLine": 9
+  },
+  {
+    "queryName": "Unpinned Actions Full Length Commit SHA",
+    "severity": "LOW",
+    "line": 10,
+    "fileName": "positive2.yaml",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "uses={{docker/setup-buildx-action@v3}}",
+    "searchValue": "",
+    "expectedValue": "Action pinned to a full length commit SHA.",
+    "actualValue": "Action is not pinned to a full length commit SHA.",
+    "issueType": "IncorrectValue",
+    "similarityID": "29bf019ce695a3ff685adbc1eada4e0c5dbf01dbf759d4db65cd5c44bd7f05c3",
+    "searchLine": 10
+  }
+]

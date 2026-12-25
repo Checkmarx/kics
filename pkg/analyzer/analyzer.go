@@ -37,6 +37,7 @@ const (
 	dockerfile = "dockerfile"
 	crossplane = "crossplane"
 	knative    = "knative"
+	cicd       = "cicd"
 	sizeMb     = 1048576
 
 	maxAnalyzerWorkers = 128
@@ -671,6 +672,11 @@ func checkYamlPlatform(content []byte, path string) string {
 	if err := yamlParser.Unmarshal(content, &yamlContent); err != nil {
 		log.Warn().Msgf("failed to parse yaml file (%s): %s", path, err)
 	}
+	// check if it is a GitHub Actions workflow lockfile (actions.lock)
+	if checkForActionsLock(yamlContent, path) {
+		return cicd
+	}
+
 	// check if it is google deployment manager platform
 	for _, keyword := range listKeywordsGoogleDeployment {
 		if _, ok := yamlContent[keyword]; ok {
@@ -691,6 +697,15 @@ func checkYamlPlatform(content []byte, path string) string {
 		return ansible
 	}
 	return ""
+}
+
+func checkForActionsLock(yamlContent model.Document, path string) bool {
+	if filepath.Base(path) != "actions.lock" {
+		return false
+	}
+	_, hasWorkflows := yamlContent["workflows"]
+	_, hasDependencies := yamlContent["dependencies"]
+	return hasWorkflows && hasDependencies
 }
 
 func checkForAnsibleByPaths(path string) bool {

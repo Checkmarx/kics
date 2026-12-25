@@ -881,3 +881,68 @@ func TestAnalyzer_MaxAnalyzerWorkersOverride(t *testing.T) {
 		"Analyze spawned %d extra goroutines while processing %d files with MaxAnalyzerWorkers=%d; expected at most about %d bounded workers",
 		extraGoroutines, fileCount, customCap, expectedWorkers)
 }
+
+func TestAnalyzer_ActionsLock(t *testing.T) {
+	t.Run("valid_actions_lock_detected_as_cicd", func(t *testing.T) {
+		dir := t.TempDir()
+		wfDir := filepath.Join(dir, ".github", "workflows")
+		require.NoError(t, os.MkdirAll(wfDir, 0o755))
+
+		lockPath := filepath.Join(wfDir, "actions.lock")
+		lockContent := `version: 'v0.0.3'
+workflows:
+  '.github/workflows/ci.yml':
+    - 'docker/login-action@v4.8.0'
+dependencies:
+  'docker/login-action@v4.8.0':
+    ref: 'v4.8.0'
+    commit: 'sha1-8aa5831fb8d48d8f765947ddde61ae58019f550a'
+`
+		require.NoError(t, os.WriteFile(lockPath, []byte(lockContent), 0o600))
+
+		res, err := Analyze(&Analyzer{
+			Paths:        []string{dir},
+			Types:        []string{""},
+			ExcludeTypes: []string{""},
+			Exc:          []string{""},
+			MaxFileSize:  -1,
+		})
+		require.NoError(t, err)
+		require.Equal(t, []string{"cicd"}, res.Types)
+		require.Empty(t, res.Exc)
+	})
+
+	t.Run("invalid_actions_lock_excluded", func(t *testing.T) {
+		dir := t.TempDir()
+		lockPath := filepath.Join(dir, "actions.lock")
+		require.NoError(t, os.WriteFile(lockPath, []byte("foo: bar\n"), 0o600))
+
+		res, err := Analyze(&Analyzer{
+			Paths:        []string{dir},
+			Types:        []string{""},
+			ExcludeTypes: []string{""},
+			Exc:          []string{""},
+			MaxFileSize:  -1,
+		})
+		require.NoError(t, err)
+		require.Empty(t, res.Types)
+		require.Equal(t, []string{lockPath}, res.Exc)
+	})
+
+	t.Run("non_actions_lock_ignored", func(t *testing.T) {
+		dir := t.TempDir()
+		cargoLock := filepath.Join(dir, "Cargo.lock")
+		require.NoError(t, os.WriteFile(cargoLock, []byte("version = 3\n"), 0o600))
+
+		res, err := Analyze(&Analyzer{
+			Paths:        []string{dir},
+			Types:        []string{""},
+			ExcludeTypes: []string{""},
+			Exc:          []string{""},
+			MaxFileSize:  -1,
+		})
+		require.NoError(t, err)
+		require.Empty(t, res.Types)
+		require.Empty(t, res.Exc)
+	})
+}
