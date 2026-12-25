@@ -3,60 +3,90 @@
     "queryName": "Security Field On Operations Has An Empty Object Definition (v3)",
     "severity": "HIGH",
     "line": 12,
-    "filename": "positive1.json"
-  },
-  {
-    "queryName": "Security Field On Operations Has An Empty Object Definition (v3)",
-    "severity": "HIGH",
-    "line": 51,
-    "filename": "positive2.json"
-  },
-  {
-    "queryName": "Security Field On Operations Has An Empty Object Definition (v3)",
-    "severity": "HIGH",
-    "line": 44,
-    "filename": "positive3.json"
+    "fileName": "positive1.json",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "paths.{{/}}.{{get}}.security",
+    "searchValue": "",
+    "expectedValue": "Security operation field should not be empty object",
+    "actualValue": "Security operation field is an empty object",
+    "issueType": "IncorrectValue",
+    "similarityID": "5729a9f3ff9890616de9fa8b74fba91adf914f918e87672c3349c047f52ec664",
+    "searchLine": -1
   },
   {
     "queryName": "Security Field On Operations Has An Empty Object Definition (v3)",
     "severity": "HIGH",
     "line": 53,
-    "filename": "positive4.json"
+    "fileName": "positive2.json",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "paths.{{/apis}}.{{get}}.security",
+    "searchValue": "",
+    "expectedValue": "Security operation field should not be empty object",
+    "actualValue": "Security operation field is an empty object",
+    "issueType": "IncorrectValue",
+    "similarityID": "210cba383e8a350e1f951a51b6057a2229948ac2570f8479fc8e8045b890b979",
+    "searchLine": -1
   },
   {
     "queryName": "Security Field On Operations Has An Empty Object Definition (v3)",
     "severity": "HIGH",
     "line": 10,
-    "filename": "positive5.yaml"
-  },
-  {
-    "queryName": "Security Field On Operations Has An Empty Object Definition (v3)",
-    "severity": "HIGH",
-    "line": 31,
-    "filename": "positive6.yaml"
-  },
-  {
-    "queryName": "Security Field On Operations Has An Empty Object Definition (v3)",
-    "severity": "HIGH",
-    "line": 28,
-    "filename": "positive7.yaml"
+    "fileName": "positive3.yaml",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "paths.{{/}}.{{get}}.security",
+    "searchValue": "",
+    "expectedValue": "Security operation field should not be empty object",
+    "actualValue": "Security operation field is an empty object",
+    "issueType": "IncorrectValue",
+    "similarityID": "42e946234421012f497cee6bdc0a719a7c6c95214bffefa7532fa3239f88f18e",
+    "searchLine": -1
   },
   {
     "queryName": "Security Field On Operations Has An Empty Object Definition (v3)",
     "severity": "HIGH",
     "line": 32,
-    "filename": "positive8.yaml"
+    "fileName": "positive4.yaml",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "paths.{{/apis}}.{{get}}.security",
+    "searchValue": "",
+    "expectedValue": "Security operation field should not be empty object",
+    "actualValue": "Security operation field is an empty object",
+    "issueType": "IncorrectValue",
+    "similarityID": "5fe669897166aa8857e3ac413597a2c377c6e8dca06e8b2ceb6dd233e985aae5",
+    "searchLine": -1
   },
   {
     "queryName": "Security Field On Operations Has An Empty Object Definition (v2)",
     "severity": "HIGH",
     "line": 14,
-    "filename": "positive9.yaml"
+    "fileName": "positive5.yaml",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "paths.{{/}}.{{get}}.security",
+    "searchValue": "",
+    "expectedValue": "Security operation field should not be empty object",
+    "actualValue": "Security operation field is an empty object",
+    "issueType": "IncorrectValue",
+    "similarityID": "0cb12ddb1521033c46b7c333eeaf452e99033cd5ec5411d696bbe74ae43be958",
+    "searchLine": -1
   },
   {
     "queryName": "Security Field On Operations Has An Empty Object Definition (v2)",
     "severity": "HIGH",
     "line": 17,
-    "filename": "positive10.json"
+    "fileName": "positive6.json",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "paths.{{/}}.{{get}}.security",
+    "searchValue": "",
+    "expectedValue": "Security operation field should not be empty object",
+    "actualValue": "Security operation field is an empty object",
+    "issueType": "IncorrectValue",
+    "similarityID": "ad535b1f80fac5468248bfd8fcf7609ac4dc5e6f2d932a81e8b6a830901ad68f",
+    "searchLine": -1
   }
 ]

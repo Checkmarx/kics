@@ -20,3 +20,4 @@ Dockerfile
 docker
 assets/queries/**/test
 assets/template
+e2e/output
