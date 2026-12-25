@@ -67,5 +67,5 @@ hasCacheFlagInList(commands) {
 }
 
 hasNoCacheFlag(instruction) {
-	regex.match(`(^|\s)--no-cache(-dir)?(\s|;|$)`, instruction)
+	regex.match(`(^|[\s"'(])--no-cache(-dir)?([\s;"')&|]|$)`, instruction)
 }
