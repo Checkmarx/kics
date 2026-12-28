@@ -40,6 +40,8 @@ gl-sast-results.json
 sonarqube-results.json
 cyclonedx-results.xml
 junit-results.xml
+# Output of .github/scripts/validate-search-line, written inside each query folder
+assets/queries/**/results/
 
 # Sarif files
 *.sarif
