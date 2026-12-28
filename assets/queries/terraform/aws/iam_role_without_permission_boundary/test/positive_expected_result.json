@@ -3,6 +3,15 @@
     "queryName": "BETA - IAM Role Without Permission Boundary",
     "severity": "MEDIUM",
     "line": 2,
-    "fileName": "positive1.tf"
+    "fileName": "positive1.tf",
+    "resourceType": "aws_iam_role",
+    "resourceName": "positive_role",
+    "searchKey": "resource.aws_iam_role[positive1]",
+    "searchValue": "",
+    "expectedValue": "aws_iam_role[positive1].permissions_boundary is defined",
+    "actualValue": "aws_iam_role[positive1].permissions_boundary is undefined",
+    "issueType": "MissingAttribute",
+    "similarityID": "920c8c0678ad3032bfdbf430ac03d77a7d84b1adf79a35c1f3e72cd2231fc8f4",
+    "searchLine": 2
   }
 ]
