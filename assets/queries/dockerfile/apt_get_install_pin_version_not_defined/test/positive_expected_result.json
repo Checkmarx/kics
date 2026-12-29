@@ -11,8 +11,8 @@
     "expectedValue": "Package 'python' has version defined",
     "actualValue": "Package 'python' does not have version defined",
     "issueType": "MissingAttribute",
-    "similarityID": "4f8ec94fb56b70c42781aa7b2350c320f9020c3ea99accd15d06283ca52838cf",
-    "searchLine": -1
+    "similarityID": "806cf3ad1ce416302dfdcddc1d57674c72ee03cae3b269e5d4c5e7a1bd2a854c",
+    "searchLine": 2
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -26,8 +26,8 @@
     "expectedValue": "Package 'python' has version defined",
     "actualValue": "Package 'python' does not have version defined",
     "issueType": "IncorrectValue",
-    "similarityID": "e4c9bb688f7f9f12d1693cf6d9671800f70bbcb0006784d8988e38a7bad61e04",
-    "searchLine": -1
+    "similarityID": "b8749009a524141b41fe3e651626b9d428db808561957987f88581c02b30f172",
+    "searchLine": 3
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -41,8 +41,8 @@
     "expectedValue": "Package 'python' has version defined",
     "actualValue": "Package 'python' does not have version defined",
     "issueType": "MissingAttribute",
-    "similarityID": "6042da723a61e3e8465b5c1eedb2bf3dbb381b69bad734229fca2c5221a095b6",
-    "searchLine": -1
+    "similarityID": "1d2e49ff6f4ef9997e5beb748b8db76b0202eebc8ac239fd09612a017c459664",
+    "searchLine": 6
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -56,8 +56,8 @@
     "expectedValue": "Package 'python-pip' has version defined",
     "actualValue": "Package 'python-pip' does not have version defined",
     "issueType": "MissingAttribute",
-    "similarityID": "fd16ea5aa28b21f2b23bb8dcd938e9e1f4b43167a83e46efe6635a3fd25b523d",
-    "searchLine": -1
+    "similarityID": "d1e280893e29ddb83913e9d3c0703fa57096fc96e6c04ab2653c23bda87fbe32",
+    "searchLine": 9
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -71,8 +71,8 @@
     "expectedValue": "Package 'python-pyside' has version defined",
     "actualValue": "Package 'python-pyside' does not have version defined",
     "issueType": "MissingAttribute",
-    "similarityID": "45cc72c85739d0a0879d9f1df73003323119f43c9af8f7c63d3e66ecc3391ce8",
-    "searchLine": -1
+    "similarityID": "85878503f85578eea4a131c9c9f9b0593856f83e52d328f2b685ab2c99b37d61",
+    "searchLine": 9
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -86,8 +86,8 @@
     "expectedValue": "Package 'python-qt4' has version defined",
     "actualValue": "Package 'python-qt4' does not have version defined",
     "issueType": "MissingAttribute",
-    "similarityID": "a1bf6b33a1deb68f6c60193d7a0d0b7e130575653939a5ce4f2f249a4013434c",
-    "searchLine": -1
+    "similarityID": "14d963917c6404ea27aac4bd3ec22fd0fa8217faf242f64aa20de90cd8a13c10",
+    "searchLine": 9
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -101,8 +101,8 @@
     "expectedValue": "Package 'python3-pip' has version defined",
     "actualValue": "Package 'python3-pip' does not have version defined",
     "issueType": "MissingAttribute",
-    "similarityID": "64802623ea1ebe169d4884ecc88e613a22651b87f59020515732543207abc604",
-    "searchLine": -1
+    "similarityID": "74a3247986a04bc33288962b28e9568a89476f2fd6b939945bdddc24d7156b08",
+    "searchLine": 9
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -116,8 +116,8 @@
     "expectedValue": "Package 'python3-pyqt5' has version defined",
     "actualValue": "Package 'python3-pyqt5' does not have version defined",
     "issueType": "MissingAttribute",
-    "similarityID": "de5dbddbedd10529beef3a0fdd776a0d08c09dc58725b47804ff9a2bbd44065b",
-    "searchLine": -1
+    "similarityID": "59917a73e1d920dc17af37ddc9d1ac110abd0be932550594443417270a0b8823",
+    "searchLine": 9
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -131,8 +131,8 @@
     "expectedValue": "Package 'python' has version defined",
     "actualValue": "Package 'python' does not have version defined",
     "issueType": "MissingAttribute",
-    "similarityID": "6c806aca7e9a5bc8e7ae8fe2bad386ecb076a0402b743960d22becd34076a1fd",
-    "searchLine": -1
+    "similarityID": "0d5f58006794d2c5656a0e1d1742f9cff31acd6a4fa09d95048e30fb721b22ee",
+    "searchLine": 2
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -146,8 +146,8 @@
     "expectedValue": "Package 'python' has version defined",
     "actualValue": "Package 'python' does not have version defined",
     "issueType": "IncorrectValue",
-    "similarityID": "35243c7afe5ca8609b2395065587bc6ed36606e2bcce41e25593ceda64031dca",
-    "searchLine": -1
+    "similarityID": "22bd355c2a66770a14011d1b3fe24af48374b1e9a41b8693c5fbd7b782637f93",
+    "searchLine": 3
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -161,8 +161,8 @@
     "expectedValue": "Package 'python' has version defined",
     "actualValue": "Package 'python' does not have version defined",
     "issueType": "MissingAttribute",
-    "similarityID": "441df51b0737e6855960ebd79b69c918e13509063e2d0dd32dfc759409638a68",
-    "searchLine": -1
+    "similarityID": "d4a77200ab56f51ac3fb437232842207f350b3fc0703db288a1dadc62382fea5",
+    "searchLine": 6
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -176,8 +176,8 @@
     "expectedValue": "Package 'python-pip' has version defined",
     "actualValue": "Package 'python-pip' does not have version defined",
     "issueType": "MissingAttribute",
-    "similarityID": "f8aa2509ff86f2950ca94982f11857f8a1716c08c9b90998a4736e7d4c134378",
-    "searchLine": -1
+    "similarityID": "6891da242255bd64f34e804aea3e402c2e4f8892b2fded7008c4969196cdb7d8",
+    "searchLine": 9
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -191,8 +191,8 @@
     "expectedValue": "Package 'python-pyside' has version defined",
     "actualValue": "Package 'python-pyside' does not have version defined",
     "issueType": "MissingAttribute",
-    "similarityID": "21e19a27f511fcc87f19b3258c6134f8d7f394d3f7a5a452221277a70c3ba137",
-    "searchLine": -1
+    "similarityID": "7f91e6773d0581975a285a977cf7ad6ddf4080bbd3760e917aeb2a8ac993accf",
+    "searchLine": 9
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -206,8 +206,8 @@
     "expectedValue": "Package 'python-qt4' has version defined",
     "actualValue": "Package 'python-qt4' does not have version defined",
     "issueType": "MissingAttribute",
-    "similarityID": "cf085c6d31c3e81cdad4f9014c096be98047e3a8336c3e1a6d3c024a454408ef",
-    "searchLine": -1
+    "similarityID": "2954175b3326e29a181d94c830f4f1477cd6d40fda22b44d40c15bb0a6bae255",
+    "searchLine": 9
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -221,8 +221,8 @@
     "expectedValue": "Package 'python3-pip' has version defined",
     "actualValue": "Package 'python3-pip' does not have version defined",
     "issueType": "MissingAttribute",
-    "similarityID": "246208493d979792971beb1c1185c562fe6be029a321ba54d9927b0052a937b5",
-    "searchLine": -1
+    "similarityID": "15688ec360682aeb1a1e89ef6690549ade0ae37acaf455415eef1707db50f792",
+    "searchLine": 9
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -236,8 +236,8 @@
     "expectedValue": "Package 'python3-pyqt5' has version defined",
     "actualValue": "Package 'python3-pyqt5' does not have version defined",
     "issueType": "MissingAttribute",
-    "similarityID": "7b90e07417dc4698108f6783b0c43c152c21e2f032293a3467138b8430b57036",
-    "searchLine": -1
+    "similarityID": "865b032bc7729b2e12d7a0f16bfebec620a203f6e92c32a3946a92f7c9b1f524",
+    "searchLine": 9
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -251,8 +251,8 @@
     "expectedValue": "Package 'python' has version defined",
     "actualValue": "Package 'python' does not have version defined",
     "issueType": "MissingAttribute",
-    "similarityID": "8d62e4caa78f3fac7cbcc7971b9569fd933163e491af3b806dc2bb10d5f50b2a",
-    "searchLine": -1
+    "similarityID": "f27f726cfa9702e2fc793893ddde4effb3030993f228af5f7f8257231d32fd78",
+    "searchLine": 2
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -266,8 +266,8 @@
     "expectedValue": "Package 'python' has version defined",
     "actualValue": "Package 'python' does not have version defined",
     "issueType": "IncorrectValue",
-    "similarityID": "3c6b4e43b252430e7ed5de71c40ca4d4fef885a4d4bdc7e5b8ee2e7b0ae86b43",
-    "searchLine": -1
+    "similarityID": "c253852d994759418797e2c4e417ea9fa428b57fd48757ff0ebc437c44ded6a0",
+    "searchLine": 3
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -281,8 +281,8 @@
     "expectedValue": "Package 'python' has version defined",
     "actualValue": "Package 'python' does not have version defined",
     "issueType": "MissingAttribute",
-    "similarityID": "84ab2807bc7a9a63bfa4953717a02c3f64e51bd543f4d4059beece4f05182e8e",
-    "searchLine": -1
+    "similarityID": "8606ab926420075caa374dd2575100fe049a8ad4cc28514ba95d43fdbf159c43",
+    "searchLine": 6
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -296,8 +296,8 @@
     "expectedValue": "Package 'python-pip' has version defined",
     "actualValue": "Package 'python-pip' does not have version defined",
     "issueType": "MissingAttribute",
-    "similarityID": "7239d0214a15ca0738b1877b8fddaae78149d4ceee7b83d43c6c39214e94fcd6",
-    "searchLine": -1
+    "similarityID": "dfa5187f91296b8468af57fa7e12732d371b1a5fe351b4f50cc7e170a8aaf7b6",
+    "searchLine": 9
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -311,8 +311,8 @@
     "expectedValue": "Package 'python-pyside' has version defined",
     "actualValue": "Package 'python-pyside' does not have version defined",
     "issueType": "MissingAttribute",
-    "similarityID": "7573a6aba2f3a30a2616bcc4786486f10eaa21acff7f76b0f81f536ffb80b0af",
-    "searchLine": -1
+    "similarityID": "f2565921ac8f45a6689b9384dc5e96484cea335ebd318627c3a92df80f57951d",
+    "searchLine": 9
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -326,8 +326,8 @@
     "expectedValue": "Package 'python-qt4' has version defined",
     "actualValue": "Package 'python-qt4' does not have version defined",
     "issueType": "MissingAttribute",
-    "similarityID": "2f31fe2492d2d045f7c25d84a95c424bfa96cd46ca2dcfa39cfc6c4fc7b88188",
-    "searchLine": -1
+    "similarityID": "41b1af3f671e84072331efc9e6383ae1472e25ba8136f2fe5b197ce354c4e49c",
+    "searchLine": 9
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -341,8 +341,8 @@
     "expectedValue": "Package 'python3-pip' has version defined",
     "actualValue": "Package 'python3-pip' does not have version defined",
     "issueType": "MissingAttribute",
-    "similarityID": "603aa8bf4e16a94492da13e13cfd5055faec57a7d1d8f91a0529d3495700d2da",
-    "searchLine": -1
+    "similarityID": "54a424473d6a0e26807344ebd0f9164443f6a2ed04452d5fe188edca2fd68b97",
+    "searchLine": 9
   },
   {
     "queryName": "Apt Get Install Pin Version Not Defined",
@@ -356,7 +356,112 @@
     "expectedValue": "Package 'python3-pyqt5' has version defined",
     "actualValue": "Package 'python3-pyqt5' does not have version defined",
     "issueType": "MissingAttribute",
-    "similarityID": "8134adde72f1fcee97316ab7ad7ebc268f96197c0a716aec6336fa2e5518e970",
-    "searchLine": -1
+    "similarityID": "3eedd7152da15a69b05e9a9b34c190e8b9d35f521d2e22382167237fe58ed163",
+    "searchLine": 9
+  },
+  {
+    "queryName": "Apt Get Install Pin Version Not Defined",
+    "severity": "MEDIUM",
+    "line": 4,
+    "fileName": "positive4.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{ubuntu:22.04}}.RUN={{apt-get install -y curl && rm -rf /var/lib/apt/lists/*}}",
+    "searchValue": "curl",
+    "expectedValue": "Package 'curl' has version defined",
+    "actualValue": "Package 'curl' does not have version defined",
+    "issueType": "MissingAttribute",
+    "similarityID": "fbbe8bbf1e4ed02b6ba7b35d44c42998e485f01fa003ed16961d0eb54e2c9392",
+    "searchLine": 4
+  },
+  {
+    "queryName": "Apt Get Install Pin Version Not Defined",
+    "severity": "MEDIUM",
+    "line": 5,
+    "fileName": "positive4.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{ubuntu:22.04}}.RUN={{apt-get install -y curl && rm -rf /var/lib/apt/lists/*}}",
+    "searchValue": "curl",
+    "expectedValue": "Package 'curl' has version defined",
+    "actualValue": "Package 'curl' does not have version defined",
+    "issueType": "MissingAttribute",
+    "similarityID": "5f855446ad992cd168f665ffc217a5643957fac05c4cae986ffafc39ac3d18ea",
+    "searchLine": 5
+  },
+  {
+    "queryName": "Apt Get Install Pin Version Not Defined",
+    "severity": "MEDIUM",
+    "line": 8,
+    "fileName": "positive4.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{ubuntu:22.04}}.RUN={{apt-get install -y wget && rm -rf /var/lib/apt/lists/*}}",
+    "searchValue": "wget",
+    "expectedValue": "Package 'wget' has version defined",
+    "actualValue": "Package 'wget' does not have version defined",
+    "issueType": "MissingAttribute",
+    "similarityID": "e6b183997b325854a07a33af39dfd61a71ada04319c4d09024b1ef0fade9f708",
+    "searchLine": 8
+  },
+  {
+    "queryName": "Apt Get Install Pin Version Not Defined",
+    "severity": "MEDIUM",
+    "line": 9,
+    "fileName": "positive4.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{ubuntu:22.04}}.RUN={{apt-get install -y wget && rm -rf /var/lib/apt/lists/*}}",
+    "searchValue": "wget",
+    "expectedValue": "Package 'wget' has version defined",
+    "actualValue": "Package 'wget' does not have version defined",
+    "issueType": "MissingAttribute",
+    "similarityID": "13dec30af51e31f364e707b89b76a54569f98082478b6b49f0bd7af09c3e3841",
+    "searchLine": 9
+  },
+  {
+    "queryName": "Apt Get Install Pin Version Not Defined",
+    "severity": "MEDIUM",
+    "line": 10,
+    "fileName": "positive4.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{ubuntu:22.04}}.RUN={{apt-get install -y git && rm -rf /var/lib/apt/lists/*}}",
+    "searchValue": "git",
+    "expectedValue": "Package 'git' has version defined",
+    "actualValue": "Package 'git' does not have version defined",
+    "issueType": "MissingAttribute",
+    "similarityID": "9b1c2440c99b595ad97ffb4fdb2bdad06a5acf8ab673486059bdadb0fef2c8d4",
+    "searchLine": 10
+  },
+  {
+    "queryName": "Apt Get Install Pin Version Not Defined",
+    "severity": "MEDIUM",
+    "line": 11,
+    "fileName": "positive4.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{ubuntu:22.04}}.RUN={{apt-get install -y git && rm -rf /var/lib/apt/lists/*}}",
+    "searchValue": "git",
+    "expectedValue": "Package 'git' has version defined",
+    "actualValue": "Package 'git' does not have version defined",
+    "issueType": "MissingAttribute",
+    "similarityID": "5aeaf966335531dfa3cfbf749d29343103c4718183084880b00325d369b13c07",
+    "searchLine": 11
+  },
+  {
+    "queryName": "Apt Get Install Pin Version Not Defined",
+    "severity": "MEDIUM",
+    "line": 13,
+    "fileName": "positive4.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{ubuntu:22.04}}.RUN={{apt-get install -y git && rm -rf /var/lib/apt/lists/*}}",
+    "searchValue": "git",
+    "expectedValue": "Package 'git' has version defined",
+    "actualValue": "Package 'git' does not have version defined",
+    "issueType": "MissingAttribute",
+    "similarityID": "4953322cb6171fd622ff4ece2666146b61298e93b8c78bfcabac85ddde5f5ce3",
+    "searchLine": 13
   }
 ]

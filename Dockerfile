@@ -1,5 +1,5 @@
-ARG GO_BASE_IMAGE=checkmarx/go:1.27.5@sha256:5dc4517c3969817513485f2630769e62237dcca2ce8645dd4ec27dbd7989895a
-ARG GIT_BASE_IMAGE=checkmarx/git:2.56.1@sha256:98bc146d2c58ba7144427fb81f20df92deb25c1587e0f7b318c06d0658aac931
+ARG GO_BASE_IMAGE=checkmarx/go:1.27.5@sha256:cad958590dce9bc47e72a5936a0a0a306fe2c5a66dd649aafc84b3804cf00f76
+ARG GIT_BASE_IMAGE=checkmarx/git:2.56.1@sha256:ced1f54f60bd02f44cfe863fb659c17620d29750a0692160e03c12fd199f7f70
 FROM ${GO_BASE_IMAGE} AS build_env
 
 # Copy the source from the current directory to the Working Directory inside the container
