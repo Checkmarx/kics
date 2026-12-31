@@ -1,9 +1,10 @@
 package Cx
 
+import data.generic.common as common_lib
 import data.generic.dockerfile as dockerLib
 
 CxPolicy[result] {
-	resource := input.document[i].command[name][_]
+	resource := input.document[i].command[name][cmd]
 	resource.Cmd == "run"
 	run_command_value := resource.Value[_]
 	values := split(run_command_value, " ")
@@ -18,9 +19,11 @@ CxPolicy[result] {
 	result := {
 		"documentId": input.document[i].id,
 		"searchKey": dockerLib.add_line_hint(sprintf("%s={{%s}}.%s={{%s}}", [from_command.Value, name, run_command, resource.Value[0]]), from_command.LineHint),
+		"searchValue": path,
 		"issueType": "IncorrectValue",
 		"keyExpectedValue": "Using WORKDIR to change directory",
 		"keyActualValue": sprintf("RUN %s'", [resource.Value[0]]),
+		"searchLine": common_lib.build_search_line(["command", name, cmd], []),
 	}
 }
 

@@ -223,3 +223,7 @@ similarityIDChangeList:
       queryName: Beta - AKS Without Audit Logs
       observations: ""
       change: 1
+    - queryId: 38c71c00-c177-4cd7-8d36-cd1007cdb190
+      queryName: Vault Auditing Disabled
+      observations: ""
+      change: 4

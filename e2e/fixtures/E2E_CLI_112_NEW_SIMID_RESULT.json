@@ -1,0 +1,129 @@
+{
+	"kics_version": "development",
+	"files_scanned": 1,
+	"lines_scanned": 18,
+	"files_parsed": 1,
+	"lines_parsed": 18,
+	"lines_ignored": 0,
+	"files_failed_to_scan": 0,
+	"queries_total": 1,
+	"queries_failed_to_execute": 0,
+	"queries_failed_to_compute_similarity_id": 0,
+	"scan_id": "console",
+	"severity_counters": {
+		"CRITICAL": 0,
+		"HIGH": 0,
+		"INFO": 0,
+		"LOW": 7,
+		"MEDIUM": 0,
+		"TRACE": 0
+	},
+	"total_counter": 7,
+	"total_bom_resources": 0,
+	"start": "2026-12-07T10:41:54.614048849Z",
+	"end": "2026-12-07T10:41:54.804432069Z",
+	"paths": [
+		"/path/e2e/fixtures/samples/dockerfile-same-resolved-instructions.dockerfile"
+	],
+	"queries": [
+		{
+			"query_name": "RUN Instruction Using 'cd' Instead of WORKDIR",
+			"query_id": "f4a6bcd3-e231-4acf-993c-aa027be50d2e",
+			"query_url": "https://docs.docker.com/develop/develop-images/dockerfile_best-practices/#workdir",
+			"severity": "LOW",
+			"platform": "Dockerfile",
+			"cwe": "710",
+			"risk_score": "1.0",
+			"category": "Build Process",
+			"experimental": false,
+			"description": "When using RUN command 'cd' should only be used for full path. For relative path make use of WORKDIR command instead.",
+			"description_id": "edd9f7d3",
+			"files": [
+				{
+					"file_name": "e2e/fixtures/samples/dockerfile-same-resolved-instructions.dockerfile",
+					"similarity_id": "d879371443e79622ee9f14c7e7a7b45638c31e92aaaa4ebbc7f439243feb13f6",
+					"old_similarity_id": "721ef2c54b1edfba25d186bdc4459577587eff92d1051c2cac44e21f8daa537c",
+					"line": 15,
+					"issue_type": "IncorrectValue",
+					"search_key": "FROM={{alpine:3.17}}.RUN={{cd bin}}",
+					"search_line": 15,
+					"search_value": "bin",
+					"expected_value": "Using WORKDIR to change directory",
+					"actual_value": "RUN cd bin'"
+				},
+				{
+					"file_name": "e2e/fixtures/samples/dockerfile-same-resolved-instructions.dockerfile",
+					"similarity_id": "281b0e3a579fe8e945e6aaa5461367f8eca5d5e39ca71c34d99541f980dfe8a1",
+					"old_similarity_id": "721ef2c54b1edfba25d186bdc4459577587eff92d1051c2cac44e21f8daa537c",
+					"line": 16,
+					"issue_type": "IncorrectValue",
+					"search_key": "FROM={{alpine:3.17}}.RUN={{cd bin}}",
+					"search_line": 16,
+					"search_value": "bin",
+					"expected_value": "Using WORKDIR to change directory",
+					"actual_value": "RUN cd bin'"
+				},
+				{
+					"file_name": "e2e/fixtures/samples/dockerfile-same-resolved-instructions.dockerfile",
+					"similarity_id": "6a6e3549e83be09301523d92b979c74c1542b44b957ef3fdef9f5d4317350df2",
+					"old_similarity_id": "721ef2c54b1edfba25d186bdc4459577587eff92d1051c2cac44e21f8daa537c",
+					"line": 17,
+					"issue_type": "IncorrectValue",
+					"search_key": "FROM={{alpine:3.17}}.RUN={{cd bin}}",
+					"search_line": 17,
+					"search_value": "bin",
+					"expected_value": "Using WORKDIR to change directory",
+					"actual_value": "RUN cd bin'"
+				},
+				{
+					"file_name": "e2e/fixtures/samples/dockerfile-same-resolved-instructions.dockerfile",
+					"similarity_id": "2efcb5ee7bfb88d1f1f99192350d25c2b1f83f75deac75631b1fff373aaad477",
+					"old_similarity_id": "87625fffca335081ce4e270b7476d04c655689933d4d9e713662123539dcf70d",
+					"line": 10,
+					"issue_type": "IncorrectValue",
+					"search_key": "FROM={{alpine:3.18}}.RUN={{cd lib}}",
+					"search_line": 10,
+					"search_value": "lib",
+					"expected_value": "Using WORKDIR to change directory",
+					"actual_value": "RUN cd lib'"
+				},
+				{
+					"file_name": "e2e/fixtures/samples/dockerfile-same-resolved-instructions.dockerfile",
+					"similarity_id": "cb6ee11f306ae199b311ffb38a17d1161bdcf665d046527e0d07e637fdab27c6",
+					"old_similarity_id": "87625fffca335081ce4e270b7476d04c655689933d4d9e713662123539dcf70d",
+					"line": 11,
+					"issue_type": "IncorrectValue",
+					"search_key": "FROM={{alpine:3.18}}.RUN={{cd lib}}",
+					"search_line": 11,
+					"search_value": "lib",
+					"expected_value": "Using WORKDIR to change directory",
+					"actual_value": "RUN cd lib'"
+				},
+				{
+					"file_name": "e2e/fixtures/samples/dockerfile-same-resolved-instructions.dockerfile",
+					"similarity_id": "1fa8cf3f02680f852b9846159c7472a71af3ac2a83a47a5604161e447fae15e9",
+					"old_similarity_id": "7cbb321e2ff86e3e47062793df08e85eb807889f53ce3503105e496023d02718",
+					"line": 4,
+					"issue_type": "IncorrectValue",
+					"search_key": "FROM={{alpine:3.19}}.RUN={{cd src}}",
+					"search_line": 4,
+					"search_value": "src",
+					"expected_value": "Using WORKDIR to change directory",
+					"actual_value": "RUN cd src'"
+				},
+				{
+					"file_name": "e2e/fixtures/samples/dockerfile-same-resolved-instructions.dockerfile",
+					"similarity_id": "ace676f6a8a3ca38408d86c30f9a942afd8c6f50c13f5023c28670b9e4289a60",
+					"old_similarity_id": "7cbb321e2ff86e3e47062793df08e85eb807889f53ce3503105e496023d02718",
+					"line": 5,
+					"issue_type": "IncorrectValue",
+					"search_key": "FROM={{alpine:3.19}}.RUN={{cd src}}",
+					"search_line": 5,
+					"search_value": "src",
+					"expected_value": "Using WORKDIR to change directory",
+					"actual_value": "RUN cd src'"
+				}
+			]
+		}
+	]
+}

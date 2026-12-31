@@ -1,9 +1,6 @@
 name: validate-prs
 on:
-  # zizmor: ignore[dangerous-triggers] needs secrets/write access to label & comment on PRs from forks;
-  # checkout never overrides ref, so it always checks out the trusted base branch, never the PR head,
-  # and no PR-supplied content is ever executed as code (only compared/sent as plain data)
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, edited, reopened]
     branches:
       - master
@@ -13,22 +10,17 @@ concurrency:
   cancel-in-progress: true
 
 permissions:
-  contents: read # default deny-write baseline; jobs below elevate as needed
+  contents: read
 
 jobs:
   title-check:
     name: Check Title
     timeout-minutes: 1
     runs-on: cx-public-ubuntu-x64
-    permissions:
-      contents: read # for actions/checkout to fetch code
-      pull-requests: write # to read/write comments on the PR via GITHUB_TOKEN
     env:
       ERROR_MSG: "The PR title does not match the required format: <type>(<scope>): <title>"
       TITLE: ${{ github.event.pull_request.title }}
-      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      GITHUB_REPO: ${{ github.repository }}
-      GITHUB_PR: ${{ github.event.pull_request.number }}
+      PR_NUMBER: ${{ github.event.pull_request.number }}
     steps:
     - name: Checkout code
       uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
@@ -37,183 +29,33 @@ jobs:
         sparse-checkout: |
           .github/scripts/pr-issue-info/get_title_types.py
           .github/pr-title-types.yaml
-          .github/scripts/pr-issue-info/title-fail.md
     - name: Print PR Title
       run: echo "$TITLE"
     - name: Setup Python
       uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 #v6.2.0
       with:
         python-version: "3.x"
-    - name: Install dependencies
-      env:
-        ECHO_LIBRARIES_ACCESS_KEY: ${{ secrets.ECHO_LIBRARIES_ACCESS_KEY }}
-      run: |
-        pip config set global.index-url "https://:${ECHO_LIBRARIES_ACCESS_KEY}@pypi.echohq.com/simple"
-        python3 -m pip install --upgrade pip pyyaml
     - name: Check PR Title
       env:
         FILE_PATH: .github/pr-title-types.yaml
       run: |
         regex=$(python3 .github/scripts/pr-issue-info/get_title_types.py)
         echo "Title regex: $regex"
-        echo "$TITLE" | grep -Pq "$regex" || (echo "$ERROR_MSG" && echo "TITLE_CHECK_FAILED=true" >> $GITHUB_ENV)
-    - name: Check for comment tag
-      if: env.TITLE_CHECK_FAILED != 'true'
-      run: |
-        comments=$(curl -s -H "Authorization: token "${GITHUB_TOKEN}"" \
-            -X GET "https://api.github.com/repos/"${GITHUB_REPO}"/issues/"${GITHUB_PR}"/comments")
-        if echo "$comments" | grep -q "title_check"; then
-          echo "TAG_EXISTS=true" >> $GITHUB_ENV
-        else
-          echo "TAG_EXISTS=false" >> $GITHUB_ENV
-        fi
-    - name: Delete comment if title is fixed
-      if: env.TAG_EXISTS == 'true'
-      uses: step-security/actions-comment-pull-request@60cd38988a354b2d22b47612fb02a20e822d6048 # v3.0.2
+        result="pass"
+        echo "$TITLE" | grep -Pq "$regex" || { echo "$ERROR_MSG"; result="fail"; }
+        INFO_DIR="$RUNNER_TEMP/pr-info"
+        mkdir -p "$INFO_DIR"
+        echo "$PR_NUMBER" > "$INFO_DIR/pr_number"
+        echo "$result" > "$INFO_DIR/title_result"
+        echo "TITLE_RESULT=$result" >> "$GITHUB_ENV"
+    - name: Save result for the update workflow
+      uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
       with:
-        message: |
-          Deleting comment, please refresh the page...
-        comment-tag: title_check
-        mode: delete
-        github-token: ${{ secrets.GITHUB_TOKEN }}
-    - name: Add comment if title fails
-      if: env.TITLE_CHECK_FAILED == 'true'
-      uses: step-security/actions-comment-pull-request@60cd38988a354b2d22b47612fb02a20e822d6048 # v3.0.2
-      with:
-        file-path: .github/scripts/pr-issue-info/title-fail.md
-        comment-tag: title_check
-        mode: recreate
-        create-if-not-exists: true
-        github-token: ${{ secrets.GITHUB_TOKEN }}
+        name: validate-prs-result
+        path: ${{ runner.temp }}/pr-info/
+        retention-days: 1
     - name: Workflow failed
-      if: env.TITLE_CHECK_FAILED == 'true'
-      run: exit 1
-
-  labels-check:
-    name: Check Labels
-    runs-on: cx-public-ubuntu-x64
-    timeout-minutes: 1
-    permissions:
-      contents: read # for actions/checkout to fetch code
-      pull-requests: write # to add/remove labels on the PR via GITHUB_TOKEN
-    env:
-      BODY: ${{ github.event.pull_request.body }}
-      LABELS: ${{ toJson(github.event.pull_request.labels) }}
-      TITLE: ${{ github.event.pull_request.title }}
-      USERNAME: ${{ github.event.pull_request.user.login }}
-      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-    steps:
-    - name: Checkout code
-      uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
-      with:
-        persist-credentials: false
-        sparse-checkout: |
-          .github/scripts/pr-issue-info/get_keywords.py
-          .github/keywords.yaml
-    - name: Install JQ
-      run: sudo apt-get install jq
-    - name: Check user org membership
-      env:
-        AUTHOR_ASSOCIATION: ${{ github.event.pull_request.author_association }}
-      run: | # zizmor: ignore[github-env] is_member is always a literal "true"/"false" set by this script, never derived from untrusted input
-        if [[ "$USERNAME" == "dependabot[bot]" ]] || [[ "$AUTHOR_ASSOCIATION" == "MEMBER" || "$AUTHOR_ASSOCIATION" == "OWNER" || "$AUTHOR_ASSOCIATION" == "COLLABORATOR" ]]; then
-          echo "Contributor belongs to Checkmarx organization."
-          is_member="true"
-        else
-          echo "Contributor does not belong to Checkmarx organization."
-          is_member="false"
-        fi
-        echo "IS_MEMBER=$is_member" >> $GITHUB_ENV
-    - name: Add community label if user does not belong to Checkmarx Organization
+      if: env.TITLE_RESULT == 'fail'
       run: |
-        if [[ "$IS_MEMBER" == "false" ]]; then
-          curl -s -H "Authorization: token "${GITHUB_TOKEN}"" -X POST -H "Accept: application/vnd.github.v3+json" https://api.github.com/repos/"${GITHUB_REPO}"/issues/"${GITHUB_PR}"/labels -d '{"labels": ["community"]}'
-        fi
-    - name: Add feature or feature request label
-      run: |
-        if [[ "$TITLE" == feat* ]]; then
-          if [[ "$IS_MEMBER" == "true" ]]; then
-            echo "Adding 'feature' label..."
-            curl -s -H "Authorization: token "${GITHUB_TOKEN}"" -X POST -H "Accept: application/vnd.github.v3+json" https://api.github.com/repos/"${GITHUB_REPO}"/issues/"${GITHUB_PR}"/labels -d '{"labels": ["feature"]}'
-          else
-            echo "Adding 'feature request' label..."
-            curl -s -H "Authorization: token "${GITHUB_TOKEN}"" -X POST -H "Accept: application/vnd.github.v3+json" https://api.github.com/repos/"${GITHUB_REPO}"/issues/"${GITHUB_PR}"/labels -d '{"labels": ["feature request"]}'
-          fi
-        else
-          if echo "$LABELS" | grep -q "feature request"; then
-            echo "Removing 'feature request' label..."
-            curl -s -H "Authorization: token "${GITHUB_TOKEN}"" -X DELETE -H "Accept: application/vnd.github.v3+json" https://api.github.com/repos/"${GITHUB_REPO}"/issues/"${GITHUB_PR}"/labels/feature%20request
-          elif echo "$LABELS" | grep -q "feature"; then
-            echo "Removing 'feature' label..."
-            curl -s -H "Authorization: token "${GITHUB_TOKEN}"" -X DELETE -H "Accept: application/vnd.github.v3+json" https://api.github.com/repos/"${GITHUB_REPO}"/issues/"${GITHUB_PR}"/labels/feature
-          fi
-        fi
-    - name: Add documentation label
-      run: |
-        if [[ "$TITLE" == docs* ]]; then
-          echo "Adding 'documentation' label..."
-          curl -s -H "Authorization: token "${GITHUB_TOKEN}"" -X POST -H "Accept: application/vnd.github.v3+json" https://api.github.com/repos/"${GITHUB_REPO}"/issues/"${GITHUB_PR}"/labels -d '{"labels": ["documentation"]}'
-        else
-          if echo "$LABELS" | grep -q "documentation"; then
-            echo "Removing 'documentation' label..."
-            curl -s -H "Authorization: token "${GITHUB_TOKEN}"" -X DELETE -H "Accept: application/vnd.github.v3+json" https://api.github.com/repos/"${GITHUB_REPO}"/issues/"${GITHUB_PR}"/labels/documentation
-          fi
-        fi
-    - name: Add bug label
-      run: |
-        if echo "$TITLE $BODY" | grep -iqP "(\\b|_)bugs?(\\b|_)"; then
-          echo "Adding 'bug' label..."
-          curl -s -H "Authorization: token "${GITHUB_TOKEN}"" -X POST -H "Accept: application/vnd.github.v3+json" https://api.github.com/repos/"${GITHUB_REPO}"/issues/"${GITHUB_PR}"/labels -d '{"labels": ["bug"]}'
-        else
-          if echo "$LABELS" | grep -q "bug"; then
-            echo "Removing 'bug' label..."
-            curl -s -H "Authorization: token "${GITHUB_TOKEN}"" -X DELETE -H "Accept: application/vnd.github.v3+json" https://api.github.com/repos/"${GITHUB_REPO}"/issues/"${GITHUB_PR}"/labels/bug
-          fi
-        fi
-    - name: Add query label
-      run: |
-        if echo "$TITLE $BODY" | grep -iqP "(\\b|_)quer(y|ies)(\\b|_)"; then
-          echo "Adding 'query' label..."
-          curl -s -H "Authorization: token "${GITHUB_TOKEN}"" -X POST -H "Accept: application/vnd.github.v3+json" https://api.github.com/repos/"${GITHUB_REPO}"/issues/"${GITHUB_PR}"/labels -d '{"labels": ["query"]}'
-        else
-          if echo "$LABELS" | grep -q "query"; then
-            echo "Removing 'query' label..."
-            curl -s -H "Authorization: token "${GITHUB_TOKEN}"" -X DELETE -H "Accept: application/vnd.github.v3+json" https://api.github.com/repos/"${GITHUB_REPO}"/issues/"${GITHUB_PR}"/labels/query
-          fi
-        fi
-    - name: Setup Python
-      uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
-      with:
-        python-version: "3.x"
-    - name: Install dependencies
-      env:
-        ECHO_LIBRARIES_ACCESS_KEY: ${{ secrets.ECHO_LIBRARIES_ACCESS_KEY }}
-      run: |
-        pip config set global.index-url "https://:${ECHO_LIBRARIES_ACCESS_KEY}@pypi.echohq.com/simple"
-        python3 -m pip install --upgrade pip pyyaml
-    - name: Check title for keywords of platforms and cloud providers to add labels
-      run: |
-        keywords=$(python3 .github/scripts/pr-issue-info/get_keywords.py)
-        eval "$keywords"
-        declare -p keywords
-        declare -a labels_to_add=()
-        for keyword in "${!keywords[@]}"; do
-          if echo "$TITLE $BODY" | grep -iPq "(\\b|_)$keyword(\\b|_)"; then
-            labels_to_add+=("${keywords[$keyword]}")
-          fi
-        done
-        mapfile -t current_labels < <(echo "$LABELS" | jq -r '.[].name')
-        echo "Current labels: ${current_labels[@]}"
-        echo "Labels to add: ${labels_to_add[@]}"
-        echo "Labels: $LABELS"
-        for keyword in "${!keywords[@]}"; do
-          label=${keywords[$keyword]}
-          if [[ ! " ${labels_to_add[@]} " =~ " ${label} " ]] && [[ " ${current_labels[@]} " =~ " ${label} " ]]; then
-            echo "Removing '$label' label..."
-            curl -s -H "Authorization: token "${GITHUB_TOKEN}"" -X DELETE -H "Accept: application/vnd.github.v3+json" https://api.github.com/repos/"${GITHUB_REPO}"/issues/"${GITHUB_PR}"/labels/$label
-          elif [[ " ${labels_to_add[@]} " =~ " ${label} " ]] && [[ ! " ${current_labels[@]} " =~ " ${label} " ]]; then
-            echo "Adding '$label' label..."
-            curl -s -H "Authorization: token "${GITHUB_TOKEN}"" -X POST -H "Accept: application/vnd.github.v3+json" https://api.github.com/repos/"${GITHUB_REPO}"/issues/"${GITHUB_PR}"/labels -d "{\"labels\": [\"$label\"]}"
-          fi
-        done
-
+        echo "::error::${ERROR_MSG}. See https://docs.kics.io/latest/CONTRIBUTING/#pull_requests"
+        exit 1

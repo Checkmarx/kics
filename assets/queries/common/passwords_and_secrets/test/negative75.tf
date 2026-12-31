@@ -1,26 +1,46 @@
-# 7277: a local reference is not a hardcoded password
-module "orchestrator" {
-  source = "foo"
-
-  services_environment_variables        = local.services_environment_variables
-  services_environment_variables_secret = local.services_environment_variables_secret
-  services_environment_variables_ssm    = local.services_environment_variables_ssm
+# "Generic Password" - 487f4be7-3fd9-4506-a07a-eae252180c08 - "Avoiding numeric comparisons in Terraform conditionals" allow rule test
+# "Generic Password" - 487f4be7-3fd9-4506-a07a-eae252180c08 - "Avoiding Velocity template URLs without credentials" allow rule test
+# "Generic Token"    - baee238e-1921-4801-9c3f-79ae1d7b2cbc - "Avoiding Okta recovery_email_token lifetime" allow rule test
+variable "allowLoginWithOktaPassword" {
+  type    = number
+  default = 0
 }
 
-resource "aws_db_instance" "dummydb" {
-  identifier = "testdb"
-  engine     = "postgres"
-  username   = "testuser"
-  password   = local.dummydb_password
+resource "okta_app_signon_policy_rule" "mfa" {
+  name      = "negative75"
+  policy_id = okta_app_signon_policy.policy.id
+  priority  = var.allowLoginWithOktaPassword == 0 ? 2 : 3
 }
 
-# variable references that do not end the line are still not hardcoded
-resource "aws_db_instance" "from_variables" {
-  identifier = "testdb"
-  password   = var.db_password // set in CI
+resource "okta_app_signon_policy_rule" "password_only" {
+  count     = var.allowLoginWithOktaPassword == 1 ? 1 : 0 # only when enabled
+  name      = "negative75-password-only"
+  policy_id = okta_app_signon_policy.policy.id
+  priority  = 1
 }
 
-locals {
-  users      = [{ password = var.db_password, name = "app" }]
-  access_key = var.aws.access_key
+resource "okta_policy_password" "commented" {
+  name                 = "negative75"
+  recovery_email_token = 60 # token lifetime in minutes
+}
+
+resource "okta_policy_password" "plain" {
+  name                 = "negative75-plain"
+  recovery_email_token = 10080
+}
+
+resource "okta_email_customization" "forgot_password" {
+  brand_id      = var.brand_id
+  template_name = "ForgotPassword"
+  language      = "en"
+  subject       = "Account reset"
+  body          = <<EOT
+<html>
+  <body>
+    #set($resetPassword = "https://#{WebEnv}myaccount.${var.brandDomain}.com/Authentication/reset-password/$${recoveryToken}?u=$${user.profile.login}" )
+    #set($resetPassword = "https://#{WebEnv}myaccount.example.com/Authentication/reset-password/$${recoveryToken}?u=$${user.profile.login}&association=Example" )
+    <a href="$resetPassword">Reset</a>
+  </body>
+</html>
+EOT
 }
