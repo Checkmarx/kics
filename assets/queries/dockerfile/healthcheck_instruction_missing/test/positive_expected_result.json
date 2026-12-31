@@ -43,5 +43,35 @@
     "issueType": "MissingAttribute",
     "similarityID": "29df14afa1b94e75aa1e72ded74391ca911c6ca2590d3b9a0180c8f75fed2ab0",
     "searchLine": -1
+  },
+  {
+    "queryName": "Healthcheck Instruction Missing",
+    "severity": "LOW",
+    "line": 5,
+    "fileName": "positive4.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{node:alpine AS final}}",
+    "searchValue": "",
+    "expectedValue": "Dockerfile should contain instruction 'HEALTHCHECK'",
+    "actualValue": "Dockerfile doesn't contain instruction 'HEALTHCHECK'",
+    "issueType": "MissingAttribute",
+    "similarityID": "0149a49cedc0520a6a9db26a156dd0416a0ffddbbd32ea711049ef27a49a9565",
+    "searchLine": -1
+  },
+  {
+    "queryName": "Healthcheck Instruction Missing",
+    "severity": "LOW",
+    "line": 4,
+    "fileName": "positive5.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{base AS final}}",
+    "searchValue": "",
+    "expectedValue": "Dockerfile should contain instruction 'HEALTHCHECK'",
+    "actualValue": "Dockerfile doesn't contain instruction 'HEALTHCHECK'",
+    "issueType": "MissingAttribute",
+    "similarityID": "217d71cc82c37a9315fd1fae81389fb80378e024bc4a9de6a004192537cfd78c",
+    "searchLine": -1
   }
 ]

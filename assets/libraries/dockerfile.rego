@@ -82,3 +82,32 @@ get_original_from_command(commands) = from_command {
 add_line_hint(raw_search_key, lineHint) = searchKey {
 	searchKey := sprintf("%s^%d", [raw_search_key, lineHint])
 }
+
+# last "cmd" instruction of a stage, including the ones inherited through FROM <alias>
+get_effective_command(name, stages, cmd) = effective {
+	lineage := graph.reachable({stage: parents | stages[stage]; parents := get_parent_stage(stage, stages)}, {name})
+
+	last_line := max({command._kics_line | command := stages[lineage[_]][_]; command.Cmd == cmd})
+
+	some stage, i
+	lineage[stage]
+	stages[stage][i].Cmd == cmd
+	stages[stage][i]._kics_line == last_line
+	effective := {"Stage": stage, "Command": stages[stage][i]}
+}
+
+# set with the latest earlier stage whose alias is used in FROM, empty for external images
+get_parent_stage(name, stages) = parent {
+	stages[name][i].Cmd == "from"
+	from_command := stages[name][i]
+
+	candidates := {{"Line": command._kics_line, "Name": stage} |
+		command := stages[stage][_]
+		command.Cmd == "from"
+		command._kics_line < from_command._kics_line
+		lower(command.Value[1]) == "as"
+		lower(command.Value[2]) == lower(from_command.Value[0])
+	}
+
+	parent := {candidate.Name | candidate := candidates[_]; candidate.Line == max({c.Line | c := candidates[_]})}
+}

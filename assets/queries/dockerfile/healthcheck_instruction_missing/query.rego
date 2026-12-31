@@ -6,7 +6,7 @@ CxPolicy[result] {
 	resource := input.document[i].command[name]
 	dockerLib.check_multi_stage(name, input.document[i].command)
 
-	not contains(resource, "healthcheck")
+	not dockerLib.get_effective_command(name, input.document[i].command, "healthcheck")
 
 	from_command := dockerLib.get_original_from_command(resource)
 	result := {
@@ -16,8 +16,4 @@ CxPolicy[result] {
 		"keyExpectedValue": "Dockerfile should contain instruction 'HEALTHCHECK'",
 		"keyActualValue": "Dockerfile doesn't contain instruction 'HEALTHCHECK'",
 	}
-}
-
-contains(cmd, elem) {
-	cmd[_].Cmd = elem
 }
