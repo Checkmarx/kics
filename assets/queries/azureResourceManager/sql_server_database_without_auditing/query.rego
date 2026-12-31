@@ -88,7 +88,6 @@ sql_database_resources(doc) = result {
 is_nested_sql_resource(resource, parent, dbTypes) {
 	resource.type == dbTypes[_]
 } else {
-	# "databases" is relative to the parent type and is shared by other providers (e.g. Microsoft.Cache/redisEnterprise)
 	resource.type == "databases"
 	lower(parent.type) == "microsoft.sql/servers"
 }
