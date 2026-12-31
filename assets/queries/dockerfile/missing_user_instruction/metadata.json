@@ -3,7 +3,7 @@
   "queryName": "Missing User Instruction",
   "severity": "HIGH",
   "category": "Build Process",
-  "descriptionText": "Always set a user in the runtime stage of your Dockerfile. Without it, the container defaults to root, even if earlier build stages define a user.",
+  "descriptionText": "Always set a user in the runtime stage of your Dockerfile. Without it, the container uses the default user of the base image, usually root. A user defined in an earlier build stage only applies if the runtime stage is built from that stage.",
   "descriptionUrl": "https://docs.docker.com/engine/reference/builder/#user",
   "platform": "Dockerfile",
   "descriptionID": "eb49caf6",
