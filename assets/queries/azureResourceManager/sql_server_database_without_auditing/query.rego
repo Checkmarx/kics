@@ -53,7 +53,7 @@ CxPolicy[result] {
 
 # helper function to get SQL database resources without using walk
 sql_database_resources(doc) = result {
-	dbTypes := ["databases", "Microsoft.Sql/servers/databases", "Microsoft.Sql/servers"]
+	dbTypes := ["Microsoft.Sql/servers/databases", "Microsoft.Sql/servers"]
 
 	# Root resources
 	root_resources := [{"value": resource, "path": ["resources", idx]} |
@@ -65,7 +65,7 @@ sql_database_resources(doc) = result {
 	nested_l1 := [{"value": resource, "path": ["resources", idx, "resources", idx2]} |
 		parent := doc.resources[idx]
 		resource := parent.resources[idx2]
-		resource.type == dbTypes[_]
+		is_nested_sql_resource(resource, parent, dbTypes)
 	]
 
 	# Two levels nested resources (in this query it could be databases inside servers inside auditingSettings)
@@ -73,7 +73,7 @@ sql_database_resources(doc) = result {
 		parent := doc.resources[idx]
 		child := parent.resources[idx2]
 		resource := child.resources[idx3]
-		resource.type == dbTypes[_]
+		is_nested_sql_resource(resource, child, dbTypes)
 	]
 
 	# resources inside template (some json templates have resources inside properties.template.resources)
@@ -83,6 +83,14 @@ sql_database_resources(doc) = result {
 	]
 
 	result := array.concat(array.concat(array.concat(root_resources, nested_l1), nested_l2), template_resources)
+}
+
+is_nested_sql_resource(resource, parent, dbTypes) {
+	resource.type == dbTypes[_]
+} else {
+	# "databases" is relative to the parent type and is shared by other providers (e.g. Microsoft.Cache/redisEnterprise)
+	resource.type == "databases"
+	lower(parent.type) == "microsoft.sql/servers"
 }
 
 get_children(doc, parent, path) = childArr {
