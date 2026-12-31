@@ -22,7 +22,7 @@ var (
 )
 
 const (
-	perms = 0640
+	outputDirPerms = 0750
 )
 
 // NewAnalyzeCmd creates a new instance of the analyze Command
@@ -112,7 +112,7 @@ func executeAnalyze(analyzeParams *analyzer.Parameters) error {
 }
 
 func writeToFile(resultsPath string, analyzerResults model.AnalyzedPaths) error {
-	err := os.MkdirAll(filepath.Dir(resultsPath), perms)
+	err := os.MkdirAll(filepath.Dir(resultsPath), outputDirPerms)
 	if err != nil {
 		return err
 	}
