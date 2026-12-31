@@ -75,3 +75,7 @@ similarityIDChangeList:
       queryName: EC2 Instance Using API Keys
       observations: "Added searchLine to the query"
       change: 4
+    - queryId: 3561130e-9c5f-485b-9e16-2764c82763e5
+      queryName: IAM User Has Too Many Access Keys
+      observations: "Added searchLine to the query"
+      change: 4
