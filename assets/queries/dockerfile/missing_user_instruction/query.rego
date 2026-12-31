@@ -7,7 +7,7 @@ CxPolicy[result] {
 	dockerLib.check_multi_stage(name, input.document[i].command)
 
 	not name == "scratch"
-	not has_user_instruction(resource)
+	not dockerLib.get_effective_command(name, input.document[i].command, "user")
 
 	from_command := dockerLib.get_original_from_command(resource)
 
@@ -18,9 +18,4 @@ CxPolicy[result] {
 		"keyExpectedValue": "The 'Dockerfile' should contain the 'USER' instruction",
 		"keyActualValue": "The 'Dockerfile' does not contain any 'USER' instruction"
 	}
-}
-
-has_user_instruction(resource) {
-
-	resource[_].Cmd == "user"
 }
