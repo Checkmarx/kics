@@ -1,0 +1,7 @@
+name: test-negative4
+on: [push]
+jobs:
+  reuse-pinned:
+    uses: example-org/shared/.github/workflows/build.yml@b07c7f86be67002023e6cb13f57df3f21cdd3411
+  reuse-local:
+    uses: ./.github/workflows/build.yml
