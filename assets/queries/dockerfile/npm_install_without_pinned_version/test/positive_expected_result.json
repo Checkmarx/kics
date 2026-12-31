@@ -11,8 +11,8 @@
     "expectedValue": "'RUN npm install sax' uses npm install with a pinned version",
     "actualValue": "'RUN npm install sax' does not uses npm install with a pinned version",
     "issueType": "IncorrectValue",
-    "similarityID": "a55b551c163b2a0f5afcb9df731f44a79e9f7fe2a2315de6f147910cd7acc436",
-    "searchLine": -1
+    "similarityID": "f772d23d02b70a38837a7065843c759ef8f117e62955bfb9bdfbe6f9baceb8ca",
+    "searchLine": 2
   },
   {
     "queryName": "NPM Install Command Without Pinned Version",
@@ -26,8 +26,8 @@
     "expectedValue": "'RUN npm install sax --no-cache' uses npm install with a pinned version",
     "actualValue": "'RUN npm install sax --no-cache' does not uses npm install with a pinned version",
     "issueType": "IncorrectValue",
-    "similarityID": "766ef47a4f0d5de0d24e6a4ec31163525fda22916713753168720de84c1230d9",
-    "searchLine": -1
+    "similarityID": "cb8eb6e26ec37f18da9afd1546b9572cb4bc01121df1115651611c83a6836e04",
+    "searchLine": 3
   },
   {
     "queryName": "NPM Install Command Without Pinned Version",
@@ -41,8 +41,8 @@
     "expectedValue": "'RUN npm install sax | grep fail && npm install sax@latest' uses npm install with a pinned version",
     "actualValue": "'RUN npm install sax | grep fail && npm install sax@latest' does not uses npm install with a pinned version",
     "issueType": "IncorrectValue",
-    "similarityID": "b08a26eaf8119039034ba133397f0df0fbee47a8d3c439bf911e72265dd49e5d",
-    "searchLine": -1
+    "similarityID": "d760a2d271faa98322980fd476f4373f85e6238c4e2e484bcf9085ba982bcd70",
+    "searchLine": 4
   },
   {
     "queryName": "NPM Install Command Without Pinned Version",
@@ -56,8 +56,8 @@
     "expectedValue": "'RUN npm install sax@latest | grep fail && npm install sax' uses npm install with a pinned version",
     "actualValue": "'RUN npm install sax@latest | grep fail && npm install sax' does not uses npm install with a pinned version",
     "issueType": "IncorrectValue",
-    "similarityID": "29ff38f7b79220bf6551844f728500d16102d4a7574b409b812feb011af1394e",
-    "searchLine": -1
+    "similarityID": "e3bf5db10f9725250eb8cd813189039ea2ab285a06ec33fee9a55e95d09f4c60",
+    "searchLine": 5
   },
   {
     "queryName": "NPM Install Command Without Pinned Version",
@@ -71,8 +71,8 @@
     "expectedValue": "'RUN npm install sax | grep fail && npm install sax' uses npm install with a pinned version",
     "actualValue": "'RUN npm install sax | grep fail && npm install sax' does not uses npm install with a pinned version",
     "issueType": "IncorrectValue",
-    "similarityID": "c24ac6ff0e4dc22be8edf240c5b95bb21103f3e993c816fa8e5bacb850ee8f30",
-    "searchLine": -1
+    "similarityID": "0ebfa543a7048cae836526cd86e4995ee5c34f439b6db98013d24c215d6822af",
+    "searchLine": 6
   },
   {
     "queryName": "NPM Install Command Without Pinned Version",
@@ -86,8 +86,8 @@
     "expectedValue": "'RUN npm i -g @angular/cli' uses npm install with a pinned version",
     "actualValue": "'RUN npm i -g @angular/cli' does not uses npm install with a pinned version",
     "issueType": "IncorrectValue",
-    "similarityID": "fc73c895c4c2dcf9d8c686d4c368087f878c9f263ec0aac3def90f5426436a69",
-    "searchLine": -1
+    "similarityID": "be814ddc42199d0beb60315a9290293a6ce12073b25ae9a35df616119b161abd",
+    "searchLine": 7
   },
   {
     "queryName": "NPM Install Command Without Pinned Version",
@@ -101,8 +101,8 @@
     "expectedValue": "'RUN [\"npm\",\"add\",\"sax\"]' uses npm install with a pinned version",
     "actualValue": "'RUN [\"npm\",\"add\",\"sax\"]' does not uses npm install with a pinned version",
     "issueType": "IncorrectValue",
-    "similarityID": "5dba4a651019aefe5c71ad3eb474be07108381de446f5abcc864fd0077faf39f",
-    "searchLine": -1
+    "similarityID": "ad254683fa1c7e56e369fda58a4afb80d5d6e5ceaa30ba7976c78a4f725c3e74",
+    "searchLine": 8
   },
   {
     "queryName": "NPM Install Command Without Pinned Version",
@@ -116,8 +116,8 @@
     "expectedValue": "'run npm install sax' uses npm install with a pinned version",
     "actualValue": "'run npm install sax' does not uses npm install with a pinned version",
     "issueType": "IncorrectValue",
-    "similarityID": "a195e0b95bbf0bebb1c637069876c8ebc2de8b5046a2a03456001a7d4ecd0c9e",
-    "searchLine": -1
+    "similarityID": "3d473464fdf3337154224995ba40226fa9d645f2209af4449b66a9af818d97f5",
+    "searchLine": 2
   },
   {
     "queryName": "NPM Install Command Without Pinned Version",
@@ -131,8 +131,8 @@
     "expectedValue": "'run npm install sax --no-cache' uses npm install with a pinned version",
     "actualValue": "'run npm install sax --no-cache' does not uses npm install with a pinned version",
     "issueType": "IncorrectValue",
-    "similarityID": "f62b78096a5c511839e99a7a886e4b6908adf052ae2452fbaa97b475ff101557",
-    "searchLine": -1
+    "similarityID": "b3f8b23b302f1eadd0022f7e36f465225ac10d7be9a2abd503e26b1c5da19488",
+    "searchLine": 3
   },
   {
     "queryName": "NPM Install Command Without Pinned Version",
@@ -146,8 +146,8 @@
     "expectedValue": "'run npm install sax | grep fail && npm install sax@latest' uses npm install with a pinned version",
     "actualValue": "'run npm install sax | grep fail && npm install sax@latest' does not uses npm install with a pinned version",
     "issueType": "IncorrectValue",
-    "similarityID": "82524a572e88164c6513aaf1d2c553bbe109e25f9d256c873ffb35929089a794",
-    "searchLine": -1
+    "similarityID": "1f00b1165e9bc3be4c8671c395bed037b43adc298d4ef9006fccf12912df9d1e",
+    "searchLine": 4
   },
   {
     "queryName": "NPM Install Command Without Pinned Version",
@@ -161,8 +161,8 @@
     "expectedValue": "'run npm install sax@latest | grep fail && npm install sax' uses npm install with a pinned version",
     "actualValue": "'run npm install sax@latest | grep fail && npm install sax' does not uses npm install with a pinned version",
     "issueType": "IncorrectValue",
-    "similarityID": "c405241e0bed67a3c5cb99adbbca6542d690cacb9cbb33e64d091ae007e3657b",
-    "searchLine": -1
+    "similarityID": "56677bec7628bae72668bf1e79e2a3884ce2ab981b2ae7fa1897e9c0cb83d165",
+    "searchLine": 5
   },
   {
     "queryName": "NPM Install Command Without Pinned Version",
@@ -176,8 +176,8 @@
     "expectedValue": "'run npm install sax | grep fail && npm install sax' uses npm install with a pinned version",
     "actualValue": "'run npm install sax | grep fail && npm install sax' does not uses npm install with a pinned version",
     "issueType": "IncorrectValue",
-    "similarityID": "37ca29f7db36f9148ff84951c274fc7e4e49d2f1bdf8dcd81c30c9872c9a0d8f",
-    "searchLine": -1
+    "similarityID": "c9b31d61ad0c46ebbf42a7b73f844210228184ff09efb2bdedaeaf7f993e3a76",
+    "searchLine": 6
   },
   {
     "queryName": "NPM Install Command Without Pinned Version",
@@ -191,8 +191,8 @@
     "expectedValue": "'run npm i -g @angular/cli' uses npm install with a pinned version",
     "actualValue": "'run npm i -g @angular/cli' does not uses npm install with a pinned version",
     "issueType": "IncorrectValue",
-    "similarityID": "16ec58c30a1dcf55abf54325ebfec1bc3500d44f941d28e23eb7a69184ae863c",
-    "searchLine": -1
+    "similarityID": "161c6f430bd7cf1f5388c0de4398715a1e5f9625b95917b58e1bd864c7b9c40f",
+    "searchLine": 7
   },
   {
     "queryName": "NPM Install Command Without Pinned Version",
@@ -206,7 +206,82 @@
     "expectedValue": "'run [\"npm\",\"add\",\"sax\"]' uses npm install with a pinned version",
     "actualValue": "'run [\"npm\",\"add\",\"sax\"]' does not uses npm install with a pinned version",
     "issueType": "IncorrectValue",
-    "similarityID": "8f6bd5d5edeb4e87d999b207e879059d4c3adf8cf6988e8696b03eb72a85c4ee",
-    "searchLine": -1
+    "similarityID": "a0a85836edc8d48055e1458921abfb8b55817e75c530d40bba00bee90724d92b",
+    "searchLine": 8
+  },
+  {
+    "queryName": "NPM Install Command Without Pinned Version",
+    "severity": "MEDIUM",
+    "line": 2,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{node:20.18.1-alpine}}.{{RUN npm install sax}}",
+    "searchValue": "",
+    "expectedValue": "'RUN npm install sax' uses npm install with a pinned version",
+    "actualValue": "'RUN npm install sax' does not uses npm install with a pinned version",
+    "issueType": "IncorrectValue",
+    "similarityID": "c66121d1358ccac650f58f2df72fcf9d8c221c77097303d0cd6a168c6cce3e40",
+    "searchLine": 2
+  },
+  {
+    "queryName": "NPM Install Command Without Pinned Version",
+    "severity": "MEDIUM",
+    "line": 3,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{node:20.18.1-alpine}}.{{RUN npm install sax}}",
+    "searchValue": "",
+    "expectedValue": "'RUN npm install sax' uses npm install with a pinned version",
+    "actualValue": "'RUN npm install sax' does not uses npm install with a pinned version",
+    "issueType": "IncorrectValue",
+    "similarityID": "65b20e4153578dd4f4e5f86b83b49d44348506570af197be8f06472d5f7deb5c",
+    "searchLine": 3
+  },
+  {
+    "queryName": "NPM Install Command Without Pinned Version",
+    "severity": "MEDIUM",
+    "line": 4,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{node:20.18.1-alpine}}.{{RUN pnpm install --frozen-lockfile && npm i sax}}",
+    "searchValue": "",
+    "expectedValue": "'RUN pnpm install --frozen-lockfile && npm i sax' uses npm install with a pinned version",
+    "actualValue": "'RUN pnpm install --frozen-lockfile && npm i sax' does not uses npm install with a pinned version",
+    "issueType": "IncorrectValue",
+    "similarityID": "a9a3090bc4c2f5d313d283ea06a5cbbc44033c39e8f5a542487cdcf1572c3de7",
+    "searchLine": 4
+  },
+  {
+    "queryName": "NPM Install Command Without Pinned Version",
+    "severity": "MEDIUM",
+    "line": 5,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{node:20.18.1-alpine}}.{{RUN /usr/local/bin/npm add sax}}",
+    "searchValue": "",
+    "expectedValue": "'RUN /usr/local/bin/npm add sax' uses npm install with a pinned version",
+    "actualValue": "'RUN /usr/local/bin/npm add sax' does not uses npm install with a pinned version",
+    "issueType": "IncorrectValue",
+    "similarityID": "6ed26d1ab859fe3cc5b33cc3cefc3cbe463785d2c020803deb27ff1c37b6641f",
+    "searchLine": 5
+  },
+  {
+    "queryName": "NPM Install Command Without Pinned Version",
+    "severity": "MEDIUM",
+    "line": 6,
+    "fileName": "positive3.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{node:20.18.1-alpine}}.{{RUN sh -c \"npm install sax\"}}",
+    "searchValue": "",
+    "expectedValue": "'RUN sh -c \"npm install sax\"' uses npm install with a pinned version",
+    "actualValue": "'RUN sh -c \"npm install sax\"' does not uses npm install with a pinned version",
+    "issueType": "IncorrectValue",
+    "similarityID": "48a81a6e3192a4676432a82e4121a2b3782325413f00d3540f7ce0a8308bf7d5",
+    "searchLine": 6
   }
 ]

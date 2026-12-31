@@ -1,26 +1,25 @@
 package Cx
 
+import data.generic.common as common_lib
 import data.generic.dockerfile as dockerLib
 
 CxPolicy[result] {
-	runCmd := input.document[i].command[name][_]
+	runCmd := input.document[i].command[name][cmd]
 	is_run_cmd(runCmd)
 
-	cmd := concat(" ", runCmd.Value)
+	fullCmd := concat(" ", runCmd.Value)
 
-	splittedCmd := regex.split(`(\&\& | \|\| | \| | \& | \;)`, cmd)
+	splittedCmd := regex.split(`(\&\& | \|\| | \| | \& | \;)`, fullCmd)
 
 	currentCmd := splittedCmd[_]
-	installCmd := ["npm install ", "npm i ", "npm add "][_]
-	indexof(currentCmd, installCmd) > -1
+	re_match(npm_install, currentCmd)
 
-	tokens := split(currentCmd, " ")
-    refactor_tokens := [x | x := tokens[_]; x != ""]
+	# only what comes after the install command can be a package
+	tokens := split(regex.split(npm_install, currentCmd)[1], " ")
+	refactor_tokens := [x | x := tokens[_]; x != ""]
 
 	token := refactor_tokens[_]
 
-	token != "npm"
-	token != "install"
 	not valid_match(token)
 
 	stage := input.document[i].command[name]
@@ -31,8 +30,12 @@ CxPolicy[result] {
 		"issueType": "IncorrectValue",
 		"keyExpectedValue": sprintf("'%s' uses npm install with a pinned version", [runCmd.Original]),
 		"keyActualValue": sprintf("'%s' does not uses npm install with a pinned version", [runCmd.Original]),
+		"searchLine": common_lib.build_search_line(["command", name, cmd], []),
 	}
 }
+
+# "npm" must be the whole command name, so "pnpm" is not matched
+npm_install := `(^|[^\w-])npm (install|i|add) `
 
 is_run_cmd(com) {
 	com.Cmd == "run"
