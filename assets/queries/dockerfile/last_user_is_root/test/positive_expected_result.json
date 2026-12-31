@@ -193,5 +193,35 @@
     "issueType": "IncorrectValue",
     "similarityID": "57e0ed6044a17d9991b734d5caf95499b9e50cce0418329e7102ca125b508402",
     "searchLine": -1
+  },
+  {
+    "queryName": "Last User Is 'root'",
+    "severity": "HIGH",
+    "line": 2,
+    "fileName": "positive14.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{python:3.12-slim AS base}}.{{USER root}}",
+    "searchValue": "",
+    "expectedValue": "Last User shouldn't be root",
+    "actualValue": "Last User is root",
+    "issueType": "IncorrectValue",
+    "similarityID": "720f2a14b973ce629d62ddfe87b7ec8340fdf0b0f90b74b8520f8a8c7a9a7146",
+    "searchLine": -1
+  },
+  {
+    "queryName": "Last User Is 'root'",
+    "severity": "HIGH",
+    "line": 6,
+    "fileName": "positive15.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{base AS deps}}.{{USER root}}",
+    "searchValue": "",
+    "expectedValue": "Last User shouldn't be root",
+    "actualValue": "Last User is root",
+    "issueType": "IncorrectValue",
+    "similarityID": "39011a96e1c11eac460e06f2e4872b3eb6e92fdcb5373fa25560f7448b4f7d9c",
+    "searchLine": -1
   }
 ]

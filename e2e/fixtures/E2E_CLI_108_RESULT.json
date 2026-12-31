@@ -38,7 +38,7 @@
 			"cloud_provider": "COMMON",
 			"category": "Build Process",
 			"experimental": false,
-			"description": "Always set a user in the runtime stage of your Dockerfile. Without it, the container defaults to root, even if earlier build stages define a user.",
+			"description": "Always set a user in the runtime stage of your Dockerfile. Without it, the container uses the default user of the base image, usually root. A user defined in an earlier build stage only applies if the runtime stage is built from that stage.",
 			"description_id": "eb49caf6",
 			"files": [
 				{
