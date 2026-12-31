@@ -63,3 +63,7 @@ similarityIDChangeList:
       queryName: WORKDIR Path Not Absolute
       observations: Instructions of a stage that resolved to the same text were merged into a single result, so the search value and search line now identify each instruction. Results whose search key or search value hold ARG or ENV references get a new similarity ID, since those references are now resolved.
       change: 5
+    - queryId: e36d8880-3f78-4546-b9a1-12f0745ca0d5
+      queryName: NPM Install Command Without Pinned Version
+      observations: Instructions of a stage with the same text were merged into a single result, so the search line now identifies each instruction.
+      change: 4
