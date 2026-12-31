@@ -11,13 +11,13 @@
     "expectedValue": "metadata.name={{private-image-test-3}}.spec.containers.name={{uses-private-image-container}}.image tag is provided and not latest",
     "actualValue": "metadata.name={{private-image-test-3}}.spec.containers.name={{uses-private-image-container}}.image tag is not provided or latest",
     "issueType": "MissingAttribute",
-    "similarityID": "fcbd5a9990cce20b1161b71e031460f2c94ecb6d8d941644c162d33857aac40c",
-    "searchLine": -1
+    "similarityID": "d30abe4558c6f57e4ff332f75b5d3994f23db8979c8e53194f1c62f23efe0253",
+    "searchLine": 8
   },
   {
     "queryName": "Invalid Image Tag",
     "severity": "LOW",
-    "line": 19,
+    "line": 18,
     "fileName": "positive.yaml",
     "resourceType": "Pod",
     "resourceName": "private-image-test-33",
@@ -26,7 +26,7 @@
     "expectedValue": "metadata.name={{private-image-test-33}}.spec.containers.name={{uses-private-image-container}}.image tag is provided and not latest",
     "actualValue": "metadata.name={{private-image-test-33}}.spec.containers.name={{uses-private-image-container}}.image tag is not provided or latest",
     "issueType": "MissingAttribute",
-    "similarityID": "068c6e45367cd42df841535812142fe3f6682d9a3ee762f92edd29e01932c257",
-    "searchLine": -1
+    "similarityID": "24baae0d63f0cac77f7d47dcf37b1118b1546b11e62932a8495e63dd879cd2dc",
+    "searchLine": 18
   }
 ]

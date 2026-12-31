@@ -2,7 +2,7 @@
   {
     "queryName": "Dashboard Is Enabled",
     "severity": "LOW",
-    "line": 22,
+    "line": 21,
     "fileName": "positive.yaml",
     "resourceType": "Deployment",
     "resourceName": "kubernetes-dashboard-1",
@@ -11,8 +11,8 @@
     "expectedValue": "metadata.name={{kubernetes-dashboard-1}}.spec.template.spec.containers.name={{kubernetes-dashboard}}.image has not kubernetes-dashboard deployed",
     "actualValue": "metadata.name={{kubernetes-dashboard-1}}.spec.template.spec.containers.name={{kubernetes-dashboard}}.image has kubernetes-dashboard deployed",
     "issueType": "IncorrectValue",
-    "similarityID": "ad51a15f98d6bed689d1fb010eeb3664acb3cb2253d866c805f60432a66b2021",
-    "searchLine": -1
+    "similarityID": "cc2788adfa82c769d2f8c0caf090d961e55b1a9a512c167e546c0c5b659c0d0a",
+    "searchLine": 21
   },
   {
     "queryName": "Dashboard Is Enabled",
@@ -26,7 +26,7 @@
     "expectedValue": "metadata.name={{myapp-pod}}.spec.initContainers.name={{init-myservice}}.image has not kubernetes-dashboard deployed",
     "actualValue": "metadata.name={{myapp-pod}}.spec.initContainers.name={{init-myservice}}.image has kubernetes-dashboard deployed",
     "issueType": "IncorrectValue",
-    "similarityID": "c4f33cc863c6687dffdac5a9f8f0808d5562e244ad748ce0c555d131c53112c5",
-    "searchLine": -1
+    "similarityID": "41afa77960a08b544795612712440e02b67dc3270561e1b13fb734d9e9dbfd4a",
+    "searchLine": 67
   }
 ]
