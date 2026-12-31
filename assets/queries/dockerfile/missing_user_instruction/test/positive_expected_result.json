@@ -43,5 +43,50 @@
     "issueType": "MissingAttribute",
     "similarityID": "2b2ea005d07d6d8e3a079ed338970b065ce84f578a2c680d1914ed36eb782058",
     "searchLine": -1
+  },
+  {
+    "queryName": "Missing User Instruction",
+    "severity": "HIGH",
+    "line": 5,
+    "fileName": "positive4.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{python:3.12-slim AS final}}",
+    "searchValue": "",
+    "expectedValue": "The 'Dockerfile' should contain the 'USER' instruction",
+    "actualValue": "The 'Dockerfile' does not contain any 'USER' instruction",
+    "issueType": "MissingAttribute",
+    "similarityID": "30dad56c7205ab2be00e4a901cfa9723ef68997c8bb0ef305f8ca19f11ff28bf",
+    "searchLine": -1
+  },
+  {
+    "queryName": "Missing User Instruction",
+    "severity": "HIGH",
+    "line": 8,
+    "fileName": "positive5.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{base AS final}}",
+    "searchValue": "",
+    "expectedValue": "The 'Dockerfile' should contain the 'USER' instruction",
+    "actualValue": "The 'Dockerfile' does not contain any 'USER' instruction",
+    "issueType": "MissingAttribute",
+    "similarityID": "7bfab2c2d4cf7161ad90e70819a80fd3427a082ff5abb4abde3b4b543f236f87",
+    "searchLine": -1
+  },
+  {
+    "queryName": "Missing User Instruction",
+    "severity": "HIGH",
+    "line": 8,
+    "fileName": "positive6.dockerfile",
+    "resourceType": "",
+    "resourceName": "",
+    "searchKey": "FROM={{base AS final}}",
+    "searchValue": "",
+    "expectedValue": "The 'Dockerfile' should contain the 'USER' instruction",
+    "actualValue": "The 'Dockerfile' does not contain any 'USER' instruction",
+    "issueType": "MissingAttribute",
+    "similarityID": "7842e3a9eda7363baa23fea1e35fbe0b654fae237cf45056148cc6c8403da0e0",
+    "searchLine": -1
   }
 ]

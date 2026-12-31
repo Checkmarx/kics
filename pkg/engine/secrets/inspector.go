@@ -7,6 +7,7 @@ import (
 	"fmt"
 	"math"
 	"regexp"
+	"slices"
 	"strings"
 	"sync"
 	"time"
@@ -328,7 +329,7 @@ func isValueInArray(value string, array []string) bool {
 }
 
 func (c *Inspector) isSecret(s string, query *RegexQuery) (isSecretRet bool, groups [][]string) {
-	if IsAllowRule(s, query, append(query.AllowRules, c.allowRules...)) {
+	if IsAllowRule(s, query, slices.Concat(query.AllowRules, c.allowRules)) {
 		return false, [][]string{}
 	}
 
@@ -364,7 +365,7 @@ func (c *Inspector) isSecret(s string, query *RegexQuery) (isSecretRet bool, gro
 func IsAllowRule(s string, query *RegexQuery, allowRules []AllowRule) bool {
 	regexMatch := query.Regex.FindStringIndex(s)
 	if regexMatch != nil {
-		allowRuleMatches := AllowRuleMatches(s, append(query.AllowRules, allowRules...))
+		allowRuleMatches := AllowRuleMatches(s, slices.Concat(query.AllowRules, allowRules))
 
 		for _, allowMatch := range allowRuleMatches {
 			allowStart, allowEnd := allowMatch[0], allowMatch[1]

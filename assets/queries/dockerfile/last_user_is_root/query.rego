@@ -3,16 +3,17 @@ package Cx
 import data.generic.dockerfile as dockerLib
 
 CxPolicy[result] {
-	resource := input.document[i].command[name]
-	dockerLib.check_multi_stage(name, input.document[i].command)
+	stages := input.document[i].command
+	stages[name]
+	dockerLib.check_multi_stage(name, stages)
 
-	userCmd := [x | resource[j].Cmd == "user"; x := resource[j]]
-	is_root_user(userCmd[minus(count(userCmd), 1)].Value[0])
+	last_user := dockerLib.get_effective_command(name, stages, "user")
+	is_root_user(last_user.Command.Value[0])
 
-	from_command := dockerLib.get_original_from_command(resource)
+	from_command := dockerLib.get_original_from_command(stages[last_user.Stage])
 	result := {
 		"documentId": input.document[i].id,
-		"searchKey": dockerLib.add_line_hint(sprintf("%s={{%s}}.{{%s}}", [from_command.Value, name, userCmd[minus(count(userCmd), 1)].Original]), from_command.LineHint),
+		"searchKey": dockerLib.add_line_hint(sprintf("%s={{%s}}.{{%s}}", [from_command.Value, last_user.Stage, last_user.Command.Original]), from_command.LineHint),
 		"issueType": "IncorrectValue",
 		"keyExpectedValue": "Last User shouldn't be root",
 		"keyActualValue": "Last User is root",
