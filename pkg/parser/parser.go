@@ -23,6 +23,12 @@ type kindParser interface {
 	GetResolvedFiles() map[string]model.ResolvedFile
 }
 
+// queryIgnoreParser is implemented by parsers that support query-specific
+// ignored lines, such as kics-scan disable-block=<query_id>.
+type queryIgnoreParser interface {
+	ParseQueryIgnoreLines(filePath string, fileContent []byte) (map[string][]int, error)
+}
+
 // Builder is a representation of parsers that will be construct
 type Builder struct {
 	parsers []kindParser
@@ -77,13 +83,14 @@ type Parser struct {
 
 // ParsedDocument is a struct containing data retrieved from parsing
 type ParsedDocument struct {
-	Docs          []model.Document
-	Kind          model.FileKind
-	Content       string
-	IgnoreLines   []int
-	CountLines    int
-	ResolvedFiles map[string]model.ResolvedFile
-	IsMinified    bool
+	Docs             []model.Document
+	Kind             model.FileKind
+	Content          string
+	IgnoreLines      []int
+	QueryIgnoreLines map[string][]int
+	CountLines       int
+	ResolvedFiles    map[string]model.ResolvedFile
+	IsMinified       bool
 }
 
 // CommentsCommands gets commands on comments in the file beginning, before the code starts
@@ -141,6 +148,15 @@ func (c *Parser) Parse(
 			return ParsedDocument{}, err
 		}
 
+		queryIgnoreLines := make(map[string][]int)
+		if parserWithQueryIgnores, ok := c.parsers.(queryIgnoreParser); ok {
+			queryIgnoreLines, err = parserWithQueryIgnores.ParseQueryIgnoreLines(filePath, resolved)
+			if err != nil {
+				log.Err(err).Msgf("failed to parse query ignore comments for file %s", filePath)
+				queryIgnoreLines = make(map[string][]int)
+			}
+		}
+
 		cont, err := c.parsers.StringifyContent(fileContent)
 		if err != nil {
 			log.Error().Msgf("failed to stringify original content: %s", err)
@@ -148,20 +164,22 @@ func (c *Parser) Parse(
 		}
 
 		return ParsedDocument{
-			Docs:          obj,
-			Kind:          c.parsers.GetKind(),
-			Content:       cont,
-			IgnoreLines:   igLines,
-			CountLines:    bytes.Count(resolved, []byte{'\n'}) + 1,
-			ResolvedFiles: c.parsers.GetResolvedFiles(),
-			IsMinified:    isMinified,
+			Docs:             obj,
+			Kind:             c.parsers.GetKind(),
+			Content:          cont,
+			IgnoreLines:      igLines,
+			QueryIgnoreLines: queryIgnoreLines,
+			CountLines:       bytes.Count(resolved, []byte{'\n'}) + 1,
+			ResolvedFiles:    c.parsers.GetResolvedFiles(),
+			IsMinified:       isMinified,
 		}, nil
 	}
 	return ParsedDocument{
-		Docs:        nil,
-		Kind:        "break",
-		Content:     "",
-		IgnoreLines: []int{},
+		Docs:             nil,
+		Kind:             "break",
+		Content:          "",
+		IgnoreLines:      []int{},
+		QueryIgnoreLines: map[string][]int{},
 	}, ErrNotSupportedFile
 }
 

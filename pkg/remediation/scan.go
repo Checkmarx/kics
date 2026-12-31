@@ -147,6 +147,7 @@ func getPayload(filePath string, content []byte, openAPIResolveReferences bool, 
 			Commands:          p[0].CommentsCommands(filePath, content),
 			OriginalData:      string(content),
 			LinesOriginalData: utils.SplitLines(string(content)),
+			QueryIgnoreLines:  documents.QueryIgnoreLines,
 			IsMinified:        documents.IsMinified,
 		}
 

@@ -29,6 +29,8 @@ const (
 	IgnoreLine    CommentCommand = "ignore-line"
 	IgnoreBlock   CommentCommand = "ignore-block"
 	IgnoreComment CommentCommand = "ignore-comment"
+	DisableLine   CommentCommand = "disable-line"
+	DisableBlock  CommentCommand = "disable-block"
 )
 
 // Constants to describe vulnerability's severity
@@ -131,6 +133,7 @@ type FileMetadata struct {
 	IDInfo            map[int]interface{}
 	Commands          CommentsCommands
 	LinesIgnore       []int
+	QueryIgnoreLines  map[string][]int
 	ResolvedFiles     map[string]ResolvedFile
 	LinesOriginalData *[]string
 	IsMinified        bool
