@@ -43,5 +43,20 @@
     "issueType": "MissingAttribute",
     "similarityID": "f9ed4491c19505c5b51d839ce4f221a64eeebf19424845e7fcc10a1c4a512b37",
     "searchLine": 1
+  },
+  {
+    "queryName": "KMS Key With Vulnerable Policy",
+    "severity": "HIGH",
+    "line": 5,
+    "fileName": "positive4.tf",
+    "resourceType": "aws_kms_key",
+    "resourceName": "positive4",
+    "searchKey": "aws_kms_key[positive4].policy",
+    "searchValue": "",
+    "expectedValue": "aws_kms_key[positive4].policy should not have wildcard in 'Action' and 'Principal'",
+    "actualValue": "aws_kms_key[positive4].policy has wildcard in 'Action' or 'Principal'",
+    "issueType": "IncorrectValue",
+    "similarityID": "4b84e9c75a7a3e59d37eaa4f8376292654c9c5f28a83ef76ce49f5648d187013",
+    "searchLine": 5
   }
 ]
