@@ -43,5 +43,20 @@
     "issueType": "MissingAttribute",
     "similarityID": "62de7bfbe7ef792dc70c582ce1ba8febc207e4e9ce8ddadca9a5b948b2bff28d",
     "searchLine": -1
+  },
+  {
+    "queryName": "API Gateway Deployment Without Access Log Setting",
+    "severity": "MEDIUM",
+    "line": 1,
+    "fileName": "positive4.tf",
+    "resourceType": "aws_api_gateway_deployment",
+    "resourceName": "example_v6_without_logs",
+    "searchKey": "aws_api_gateway_deployment[example_v6_without_logs]",
+    "searchValue": "",
+    "expectedValue": "aws_api_gateway_deployment[example_v6_without_logs] has a 'aws_api_gateway_stage' resource associated with 'access_log_settings' set",
+    "actualValue": "aws_api_gateway_deployment[example_v6_without_logs] doesn't have a 'aws_api_gateway_stage' resource associated with 'access_log_settings' set",
+    "issueType": "IncorrectValue",
+    "similarityID": "92ebd30a189c0e9b9248615795e789d125c434489b3aa0f415e69e9a3ca3e63c",
+    "searchLine": -1
   }
 ]

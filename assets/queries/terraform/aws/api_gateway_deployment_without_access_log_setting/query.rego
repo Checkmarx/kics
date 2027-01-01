@@ -47,6 +47,7 @@ CxPolicy[result] {
 
 	settings_are_equal(name)
 
+	common_lib.valid_key(deployment, "stage_name")
 	not common_lib.valid_key(deployment, "stage_description")
 
 	result := {
