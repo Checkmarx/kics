@@ -32,21 +32,6 @@
   {
     "queryName": "CloudWatch S3 policy Change Alarm Missing",
     "severity": "MEDIUM",
-    "line": 30,
-    "fileName": "positive1.tf",
-    "resourceType": "aws_cloudwatch_log_metric_filter",
-    "resourceName": "cis_no_mfa_console_signin_metric_filter",
-    "searchKey": "aws_cloudwatch_log_metric_filter.cis_no_mfa_console_signin_metric_filter",
-    "searchValue": "",
-    "expectedValue": "aws_cloudwatch_log_metric_filter should have pattern $.eventSource equal to `s3.amazonaws.com` and $.eventName equal to `PutBucketAcl`, `PutBucketPolicy`, `PutBucketCors`, `PutBucketLifecycle`, `PutBucketReplication`, `DeleteBucketPolicy`, `DeleteBucketCors`, `DeleteBucketLifecycle` and `DeleteBucketReplication`",
-    "actualValue": "aws_cloudwatch_log_metric_filter with wrong pattern",
-    "issueType": "MissingAttribute",
-    "similarityID": "52ee6aefb2e830dda4644dec09ae063221268d15195b3ddf0167fd2fd5ad0abc",
-    "searchLine": 30
-  },
-  {
-    "queryName": "CloudWatch S3 policy Change Alarm Missing",
-    "severity": "MEDIUM",
     "line": 3,
     "fileName": "positive2.tf",
     "resourceType": "aws_cloudwatch_log_metric_filter",
@@ -107,16 +92,16 @@
   {
     "queryName": "CloudWatch S3 policy Change Alarm Missing",
     "severity": "MEDIUM",
-    "line": 31,
-    "fileName": "positive5.tf",
+    "line": 13,
+    "fileName": "positive6.tf",
     "resourceType": "aws_cloudwatch_log_metric_filter",
-    "resourceName": "cis_no_mfa_console_signin_metric_filter",
-    "searchKey": "aws_cloudwatch_log_metric_filter.cis_no_mfa_console_signin_metric_filter",
+    "resourceName": "cis_s3_bucket_policy_change_metric_filter",
+    "searchKey": "aws_cloudwatch_log_metric_filter[cis_s3_bucket_policy_change_metric_filter]",
     "searchValue": "",
-    "expectedValue": "aws_cloudwatch_log_metric_filter should have pattern $.eventSource equal to `s3.amazonaws.com` and $.eventName equal to `PutBucketAcl`, `PutBucketPolicy`, `PutBucketCors`, `PutBucketLifecycle`, `PutBucketReplication`, `DeleteBucketPolicy`, `DeleteBucketCors`, `DeleteBucketLifecycle` and `DeleteBucketReplication`",
-    "actualValue": "aws_cloudwatch_log_metric_filter with wrong pattern",
+    "expectedValue": "aws_cloudwatch_log_metric_filter should be associated an aws_cloudwatch_metric_alarm",
+    "actualValue": "aws_cloudwatch_log_metric_filter not associated with any aws_cloudwatch_metric_alarm",
     "issueType": "MissingAttribute",
-    "similarityID": "84e1a094f2416edcfc14b2a9202839c4a1fb8e3ff8f9d6bcfcc6d383a968eef7",
-    "searchLine": 31
+    "similarityID": "3131f08fc38d89c92039e14b04d75e6dd092e9b623d1604844673c663cdf2c7c",
+    "searchLine": 13
   }
 ]
