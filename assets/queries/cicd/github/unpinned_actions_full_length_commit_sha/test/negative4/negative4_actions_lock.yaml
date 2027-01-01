@@ -1,0 +1,10 @@
+version: 'v0.0.3'
+workflows:
+  'test/negative4/negative4.yaml':
+    - 'docker/login-action@v4.8.0'
+dependencies:
+  'docker/login-action@v4.8.0':
+    ref: 'v4.8.0'
+    commit: 'sha1-8aa5831fb8d48d8f765947ddde61ae58019f550a'
+    owner_id: 5429470
+    repo_id: 287743349
