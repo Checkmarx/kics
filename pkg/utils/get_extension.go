@@ -41,6 +41,10 @@ func GetExtension(path string) (string, error) {
 		return "", fmt.Errorf("the path %s is a directory", path)
 	}
 
+	if !fileInfo.Mode().IsRegular() {
+		return "", fmt.Errorf("the path %s is not a regular file", path)
+	}
+
 	if ext, ok := isDockerfileExtension(path); ok {
 		return ext, nil
 	}
