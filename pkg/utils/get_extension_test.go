@@ -3,6 +3,7 @@ package utils
 import (
 	"fmt"
 	"os"
+	"path/filepath"
 	"testing"
 
 	"github.com/stretchr/testify/require"
@@ -240,4 +241,24 @@ func TestGetExtension(t *testing.T) {
 			}
 		})
 	}
+}
+
+func TestGetExtensionActionsLock(t *testing.T) {
+	dir := t.TempDir()
+	wfDir := filepath.Join(dir, ".github", "workflows")
+	require.NoError(t, os.MkdirAll(wfDir, 0o755))
+
+	actionsLock := filepath.Join(wfDir, "actions.lock")
+	require.NoError(t, os.WriteFile(actionsLock, []byte("version: 'v0.0.3'\n"), 0o600))
+
+	otherLock := filepath.Join(dir, "Cargo.lock")
+	require.NoError(t, os.WriteFile(otherLock, []byte("version = 3\n"), 0o600))
+
+	got, err := GetExtension(actionsLock)
+	require.NoError(t, err)
+	require.Equal(t, ".yaml", got)
+
+	got, err = GetExtension(otherLock)
+	require.NoError(t, err)
+	require.Equal(t, ".lock", got)
 }

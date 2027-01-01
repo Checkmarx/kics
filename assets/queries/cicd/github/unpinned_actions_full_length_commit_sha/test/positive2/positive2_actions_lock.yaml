@@ -1,0 +1,17 @@
+version: 'v0.0.3'
+workflows:
+  'test/positive2/positive2.yaml':
+    - 'docker/login-action@v4.8.0'
+  'test/positive2/other.yaml':
+    - 'docker/setup-buildx-action@v3'
+dependencies:
+  'docker/login-action@v4.8.0':
+    ref: 'v4.8.0'
+    commit: 'sha1-8aa5831fb8d48d8f765947ddde61ae58019f550a'
+    owner_id: 5429470
+    repo_id: 287743349
+  'docker/setup-buildx-action@v3':
+    ref: 'v3'
+    commit: 'sha1-988b5a0280414f521da01fcc63a27aeeb4b104db'
+    owner_id: 5429470
+    repo_id: 295610851
